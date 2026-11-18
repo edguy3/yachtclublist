@@ -31954,3 +31954,148 @@
   boat-types: [power, sail]
   last-update: 2026-11-17
   last-validated: 2026-11-17
+- club:
+  name: Royal Gibraltar Yacht Club
+  uuid: a1fadae5-a33c-47e6-a8c5-9d39e0340ba7
+  city: Gibraltar
+  country: Gibraltar
+  founded: unknown
+  website: https://www.rgyc.gi/
+  coordinates: [36.14, -5.35]
+  last-update: 2026-11-18
+  last-validated: 2026-11-18
+- club:
+  name: Eilat Sailing Club
+  uuid: a24cc15c-b432-47be-ac17-9c8600ca9671
+  city: Eilat
+  state: Southern District
+  country: Israel
+  founded: unknown
+  website: https://eilatsailingclub.com/
+  coordinates: [29.55, 34.95]
+  address: "Antiv St. 4, Eilat"
+  phone: "08-6334272"
+  ownership: non-profit
+  focus: [instruction, youth, racing]
+  boat-types: [sail, windsurf]
+  last-update: 2026-11-18
+  last-validated: 2026-11-18
+- club:
+  name: Sdot Yam Sailing Club
+  uuid: 23a67f07-5f0a-4bc8-8051-fe88f0074e69
+  city: Sdot Yam
+  state: Haifa District
+  country: Israel
+  founded: 1955
+  website: https://www.sailing-sdotyam.co.il/
+  coordinates: [32.49, 34.89]
+  email: "b.sdotyamsailing@gmail.com"
+  focus: [racing, youth, instruction]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-11-18
+  last-validated: 2026-11-18
+- club:
+  name: Hapoel Tel Aviv Sailing Club
+  uuid: 1a33df4b-4a59-470a-82bc-7dba25d1cc07
+  city: Tel Aviv
+  state: Tel Aviv District
+  country: Israel
+  founded: 1959
+  website: http://www.sail-tlv.co.il/
+  coordinates: [32.09, 34.77]
+  address: "Eliezer Peri 14, Tel Aviv Marina"
+  phone: "050-886-8224"
+  focus: [racing, youth, instruction]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-11-18
+  last-validated: 2026-11-18
+- club:
+  name: Lahaina Yacht Club
+  uuid: 62ecba4e-4001-43e7-a350-915b5df28231
+  city: Lahaina
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://lyc.us/
+  coordinates: [20.88, -156.68]
+  address: "PO Box 12496, Lahaina, HI 96761"
+  phone: "(808) 661-0191"
+  email: "office@lyc.us"
+  last-update: 2026-11-18
+  last-validated: 2026-11-18
+- club:
+  name: Kona Sailing Club
+  uuid: 5283680f-427c-4c4b-9f8e-d9e1739a7942
+  city: Kailua-Kona
+  state: Hawaii
+  country: USA
+  founded: 1980
+  website: https://konasailingclub.org/
+  coordinates: [19.64, -155.99]
+  ownership: non-profit
+  focus: [instruction, youth, racing]
+  boat-types: [sail, keelboat]
+  last-update: 2026-11-18
+  last-validated: 2026-11-18
+- club:
+  name: Pistakee Yacht Club
+  uuid: faf2784c-a79f-4c4f-8ec5-77dfef5b1af2
+  city: Johnsburg
+  state: Illinois
+  country: USA
+  founded: 1897
+  website: https://sailpyc.org/
+  coordinates: [42.38, -88.24]
+  address: "3300 North Rocky Beach Road, Johnsburg, IL 60051"
+  phone: "(815) 385-9871"
+  ownership: non-profit
+  focus: [racing, instruction, social]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-18
+  last-validated: 2026-11-18
+- club:
+  name: Illinois Valley Yacht and Canoe Club
+  uuid: 9e622840-4d13-4bf9-9f4b-572f6081af57
+  city: Peoria Heights
+  state: Illinois
+  country: USA
+  founded: 1907
+  website: https://www.ivyclub.org/
+  coordinates: [40.75, -89.57]
+  address: "5102 N Galena Rd, Peoria Heights, IL 61616"
+  phone: "(309) 682-5419"
+  email: "ivyclub@comcast.net"
+  focus: [social, racing, instruction]
+  guest-moorings: "Transient slips subject to availability; contact ahead to arrange a slip. Loopers and other boat clubs welcome; register via the transient form."
+  boat-types: [sail, power, pontoon]
+  last-update: 2026-11-18
+  last-validated: 2026-11-18
+- club:
+  name: Commodore Decatur Yacht Club
+  uuid: 8894f09d-bfcc-4735-9008-1ed95061ac66
+  city: Decatur
+  state: Illinois
+  country: USA
+  founded: unknown
+  website: https://commodoredecaturyachtclub.wildapricot.org/
+  coordinates: [39.84, -88.95]
+  address: "PO Box 91, Decatur, IL 62523"
+  email: "cdyc.manager@gmail.com"
+  ownership: non-profit
+  focus: [racing, social, instruction]
+  boat-types: [sail, dinghy, keelboat, multihull]
+  last-update: 2026-11-18
+  last-validated: 2026-11-18
+- club:
+  name: East Peoria Boat Club
+  uuid: dc4b5357-50a9-46a1-a072-c17d2063c085
+  city: East Peoria
+  state: Illinois
+  country: USA
+  founded: 1969
+  website: https://eastpeoriaboatclub.com/
+  coordinates: [40.67, -89.58]
+  ownership: non-profit
+  focus: [social]
+  last-update: 2026-11-18
+  last-validated: 2026-11-18

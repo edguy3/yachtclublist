@@ -18,6 +18,7 @@ Allen’s Little Marina (Niceville Yacht Club)	site unreachable	nicevilleyc.org
 Alpena Yacht Club	site parked, hijacked or broken	www.alpenayachtclub.com
 Alton Lake Sailing Association	site unreachable	home.postnet.com
 AMAALA Yacht Club	site parked, hijacked or broken	
+Anchor Boat Club	not a club (school, charter or business)	
 Anchorage Marina Yacht Club	already listed under another name	anchoragemarine.com
 Anchorage Resort & Yacht Club	site unreachable	floridakeys.net
 Andreas Cove Yacht Club	no website listed	
@@ -197,6 +198,7 @@ Diamond Island Yacht Club	site unreachable	diamondislandyc.org
 Dillon Marina	not a club (school, charter or business)	www.dillonmarina.com
 Discover Sailing School	not a club (school, charter or business)	www.discoversailing.school
 Discovery Bay Marina Club	site unreachable	dbmc.com.hk
+Diversey Yacht Club	site parked, hijacked or broken	diverseyyachtclub.org
 Dobroyd Aquatic Club	site unreachable	sydney.dialix.oz.au
 Dobson Yacht Club	site unreachable	dobsonyachtclub.ca
 Dog Town Yacht Club	site unreachable	dtyc.org
@@ -268,6 +270,7 @@ Guayaquil Yacht Club	site unreachable	guayaquilyachtclub.com
 Gulf Atlantic Yacht Club	site unreachable	adventureclub.info
 Gulf Sailing Club	site unreachable	ww4.choice.net
 Halcyon Sailing	not a club (school, charter or business)	halcyonsailing.net
+Hapoel Michmoret	searched, no website found	
 Harbor Country Yacht Club	site unreachable	www.themooringsassociation.com/hcyc
 Harbor Island Yacht Club, California	site parked, hijacked or broken	www.harboryc.com
 Harbor Point Yacht Club	duplicate or parked	www.harborpoint.us
@@ -329,6 +332,7 @@ Jupiter Yacht Club	not a club (school, charter or business)	jycmarina.com
 Kalpitiya Windsports Club	searched, no website found	
 Kangaroo Island Yacht Club	site unreachable	nexus.edu.au
 Kansas City Sailing, LLC	not a club (school, charter or business)	www.kansascitysailing.com
+Kauai Sailing Association	not a club (school, charter or business)	kauaisailing.org
 Keauhou Kona Yacht Club	site unreachable	www.keauhoukonayachtclub.org
 Kennersley Yacht Club	no website listed	
 Keokuk Yacht Club (Keokuk, IA)	searched, no website found	
@@ -352,7 +356,6 @@ Lac Deschênes Sailing Club	site unreachable	clal.ca
 Lae Yacht Club	site unreachable	laeyachtclub.com.pg
 Lafayette Sailing Club	site unreachable	lafayettesailingclub.org
 Laguna Yacht Club	no website listed	
-Lahaina Yacht Club	site unreachable	lahainayachtclub.org&
 LaHave River Yacht Club	site unreachable	www.lryc.ca
 Lake Arthur Sailing Club	site unreachable	lakearthursailingclub.org
 Lake Arthur Yacht Club	no website listed	
@@ -440,6 +443,7 @@ Mossel Bay Yacht and Boat Club	site unreachable	mbybc.co.za
 Mount Batten Centre for Watersports	not a club (school, charter or business)	mount-batten-centre.com
 Mount Sinai Sailing Association	site unreachable	mssa.org
 Mounts Bay Sailing Club	site unreachable	mbsc.freeyellow.com
+Museum Shores Yacht Club	searched, no website found	
 Musket Cove Yacht Club	not a club (school, charter or business)	musketcovefiji.com
 Nanaimo Yacht Club	site unreachable	nanaimoyc.ca
 Naok Yacht Club	site unreachable	naok.gr
@@ -522,6 +526,7 @@ Passion Yachts	not a club (school, charter or business)	www.passion-yachts.com
 Peachland Yacht Club	site unreachable	www.peachland.ca/peachland-yacht-club
 Peaks and Tides	not a club (school, charter or business)	www.peaksandtides.com
 Peel Sailing and Cruising Club	site unreachable	peelsailingclub.com
+Pekin Boat Club	searched, no website found	
 Pembroke Haven Yacht Club	site unreachable	phyc.co.uk
 Pembrokeshire Cruiser Racing Club	site parked, hijacked or broken	www.pcrc.info
 Penang Yacht Club	site unreachable	penangyachtclub.com
@@ -611,7 +616,6 @@ Royal Dee Yacht Club	site unreachable	royaldee.org.uk
 Royal Engineer Yacht Club	site unreachable	reyc.co.uk
 Royal Findhorn Yacht Club	site unreachable	royalfindhornyachtclub.com
 Royal Geelong Yacht Club	site unreachable	rgyc.com.au
-Royal Gibraltar Yacht Club	site unreachable	rgyc.gi
 Royal Harwich Yacht Club	site unreachable	royalharwich.co.uk
 Royal Harwich Yacht Club Marina	site unreachable	rhyc.demon.co.uk
 Royal Hospital School	not a club (school, charter or business)	www.royalhospitalschool.org/co-curricular/sailing
@@ -650,6 +654,7 @@ Sailing Adventure Vacations	not a club (school, charter or business)
 Sailing Inc, Alaska	not a club (school, charter or business)	www.sailinginc.com
 Sailing School	not a club (school, charter or business)	www.thesailingschool.us
 Sailing Ventures	not a club (school, charter or business)	sailingventures.com
+Sailor	not a club (school, charter or business)	sailor.co.il
 Sailors NYC	site parked, hijacked or broken	www.sailorsnyc.com
 Saint Lucia Yacht Club	site unreachable	stluciayachtclub.com
 Salzburger Yacht Club	site blocked automated check; not verified	syc.at
@@ -709,6 +714,7 @@ South Shore Cruising Club	site parked, hijacked or broken	southshorecruisingclub
 South Sound Sailing Society	site unreachable	olywa.net
 Southern Most Sailing School	not a club (school, charter or business)	southernmostsailingschool.com
 Southern Sailing Club	site unreachable	www.southernsailing.org
+Southern Shore Yacht Club	searched, no website found	
 Spinnaker Island Yacht Club (Hull, MA)	searched, no website found	
 Spinnaker Sailing, California	not a club (school, charter or business)	www.spinnaker-sailing.com
 Spinnaker Yacht Club	site unreachable	www.spinnakeryachtclub.org
@@ -795,6 +801,7 @@ Upper Chesapeake Yacht Club (Havre De Grace, MD)	searched, no website found
 US Sailing	site unreachable	ussailing.org
 Utah Lake Yacht Club	searched, no website found	
 Valcour Sailing Club	site unreachable	www.valcoursailingclub.org
+Valley Sailing Association	searched, no website found	
 Venture/MacGregor Yacht Club	site parked, hijacked or broken	myplanet.net
 Victoria Sailing School	not a club (school, charter or business)	www.victoriasailingschool.com
 Vigo: Real Club Náutico de Vigo	site unreachable	rcnauticovigo.com&
