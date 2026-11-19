@@ -32099,3 +32099,453 @@
   focus: [social]
   last-update: 2026-11-18
   last-validated: 2026-11-18
+- club:
+  name: Société Nautique de Monaco
+  uuid: 7f9bce6c-576b-437c-a969-1e3ed12b560e
+  city: Monaco
+  country: Monaco
+  founded: 1888
+  website: https://societenautique.mc/
+  coordinates: [43.73, 7.42]
+  address: "1, quai Louis II, 98000 Monaco"
+  phone: "+377 92 16 03 03"
+  email: "societenautique@monaco.mc"
+  focus: [racing, instruction]
+  boat-types: [rowing]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jedriličarski klub Val Šibenik
+  uuid: 37b38bc3-a9b3-4742-a7f7-4cff40cc19de
+  city: Šibenik
+  state: Šibenik-Knin
+  country: Croatia
+  founded: 1928
+  website: https://www.jkval.hr/
+  coordinates: [43.74, 15.89]
+  address: "Obala prvoboraca 33, 22000 Šibenik"
+  phone: "+385 22 219 176"
+  email: "jk-val-sibenik@net.hr"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jedriličarski klub 3. maj
+  uuid: 903f00e7-ef9a-4aa3-adb9-ff74f1d62691
+  city: Rijeka
+  state: Primorje-Gorski Kotar
+  country: Croatia
+  founded: 1948
+  website: https://jk3maj.hr/
+  coordinates: [45.33, 14.44]
+  address: "Pulska 3, 51000 Rijeka"
+  phone: "+385 98 289 437"
+  email: "info@jk3maj.hr"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jedriličarski klub Zenta
+  uuid: da6ddba6-0f26-4a08-9b65-d57c63894c0d
+  city: Split
+  state: Split-Dalmatia
+  country: Croatia
+  founded: 1934
+  website: https://jkzenta.hr/
+  coordinates: [43.51, 16.44]
+  address: "Cvjetna 1, 21000 Split"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jedriličarski klub Labud
+  uuid: 0d42ed92-0301-4249-a152-390202686634
+  city: Split
+  state: Split-Dalmatia
+  country: Croatia
+  founded: unknown
+  website: https://www.jklabud.hr/
+  coordinates: [43.51, 16.44]
+  address: "Uvala Baluni 9, 21000 Split"
+  phone: "+385 21 398 583"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat, windsurf]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jedriličarski klub Mornar
+  uuid: 77a867db-21b1-4565-b3b1-cf67c47dbb1b
+  city: Split
+  state: Split-Dalmatia
+  country: Croatia
+  founded: unknown
+  website: https://www.jk-mornar.hr/
+  coordinates: [43.51, 16.44]
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jedriličarski klub Uskok
+  uuid: 10b0e609-95a4-4879-ae06-d95f901404c2
+  city: Zadar
+  state: Zadar County
+  country: Croatia
+  founded: unknown
+  website: http://www.jkuskok.hr/
+  coordinates: [44.12, 15.23]
+  address: "Obala kneza Trpimira 55, 23000 Zadar"
+  phone: "+385 23 337 830"
+  email: "office@jkuskok.hr"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jedriličarski klub Samobor
+  uuid: 901b1ec8-886d-4ee2-822f-f0ddce4e3910
+  city: Samobor
+  state: Zagreb County
+  country: Croatia
+  founded: 2001
+  website: https://jks.hr/
+  coordinates: [45.80, 15.71]
+  address: "Katančićeva 28, 10430 Samobor"
+  email: "jks.samobor@gmail.com"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jaht klub Punat
+  uuid: 8078a0b1-f0b7-4cc4-b823-e515dedcc719
+  city: Punat
+  state: Primorje-Gorski Kotar
+  country: Croatia
+  founded: 1951
+  website: https://ycp.marina-punat.hr/
+  coordinates: [45.02, 14.63]
+  address: "Puntica 7, 51521 Punat"
+  email: "jahtklubpunat@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jedriličarski klub Kvarner
+  uuid: e08742a6-8189-4b31-9853-8af070e249f8
+  city: Rabac
+  state: Istria County
+  country: Croatia
+  founded: unknown
+  website: https://www.jkkvarner.hr/
+  coordinates: [45.08, 14.15]
+  address: "Kamp Oliva, Maslinica 10, 52221 Rabac"
+  email: "jkkvarner.rabac@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat, windsurf, paddle]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Yacht Club Kotva Praha
+  uuid: effa34e3-933b-4c4c-9a94-dcbf6fecb569
+  city: Prague
+  state: Prague
+  country: Czech Republic
+  founded: 1958
+  website: https://www.yckp.cz/
+  coordinates: [50.08, 14.42]
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jachetní oddíl Slavoj Hluboká nad Vltavou
+  uuid: 5577a3d5-8eee-4819-bac1-15e267d062d4
+  city: Hluboká nad Vltavou
+  state: South Bohemia
+  country: Czech Republic
+  founded: 1950
+  website: https://www.slavoj.bezdrev.cz/
+  coordinates: [49.05, 14.43]
+  address: "Loděnice, č. e. 61, 373 41 Hluboká nad Vltavou"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: YC Frymburk
+  uuid: 1b03aae4-558f-40b6-b60e-6a342dc474da
+  city: Frymburk
+  state: South Bohemia
+  country: Czech Republic
+  founded: unknown
+  website: https://ycfrymburk.cz/
+  coordinates: [48.66, 14.17]
+  address: "Frymburk č.p. 2, 382 79 Frymburk"
+  email: "info@ycfrymburk.cz"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Yacht Club Znojmo
+  uuid: 54e45c65-4849-416d-b36a-871a6f13b36f
+  city: Znojmo
+  state: South Moravia
+  country: Czech Republic
+  founded: 1972
+  website: https://www.yczn.cz/
+  coordinates: [48.86, 16.05]
+  address: "Suchohrdelská 2211/16, 669 02 Znojmo"
+  email: "info@yczn.cz"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jachetní oddíl Olšovec Jedovnice
+  uuid: b2e96454-add4-43d9-b0b4-9b3e9825b535
+  city: Jedovnice
+  state: South Moravia
+  country: Czech Republic
+  founded: unknown
+  website: https://jachetni-oddil-olsovec-jedovnice.webnode.cz/
+  coordinates: [49.34, 16.76]
+  address: "Dvorská 90, 678 01 Blansko"
+  phone: "+420 607 860 532"
+  email: "jo-olsovec@seznam.cz"
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jachtklub Máchova jezera Staré Splavy
+  uuid: 8365fe33-aafc-4b62-8fec-da01e86a2b57
+  city: Doksy
+  state: Liberec Region
+  country: Czech Republic
+  founded: 1946
+  website: https://jmj.cz/
+  coordinates: [50.56, 14.66]
+  address: "Přístavní 48, Staré Splavy, 471 63 Doksy"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Jachetní klub Plzeň
+  uuid: d54a8536-0c3c-48c6-b778-77284c85b66a
+  city: Plzeň
+  state: Plzeň Region
+  country: Czech Republic
+  founded: 1992
+  website: https://www.jkplzen.cz/
+  coordinates: [49.75, 13.38]
+  address: "U Velkého rybníka 2226/18b, 323 00 Plzeň"
+  email: "jkplzen@email.cz"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Klub jachtingu Těrlicko
+  uuid: ab97b56f-10e4-4705-810e-3c912be3f300
+  city: Těrlicko
+  state: Moravian-Silesian Region
+  country: Czech Republic
+  founded: 1960
+  website: https://www.jachtingterlicko.cz/
+  coordinates: [49.75, 18.48]
+  address: "Promenádní 12/2, Horní Těrlicko, 735 42 Těrlicko"
+  phone: "+420 737 285 364"
+  email: "info@jachtingterlicko.cz"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Yachtclub Baník Ostrava
+  uuid: 292151e4-f665-438e-9873-f46edb9bd95e
+  city: Soběšovice
+  state: Moravian-Silesian Region
+  country: Czech Republic
+  founded: unknown
+  website: https://ycbo.webnode.cz/
+  coordinates: [49.70, 18.47]
+  address: "Soběšovice 033"
+  focus: [youth]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Highland Yacht Club
+  uuid: 9f3be6aa-f28b-473c-b531-8a026ba711cb
+  city: Tullahoma
+  state: Tennessee
+  country: USA
+  founded: unknown
+  website: https://www.highlandyachtclub.org/
+  coordinates: [35.36, -86.21]
+  address: "P.O. Box 1764, Tullahoma, TN 37388"
+  email: "HYCMembershipInfo@gmail.com"
+  focus: [racing, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Commodore Yacht Club
+  uuid: d94e948a-8833-4bf3-a5b7-c3d64fc7f69b
+  city: Nashville
+  state: Tennessee
+  country: USA
+  founded: 1971
+  website: http://commodoreyachtclub.com/
+  coordinates: [36.16, -86.78]
+  address: "6002 River Road, Nashville, TN 37209"
+  phone: "(615) 356-4110"
+  focus: [social]
+  guest-moorings: "The club offers transient dockage for visiting boaters."
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Lake Guntersville Yacht Club
+  uuid: bfa4f34c-9146-4465-9716-279633927f03
+  city: Guntersville
+  state: Alabama
+  country: USA
+  founded: 1940
+  website: https://lgyc.wildapricot.org/
+  coordinates: [34.36, -86.29]
+  address: "498 Yacht Club Road, Guntersville, AL 35976"
+  phone: "+1 256-582-4410"
+  email: "office@lgyc.us"
+  ownership: non-profit
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Lake Guntersville Sailing Club
+  uuid: 27a53549-69b7-4c96-954f-2156d5f1182a
+  city: Guntersville
+  state: Alabama
+  country: USA
+  founded: unknown
+  website: http://lakeguntersvillesailingclub.com/
+  coordinates: [34.36, -86.29]
+  boat-types: [sail]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Tuscaloosa Sailing Club
+  uuid: 92cfd841-b571-4365-a887-d2a3f70961f1
+  city: Northport
+  state: Alabama
+  country: USA
+  founded: 1972
+  website: https://www.tuscaloosasailingclub.com/
+  coordinates: [33.23, -87.58]
+  address: "16506 Northfork Farm Road, Northport, AL 35475"
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Turtle Point Yacht & Country Club
+  uuid: 7761ada9-6a82-4ee4-ae86-178f64d60a29
+  city: Killen
+  state: Alabama
+  country: USA
+  founded: 1961
+  website: http://www.tpycc.org/
+  coordinates: [34.86, -87.54]
+  address: "1000 Club Dr, Killen, AL 35645"
+  phone: "+1 256-757-2153"
+  focus: [social]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Union Sailing Club
+  uuid: 404bb4fa-a571-4884-9193-7645b6af4c9a
+  city: Longmont
+  state: Colorado
+  country: USA
+  founded: 2004
+  website: https://unionsailingclub.wildapricot.org/
+  coordinates: [40.17, -105.10]
+  address: "PO Box 2208, Longmont, CO 80502"
+  focus: [racing, instruction, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Carter Lake Sailing Club
+  uuid: 744f42c1-5c17-4d1a-a420-a14a3b467b03
+  city: Loveland
+  state: Colorado
+  country: USA
+  founded: 1953
+  website: https://sailcarter.org/
+  coordinates: [40.40, -105.07]
+  focus: [racing, youth, social]
+  boat-types: [sail, keelboat, dinghy]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Lake Granby Yacht Club
+  uuid: 1092dea0-30a9-4c8c-a700-7dd71958bf17
+  city: Granby
+  state: Colorado
+  country: USA
+  founded: unknown
+  website: https://www.lakegranbyyachtclub.com/
+  coordinates: [40.09, -105.94]
+  email: "info@lakegranbyyachtclub.com"
+  focus: [racing, cruising, social, youth]
+  boat-types: [sail]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Colorado Sail and Yacht Club
+  uuid: 0103e7d9-e01c-4c97-a9b3-5ed5bd184901
+  city: Littleton
+  state: Colorado
+  country: USA
+  founded: unknown
+  website: https://csyc.org/
+  coordinates: [39.61, -105.02]
+  email: "info@csyc.org"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail, keelboat, dinghy]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Salty Dog Sailing Club
+  uuid: 8db24db4-2e99-4a2a-a2bb-2763a2c46ca5
+  city: Denver
+  state: Colorado
+  country: USA
+  founded: unknown
+  website: https://www.saltydog.org/
+  coordinates: [39.74, -104.99]
+  ownership: non-profit
+  focus: [cruising, social]
+  boat-types: [sail]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
+- club:
+  name: Horizon Yacht Club
+  uuid: 246f382e-f40e-4702-9c76-de700383ce7f
+  city: Ten Mile
+  state: Tennessee
+  country: USA
+  founded: 1981
+  website: https://sites.google.com/site/horizonyachtclub001/home
+  coordinates: [35.67, -84.68]
+  address: "Ten Mile, TN 37880"
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-11-19
+  last-validated: 2026-11-19
