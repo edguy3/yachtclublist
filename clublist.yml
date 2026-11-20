@@ -32549,3 +32549,395 @@
   boat-types: [sail]
   last-update: 2026-11-19
   last-validated: 2026-11-19
+- club:
+  name: St. Lucia Yacht Club
+  uuid: 9ea9707b-86ec-441b-8c1d-28a23197b140
+  city: Gros Islet
+  state: Gros Islet
+  country: Saint Lucia
+  founded: unknown
+  website: http://stluciayachtclub.com/
+  coordinates: [14.08, -60.95]
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Cercle de la Voile de Dakar
+  uuid: 9c8515aa-adc4-4c7a-9634-16ad300b8b67
+  city: Dakar
+  state: Dakar
+  country: Senegal
+  founded: unknown
+  website: http://cvdakar.com/en/
+  coordinates: [14.710, -17.430]
+  focus: [cruising]
+  guest-moorings: "Offers visiting sailors a stopover with a pontoon (1.8 m depth) and moorings (2.4 m depth), plus restaurant, hotel and workshops."
+  boat-types: [sail]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Club Naval de Deportes Náuticos
+  uuid: 7bb83284-f9c5-4587-bd7f-27de5bd5af43
+  city: Viña del Mar
+  state: Valparaíso
+  country: Chile
+  founded: 1980
+  website: https://www.clubdeportesnauticos.cl/
+  coordinates: [-33.02, -71.55]
+  address: "Av. Escuadra Libertadora s/n, Recreo, Viña del Mar"
+  phone: "+56 9 9818 2107"
+  email: "secretaria@cndn.cl"
+  ownership: non-profit
+  focus: [instruction]
+  type: [military]
+  boat-types: [sail, power, keelboat, dinghy]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Naftikos Omilos Palaiou Falirou
+  uuid: 6a763926-0739-4d1d-9fc1-2821fcc3e433
+  city: Palaio Faliro
+  state: Attica
+  country: Greece
+  founded: unknown
+  website: https://nopf.gr/
+  coordinates: [37.93, 23.68]
+  phone: "+30 210 981 4835"
+  focus: [racing, instruction, youth, cruising]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Istioploikos Omilos Peiraios
+  uuid: 71178e1f-fb88-4234-9dec-4c10702ec2a4
+  city: Piraeus
+  state: Attica
+  country: Greece
+  founded: unknown
+  website: https://site.iop.gr/
+  coordinates: [37.94, 23.66]
+  email: "info@iop.gr"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Sailing Club of Thessaloniki
+  uuid: d78c4955-3825-4281-b19d-004556a3beb1
+  city: Thessaloniki
+  state: Central Macedonia
+  country: Greece
+  founded: 1933
+  website: https://www.ioth.gr/
+  coordinates: [40.64, 22.94]
+  address: "Megalou Alexandrou 12, Thessaloniki"
+  phone: "+30 2310 830 939"
+  email: "info@ioth.gr"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy, rowing, paddle]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Nautical Club of Thessaloniki
+  uuid: e57320b4-7a67-46b2-81d9-3aa144c79ac6
+  city: Thessaloniki
+  state: Central Macedonia
+  country: Greece
+  founded: 1931
+  website: https://www.ncth.gr/
+  coordinates: [40.58, 22.95]
+  address: "Themistokli Sofouli 112, 551 31 Kalamaria, Thessaloniki"
+  phone: "+30 231 041 4521"
+  email: "nautical@ncth.gr"
+  focus: [racing, instruction, social]
+  boat-types: [sail, dinghy, keelboat, rowing, paddle]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Naftikos Omilos Vouliagmenis
+  uuid: 9055be3f-94ff-4271-98ff-9f2642874a13
+  city: Vouliagmeni
+  state: Attica
+  country: Greece
+  founded: 1937
+  website: https://nov.gr/
+  coordinates: [37.81, 23.78]
+  address: "Laimos Vouliagmenis, 166 71 Vouliagmeni"
+  phone: "+30 210 896 2416"
+  email: "nov@nov.gr"
+  focus: [racing, instruction]
+  boat-types: [sail, windsurf]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Nautical Club of Kalamaki
+  uuid: b81afbb0-ff34-4df1-a605-9476e3b3a55f
+  city: Alimos
+  state: Attica
+  country: Greece
+  founded: unknown
+  website: https://www.nok.com.gr/el/
+  coordinates: [37.91, 23.71]
+  focus: [racing, instruction, cruising]
+  boat-types: [sail, dinghy, keelboat, rowing]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Naftikos Athlitikos Omilos Kerkyras
+  uuid: dd24f5e6-2afe-4f3b-911d-15a73c3ca200
+  city: Corfu
+  state: Ionian Islands
+  country: Greece
+  founded: 1902
+  website: https://www.naok.gr/
+  coordinates: [39.62, 19.92]
+  boat-types: [sail, rowing]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Istioploikos Omilos Patron
+  uuid: 26019940-3859-4e38-b565-08c6c0cc3d55
+  city: Patras
+  state: Western Greece
+  country: Greece
+  founded: 1980
+  website: https://www.sailingclub.gr/
+  coordinates: [38.25, 21.73]
+  address: "Terpsithea Marina, 26441 Patras"
+  phone: "+30 2610 423939"
+  email: "iopatra@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Naftikos Omilos Chiou
+  uuid: 3be538c0-fa69-4448-8000-a586ee09bc89
+  city: Chios
+  state: North Aegean
+  country: Greece
+  founded: unknown
+  website: https://noxiou.gr/
+  coordinates: [38.37, 26.14]
+  address: "Klearchou Nenitousi 1, Bella Vista, 82 100 Chios"
+  email: "contact@noxiou.gr"
+  focus: [youth]
+  boat-types: [sail]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Naftikos Omilos Androu
+  uuid: fa047d2b-72a9-4858-9784-d9aec9d55fce
+  city: Andros
+  state: South Aegean
+  country: Greece
+  founded: 1957
+  website: https://noa-andros.gr/
+  coordinates: [37.84, 24.94]
+  focus: [racing, youth, instruction]
+  boat-types: [sail, dinghy, windsurf, keelboat]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Naftikos Athlitikos Omilos Voulas
+  uuid: 7319b442-a05e-4a1c-b974-01c51e7658ee
+  city: Voula
+  state: Attica
+  country: Greece
+  founded: unknown
+  website: https://naov.gr/
+  coordinates: [37.84, 23.77]
+  address: "Leoforos Konstantinou Karamanli 12, Voula 166 73"
+  phone: "+30 210 8991193"
+  email: "info@naov.gr"
+  focus: [racing, instruction, cruising, youth]
+  boat-types: [sail, dinghy, keelboat, windsurf]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Clubul Nautic Român
+  uuid: 2816c64e-1f49-40e6-8352-1aec34688d76
+  city: Techirghiol
+  state: Constanța County
+  country: Romania
+  founded: 1908
+  website: https://clubulnautic.ro/
+  coordinates: [44.05, 28.60]
+  address: "Str. Dr. Victor Climescu 15, Techirghiol 906100"
+  phone: "+40 723 253 002"
+  email: "office@clubulnautic.ro"
+  focus: [racing, instruction]
+  boat-types: [sail, paddle]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Nautic Yachting Club
+  uuid: ca69b6d7-6551-4e7c-b63c-0b14fd10517f
+  city: Constanța
+  state: Constanța County
+  country: Romania
+  founded: unknown
+  website: https://www.nycro.ro/
+  coordinates: [44.18, 28.63]
+  address: "Strada Alexandru Șerbănescu, Lacul Siutghiol, Constanța"
+  phone: "+40 722 114 455"
+  email: "nycro.ro@yahoo.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Constanța Sailing
+  uuid: 5f56071a-4c87-4d25-b72a-f3be6bfc5c7c
+  city: Constanța
+  state: Constanța County
+  country: Romania
+  founded: 2019
+  website: https://www.constantasailing.ro/
+  coordinates: [44.18, 28.63]
+  email: "info@constantasailing.ro"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, paddle]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Santa Clara Yachting Club
+  uuid: 5eacff58-49d5-417a-9c27-4af1c4b0900c
+  city: Bucharest
+  state: Bucharest
+  country: Romania
+  founded: 2023
+  website: https://yachtingclub.ro/
+  coordinates: [44.43, 26.10]
+  address: "Strada Sabinelor Nr. 8, Sector 5, București"
+  phone: "+40 722 353 364"
+  email: "office@yachtingclub.ro"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail, keelboat]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Mojo Yachting Club
+  uuid: df2afad0-8b8d-474b-a9d8-90d3f70d61e1
+  country: Romania
+  founded: 2013
+  website: https://mojoyachting.ro/
+  email: "sail@mojosailing.ro"
+  focus: [racing]
+  boat-types: [sail, keelboat]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Yacht Club Sportiv Sail La Vie
+  uuid: c625b229-19c8-4c51-a2ec-46c0e1e4ac3a
+  city: Bucharest
+  state: Bucharest
+  country: Romania
+  founded: unknown
+  website: https://www.saillavie.ro/
+  coordinates: [44.43, 26.10]
+  boat-types: [sail]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Kentucky Lake Sailing Club
+  uuid: ed644f83-d6b4-4399-b511-0af84dc96abc
+  state: Kentucky
+  country: USA
+  founded: 1953
+  website: https://klsc.clubexpress.com/
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Cave Run Sailing Association
+  uuid: 2b107305-7175-4f8d-915d-a64acc28e2d7
+  state: Kentucky
+  country: USA
+  founded: 1978
+  website: https://www.caverunsailing.org/
+  phone: "(859) 810-CRSA"
+  ownership: non-profit
+  focus: [racing, cruising, instruction, youth, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Herrington Lake Yacht Club
+  uuid: ccf27090-62b3-4532-91a4-9f59dce5a5dc
+  state: Kentucky
+  country: USA
+  founded: unknown
+  website: https://herringtonlakeyachtclub.com/
+  focus: [social]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Limestone Bay Yacht Club
+  uuid: 8da25f8c-1aa0-485b-a4be-8873f7be0b74
+  city: Prospect
+  state: Kentucky
+  country: USA
+  founded: unknown
+  website: https://limestonebayyachtclub.com/
+  coordinates: [38.35, -85.62]
+  focus: [social]
+  boat-types: [power, sail]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Charleston Boat Club
+  uuid: eb3ba372-0e30-41e6-a8c3-ba4ed6724963
+  city: Charleston
+  state: West Virginia
+  country: USA
+  founded: 1938
+  website: https://charlestonboatclub.com/
+  coordinates: [38.35, -81.63]
+  address: "3600 Kanawha Ave S.E., Charleston, WV 25304"
+  phone: "(304) 925-0007"
+  email: "CharlestonBoatClubWV@gmail.com"
+  focus: [social]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Sewell Mountain Sailing Association
+  uuid: 7cbad208-a887-47d6-95fc-25cb74491b7d
+  state: West Virginia
+  country: USA
+  founded: unknown
+  website: https://smsawv.org/
+  focus: [instruction, youth, racing, social]
+  boat-types: [sail]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Hayden Island Yacht Club
+  uuid: c8150fde-bd83-4f9d-aeb0-f09cd4d5a783
+  city: Portland
+  state: Oregon
+  country: USA
+  founded: 1956
+  website: https://www.haydenislandyachtclub.com/
+  coordinates: [45.52, -122.68]
+  email: "hiycclub@gmail.com"
+  ownership: non-profit
+  focus: [cruising, social]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
+- club:
+  name: Small Yacht Sailing Club of Oregon
+  uuid: 895410f6-8fb4-4f29-aff4-08cdd2672664
+  city: Portland
+  state: Oregon
+  country: USA
+  founded: unknown
+  website: https://www.syscosailing.org/
+  coordinates: [45.52, -122.68]
+  email: "admin@syscosailing.org"
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-11-20
+  last-validated: 2026-11-20
