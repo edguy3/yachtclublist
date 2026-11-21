@@ -32941,3 +32941,156 @@
   boat-types: [sail]
   last-update: 2026-11-20
   last-validated: 2026-11-20
+- club:
+  name: Vanuatu Cruising Yacht Club
+  uuid: f6dcf49a-47fd-4e32-88ce-7ce839802218
+  city: Port Vila
+  state: Shefa
+  country: Vanuatu
+  founded: unknown
+  website: https://www.facebook.com/VanuatuCruisingYachtClub/
+  coordinates: [-17.74, 168.32]
+  address: "Port Vila Boatyard, 3 Woroloa Point, Port Vila"
+  phone: "+678 775 0795"
+  email: "info@vanuatucruisingyachtclub.org"
+  ownership: non-profit
+  focus: [cruising, social]
+  boat-types: [sail]
+  last-update: 2026-11-21
+  last-validated: 2026-11-21
+- club:
+  name: Kuwait Offshore Sailing Association
+  uuid: baa66a04-f907-4152-a84b-971587423a42
+  city: Fahaheel
+  state: Ahmadi Governorate
+  country: Kuwait
+  founded: unknown
+  website: https://www.facebook.com/KOSAKWT
+  coordinates: [29.08, 48.13]
+  email: "info@kosakwt.com"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-11-21
+  last-validated: 2026-11-21
+- club:
+  name: Long Beach Yacht Club
+  uuid: 61f1fa87-6969-472b-a1b0-c3c9266ad915
+  city: Long Beach
+  state: Mississippi
+  country: USA
+  founded: 1981
+  website: https://www.longbeachyachtclub.com/
+  coordinates: [30.35, -89.15]
+  address: "Long Beach, MS 39560"
+  phone: "(228) 206-7707"
+  email: "longbeachyachtclub@gmail.com"
+  focus: [racing, cruising, instruction, youth, social]
+  boat-types: [sail]
+  last-update: 2026-11-21
+  last-validated: 2026-11-21
+- club:
+  name: Harveys Lake Yacht Club
+  uuid: 69713950-7791-4658-9d07-44c1fb97239f
+  city: Harveys Lake
+  state: Pennsylvania
+  country: USA
+  founded: 1939
+  website: https://hlyc.net/
+  coordinates: [41.37, -76.04]
+  address: "936 Lakeside Drive, Harveys Lake, PA"
+  email: "secretary@hlyc.net"
+  focus: [social]
+  boat-types: [sail, power]
+  last-update: 2026-11-21
+  last-validated: 2026-11-21
+- club:
+  name: Lake Wallenpaupack Yacht Club
+  uuid: 92385628-00f3-4352-89fe-24ba6f95921f
+  city: Tafton
+  state: Pennsylvania
+  country: USA
+  founded: 1956
+  website: https://lwyclub.com/
+  coordinates: [41.40, -75.18]
+  address: "130 Boat Shop Road, Tafton, PA 18464"
+  email: "info@lwyclub.com"
+  focus: [social]
+  boat-types: [sail, power]
+  last-update: 2026-11-21
+  last-validated: 2026-11-21
+- club:
+  name: Moraine Sailing Club
+  uuid: aca5561a-e26c-4572-a9bb-706bb4cf2a52
+  city: Portersville
+  state: Pennsylvania
+  country: USA
+  founded: 1970
+  website: https://www.morainesailingclub.org/
+  coordinates: [40.92, -80.14]
+  address: "PO Box 15120, Pittsburgh, PA 15237"
+  phone: "(412) 722-3102"
+  email: "communications@morainesailingclub.org"
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2026-11-21
+  last-validated: 2026-11-21
+- club:
+  name: Oakmont Yacht Club
+  uuid: 8e407047-2441-426d-afbd-be357666d59e
+  city: Oakmont
+  state: Pennsylvania
+  country: USA
+  founded: 1903
+  website: https://www.oakmontyachtclub.com/
+  coordinates: [40.52, -79.84]
+  address: "11 Washington Avenue, Oakmont, PA 15139"
+  phone: "412-828-9847"
+  email: "oyc1@oakmontyachtclub.com"
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-11-21
+  last-validated: 2026-11-21
+- club:
+  name: Diamond Island Yacht Club
+  uuid: 14588db6-d269-440d-8584-4fb7d5c12582
+  city: Charlotte
+  state: Vermont
+  country: USA
+  founded: unknown
+  website: https://diamondislandyc.org/
+  coordinates: [44.31, -73.26]
+  address: "P.O. Box 241, Charlotte, VT 05445"
+  focus: [racing, cruising, social]
+  boat-types: [sail, power]
+  last-update: 2026-11-21
+  last-validated: 2026-11-21
+- club:
+  name: Memphremagog Yacht Club
+  uuid: 7d3819bb-a012-4f1c-bc04-4c6af329832b
+  city: Newport
+  state: Vermont
+  country: USA
+  founded: 1908
+  website: https://memphremagogyachtclub.org/
+  coordinates: [44.94, -72.21]
+  address: "PO Box 198, Newport, VT 05855"
+  email: "memphremagogyachtclub@gmail.com"
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-11-21
+  last-validated: 2026-11-21
+- club:
+  name: Windham Sailing Club
+  uuid: 689bad69-de4b-4162-99ba-e180d6d19396
+  city: Whitingham
+  state: Vermont
+  country: USA
+  founded: 1969
+  website: https://windhamsailingclub.org/
+  coordinates: [42.79, -72.88]
+  address: "P.O. Box 636, Jacksonville, VT 05342"
+  email: "membershipsecretary@windhamsailingclub.org"
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-11-21
+  last-validated: 2026-11-21
