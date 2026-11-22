@@ -33094,3 +33094,322 @@
   boat-types: [sail]
   last-update: 2026-11-21
   last-validated: 2026-11-21
+- club:
+  name: Vuda Sailing Club
+  uuid: 67e1ef96-845b-4968-8ba7-cfcb213f18ed
+  city: Lautoka
+  state: Western
+  country: Fiji
+  founded: unknown
+  website: https://www.facebook.com/vudasailingclub
+  coordinates: [-17.68, 177.39]
+  boat-types: [sail]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: The Royal Yacht Club of Jordan
+  uuid: dbceb643-cb56-42ac-878a-b34416d3ab33
+  city: Aqaba
+  state: Aqaba
+  country: Jordan
+  founded: unknown
+  website: https://www.facebook.com/RYCJordan/
+  coordinates: [29.53, 35.01]
+  boat-types: [sail, power]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Automobile et Touring Club du Liban
+  uuid: c072b43d-b0c1-4303-ba0f-43b75962c212
+  city: Kaslik
+  state: Keserwan-Jbeil
+  country: Lebanon
+  founded: 1919
+  website: https://atcl.org/
+  coordinates: [33.98, 35.62]
+  phone: "+961 9 640 220"
+  email: "info@atcl.org"
+  focus: [racing, instruction]
+  boat-types: [sail, power]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Sapphire Bay Yacht Club
+  uuid: b6372517-1075-4498-b17f-f68f36f12db6
+  city: Rowlett
+  state: Texas
+  country: USA
+  founded: 2017
+  website: https://www.sbyc-tx.org/
+  coordinates: [32.90, -96.56]
+  focus: [racing, cruising, social, instruction]
+  boat-types: [sail]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Lake Canyon Yacht Club
+  uuid: fa0f4cdf-5e18-4c09-9e0a-d55b87431932
+  city: Canyon Lake
+  state: Texas
+  country: USA
+  founded: 1967
+  website: https://lcyc.net/
+  coordinates: [29.87, -98.26]
+  address: "180 Yacht Club, Canyon Lake, TX 78133"
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail, keelboat, dinghy, multihull]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Hill Country Yacht Club
+  uuid: 65486932-1a8e-4725-9016-bc8dff49a4f7
+  city: Canyon Lake
+  state: Texas
+  country: USA
+  founded: 1997
+  website: https://hcyc-tx.com/
+  coordinates: [29.87, -98.26]
+  focus: [racing, social]
+  boat-types: [sail, power]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Galveston Bay Cruising Association
+  uuid: d0172f68-1dc0-4e8e-9d1b-8a2057dbc473
+  city: Clear Lake Shores
+  state: Texas
+  country: USA
+  founded: 1947
+  website: http://www.gbca.org/
+  coordinates: [29.55, -95.03]
+  address: "1500 Marina Bay Drive, Building #113B, Clear Lake Shores, TX 77565"
+  ownership: non-profit
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Seabrook Sailing Club
+  uuid: 41aff338-9f73-4c18-8320-3e482845dc39
+  city: Seabrook
+  state: Texas
+  country: USA
+  founded: 1934
+  website: https://www.seabrooksailingclub.org/
+  coordinates: [29.56, -95.02]
+  address: "1010 Todville Road, Seabrook, TX 77586"
+  focus: [racing, social, youth, instruction]
+  boat-types: [sail, dinghy, multihull, windsurf]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Bay Yacht Club
+  uuid: 3ddeec5d-d2e7-42c3-8597-1f0ab3af22aa
+  city: Corpus Christi
+  state: Texas
+  country: USA
+  founded: unknown
+  website: https://www.bayyachtclub.org/
+  coordinates: [27.80, -97.40]
+  focus: [cruising, racing, social]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: University of Texas Sailing Team
+  uuid: 6739addf-427c-416a-bec6-fcc1b61c7447
+  city: Austin
+  state: Texas
+  country: USA
+  founded: unknown
+  website: https://www.texassailing.org/
+  coordinates: [30.27, -97.74]
+  email: "utsailingteam@gmail.com"
+  focus: [racing]
+  type: [collegiate]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: TAMUG Sailing
+  uuid: 782f6741-e517-4be4-950d-b3b8fee91dac
+  city: Galveston
+  state: Texas
+  country: USA
+  founded: 1996
+  website: https://getinvolved.tamu.edu/org/tamug-sailing
+  coordinates: [29.30, -94.80]
+  focus: [racing, instruction]
+  type: [collegiate]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Broad Bay Sailing Association
+  uuid: 3a0cb31b-6f46-4de2-ac86-9151792837ef
+  city: Virginia Beach
+  state: Virginia
+  country: USA
+  founded: 1958
+  website: https://www.broadbaysailing.org/
+  coordinates: [36.85, -76.03]
+  ownership: non-profit
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail, multihull]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Cruising Club of Virginia
+  uuid: 132f6b1e-a2ee-4a88-affe-74a01c1fb73b
+  city: Hampton
+  state: Virginia
+  country: USA
+  founded: unknown
+  website: https://ccvracing.us/
+  coordinates: [37.03, -76.35]
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Potomac River Sailing Association
+  uuid: 9a0760cd-29d1-4eea-a005-c5d6e1e19d49
+  state: Virginia
+  country: USA
+  founded: 1935
+  website: https://potomacriversailing.org/
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: VISA Yacht Club
+  uuid: 4408adb0-b17d-418c-bd1e-92eebcd2c460
+  city: Moneta
+  state: Virginia
+  country: USA
+  founded: unknown
+  website: https://www.visayc.org/
+  coordinates: [37.18, -79.62]
+  address: "450 Sailors Cove, Moneta, VA 24121"
+  ownership: non-profit
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, keelboat, dinghy]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Aquia Harbour Yacht Club
+  uuid: e0d0e3c7-9482-4a02-822e-4c65d5b3b5ca
+  city: Stafford
+  state: Virginia
+  country: USA
+  founded: 1975
+  website: https://www.ahyc.org/
+  coordinates: [38.46, -77.37]
+  address: "1415 Washington Drive, Stafford, VA 22555"
+  email: "secretary@ahyc.org"
+  focus: [cruising, social]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Prince William Yacht Club
+  uuid: 79fce533-19d8-4fbf-825a-244bc1633ceb
+  city: Woodbridge
+  state: Virginia
+  country: USA
+  founded: 1992
+  website: https://www.pwyc.org/
+  coordinates: [38.66, -77.25]
+  focus: [cruising, social]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Lodge Creek Yacht Club
+  uuid: 1853e58b-a70a-4849-aa93-508096dfbe87
+  city: Lottsburg
+  state: Virginia
+  country: USA
+  founded: unknown
+  website: https://www.lodgecreekyachtclub.com/
+  coordinates: [37.97, -76.51]
+  focus: [cruising, social]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Colonial Yacht Club
+  uuid: 1336f25e-1d00-4a22-aace-289b5b7138fd
+  city: Colonial Beach
+  state: Virginia
+  country: USA
+  founded: unknown
+  website: https://colonialyachtclub.clubexpress.com/
+  coordinates: [38.25, -76.96]
+  focus: [cruising, social]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Westmoreland Yachting Association
+  uuid: 074b0c89-289a-4308-bf37-7488c6bf178f
+  city: Colonial Beach
+  state: Virginia
+  country: USA
+  founded: unknown
+  website: https://westmorelandyachtclub.wildapricot.org/
+  coordinates: [38.25, -76.96]
+  focus: [social]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Dahlgren Yacht Club
+  uuid: 82809118-d7e5-440b-a4fe-d5b714a55210
+  city: Dahlgren
+  state: Virginia
+  country: USA
+  founded: unknown
+  website: https://www.dahlgrenyachtclub.org/
+  coordinates: [38.33, -77.04]
+  ownership: institutional
+  focus: [racing, social]
+  type: [military]
+  boat-types: [sail]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Claytor Lake Sailing Association
+  uuid: 5478287d-460f-47b8-a213-c957a9c18bf1
+  state: Virginia
+  country: USA
+  founded: unknown
+  website: https://www.sailclaytor.org/
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, keelboat, dinghy, multihull]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Rio Grande Yacht Club
+  uuid: 5869ad88-10d2-45fa-ba02-8eb1e0ac2fb0
+  city: Elephant Butte
+  state: New Mexico
+  country: USA
+  founded: unknown
+  website: https://rgyc.org/
+  coordinates: [33.19, -107.22]
+  email: "riograndeyachts@gmail.com"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
+- club:
+  name: Yankee Point Yacht Club
+  uuid: d04bc442-1e12-4b3c-861e-e190b5e4dde4
+  city: Lancaster
+  state: Virginia
+  country: USA
+  founded: 1976
+  website: https://sites.google.com/view/yprcc
+  coordinates: [37.77, -76.46]
+  address: "734 Oak Hill Rd, Lancaster, VA 22503"
+  email: "ypycmemberinfo@gmail.com"
+  focus: [racing, cruising, social]
+  boat-types: [sail, paddle]
+  last-update: 2026-11-22
+  last-validated: 2026-11-22
