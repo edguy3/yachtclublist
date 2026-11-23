@@ -62,6 +62,7 @@ Barnum Bay Yacht Club	site parked, hijacked or broken	www.barnumbayyachtclub.com
 Barrie Yacht Club	site unreachable	byc.on.ca
 Batemans Bay Sailing Club	site unreachable	bbsc.org.au
 Bath Cruising Club	no website listed	
+Batumi Yacht Club	not a club (school, charter or business)	
 Bay Area Sailing School	not a club (school, charter or business)	www.bayareasailing.com
 Bay of Rest Yacht Club	site unreachable	bayofrest.com
 Bayview Harbour Yacht Squadron	site unreachable	bayview-harbour.com.au
@@ -84,6 +85,7 @@ Blown Away Sailing	not a club (school, charter or business)	www.sailingblownaway
 Blue Marsh Sailing Association	site parked, hijacked or broken	bluemarshsailing.org
 Blue Pacific Yachting	not a club (school, charter or business)	www.bluepacificboating.com
 Blue Water Sailing School	not a club (school, charter or business)	www.bwss.com
+Bocas Yacht Club & Marina	not a club (school, charter or business)	
 Bohicket Yacht Club	not a club (school, charter or business)	bohicket.com
 Bonneville School of Sailing	not a club (school, charter or business)	www.bonnevillesailing.com
 Bora Bora Yacht Club	site unreachable	boraborayachtclub.net
@@ -150,6 +152,7 @@ Club de Yates Valdivia	site unreachable	clubdeyatesvaldivia.cl
 Club de Yates y Pesca de Panama	site unreachable	clubdeyates.com.pa
 Club del Mare	site unreachable	clubdelmare.isoladelba.it
 Club Habana	no official site found	clubhabana.com
+Club Nautico Colon	searched, no website found	
 Club Nautico de Barbate	site unreachable	cnbarbate.es
 Club Nautico de Montevideo	site unreachable	clubnautico.com.uy
 Club Nautico de Motril	site unreachable	realclubnauticomotril.com
@@ -187,6 +190,7 @@ Conroe Yacht Club	site unreachable	conroeyc.com
 Convair Sailing Club	site unreachable	convair.org
 Cook Bay Yacht Club	site unreachable	cookbayyachtclub.ca
 Cooking Lake Sail Club	site unreachable	cookinglakesailclub.ca
+Corinthian Sailing Association of Lake Pontchartrain	searched, no website found	
 Corinthian Yacht Club of Philadelphia	site parked, hijacked or broken	corinthianyachtclub.clubhouseonline-e3.com
 Corinthian Yacht Club of Portland	searched, no website found	
 Cortez Yacht Club	site unreachable	cortezyachtclub.wixsite.com
@@ -265,6 +269,7 @@ Geneva Lake Keelboat Club	site parked, hijacked or broken	glkc.clubexpress.com
 Genval Yacht Club	site unreachable	users.swing.be
 Georgetown Yacht Club	site unreachable	georgetownyachtclub.netfirms.com
 Georgian Bay Sailing Association	site unreachable	georgianbaysail.on.ca
+Georgian Sailing Club	searched, no website found	
 Geraldton Yacht Club	site unreachable	wn.com.au
 GHYC Junior Sail	not a club (school, charter or business)	GHYCJuniorSail.org
 Gladstone Yacht Club, Michigan	site parked, hijacked or broken	www.g-y-c.org
@@ -376,7 +381,7 @@ Kuala Belait Boat Club	site unreachable	panagaclub.com/pages/kuala-belait-boat-c
 Kuwait Sea Sport Club	national sports body, not a club	
 L'Union Nationale pour la Course au Large (closed)	not a club (school, charter or business)	
 Lac Deschênes Sailing Club	site unreachable	clal.ca
-Lae Yacht Club	site unreachable	laeyachtclub.com.pg
+Lae Yacht Club	site parked, hijacked or broken	laeyachtclub.com.pg
 Lafayette Sailing Club	site unreachable	lafayettesailingclub.org
 Laguna Yacht Club	no website listed	
 LaHave River Yacht Club	site unreachable	www.lryc.ca
@@ -390,13 +395,12 @@ Lake Forest Yacht Club (Daphne, AL)	site parked, hijacked or broken	lakeforestpo
 Lake George Corinthian Yacht Club	site parked, hijacked or broken	sail.lake-george.com
 Lake Glendale Sailing Club	site unreachable	lakeglendalesailingclub.org
 Lake Harare Boat Club	site unreachable	harareboatclub.com
-Lake Havasu Yacht Club	site parked, hijacked or broken	www.lhyc.net
+Lake Havasu Yacht Club	site parked, hijacked or broken	lhyc.net
 Lake Jindabyne Sailing Club	site unreachable	blamac.com.au
 Lake Juliette Trailer Sailors Club	site unreachable	lakejuliettesailingclub.org
 Lake Macbride Sailing Club	site unreachable	lakemacbridesailingclub.org
 Lake Monona Sailing Club	site unreachable	lakemononasailing.org
 Lake Pend Oreille Yacht Club	site parked, hijacked or broken	lpoyc.org
-Lake Pleasant Sailing Club	site unreachable	clubs.sailnet.com
 Lake Pueblo Sailing Club	site unreachable	lakepueblosailingclub.org
 Lake Region Sailing Club	searched, no website found	
 Lake St. Clair Sailing School	not a club (school, charter or business)	www.lakestclairsailingschool.com
@@ -426,6 +430,7 @@ Longshore Sailing School	not a club (school, charter or business)	www.longshores
 Lorain Harbor Boat Club	site unreachable	www.lsyc.info
 Lord Calvert Yacht Club	site unreachable	lordcalvertyachtclub.com
 Lymington Yacht Haven	site unreachable	ltsc.org
+Madang Yacht Club	searched, no website found	
 Magellan Sailing School	not a club (school, charter or business)	www.magellanyachts.com
 Magothy River Sailing Association	site unreachable	magothysailing.com
 Malmo Segelsallskap	site unreachable	malmoss.se
@@ -747,6 +752,7 @@ South Minneford Yacht Club	site parked, hijacked or broken	www.southminneford.co
 South Port Sailing Club	site unreachable	southportsailingclub.on.ca
 South Portland Sailing Center	not a club (school, charter or business)	southportlandsailingcenter.com
 South Shore Cruising Club	site parked, hijacked or broken	southshorecruisingclub.homestead.com
+South Shore Yacht Club	searched, no website found	
 South Sound Sailing Society	site unreachable	olywa.net
 Southern Most Sailing School	not a club (school, charter or business)	southernmostsailingschool.com
 Southern Sailing Club	site unreachable	www.southernsailing.org

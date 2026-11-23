@@ -21157,7 +21157,9 @@
   focus: [racing, cruising, instruction, youth, social]
   guest-moorings: "Visitor swing moorings; booking required."
   boat-types: [sail, power, dinghy, keelboat, multihull]
-  last-update: 2026-11-09
+  burgee: saldanha_bay_yc.png
+  description: Triangular burgee divided vertically, dark blue at the hoist with a white three-masted sailing ship, and red in the fly.
+  last-update: 2026-11-23
   last-validated: 2026-11-07
 - club:
   name: Santa Barbara Yacht Club
@@ -27280,7 +27282,9 @@
   email: "info@cnoropesa.com"
   focus: [instruction, social]
   boat-types: [windsurf, paddle]
-  last-update: 2026-11-09
+  burgee: cn_oropesa.png
+  description: Round emblem with a light-blue sky over a navy sea with pale wave lines, and a curved white sail rising across both.
+  last-update: 2026-11-23
   last-validated: 2026-11-07
 - club:
   name: Real Club Náutico de San Sebastián
@@ -28097,7 +28101,9 @@
   address: "PO Box 560006, Medford, Massachusetts 02156"
   phone: "(781) 648-8726"
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: medford_boat_club.png
+  description: Triangular burgee with red hoist corners, a white diamond at the hoist lettered M.B.C. in red, and a dark blue fly.
+  last-update: 2026-11-23
   last-validated: 2026-11-08
 - club:
   name: Blue Water Sailing Club
@@ -33413,3 +33419,76 @@
   boat-types: [sail, paddle]
   last-update: 2026-11-22
   last-validated: 2026-11-22
+- club:
+  name: Trinidad & Tobago Yachting Association
+  uuid: 45befc27-f0c8-4506-a300-e619403ac6e7
+  city: Chaguaramas
+  state: Diego Martin
+  country: Trinidad and Tobago
+  founded: 1950
+  website: https://ttsailing.org/
+  coordinates: [10.68, -61.64]
+  address: "P.O. Box 3140, Carenage, Trinidad"
+  phone: "+1 (868) 634-4519"
+  email: "setsail@ttsailing.org"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-23
+  last-validated: 2026-11-23
+- club:
+  name: Groupe Luxembourgeois de Croisières et de Régates
+  uuid: 39eb5a7d-b68b-467a-ab19-ad7597fd122e
+  city: Luxembourg
+  state: Luxembourg
+  country: Luxembourg
+  founded: 1979
+  website: https://glcr.lu/
+  coordinates: [49.61, 6.13]
+  address: "B.P. 2425, L-1024 Luxembourg"
+  email: "mail@glcr.lu"
+  focus: [cruising, racing, instruction]
+  boat-types: [sail, keelboat]
+  last-update: 2026-11-23
+  last-validated: 2026-11-23
+- club:
+  name: Rabaul Yacht Club
+  uuid: 262bf1bc-22a8-4c74-aa00-f526e7f65afb
+  city: Rabaul
+  state: East New Britain
+  country: Papua New Guinea
+  founded: unknown
+  website: https://www.facebook.com/RabaulYachtClub/
+  coordinates: [-4.20, 152.17]
+  phone: "+675 982 1299"
+  focus: [social]
+  last-update: 2026-11-23
+  last-validated: 2026-11-23
+- club:
+  name: Lake Pleasant Sailing Club
+  uuid: 069f1c36-e787-4733-92de-fb5a50436970
+  city: Peoria
+  state: Arizona
+  country: USA
+  founded: 1978
+  website: https://lakepleasantsailing.org/
+  coordinates: [33.85, -112.27]
+  ownership: non-profit
+  focus: [social]
+  boat-types: [sail]
+  last-update: 2026-11-23
+  last-validated: 2026-11-23
+- club:
+  name: Tucson Sailing Club
+  uuid: 766cd554-6c36-4294-9c7e-a4d0ad9f4242
+  city: Tucson
+  state: Arizona
+  country: USA
+  founded: unknown
+  website: https://tucsonsailingclub.com/
+  coordinates: [32.22, -110.97]
+  ownership: non-profit
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-23
+  last-validated: 2026-11-23
