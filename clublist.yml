@@ -13636,7 +13636,9 @@
   address: "PO Box 341, Pass Christian, MS 39571"
   phone: "(228) 452-2571"
   email: "office@passchristianyachtclub.org"
-  last-update: 2026-11-09
+  burgee: pass_christian_yc.png
+  description: Blue pennant with the white letters P.C.Y.C. in a rough serif face.
+  last-update: 2026-11-24
   last-validated: 2026-11-07
 - club:
   name: Paw Paw Lake Yacht Club
@@ -14092,7 +14094,9 @@
   focus: [social]
   guest-moorings: "Transient slips for up to three months."
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: port_canaveral_yc.png
+  description: White pennant bordered in blue with a wide blue hoist, a blue sloop over an atom symbol, and the blue letters PCYC.
+  last-update: 2026-11-24
   last-validated: 2026-11-07
 - club:
   name: Port Clinton Yacht Club
@@ -17550,7 +17554,9 @@
   address: "2425 West Maya Palm Drive, Boca Raton, FL, 33432"
   phone: "(561) 395-2100"
   focus: [social]
-  last-update: 2026-11-08
+  burgee: royal_palm_ycc.png
+  description: White pennant edged in dark blue on top and bottom, bearing a gold-mantled blue shield with a palm tree and the white letters RP beneath a ship's wheel.
+  last-update: 2026-11-24
   last-validated: 2026-11-07
 - club:
   name: Friday Harbor Sailing Club
@@ -19546,7 +19552,9 @@
   coordinates: [51.67, -0.35]
   focus: [racing, instruction]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-08
+  burgee: aldenham_sc.png
+  description: Red pennant with a white owl outlined in black near the hoist.
+  last-update: 2026-11-24
   last-validated: 2026-11-07
 - club:
   name: American International Yacht Club Berlin
@@ -23895,7 +23903,9 @@
   focus: [racing, cruising, instruction, social]
   guest-moorings: "Visiting yachts usually offered a pontoon berth with power and water from £10 per night."
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: grimsby_cleethorpes_yc.png
+  description: Dark blue pennant with a white inner border, a white tower, a seagull and the white letters G&CYC.
+  last-update: 2026-11-24
   last-validated: 2026-11-07
 - club:
   name: Weston Bay Yacht Club
@@ -33492,3 +33502,179 @@
   boat-types: [sail, dinghy]
   last-update: 2026-11-23
   last-validated: 2026-11-23
+- club:
+  name: Grand Lake Sailing Club
+  uuid: b0d86b3b-5e0e-402a-80fa-508580ab4507
+  city: Grove
+  state: Oklahoma
+  country: USA
+  founded: 1968
+  website: https://grandlakesailingclub.com/
+  coordinates: [36.59, -94.77]
+  address: "31700 S. 605 Road, Grove, OK 74344"
+  phone: "918-786-2242"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: Thunderbird Sailing Club
+  uuid: 94098242-b87e-4914-b0f5-848bd74c247c
+  city: Norman
+  state: Oklahoma
+  country: USA
+  founded: unknown
+  website: http://www.thunderbirdsailingclub.org/
+  coordinates: [35.22, -97.44]
+  address: "1312 Indian Point Road, Norman, OK 73026"
+  focus: [instruction, racing, social, youth]
+  boat-types: [sail, keelboat]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: Canyon Ferry Yacht Club
+  uuid: 63f46556-c612-46a3-ae2c-0c5529e88154
+  city: Helena
+  state: Montana
+  country: USA
+  founded: about 1975
+  website: https://www.facebook.com/cfycsailing
+  coordinates: [46.59, -112.04]
+  address: "8015 Canyon Ferry Road, Helena, MT"
+  email: "canyonferryyachtclub@gmail.com"
+  ownership: non-profit
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: Lake Townsend Yacht Club
+  uuid: d1f04189-12fc-4b32-ad17-119a9bd95a44
+  city: Greensboro
+  state: North Carolina
+  country: USA
+  founded: unknown
+  website: http://www.laketownsendyachtclub.com/
+  coordinates: [36.19, -79.73]
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: Oriental Dinghy Club
+  uuid: 38893e65-7c19-4101-9f0f-09752021e2ca
+  city: Oriental
+  state: North Carolina
+  country: USA
+  founded: unknown
+  website: https://orientaldinghyclub.wildapricot.org/
+  coordinates: [35.03, -76.68]
+  address: "PO Box 981, Oriental, NC 28571"
+  focus: [racing, social]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: Neuse Sailing Association
+  uuid: 4cb169c3-0503-498c-a0f0-4c50619d26b5
+  city: Oriental
+  state: North Carolina
+  country: USA
+  founded: 1973
+  website: https://neusesail.wildapricot.org/
+  coordinates: [35.03, -76.68]
+  address: "PO Box 253, Oriental, NC 28571"
+  email: "info.neusesailingassociation@gmail.com"
+  focus: [cruising, social]
+  boat-types: [sail]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: Sailing Club of Oriental
+  uuid: f89a86c2-e911-4e88-b095-0a117095aa03
+  city: Oriental
+  state: North Carolina
+  country: USA
+  founded: unknown
+  website: https://sailingcluboforiental7.wildapricot.org/
+  coordinates: [35.03, -76.68]
+  address: "P.O. Box 525, Oriental, NC 28571"
+  focus: [cruising]
+  boat-types: [sail]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: Cypress Landing Yacht Club
+  uuid: 8b4e3f8b-8115-4dec-a333-779db21f4fc9
+  city: Chocowinity
+  state: North Carolina
+  country: USA
+  founded: 1997
+  website: https://www.cypresslandingyc.org/home/
+  coordinates: [35.50, -77.00]
+  email: "boatingonchocowinitybay@gmail.com"
+  focus: [racing, social]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: Sailing Club at NC State
+  uuid: 51a7c0c8-8617-4d3c-a568-6ff58a7205a5
+  city: Raleigh
+  state: North Carolina
+  country: USA
+  founded: 1954
+  website: https://ncstatesailing.nationbuilder.com/club
+  coordinates: [35.78, -78.64]
+  ownership: institutional
+  focus: [racing, instruction, social]
+  type: [collegiate]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: UNCW Sailing Club
+  uuid: 4d0bdec6-dd13-4404-a83c-e540fa073803
+  city: Wilmington
+  state: North Carolina
+  country: USA
+  founded: unknown
+  website: https://student.uncw.edu/org/uncwsailingclub/index.html
+  coordinates: [34.23, -77.87]
+  ownership: institutional
+  focus: [instruction]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: Gaborone Yacht Club
+  uuid: f2513052-c1b0-4460-a235-12bfac0c295e
+  city: Gaborone
+  state: South-East District
+  country: Botswana
+  founded: unknown
+  website: https://www.facebook.com/gaboroneyachtclub/
+  coordinates: [-24.70, 25.90]
+  address: "Gaborone Dam, Gaborone"
+  phone: "+267 71 579 707"
+  email: "gaboroneyachtclub@gmail.com"
+  boat-types: [sail, paddle, rowing]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
+- club:
+  name: Club Nautique Sidi-Fredj
+  uuid: 01322879-bea3-492d-b6fe-1e616d278516
+  city: Staoueli
+  state: Algiers
+  country: Algeria
+  founded: unknown
+  website: https://www.facebook.com/clubsportifs/
+  coordinates: [36.76, 2.85]
+  address: "Plage Est de Sidi-Fredj, Staoueli"
+  phone: "+213 555 15 26 43"
+  email: "sidifredjnautica@gmail.com"
+  ownership: non-profit
+  focus: [instruction, racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-24
+  last-validated: 2026-11-24
