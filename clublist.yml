@@ -33678,3 +33678,400 @@
   boat-types: [sail, dinghy]
   last-update: 2026-11-24
   last-validated: 2026-11-24
+- club:
+  name: Yacht Club Argentino
+  uuid: 9b87d448-4a71-4b9b-97c3-d3dfb27739eb
+  city: Buenos Aires
+  state: Buenos Aires
+  country: Argentina
+  founded: 1883
+  website: https://yca.org.ar/
+  coordinates: [-34.60, -58.38]
+  address: "C. Grierson y Costanera Sur, Ciudad de Buenos Aires"
+  phone: "(+54)114314.0505"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Yacht Club Rosario
+  uuid: 43777353-8a4c-423c-b18b-a93e9fbb2042
+  city: Rosario
+  state: Santa Fe
+  country: Argentina
+  founded: unknown
+  website: https://www.ycr.com.ar/
+  coordinates: [-32.95, -60.64]
+  address: "Avenida Dr. Carlos G. Colombres 1296, S2005NXR Rosario, Santa Fe"
+  phone: "341 209 8417"
+  email: "secretaria@ycr.com.ar"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Club Náutico Mar del Plata
+  uuid: 79127d36-54de-43e2-99c7-1d7f55de4e0d
+  city: Mar del Plata
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://www.cnmp.org.ar/
+  coordinates: [-38.00, -57.56]
+  address: "Av. Altair 141 - Espigón C, Puerto Mar del Plata B7600"
+  phone: "+54 223 480-0323"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Club de Veleros San Isidro
+  uuid: 4307c2e8-ab86-42c9-89ec-edd69ec24ddc
+  city: San Isidro
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://cvsi.org.ar/
+  coordinates: [-34.47, -58.51]
+  address: "Camino de La Escollera 1500, San Isidro"
+  phone: "+54 9 11 23334469"
+  email: "secretaria@cvsi.org.ar"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Club Náutico Olivos
+  uuid: b332216f-41f0-41dc-b669-baba7b91ff2f
+  city: Olivos
+  state: Buenos Aires
+  country: Argentina
+  founded: 1921
+  website: https://nauticoolivos.org.ar/
+  coordinates: [-34.51, -58.49]
+  address: "Juan Bautista Alberdi s/n, Puerto de Olivos"
+  phone: "+54 9 11 3482-6974"
+  email: "administracion@nauticoolivos.org.ar"
+  focus: [racing, instruction]
+  boat-types: [sail, keelboat]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Yacht Club San Isidro
+  uuid: a6c8d02e-362b-4952-bd15-dea62b1b9538
+  city: San Isidro
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://www.ycsi.org.ar/
+  coordinates: [-34.47, -58.51]
+  address: "Camino de la Escollera 1051, (1642) San Isidro"
+  phone: "(+54 911) 2877 3094"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Club Náutico Sudeste
+  uuid: 2bcd02c4-08b2-4e66-95ee-61f4ebe81ea0
+  city: San Isidro
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://www.clubnauticosudeste.org.ar/
+  coordinates: [-34.47, -58.51]
+  address: "Dársena Gauto y Pavón (Ex 33 Orientales) y Río Luján, Punta Chica, San Isidro"
+  phone: "4743-0826"
+  email: "secretaria@clubnauticosudeste.org.ar"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Club Náutico Quilmes
+  uuid: de7eeb34-49ef-4587-af55-a0f96e0cb479
+  city: Quilmes
+  state: Buenos Aires
+  country: Argentina
+  founded: 1921
+  website: https://nauticoquilmes.org/
+  coordinates: [-34.72, -58.25]
+  address: "Marinero López y Alsina, Quilmes"
+  phone: "1158001188"
+  email: "info@nauticoquilmes.org.ar"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy, rowing, paddle]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Yacht Club Bariloche
+  uuid: 545b7bf1-3ed6-4a54-a6be-de842c0e4a0a
+  city: San Carlos de Bariloche
+  state: Río Negro
+  country: Argentina
+  founded: unknown
+  website: https://www.yachtclubbariloche.com/
+  coordinates: [-41.13, -71.31]
+  phone: "+54 9 294 4897827"
+  email: "yachtclubbariloche@gmail.com"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Yacht Club Corrientes
+  uuid: 9a71381d-10fd-47c8-9b6a-96a0d5de3ab2
+  city: Corrientes
+  state: Corrientes
+  country: Argentina
+  founded: 1984
+  website: https://www.yachtclubcorrientes.com.ar/
+  coordinates: [-27.47, -58.83]
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Club Náutico El Portillo
+  uuid: a7030aac-a979-4c62-8b9c-3fd8973404c9
+  city: Sesquilé
+  state: Cundinamarca
+  country: Colombia
+  founded: 1970
+  website: https://clubnauticoelportillo.com/
+  coordinates: [5.04, -73.80]
+  address: "Km 10 vía Sesquilé-Guatavita, Cundinamarca"
+  phone: "312 490 6396"
+  email: "info@clubnauticoelportillo.com"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Spartacus Vitorlás Egylet
+  uuid: 8b768db9-4497-4051-b728-b59cf6c4feb3
+  city: Balatonföldvár
+  state: Somogy
+  country: Hungary
+  founded: 1990
+  website: https://www.spartacus.hu/
+  coordinates: [46.85, 17.88]
+  address: "Móló, 8623 Balatonföldvár"
+  phone: "+36 84 340 116"
+  email: "spari@spartacus.hu"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy, keelboat, multihull]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Kereked Vitorlás Klub
+  uuid: 813ae066-4c04-4d7a-aede-a503c4cb5df8
+  city: Csopak
+  state: Veszprém
+  country: Hungary
+  founded: 1989
+  website: https://www.kereked.hu/
+  coordinates: [46.98, 17.92]
+  address: "Örkény István sétány 14., 8229 Csopak"
+  phone: "+36 30 2000 583"
+  email: "info@kereked.hu"
+  focus: [racing, youth, instruction]
+  boat-types: [sail]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Procelero Sportegyesület
+  uuid: 3aa6a2f1-b843-47ed-a246-717e6a30154f
+  city: Csopak
+  state: Veszprém
+  country: Hungary
+  founded: 2010
+  website: https://www.procelero.hu/
+  coordinates: [46.98, 17.92]
+  address: "Örkény István sétány 7., 8229 Csopak"
+  email: "info@procelero.hu"
+  focus: [instruction, youth, racing]
+  boat-types: [sail, windsurf, paddle]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Balatoni Yacht Club
+  uuid: d3d222bb-56f6-4d7c-9480-17a5f3fb86f2
+  city: Balatonfüred
+  state: Veszprém
+  country: Hungary
+  founded: 1912
+  website: https://balatoniyachtclub.hu/
+  coordinates: [46.96, 17.89]
+  address: "Tihanyi műút 1., 8230 Balatonfüred"
+  email: "info@balatoniyachtclub.hu"
+  focus: [racing, youth, instruction]
+  boat-types: [sail]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Alsóörsi Marina Vitorlás Klub
+  uuid: ba8b218f-2498-4a55-8a74-912bd0799d28
+  city: Alsóörs
+  state: Veszprém
+  country: Hungary
+  founded: 2024
+  website: https://amvk.hu/
+  coordinates: [46.99, 17.98]
+  address: "Vasút u. 7., 8226 Alsóörs"
+  email: "info@amvk.hu"
+  focus: [racing, youth, instruction]
+  boat-types: [sail, dinghy, keelboat, multihull]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: South Shore Yacht Club
+  uuid: 67b25a1d-9a6a-403d-b553-dad087b1d855
+  city: Milwaukee
+  state: Wisconsin
+  country: USA
+  founded: 1913
+  website: https://www.ssyc.org/
+  coordinates: [43.04, -87.91]
+  address: "2300 E Nock St, Milwaukee, WI 53207"
+  phone: "+1 414 481-2331"
+  vhf: "16"
+  focus: [racing, youth, instruction, social]
+  guest-moorings: "Members of reciprocal yacht clubs with a letter of introduction may use vacant slips by arrangement with the Dock Master, for a fee per foot per day, first come first served; overnight dockage is not open to the public."
+  boat-types: [sail, power]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Port Washington Yacht Club
+  uuid: 49e922dd-c7a2-42ca-8108-b232868c2862
+  city: Port Washington
+  state: Wisconsin
+  country: USA
+  founded: 1956
+  website: https://pwyc.clubexpress.com/
+  coordinates: [43.39, -87.88]
+  focus: [racing, cruising, youth, social]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Sheboygan Yacht Club
+  uuid: ebe23fd7-4860-42b5-8103-6e88e71e7982
+  city: Sheboygan
+  state: Wisconsin
+  country: USA
+  founded: unknown
+  website: https://www.sheboyganyachtclub.com/
+  coordinates: [43.75, -87.71]
+  address: "214 Pennsylvania Avenue, Sheboygan, WI 53081-4636"
+  phone: "920-458-6601"
+  focus: [racing, cruising, social]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Oshkosh Yacht Club
+  uuid: fe04471d-ff54-473e-8a26-4a7fd140a4f9
+  city: Oshkosh
+  state: Wisconsin
+  country: USA
+  founded: 1869
+  website: https://oshkoshyachtclub.org/
+  coordinates: [44.02, -88.54]
+  address: "1393 Washington Avenue, Oshkosh WI 54901"
+  email: "info@oshkoshyachtclub.org"
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Pewaukee Yacht Club
+  uuid: f9fe8d9e-6eeb-45e9-82c5-8d367bc86a88
+  city: Pewaukee
+  state: Wisconsin
+  country: USA
+  founded: unknown
+  website: https://www.pyc.org/
+  coordinates: [43.08, -88.26]
+  address: "N22 W28204 Edgewater Dr., Pewaukee, WI"
+  phone: "262-691-9927"
+  email: "info@pyc.org"
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Sturgeon Bay Yacht Club
+  uuid: 76b2f098-7f28-4d5b-8cb3-fa93e1ca3d58
+  city: Sturgeon Bay
+  state: Wisconsin
+  country: USA
+  founded: unknown
+  website: https://www.sturgeonbayyachtclub.com/
+  coordinates: [44.83, -87.38]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Appleton Yacht Club
+  uuid: 36920638-1ba3-44bf-ae10-714fbce1c966
+  city: Appleton
+  state: Wisconsin
+  country: USA
+  founded: 1932
+  website: https://www.appletonyachtclub.com/
+  coordinates: [44.26, -88.42]
+  address: "1200 S Lutz Dr, Appleton, WI 54914"
+  phone: "(920) 733-9848"
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Fond du Lac Sailing Club
+  uuid: 42324ab3-750a-46b1-81f3-ac6354f5125d
+  city: Fond du Lac
+  state: Wisconsin
+  country: USA
+  founded: unknown
+  website: https://fdlsail.com/
+  coordinates: [43.78, -88.45]
+  email: "fdlsailingclub@gmail.com"
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Lake Saint Louis Sailing & Paddling Club
+  uuid: 0b9291a6-1909-4db6-86fe-5e5b7bc4667f
+  city: Lake Saint Louis
+  state: Missouri
+  country: USA
+  founded: 1971
+  website: http://www.lslsailandpaddle.com/
+  coordinates: [38.80, -90.79]
+  email: "sailandpaddle@gmail.com"
+  focus: [instruction, social]
+  boat-types: [sail, dinghy, paddle]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Paradise Point Yacht Club
+  uuid: a3863934-4a30-4361-b189-5fa4f9fb94ab
+  city: Smithville
+  state: Missouri
+  country: USA
+  founded: unknown
+  website: https://paradisepointyachtclub.org/
+  coordinates: [39.39, -94.58]
+  focus: [racing, instruction, social]
+  boat-types: [sail, keelboat]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
+- club:
+  name: Alaska Sailing Club
+  uuid: 15d85f81-0c17-4896-bb9f-0eae1067417c
+  city: Big Lake
+  state: Alaska
+  country: USA
+  founded: 1967
+  website: http://www.alaskasailingclub.com/
+  coordinates: [61.52, -149.96]
+  address: "PO Box 92554, Anchorage, AK 99509"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-25
+  last-validated: 2026-11-25
