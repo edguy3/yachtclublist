@@ -23473,7 +23473,9 @@
   email: "club@cvblanes.cat"
   focus: [racing, youth]
   boat-types: [dinghy]
-  last-update: 2026-11-09
+  burgee: cv_blanes.png
+  description: Red triangular burgee with a white cross offset toward the hoist and a black anchor in the upper hoist quarter.
+  last-update: 2026-11-26
   last-validated: 2026-11-07
 - club:
   name: Yacht Club Lakkios
@@ -24421,7 +24423,9 @@
   focus: [cruising, social]
   guest-moorings: "Visitor pontoon berths; book ahead with the moorings officer."
   boat-types: [sail, power]
-  last-update: 2026-11-08
+  burgee: lowestoft_cc.png
+  description: Blue triangular burgee with a red crown above a yellow rising sun near the hoist.
+  last-update: 2026-11-26
   last-validated: 2026-11-07
 - club:
   name: Chichester Yacht Club
@@ -27603,7 +27607,9 @@
   coordinates: [33.89, 35.5]
   phone: "+9611762800"
   focus: [social]
-  last-update: 2026-11-08
+  burgee: le_yc_beirut.png
+  description: Round crest with a silver ring lettered LE YACHT CLUB and BEIRUT around a blue disc with two white sails either side of an anchor.
+  last-update: 2026-11-26
   last-validated: 2026-11-07
 - club:
   name: Carmel Sailing Community
@@ -29302,7 +29308,9 @@
   website: https://cvsado.pt/
   coordinates: [38.52, -8.89]
   email: "cvsado@gmail.com"
-  last-update: 2026-11-09
+  burgee: cv_sado.png
+  description: Round crest with a red ring lettered BONS VENTOS DESDE 2006 and CLUBE DE VELA DO SADO around a light blue disc with a black sailboat silhouette.
+  last-update: 2026-11-26
   last-validated: 2026-11-09
 - club:
   name: Clube Naval de Sesimbra
@@ -34075,3 +34083,218 @@
   boat-types: [sail, dinghy, keelboat]
   last-update: 2026-11-25
   last-validated: 2026-11-25
+- club:
+  name: Malmö Segelsällskap
+  uuid: c605b6d2-b87c-4c8a-a090-588e3c7bf8f3
+  city: Malmö
+  state: Skåne County
+  country: Sweden
+  founded: 1876
+  website: https://malmosegelsallskap.se/
+  coordinates: [55.58, 12.93]
+  address: "Bryggövägen 1, 216 12 Limhamn"
+  phone: "+46 40 15 44 48"
+  email: "kansli@malmosegelsallskap.se"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, keelboat, windsurf]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Nynäshamns Segelsällskap
+  uuid: fd05b135-e90d-466f-a0ec-1e9f08a25acd
+  city: Nynäshamn
+  state: Stockholm County
+  country: Sweden
+  founded: 1915
+  website: https://www.nynashamnyachtclub.se/
+  coordinates: [58.90, 17.95]
+  address: "Strandvägen 26, 149 34 Nynäshamn"
+  phone: "+46 730 64 86 07"
+  email: "info@nhss.info"
+  focus: [racing, instruction, youth]
+  guest-moorings: "The club runs a guest harbour at Fagerviken with electricity, water, toilets, showers and laundry, at 320 SEK per day, booked through Campcation."
+  boat-types: [sail, dinghy, keelboat, paddle]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Karlstads Segelsällskap
+  uuid: d777803f-f5d3-44af-8f53-c7cdbe6c510d
+  city: Karlstad
+  state: Värmland County
+  country: Sweden
+  founded: 1884
+  website: https://kdss.se/
+  coordinates: [59.38, 13.50]
+  address: "Kanikenäset 31, 652 13 Karlstad"
+  focus: [racing, cruising, instruction, social]
+  guest-moorings: "The club is part of the Frihamnsordningen reciprocal scheme, and visiting guest boats pay no harbour fee."
+  boat-types: [sail, keelboat]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Karlskrona Segelsällskap
+  uuid: 55b5ad21-6bdc-4cb2-983d-17ab1fe0f12b
+  city: Karlskrona
+  state: Blekinge County
+  country: Sweden
+  founded: 1889
+  website: https://www.knss.nu/
+  coordinates: [56.16, 15.59]
+  address: "Seglarvägen 8, 371 37 Karlskrona"
+  email: "kss@knss.nu"
+  focus: [racing, instruction, youth]
+  guest-moorings: "The Dragsö harbour takes guest boats up to 12 x 4 m in four fixed guest berths and in free member berths marked green, with free electricity, water, showers and laundry, from 250 SEK per day."
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Ljungskile Segelsällskap
+  uuid: 40bf4113-571b-4f34-9545-a5e84e5aedf3
+  city: Ljungskile
+  state: Västra Götaland
+  country: Sweden
+  founded: 1962
+  website: https://www.ljss.se/
+  coordinates: [58.22, 11.92]
+  address: "Strandvägen 26, Ljungskile"
+  email: "info@ljss.se"
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail, dinghy, keelboat, windsurf]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Oxelösunds Segelsällskap
+  uuid: 4ac4e987-69a5-4f99-949c-97e8b2e2d812
+  city: Oxelösund
+  state: Södermanland County
+  country: Sweden
+  founded: 1962
+  website: https://www.oxss.se/
+  coordinates: [58.67, 17.10]
+  address: "Ljungholmsvägen 8, 613 35 Oxelösund"
+  phone: "+46 155 430 330"
+  email: "info@oxss.se"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Stenungsunds Segelsällskap
+  uuid: 08a98dc6-052e-486e-bebe-7b7e19d95261
+  city: Stenungsund
+  state: Västra Götaland
+  country: Sweden
+  founded: 1964
+  website: https://www.stss.se/
+  coordinates: [58.07, 11.82]
+  address: "Stenunge Allè 7, 444 30 Stenungsund"
+  phone: "+46 303 676 60"
+  email: "stss@stss.se"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Wisby Segelsällskap
+  uuid: 1eadb610-699d-46cc-83e3-097a66b0dc5b
+  city: Visby
+  state: Gotland County
+  country: Sweden
+  founded: 1883
+  website: https://www.wisbysegelsallskap.se/
+  coordinates: [57.64, 18.30]
+  address: "Färjeleden 12, 621 57 Visby"
+  email: "info@wisbysegelsallskap.se"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail, power]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Gefle Segelsällskap
+  uuid: a499a177-7d2e-4232-b1cd-c50245605e21
+  city: Gävle
+  state: Gävleborg County
+  country: Sweden
+  founded: 1880
+  website: https://gss.nu/
+  coordinates: [60.67, 17.14]
+  email: "styrelsen@gss.nu"
+  focus: [racing, instruction, youth]
+  guest-moorings: "The guest harbour at Engesbergsviken, about 5 nautical miles northeast of Gävle, has electricity, water, a clubhouse restaurant, sauna, laundry and a 12-ton crane, with berths bookable through Dockspot."
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Hankook Yacht Club
+  uuid: b106279e-d08e-4d30-8189-cc0b0112f246
+  city: Busan
+  state: Busan
+  country: South Korea
+  founded: 2001
+  website: https://hyclub.or.kr/
+  coordinates: [35.16, 129.16]
+  address: "Centum Leaders Mark #1602, 17 APEC-ro, Haeundae-gu, Busan 48060"
+  phone: "+82 51 898 1111"
+  focus: [racing, cruising, social]
+  boat-types: [sail, power, keelboat]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Beaver Lake Sail Club
+  uuid: d932bf5b-0db5-4012-99b0-d84a3c99378c
+  city: Garfield
+  state: Arkansas
+  country: USA
+  founded: unknown
+  website: https://beaverlakesailclub.com/
+  coordinates: [36.38, -93.92]
+  address: "11184 Lathams Landing Rd, Garfield, AR 72732"
+  email: "commodoreblsc@gmail.com"
+  ownership: non-profit
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Corinthian Sailing Association of Lake Pontchartrain
+  uuid: f67cf80f-9672-4e78-b7c8-1f8c49a27849
+  city: Mandeville
+  state: Louisiana
+  country: USA
+  founded: 1983
+  website: https://corinthians.org/
+  coordinates: [30.36, -90.07]
+  address: "4700 Hwy 22, Ste. 9517, Mandeville, LA 70471"
+  ownership: non-profit
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Lake Pontchartrain Women's Sailing Association
+  uuid: 51af21ee-9b17-4b67-8ef7-d8fd4f588fa5
+  city: New Orleans
+  state: Louisiana
+  country: USA
+  founded: unknown
+  website: https://www.lpwsa.org/
+  coordinates: [30.03, -90.07]
+  address: "P.O. Box 939, Mandeville, LA 70470"
+  email: "lpwsa.admin@gmail.com"
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
+- club:
+  name: Tahoe Windjammer Yacht Club
+  uuid: 780f3fa0-1781-46ee-9995-5e8835b05b1b
+  city: South Lake Tahoe
+  state: California
+  country: USA
+  founded: 1968
+  website: https://tahoewindjammers.com/
+  coordinates: [38.94, -119.98]
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-11-26
+  last-validated: 2026-11-26
