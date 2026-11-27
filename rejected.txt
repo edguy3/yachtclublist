@@ -67,6 +67,7 @@ Batumi Yacht Club	not a club (school, charter or business)
 Bay Area Sailing School	not a club (school, charter or business)	www.bayareasailing.com
 Bay of Rest Yacht Club	site unreachable	bayofrest.com
 Bayview Harbour Yacht Squadron	site unreachable	bayview-harbour.com.au
+Beaver Park Yacht Club	site unreachable	beaverparkyachtclub.com
 Bedford Basin Yacht Club	site unreachable	bbyc.ns.ca
 Belmont 16ft Sailing Club	site unreachable	belmont16footers.com.au
 Belmont Yacht Club	site parked, hijacked or broken	www.belmontyc.org
@@ -108,9 +109,11 @@ Cam Sailing Club	site unreachable	cam.net.uk
 Canadian Forces Base Trenton Yacht Club	site unreachable	reach.net
 Canadian Forces Sailing Association (Esquimalt Squadron)	site unreachable	pacificcoast.net
 Capt. Mac's School of Seamanship	not a club (school, charter or business)	www.captmacs.com
+Caraballeda Golf & Yacht Club	Facebook page is a members' community page, not the club's own	facebook.com/caraballedagyc
 Carlingford Sailing Club	site unreachable	carlingfordsailingclub.net
 Castaways Sailing, Florida	not a club (school, charter or business)	www.castawayssailing.com
 Castle Harbor Boating School	not a club (school, charter or business)	www.davidfriddle.com
+Catawba West Harbor Yacht Club	site unreachable	cwhyc.org
 Catawba Yacht Club	site parked, hijacked or broken	catawbayc.org
 Cathedral Bluffs Yacht Club	site unreachable	cbyc.ca
 Cathedral Bluffs Yacht Club (CBYC)	site unreachable	cbyc.on.ca
@@ -129,6 +132,7 @@ Channel Islands Boating Center	not a club (school, charter or business)	www.cibo
 Chapman School of Seamanship	not a club (school, charter or business)	www.chapman.org
 Charleston Yacht Club	site unreachable	charlestonyachtclub.com&
 Charlottetown Yacht Club	site unreachable	cyc.pe.ca﻿
+Chattanooga Yacht Club	searched, no website found	
 Chequessett Yacht & Country Club	site parked, hijacked or broken	www.cycc.net
 Chesapeake Boating Club	not a club (school, charter or business)	chesapeakeboatingclub.com
 Chesapeake Region Accessible Boating	not a club (school, charter or business)	crabsailing.org
@@ -173,6 +177,7 @@ Club Nautique Hellénique d'Alexandrie	searched, no website found
 Club Naval de Yates Micalvi	searched, no website found	
 Club Náutico Atlántico Sud	site unreachable	cnas.org.ar
 Club Náutico de Ibiza	site unreachable	www.clubnauticoibiza.com
+Club Náutico de Maracaibo	Instagram only	instagram.com/club_nautico
 Club Náutico Oceánico	site parked, hijacked or broken	cno.cl
 Club Náutico Tongoy	searched, no website found	
 Clube de Vela Atlantico	site unreachable	cvatlantico.com
@@ -181,7 +186,6 @@ Clube Naval da Horta	site unreachable	cnhorta.org
 Clube Naval de Portimao	site unreachable	clubenavaldeportimao.pt
 Coastal Carolina Sailing School	not a club (school, charter or business)	www.ccsailingschool.com
 Coasters Harbor Navy Yacht Club	site unreachable	chnyc.us
-Coeur d'Alene Sailing Club	searched, no website found	
 Coffs Harbour Yacht Club	site parked, hijacked or broken	whoops.memberjungle.com
 Cofradía Náutica de Frutillar	searched, no website found	
 College Point Yacht Club	site unreachable	collegepointyc.com
@@ -220,6 +224,7 @@ Denman Island Sailing and Paddling Club	site parked, hijacked or broken	bcsailin
 Dennis Yacht Club	site parked, hijacked or broken	www.dennisyachtclub.com
 Derwent Reservoir Sailing Club	site unreachable	derwent-rsc.co.uk
 Detroit Community Sailing Center	not a club (school, charter or business)	www.sailingdetroit.org
+Dhaka Boat Club	searched, no website found	
 Dillon Marina	not a club (school, charter or business)	www.dillonmarina.com
 Discover Sailing School	not a club (school, charter or business)	www.discoversailing.school
 Discovery Bay Marina Club	site unreachable	dbmc.com.hk
@@ -418,6 +423,7 @@ Lanier Sailing Academy	not a club (school, charter or business)	laniersail.com
 Larnaca Nautical Club	site unreachable	larnacanauticalclub.org
 Lattakia Marina (Syrian Yacht Club)	site unreachable	syrianyachtclub.com
 Laucala Bay Sailing Club	searched, no website found	
+Laxey Sailing Club	site unreachable	laxeysailingclub.com
 Learn to Sail San Diego	not a club (school, charter or business)	www.learntosailsandiego.com
 Learn to Sail Texas	not a club (school, charter or business)	www.sailing88.com
 Lebanese Yacht Club	site parked, hijacked or broken	lebaneseyachtclub.org
@@ -467,7 +473,6 @@ Memphis Yacht Club	site parked, hijacked or broken
 Miami Yacht Club	site unreachable	miamiyachtclub.net
 Miamoque Yacht Club (Bridgeport, CT)	Miamogue Yacht Club; site miamogue.com hijacked	
 Middletown Yacht Club (Chester, CT)	renamed Middlesex Yacht Club, already listed	
-Mill Harbor Yacht Club	searched, no website found	
 Milwaukee Community Sailing Center	not a club (school, charter or business)	www.sailingcenter.org
 Miramar Yacht Club	closed club, memorial site only	miramaryachtclub.com
 Missouri River Boat Club (Sioux City, IA)	searched, no website found	
@@ -549,6 +554,7 @@ On-Board Yacht Sailing Club (Xiamen, China)	site unreachable	onboardclub.cn
 Ontario Sailing	not a club (school, charter or business)	www.ontariosailing.ca
 Oregon Yacht Club	searched, no website found	
 Oshawa Yacht Club	site unreachable	oshawayachtclub.com
+Ottawa River Yacht Club	site parked, hijacked or broken	oryc100.org
 Outbound Sailing	not a club (school, charter or business)	www.outboundsailing.com
 Oyster Point Yacht Club	site unreachable	home.earthlink.net
 Ozark Yacht Club	not a club (school, charter or business)	ozarkyachtclub.com
@@ -565,7 +571,6 @@ Pass-a-Grille Yacht Club	duplicate of St. Petersburg Yacht Club clubhouse	spyc.o
 Passion Yachts	not a club (school, charter or business)	www.passion-yachts.com
 Peachland Yacht Club	site unreachable	www.peachland.ca/peachland-yacht-club
 Peaks and Tides	not a club (school, charter or business)	www.peaksandtides.com
-Peel Sailing and Cruising Club	site unreachable	peelsailingclub.com
 Pekin Boat Club	searched, no website found	
 Pembroke Haven Yacht Club	site unreachable	phyc.co.uk
 Pembrokeshire Cruiser Racing Club	site parked, hijacked or broken	www.pcrc.info
@@ -575,6 +580,7 @@ Peterhead Sailing Club	site unreachable	peterheadsailingclub.org
 Philadelphia Sailing Club	site unreachable	webcom.com
 Philippine Home Boatbuilders Yacht Club	site parked, hijacked or broken	www.pinoyboats.org
 Piasau Boat Club	site unreachable	piasauboatclub.com
+Pickwick Sailing and Cruising Association	site parked, hijacked or broken	pickwicksailing.com
 Pictou Yacht Club	site unreachable	pictouyachtclub.ca
 Pinda Nautica Yacht Club	site unreachable	pindaiateclube.org.br
 Pinedale Boat Club (Pinedale, WY)	club inactive since 2018; regatta now run by Pinedale Lions Club	pinedaleonline.com
@@ -867,6 +873,7 @@ Venture/MacGregor Yacht Club	site parked, hijacked or broken	myplanet.net
 Victoria Sailing School	not a club (school, charter or business)	www.victoriasailingschool.com
 Vigo: Real Club Náutico de Vigo	site unreachable	rcnauticovigo.com&
 Vincy Sailing	searched, no website found	
+Vincy Sailing Club	searched, no website found	
 Visun Royal Yacht Club	not a club (school, charter or business)	
 VUVW Watersports Club	searched, no website found	
 Wabamun Sailing Club	site unreachable	wabamunsailingclub.ab.ca

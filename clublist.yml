@@ -7742,7 +7742,9 @@
   coordinates: [-33.88357, 151.31957]
   focus: [cruising]
   boat-types: [sail, power]
-  last-update: 2026-11-08
+  burgee: australian_sc_cc.png
+  description: Triangular burgee divided horizontally, white over green, with a black ASCC monogram shaped like a sailing ship on the white and a pink downward triangle below it on the green.
+  last-update: 2026-11-27
   last-validated: 2026-11-07
 - club:
   name: Back Creek Yacht Club
@@ -8691,7 +8693,9 @@
   email: "membership@charlevoixyachtclub.org"
   focus: [racing, cruising, instruction, social]
   boat-types: [sail, power, dinghy, keelboat]
-  last-update: 2026-11-09
+  burgee: charlevoix_yc.png
+  description: Red triangular burgee with a navy horizontal band bearing a white letter C in a navy disc, and a white gull above and below the band.
+  last-update: 2026-11-27
   last-validated: 2026-11-07
 - club:
   name: Chelsea Yacht Club
@@ -12039,7 +12043,9 @@
   coordinates: [57.72336, -3.27946]
   focus: [racing, cruising, instruction, social]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: lossiemouth_cc.png
+  description: Dark blue triangular burgee with a white lighthouse at the hoist sending out four white beams in a saltire.
+  last-update: 2026-11-27
   last-validated: 2026-11-07
 - club:
   name: Ludington Yacht Club
@@ -18413,7 +18419,9 @@
   website: https://www.marlboroyachtclub.org/
   coordinates: [44.47563, -68.27002]
   email: "marlboroyachtclubme@gmail.com"
-  last-update: 2026-11-09
+  burgee: marlboro_yc.png
+  description: Navy blue triangular burgee with a white stripe at the hoist, a white monogram MYC, and a white jagged-edged triangle toward the fly.
+  last-update: 2026-11-27
   last-validated: 2026-11-07
 - club:
   name: Monomoy Yacht Club
@@ -22837,7 +22845,9 @@
   email: "information@utsc.org.uk"
   focus: [racing, instruction, youth, social]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: upper_thames_sc.png
+  description: Red triangular burgee with a white St George's cross and a black fouled anchor laid diagonally across it.
+  last-update: 2026-11-27
   last-validated: 2026-11-07
 - club:
   name: Medway Yacht Club
@@ -23444,7 +23454,9 @@
   phone: "952 800 954"
   email: "rcnestepona2014@gmail.com"
   focus: [instruction]
-  last-update: 2026-11-09
+  burgee: rcn_estepona.png
+  description: White triangular burgee with a dark green cross set toward the hoist and a black anchor in the upper hoist.
+  last-update: 2026-11-27
   last-validated: 2026-11-07
 - club:
   name: Yacht Club Port-Leucate
@@ -24854,7 +24866,9 @@
   email: "admin@ballyholme.com"
   focus: [racing, instruction, youth, social]
   boat-types: [sail, power, dinghy, multihull, windsurf, paddle]
-  last-update: 2026-11-09
+  burgee: ballyholme_yc.png
+  description: Dark navy triangular burgee with a white cross pattée over a yellow anchor at the hoist.
+  last-update: 2026-11-27
   last-validated: 2026-11-07
 - club:
   name: Hoo Ness Yacht Club
@@ -28754,7 +28768,9 @@
   coordinates: [33.34, -118.33]
   address: "30 Casino Way, Avalon, CA 90704"
   email: "ciycgeneralmanager@gmail.com"
-  last-update: 2026-11-09
+  burgee: catalina_island_yc.png
+  description: Triangular burgee with a blue diamond from hoist to fly between red upper and lower triangles, and white wedges at the hoist.
+  last-update: 2026-11-27
   last-validated: 2026-11-09
 - club:
   name: Cavalier Golf & Yacht Club
@@ -31732,7 +31748,9 @@
   ownership: non-profit
   focus: [racing, youth]
   boat-types: [sail]
-  last-update: 2026-11-17
+  burgee: karntner_yc_ossiacher_see.png
+  description: Round dark blue badge lettered KÄRNTNER YACHT CLUB OSSIACHER SEE around a white-edged burgee on a staff bearing a red and yellow cross and the Carinthian arms.
+  last-update: 2026-11-27
   last-validated: 2026-11-17
 - club:
   name: Yachtclub Hard
@@ -31779,7 +31797,9 @@
   ownership: non-profit
   focus: [racing, youth]
   boat-types: [sail]
-  last-update: 2026-11-17
+  burgee: seehamer_sc.png
+  description: Dark blue triangular burgee with a red horizontal stripe bearing white letters SSC and three white sails at the hoist.
+  last-update: 2026-11-27
   last-validated: 2026-11-17
 - club:
   name: Petite Calivigny Yacht Club
@@ -32431,7 +32451,9 @@
   phone: "(615) 356-4110"
   focus: [social]
   guest-moorings: "The club offers transient dockage for visiting boaters."
-  last-update: 2026-11-19
+  burgee: commodore_yc.png
+  description: White triangular burgee with a red border, a blue ship's wheel enclosing a blue C and red Y at the hoist, and a blue and red chevron toward the fly.
+  last-update: 2026-11-27
   last-validated: 2026-11-19
 - club:
   name: Lake Guntersville Yacht Club
@@ -32460,7 +32482,9 @@
   website: http://lakeguntersvillesailingclub.com/
   coordinates: [34.36, -86.29]
   boat-types: [sail]
-  last-update: 2026-11-19
+  burgee: lake_guntersville_sc.png
+  description: Red triangular burgee with white letters LGSC and a blue band along the lower edge.
+  last-update: 2026-11-27
   last-validated: 2026-11-19
 - club:
   name: Tuscaloosa Sailing Club
@@ -34298,3 +34322,148 @@
   boat-types: [sail]
   last-update: 2026-11-26
   last-validated: 2026-11-26
+- club:
+  name: Chittagong Boat Club
+  uuid: 4f9d97af-7427-416b-9f5f-4ced22413a19
+  city: Chattogram
+  state: Chittagong Division
+  country: Bangladesh
+  founded: 1986
+  website: https://www.chittagongboatclub.com/
+  coordinates: [22.24, 91.79]
+  last-update: 2026-11-27
+  last-validated: 2026-11-27
+- club:
+  name: Peel Sailing and Cruising Club
+  uuid: e9ded101-28aa-413d-9bfd-86dbe62b759d
+  city: Peel
+  country: Isle of Man
+  founded: unknown
+  website: https://www.peelsailingclub.com/
+  coordinates: [54.22, -4.69]
+  phone: "01624 844144"
+  focus: [racing, social]
+  last-update: 2026-11-27
+  last-validated: 2026-11-27
+- club:
+  name: Ohio River Launch Club
+  uuid: 9d3859f2-90f1-40c8-84c7-2c16f868cfa1
+  city: Cincinnati
+  state: Ohio
+  country: USA
+  founded: 1898
+  website: https://www.orlconline.org/
+  coordinates: [39.10, -84.51]
+  address: "100 Strader Ave, Cincinnati, OH 45226"
+  ownership: non-profit
+  focus: [cruising, social]
+  guest-moorings: "Space-available overnight dockage for visiting boats, with electric and water included (nightly, weekly and monthly rates posted)."
+  boat-types: [power]
+  last-update: 2026-11-27
+  last-validated: 2026-11-27
+- club:
+  name: Perrysburg Boat Club
+  uuid: 9258eb21-81fa-4d5a-9207-7d021c27af84
+  city: Perrysburg
+  state: Ohio
+  country: USA
+  founded: 1937
+  website: https://perrysburgboatclub.com/
+  coordinates: [41.56, -83.63]
+  address: "P.O. Box 144, Perrysburg, OH 43552"
+  last-update: 2026-11-27
+  last-validated: 2026-11-27
+- club:
+  name: Scioto Boat Club
+  uuid: 59ca7768-b919-4d9d-8fbd-fe32318869bf
+  city: Columbus
+  state: Ohio
+  country: USA
+  founded: unknown
+  website: https://sbc.clubexpress.com/
+  coordinates: [39.96, -83.00]
+  address: "3232 Indian Village Rd, Columbus, Ohio 43221"
+  phone: "(614) 375-2628"
+  last-update: 2026-11-27
+  last-validated: 2026-11-27
+- club:
+  name: Wildwood Yacht Club
+  uuid: c6bd6034-7156-4e53-909e-e527ca9edf66
+  city: Cleveland
+  state: Ohio
+  country: USA
+  founded: unknown
+  website: https://wildwoodyachtclub.com/
+  coordinates: [41.50, -81.69]
+  address: "P.O. Box 19001, Cleveland, OH 44119"
+  phone: "216-531-9052"
+  focus: [social]
+  guest-moorings: "Transient slips are available."
+  last-update: 2026-11-27
+  last-validated: 2026-11-27
+- club:
+  name: Sandusky Sailing Club
+  uuid: c8f82416-2384-483d-9f3e-0c636d366ecd
+  city: Sandusky
+  state: Ohio
+  country: USA
+  founded: unknown
+  website: https://ssc.memberclicks.net/
+  coordinates: [41.45, -82.71]
+  address: "P.O. Box 814, Sandusky, OH 44870"
+  phone: "(419) 625-1963"
+  email: "info@sanduskysailingclub.com"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, keelboat]
+  last-update: 2026-11-27
+  last-validated: 2026-11-27
+- club:
+  name: Vermilion Power Boats
+  uuid: 40fc0c94-e6f7-42be-baa5-05f30a84e28f
+  city: Vermilion
+  state: Ohio
+  country: USA
+  founded: 1956
+  website: http://www.vermilionpowerboats.com/
+  coordinates: [41.42, -82.36]
+  address: "5054 Liberty Avenue, Vermilion, OH 44089"
+  phone: "(440) 967-4100"
+  boat-types: [power, sail]
+  last-update: 2026-11-27
+  last-validated: 2026-11-27
+- club:
+  name: Coeur d'Alene Sailing Club
+  uuid: 3bde3a0a-cce6-4573-b731-a2368cd54ec8
+  city: Coeur d'Alene
+  state: Idaho
+  country: USA
+  founded: unknown
+  website: https://cdasc.org/
+  coordinates: [47.68, -116.78]
+  focus: [racing, instruction, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-27
+  last-validated: 2026-11-27
+- club:
+  name: Mill Harbor Yacht Club
+  uuid: 8caa0b95-7b12-42b3-a80a-2c6d3b738193
+  city: McCall
+  state: Idaho
+  country: USA
+  founded: 1986
+  website: https://www.mhyacht.com/
+  coordinates: [44.91, -116.10]
+  focus: [cruising, racing, social]
+  last-update: 2026-11-27
+  last-validated: 2026-11-27
+- club:
+  name: Riverside Yacht Club (Ashtabula)
+  uuid: 07853f27-1f73-4db7-8e33-9974be3f1c16
+  city: Ashtabula
+  state: Ohio
+  country: USA
+  founded: 1964
+  website: https://sites.google.com/view/riverside-yacht-club
+  coordinates: [41.89, -80.79]
+  last-update: 2026-11-27
+  last-validated: 2026-11-27

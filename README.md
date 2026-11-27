@@ -40,13 +40,13 @@ Devin Beliveau used the data to create a modern website listing clubs across the
 
 ## Status
 
-Devin Beliveau focused on clubs in the US first. The list now covers clubs worldwide, in 107 countries and territories:
+Devin Beliveau focused on clubs in the US first. The list now covers clubs worldwide, in 108 countries and territories:
 
 * North America: USA, Canada, Mexico, Bermuda
 * Central America and the Caribbean: Anguilla, Antigua and Barbuda, Bahamas, Barbados, British Virgin Islands, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominican Republic, Grenada, Honduras, Jamaica, Martinique, Saint Lucia, Sint Maarten, Trinidad and Tobago
 * South America: Argentina, Brazil, Chile, Colombia, Ecuador, Peru, Uruguay, Venezuela
 * Europe: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Gibraltar, Greece, Guernsey, Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Lithuania, Luxembourg, Malta, Monaco, Montenegro, Netherlands, Norway, Poland, Portugal, Romania, Russia, Serbia, Slovenia, Spain, Sweden, Switzerland, Ukraine, United Kingdom
-* Asia: Brunei, China, India, Indonesia, Japan, Malaysia, Pakistan, Philippines, Singapore, South Korea, Sri Lanka, Thailand
+* Asia: Bangladesh, Brunei, China, India, Indonesia, Japan, Malaysia, Pakistan, Philippines, Singapore, South Korea, Sri Lanka, Thailand
 * Middle East: Israel, Jordan, Kuwait, Lebanon, Saudi Arabia, Turkey, United Arab Emirates
 * Africa and the South Atlantic: Algeria, Botswana, Egypt, Ghana, Kenya, Mozambique, Namibia, Nigeria, Saint Helena, Senegal, South Africa
 * Oceania: Australia, Fiji, French Polynesia, Marshall Islands, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Vanuatu
