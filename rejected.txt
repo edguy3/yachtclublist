@@ -51,7 +51,6 @@ Atlas Yacht Club (Bayonne, NJ)	searched, no website found
 Au Gres Yacht Club	site unreachable	www.augresyachtclubinc.com
 Austin Sailing Society	site unreachable	austinsailingsociety.com
 Aylesford Yacht Club	site unreachable	www.alyc.ca
-Bahrain Yacht Club	site unreachable	fabbahrain.com
 Balboa Basin Yacht Club	site unreachable	balboabasinyachtclub.org
 Balboa Island Yacht Club	no website listed	
 Balboa Yacht Club, Panama	balboayachtclub.com is a California club; no site for the Panama club	
@@ -215,8 +214,8 @@ Cruising Yacht Club of South Australia	site unreachable	www.cycsa.com.au
 Cuttyhunk Yacht Club	site parked, hijacked or broken	www.cuttyhunkyachtclub.org
 Daingerfield Island Sailing Club	site compromised with injected casino spam	discsailing.org
 Dale Yacht Club	site parked, hijacked or broken	daleyc.co.uk
+Danat Al Bahrain Yacht Club	not a club (school, charter or business)	db-yachtclub.com
 Dangerfield Island Sailing Club	site parked, hijacked or broken	dicf.org
-Dar es Salaam Yacht Club	site unreachable	dyc.co.tz
 Delaware River Yacht Club	site parked, hijacked or broken	delawareriveryachtclub.com
 Delmarva Sailing School	not a club (school, charter or business)	www.delmarvasailingschool.com
 Denarau Yacht Club	not a club (school, charter or business)	denaraumarina.com
@@ -279,7 +278,6 @@ Geneva Lake Keelboat Club	site parked, hijacked or broken	glkc.clubexpress.com
 Genval Yacht Club	site unreachable	users.swing.be
 Georgetown Yacht Club	site unreachable	georgetownyachtclub.netfirms.com
 Georgian Bay Sailing Association	site unreachable	georgianbaysail.on.ca
-Georgian Sailing Club	searched, no website found	
 Geraldton Yacht Club	site unreachable	wn.com.au
 GHYC Junior Sail	not a club (school, charter or business)	GHYCJuniorSail.org
 Gladstone Yacht Club, Michigan	site parked, hijacked or broken	www.g-y-c.org
@@ -316,6 +314,7 @@ Harbour West Sailing Club	site unreachable	sailing.harbourwest.com
 Hat Island Yachts and Golf Club	site parked, hijacked or broken	www.hatislandyachtclub.com
 Havana Yacht Club	closed club, no site	
 Haven Yacht Club	no website listed	
+Hawaii Kai Boat Club	site parked, hijacked or broken	hawaiikaiboatclub.com
 Hayling Ferry Sailing Club	site unreachable	hfsc.co.uk&
 Hermanus Yacht Club	site unreachable	hermanusyachtclub.com
 Hewlett Point Yacht Club	no website listed	
@@ -463,7 +462,6 @@ Marlboro Yacht Club (Marlboro, NY)	site found is the Maine club; no site for the
 Martinon Yacht Club	no website listed	
 Maryland Capital Yacht Club (Annapolis, MD)	already listed as Annapolis Maryland Capital Yacht Club	
 Maryland School of Sailing and Seamanship	not a club (school, charter or business)	www.mdschool.com
-Maui Boat and Yacht Club	site unreachable	www.mauiboatandyachtclub.com
 Maumee River Yacht Club	site parked, hijacked or broken	maumeeriveryachtclub.com
 Mayflower Sailing Club	site unreachable	mayflowersc.org.uk&
 Mayreau Junior Sailing Club	searched, no website found	
@@ -669,6 +667,7 @@ Royal Findhorn Yacht Club	site unreachable	royalfindhornyachtclub.com
 Royal Geelong Yacht Club	site unreachable	rgyc.com.au
 Royal Harwich Yacht Club	site unreachable	royalharwich.co.uk
 Royal Harwich Yacht Club Marina	site unreachable	rhyc.demon.co.uk
+Royal Hawaii Ocean Racing Club	searched, no website found	
 Royal Hospital School	not a club (school, charter or business)	www.royalhospitalschool.org/co-curricular/sailing
 Royal Jamaica Yacht Club	site unreachable	rjyc.org.jm
 Royal Kennebecasis Yacht Club	site unreachable	rkyc.nb.ca
@@ -813,7 +812,6 @@ Tahiti Yacht Club	site parked, hijacked or broken	tahitiyachtclub.com
 Tahoe Sailing School	not a club (school, charter or business)	www.tahoe-sailing.com
 Tahoe Sierra Yacht Club	site unreachable	tahoesierrayachtclub.com
 Taiwan Marine Sailing Club	not a club (school, charter or business)	twmarine.com.tw
-Tanga Yacht Club	site unreachable	tangayachtclub.com
 Tarratine Yacht Club (Islesboro, ME)	already listed as Tarratine Club of Dark Harbor	
 Tasman Bay Cruising Club	site unreachable	tasmanbaycc.co.nz
 Tauranga Yacht and Power Boat Club	site unreachable	tauranga-yacht.org.nz
@@ -932,6 +930,7 @@ Yacht Club de Saint Lunaire	site unreachable	ycstl.fr
 Yacht Club Doksy	searched, no website found	
 Yacht Club Imperia	site shows no club content	yachtclubimperia.it
 Yacht Club International Saint-Raphaël	site unreachable	www.ycisr.com
+Yacht Club Limar	site unreachable	yclimar.sk
 Yacht Club Lipno nad Vltavou	searched, no website found	
 Yacht Club Marina Puntaldia	no website listed	
 Yacht Club Marzamemi	site unreachable	yachtmarzamemi.it
@@ -952,6 +951,7 @@ Yacht club Vranovská přehrada	searched, no website found
 Yacht Club Wilhelmshaven	site unreachable	yc-wilhelmshaven.de
 Yacht Club YUG	site unreachable	yachtclub.org.ua
 Yacht-Club de Québec	site unreachable	yachting.qc.ca
+Yachting Club de Douala	searched, no website found	
 Yachting Vacations	not a club (school, charter or business)	www.yachtingvacations.com
 Yale Corinthian Yacht Club	site unreachable	sportsandrecreation.yale.edu/recreation-centers/mcnay-family-s
 Yalong Bay Yacht Club	site unreachable	syyc.com

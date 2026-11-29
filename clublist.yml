@@ -8834,7 +8834,9 @@
   vhf: "9"
   focus: [racing, social]
   boat-types: [sail, power]
-  last-update: 2026-11-09
+  burgee: cleveland_yachting_club.png
+  description: Red triangular burgee with a blue border and white letters CYC.
+  last-update: 2026-11-29
   last-validated: 2026-11-07
 - club:
   name: Club at Westpoint
@@ -9312,7 +9314,9 @@
   ownership: non-profit
   focus: [racing, instruction, youth, social]
   boat-types: [sail, power, keelboat]
-  last-update: 2026-11-09
+  burgee: dartmouth_yc.png
+  description: Tan triangular burgee with a green border, a green triangle at the hoist bearing a white star, and a white stripe running to the tip.
+  last-update: 2026-11-29
   last-validated: 2026-11-07
 - club:
   name: Dataw Island Yacht Club
@@ -22596,7 +22600,9 @@
   email: "info@sligoyachtclub.ie"
   focus: [racing, instruction, youth, social]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: sligo_yc.png
+  description: Red triangular burgee with a white anchor at the hoist and a black serif letter S beside it.
+  last-update: 2026-11-29
   last-validated: 2026-11-07
 - club:
   name: Royal Anglesey Yacht Club
@@ -22892,7 +22898,9 @@
   address: "90931-80100 Taib Bin Nasir Rd. Mombasa"
   email: "mombasayc@gmail.com"
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: mombasa_yc.png
+  description: Red triangular burgee with a black edge and a yellow twelve-pointed sun at the hoist.
+  last-update: 2026-11-29
   last-validated: 2026-11-07
 - club:
   name: Zululand Yacht Club
@@ -22980,7 +22988,9 @@
   address: "Box 32-288 Devonport, Auckland 0744"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy, windsurf, paddle]
-  last-update: 2026-11-08
+  burgee: wakatere_bc.png
+  description: Gold triangular burgee with a black lozenge near the hoist.
+  last-update: 2026-11-29
   last-validated: 2026-11-07
 - club:
   name: Nelson Yacht Club
@@ -28024,7 +28034,9 @@
   coordinates: [38.19, -76.43]
   address: "PO Box 6, St. Mary's City, MD 20686"
   boat-types: [sail, power]
-  last-update: 2026-11-08
+  burgee: st_marys_river_yc.png
+  description: Yellow triangular burgee with a black Nordic cross set toward the hoist, its horizontal arm running to the tip.
+  last-update: 2026-11-29
   last-validated: 2026-11-08
 - club:
   name: Universal Sailing Club
@@ -29862,7 +29874,9 @@
   website: https://www.hyc.de/
   coordinates: [52.45, 9.36]
   email: "info@hyc.de"
-  last-update: 2026-11-09
+  burgee: hannoverscher_yc.png
+  description: Triangular burgee with a blue hoist and red fly divided by a white cross whose horizontal arm runs to the tip.
+  last-update: 2026-11-29
   last-validated: 2026-11-09
 - club:
   name: Düsseldorfer Yachtclub
@@ -30229,7 +30243,9 @@
   founded: unknown
   website: https://www.stavangerseilforening.no/
   coordinates: [58.97, 5.73]
-  last-update: 2026-11-11
+  burgee: stavanger_sf.png
+  description: Dark blue triangular burgee with a white Nordic cross set toward the hoist, its horizontal arm running to the tip.
+  last-update: 2026-11-29
   last-validated: 2026-11-11
 - club:
   name: Tønsberg Seilforening
@@ -31503,7 +31519,9 @@
   website: https://www.lakefrontyachtclub.com/
   coordinates: [41.523, -82.974]
   address: "1805 W. Lakeshore Dr., Port Clinton, OH"
-  last-update: 2026-11-16
+  burgee: lakefront_yc_oh.png
+  description: Triangular burgee in red, white and blue horizontal bands, with blue letters LYC and Port Clinton, Ohio in script on the white band.
+  last-update: 2026-11-29
   last-validated: 2026-11-16
 - club:
   name: Lake County Yacht Club
@@ -32333,7 +32351,9 @@
   email: "info@ycfrymburk.cz"
   focus: [racing, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-19
+  burgee: yc_frymburk.png
+  description: Round blue badge with a thin yellow rim, two yellow triangular sails and yellow letters YCF.
+  last-update: 2026-11-29
   last-validated: 2026-11-19
 - club:
   name: Yacht Club Znojmo
@@ -32684,7 +32704,9 @@
   email: "info@ioth.gr"
   focus: [racing, youth]
   boat-types: [sail, dinghy, rowing, paddle]
-  last-update: 2026-11-20
+  burgee: sc_thessaloniki.png
+  description: Navy triangular burgee with a white-edged red Y-shaped cross meeting at a navy roundel bearing a gold anchor.
+  last-update: 2026-11-29
   last-validated: 2026-11-20
 - club:
   name: Nautical Club of Thessaloniki
@@ -33997,7 +34019,9 @@
   address: "214 Pennsylvania Avenue, Sheboygan, WI 53081-4636"
   phone: "920-458-6601"
   focus: [racing, cruising, social]
-  last-update: 2026-11-25
+  burgee: sheboygan_yc.png
+  description: Blue triangular burgee with a yellow stripe along the centre and a large yellow block letter S at the hoist.
+  last-update: 2026-11-29
   last-validated: 2026-11-25
 - club:
   name: Oshkosh Yacht Club
@@ -34467,3 +34491,182 @@
   coordinates: [41.89, -80.79]
   last-update: 2026-11-27
   last-validated: 2026-11-27
+- club:
+  name: Jachtársky klub Tatran
+  uuid: 8c49793f-cbaa-4eaa-a605-83bba18de826
+  city: Senec
+  state: Bratislava Region
+  country: Slovakia
+  founded: 1952
+  website: https://jktatran.sk/
+  coordinates: [48.22, 17.40]
+  email: "jktatran@gmail.com"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Yacht Club Slovan Bratislava
+  uuid: 86faec9b-431f-4515-a923-cd717b30fd72
+  city: Senec
+  state: Bratislava Region
+  country: Slovakia
+  founded: unknown
+  website: https://www.facebook.com/ycslovan/
+  coordinates: [48.22, 17.40]
+  email: "yachtclubslovan@gmail.com"
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Jacht-Klub Prešov
+  uuid: 4fdb857c-9314-408a-9eff-ccfe646eb81f
+  city: Prešov
+  state: Prešov Region
+  country: Slovakia
+  founded: 1975
+  website: https://www.jkpresov.sk/
+  coordinates: [49.00, 21.24]
+  address: "Mukačevská 10, 080 01 Prešov"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Plachťáčik
+  uuid: c78df758-7262-4e41-a142-3fd089f8fac2
+  city: Dunajská Lužná
+  state: Bratislava Region
+  country: Slovakia
+  founded: unknown
+  website: https://plachtacik.sk/
+  coordinates: [48.08, 17.26]
+  address: "Žabotova 3206/4, 811 04 Bratislava"
+  phone: "+421 910 909 516"
+  email: "ahoj@plachtacik.sk"
+  focus: [youth, racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Bahrain Yacht Club
+  uuid: 4869fb68-6329-41d5-a59a-336801b2e80b
+  city: Sitra
+  state: Capital Governorate
+  country: Bahrain
+  founded: unknown
+  website: https://www.facebook.com/BahrainYachtClub/
+  coordinates: [26.15, 50.62]
+  phone: "+973 1770 0677"
+  email: "info@byc.com.bh"
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Georgian Sailing Club
+  uuid: 84f07754-1ca4-468a-9acc-6dec49dea78d
+  city: Tbilisi
+  state: Tbilisi
+  country: Georgia
+  founded: unknown
+  website: https://rs21georgianclass.org/
+  coordinates: [41.735, 44.857]
+  phone: "+995 511 15 54 42"
+  email: "geosailclub@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, keelboat]
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Tbilisi Sailing Club
+  uuid: f8418f05-3e43-43ff-a720-58c735af2bd2
+  city: Tbilisi
+  state: Tbilisi
+  country: Georgia
+  founded: unknown
+  website: https://www.facebook.com/tbilisisailingclub/
+  coordinates: [41.72, 44.79]
+  email: "info@tsc.ge"
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Dar es Salaam Yacht Club
+  uuid: 38d1d07c-8823-450e-9bbd-750ea2ee2ade
+  city: Dar es Salaam
+  state: Dar es Salaam Region
+  country: Tanzania
+  founded: 1933
+  website: https://daryachtclub.co.tz/
+  coordinates: [-6.75, 39.27]
+  address: "Leopard's Cove, Msasani Bay, Dar es Salaam"
+  phone: "+255 22 260 0137"
+  email: "office@daryachtclub.co.tz"
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Tanga Yacht Club
+  uuid: 06454467-1d34-4501-a445-4e4f1a4048c8
+  city: Tanga
+  state: Tanga Region
+  country: Tanzania
+  founded: 1944
+  website: https://tanga-yacht-club.or.tz/
+  coordinates: [-5.07, 39.10]
+  address: "P.O. Box 346, Tanga"
+  email: "tangayacht@gmail.com"
+  guest-moorings: "Visiting yachts can anchor off the club and take temporary membership; moorings may be available by arrangement on arrival."
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Maui Boat and Yacht Club
+  uuid: 289ef8fd-3435-43a8-8a6a-3caf77355bbc
+  city: Lahaina
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.mauiyacht.org/
+  coordinates: [20.88, -156.68]
+  focus: [racing, instruction]
+  type: [paper]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Pymatuning Century Club
+  uuid: f3754c4a-4748-4716-aba8-79573ad1b371
+  city: Jamestown
+  state: Pennsylvania
+  country: USA
+  founded: 1950
+  website: https://www.pymatuningcenturyclub.com/
+  coordinates: [41.49, -80.44]
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Pinchot Sailing Club
+  uuid: a4da8594-ec19-4010-9235-d6e26e6ecfbe
+  city: Lewisberry
+  state: Pennsylvania
+  country: USA
+  founded: 1975
+  website: http://www.pinchotsailing.com/
+  coordinates: [40.08, -76.88]
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
+- club:
+  name: Mascoma Sailing Club
+  uuid: 44bc43bd-68df-487b-acbb-f771272a22c5
+  city: Enfield
+  state: New Hampshire
+  country: USA
+  founded: unknown
+  website: https://sites.google.com/site/shakersailclub/
+  coordinates: [43.64, -72.14]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-11-29
+  last-validated: 2026-11-29
