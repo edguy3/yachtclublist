@@ -33,6 +33,7 @@ Aquarius Sail	not a club (school, charter or business)	www.aqsail.com
 Aransas Pass Yacht Club	no website listed	
 Aratu Iate Clube	site unreachable	aratuiateclube.ning.com
 Argo Marina and Yacht Club	not a club (school, charter or business)	argoyc.com
+Arizona State University Sailing Club	site parked, hijacked or broken	asusailing.org
 Arlington Yacht Club	site unreachable	arlingtonyachtclub.org
 Arrowhead Yacht Club	not a club (school, charter or business)	arrowheadok.com
 Ashbridges Bay Yacht Club	site unreachable	abyc.on.ca
@@ -77,7 +78,7 @@ Bergens Seilforening	site unreachable	bsail.no
 Bewl Valley Sailing Club	site unreachable	bewl-valley-sc.org.uk
 Bewley Sailing	not a club (school, charter or business)	www.seabc.com
 Big Water Sailing Club	site unreachable	bigwatersailingclub.org
-Birch Bay Village Yacht Club	no website listed	
+Birch Bay Village Yacht Club	site unreachable	bbvyc.org
 Biscayne Bay Sailing Academy	not a club (school, charter or business)	www.sailventuresinc.com
 Black Hills Sailing Association (BHSA)	site unreachable	blackhillssailing.com
 Black Rock Sailing School	not a club (school, charter or business)	www.BlackRockSailingSchool.com
@@ -216,6 +217,7 @@ Daingerfield Island Sailing Club	site compromised with injected casino spam	disc
 Dale Yacht Club	site parked, hijacked or broken	daleyc.co.uk
 Danat Al Bahrain Yacht Club	not a club (school, charter or business)	db-yachtclub.com
 Dangerfield Island Sailing Club	site parked, hijacked or broken	dicf.org
+Day Island Yacht Club	site unreachable	dayislandyc.org
 Delaware River Yacht Club	site parked, hijacked or broken	delawareriveryachtclub.com
 Delmarva Sailing School	not a club (school, charter or business)	www.delmarvasailingschool.com
 Denarau Yacht Club	not a club (school, charter or business)	denaraumarina.com
@@ -255,6 +257,7 @@ Exe Sailing Club	site unreachable	exe-sailing-club.org&
 Fair Wind Sailing School and Charters	not a club (school, charter or business)	www.fairwindsailing.com
 Fairfax Yacht Club	not a club (school, charter or business)	fairfaxyachtclub.com
 Fairlie Yacht Club	site unreachable	fairlieyachtclub.org.uk
+Fircrest Yacht Club	site unreachable	fircrestyachtclub.org
 Fishers Island Yacht Club	site unreachable	fiyc.net
 Flagship Sailing School	not a club (school, charter or business)	www.flagshipsailing.com
 Fleetwood Harbour Yacht Club	site unreachable	fleetwoodharbouryachtclub.com
@@ -355,6 +358,7 @@ J World Performance Sailing	not a club (school, charter or business)	sailing-jwo
 Jachetní klub Kristýna Hrádek nad Nisou	searched, no website found	
 Jachthaven Breskens	not a club (school, charter or business)	jachthavenbreskens.nl
 Jachtklub Morski Neptun	site parked, hijacked or broken	odkrywcaparkownarodowych.pl
+Jahtklubs Engure	site unreachable	sailingengure.lv
 Jakarta Offshore Sailing Club	site parked, hijacked or broken	josc.org
 Jeddah Yacht Club and Marina	site parked, hijacked or broken	jeddahyachtclubandmarina.com
 Jedrilicarski klub Delfin	no website listed	
@@ -362,6 +366,7 @@ Jedriličarski klub Lahor	jklahor.com is a club in Kotor, Montenegro; not Croati
 Jedriličarski klub Opatija	site unreachable	jk-opatija.hr
 Jervis Bay Cruising Yacht Club	no website listed	
 JIB SET Sailing Club	site parked, hijacked or broken	v3boats.club
+Johnson Lake Yacht Club	searched, no website found	
 Joseph Conrad Yacht Club	site parked, hijacked or broken	www.jcycchicago.com
 Jumbles Sailing Club	site unreachable	jumbles.org.uk
 Junior Sailing Academy Bequia	searched, no website found	
@@ -387,6 +392,7 @@ Kona Kai International Yacht Club	no website listed
 Koninklijke Yachtclub Nieuwpoort	site parked, hijacked or broken	www.kycn.be/en
 Kota Kinabalu Yacht Club	site parked, hijacked or broken	kinabaluyachtclub.com
 Kuala Belait Boat Club	site unreachable	panagaclub.com/pages/kuala-belait-boat-club
+Kuivižu Jahtklubs	not a club (school, charter or business)	kapteinuosta.lv
 Kuwait Sea Sport Club	national sports body, not a club	
 L'Union Nationale pour la Course au Large (closed)	not a club (school, charter or business)	
 Lac Deschênes Sailing Club	site unreachable	clal.ca
@@ -404,7 +410,7 @@ Lake Forest Yacht Club (Daphne, AL)	site parked, hijacked or broken	lakeforestpo
 Lake George Corinthian Yacht Club	site parked, hijacked or broken	sail.lake-george.com
 Lake Glendale Sailing Club	site unreachable	lakeglendalesailingclub.org
 Lake Harare Boat Club	site unreachable	harareboatclub.com
-Lake Havasu Yacht Club	site parked, hijacked or broken	lhyc.net
+Lake Havasu Yacht Club	site parked, hijacked or broken	lakehavasuyachtclub.org
 Lake Jindabyne Sailing Club	site unreachable	blamac.com.au
 Lake Juliette Trailer Sailors Club	site unreachable	lakejuliettesailingclub.org
 Lake Macbride Sailing Club	site unreachable	lakemacbridesailingclub.org
@@ -421,6 +427,7 @@ Landmark Yacht Club	site unreachable	landmarkyc.com
 Lanier Sailing Academy	not a club (school, charter or business)	laniersail.com
 Larnaca Nautical Club	site unreachable	larnacanauticalclub.org
 Lattakia Marina (Syrian Yacht Club)	site unreachable	syrianyachtclub.com
+Latvijas Jahtklubs	site parked, hijacked or broken	latvijasjahtklubs.lv
 Laucala Bay Sailing Club	searched, no website found	
 Laxey Sailing Club	site unreachable	laxeysailingclub.com
 Learn to Sail San Diego	not a club (school, charter or business)	www.learntosailsandiego.com
@@ -547,7 +554,7 @@ Offshore Sailing School	not a club (school, charter or business)	www.offshoresai
 Offshore Yachting club of Rhodes	site parked, hijacked or broken	www.asiathr.gr
 Olcott Yacht Club	site parked, hijacked or broken	olcottyacht.club
 Old Port Cove Marina & Yacht Club	site unreachable	opch.com
-Olympia Yacht Club	site unreachable	www.olympiayachtclub.org
+Olympia Yacht Club	site unreachable	olympiayachtclub.org
 On-Board Yacht Sailing Club (Xiamen, China)	site unreachable	onboardclub.cn
 Ontario Sailing	not a club (school, charter or business)	www.ontariosailing.ca
 Oregon Yacht Club	searched, no website found	
@@ -648,6 +655,7 @@ Roche Harbor Yacht Club	site unreachable	rhyc.org
 Rock Harbor Yacht Club	site unreachable	rhyc.net
 Rockford Yacht Club	site unreachable	flask.com
 Rockley Cruising Club	site unreachable	www.rockleycruisingclub.co.uk
+Rojas Jahtklubs	site unreachable	rojasjahtklubs.lv
 Rose Valley Sailing Club	lycoming.org page not updated since 2006; no current site	www.lycoming.org/rosevalley
 Rosey Yacht Club	site parked, hijacked or broken	www.rosey-yacht-club.com
 Royal Akarana Yacht Club	site unreachable	rayc.org.nz
@@ -683,6 +691,7 @@ Royal Western Yacht Club Ireland	site unreachable	rwyci.ie
 Royal Yacht Club de Tangier	site unreachable	ryct.ma
 Rugby Sailing Club	site unreachable	sailing.mcmail.com
 Rye Harbour Sailability	not a club (school, charter or business)	www.ryeharboursailability.org
+Rīgas Jahtklubs	site unreachable	rigayachtclub.lv
 Sacramento Yacht Club	site unreachable	home.cwnet.com
 SAF Yacht Club	site unreachable	safyc.org.sg
 Sag Harbor Sailing	not a club (school, charter or business)	sailsagharbor.com
@@ -767,7 +776,6 @@ South Port Sailing Club	site unreachable	southportsailingclub.on.ca
 South Portland Sailing Center	not a club (school, charter or business)	southportlandsailingcenter.com
 South Shore Cruising Club	site parked, hijacked or broken	southshorecruisingclub.homestead.com
 South Shore Yacht Club	Facebook page only, could not be verified	
-South Sound Sailing Society	site unreachable	olywa.net
 Southern Most Sailing School	not a club (school, charter or business)	southernmostsailingschool.com
 Southern Sailing Club	site unreachable	www.southernsailing.org
 Southern Shore Yacht Club	searched, no website found	
@@ -950,6 +958,7 @@ Yacht Club Venezia	site in maintenance mode	yachtclubvenezia.it
 Yacht club Vranovská přehrada	searched, no website found	
 Yacht Club Wilhelmshaven	site unreachable	yc-wilhelmshaven.de
 Yacht Club YUG	site unreachable	yachtclub.org.ua
+Yacht y Golf Club Paraguayo	not a club (school, charter or business)	marriott.com
 Yacht-Club de Québec	site unreachable	yachting.qc.ca
 Yachting Club de Douala	searched, no website found	
 Yachting Vacations	not a club (school, charter or business)	www.yachtingvacations.com

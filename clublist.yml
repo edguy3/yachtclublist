@@ -11526,7 +11526,9 @@
   email: "info@ldsc.org"
   focus: [racing, instruction, social]
   boat-types: [sail, keelboat, paddle]
-  last-update: 2026-11-09
+  burgee: lake_davenport_sc.png
+  description: Swallow-tailed pennant in vertical blue, white and red thirds, with a black serif LD monogram on the white.
+  last-update: 2026-11-30
   last-validated: 2026-11-07
 - club:
   name: Lake Delta Yacht Club
@@ -15617,7 +15619,9 @@
   phone: "(562) 435-4093"
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: shoreline_yc.png
+  description: Pennant divided blue at the hoist, a white triangle in the centre with a blue serif letter S, and red in the fly.
+  last-update: 2026-11-30
   last-validated: 2026-11-07
 - club:
   name: Shreveport Yacht Club
@@ -17384,7 +17388,9 @@
   coordinates: [52.61636, 1.40777]
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: yare_sc.png
+  description: Blue pennant with a yellow cross, its upright set toward the hoist.
+  last-update: 2026-11-30
   last-validated: 2026-11-07
 - club:
   name: Yare Valley Sailing Club
@@ -19955,7 +19961,9 @@
   address: "20960 Hazlet Park Road Carlyle, IL 62231"
   phone: "(314) 325-9283"
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: carlyle_sa.png
+  description: Blue pennant with the white italic letters csa.
+  last-update: 2026-11-30
   last-validated: 2026-11-07
 - club:
   name: Cairns Cruising Yacht Squadron
@@ -23227,7 +23235,9 @@
   founded: unknown
   website: https://www.thurrockyachtclub.org.uk/
   coordinates: [51.48, 0.33]
-  last-update: 2026-11-06
+  burgee: thurrock_yc.png
+  description: Navy blue pennant with a white pall (Y shape) meeting at a white roundel that holds a green oak sprig with acorns.
+  last-update: 2026-11-30
   last-validated: 2026-11-07
 - club:
   name: "Gordon's Bay Yacht Club"
@@ -23731,7 +23741,9 @@
   email: "secretary@elyc.org.uk"
   focus: [racing, instruction, social]
   boat-types: [sail, power, dinghy, keelboat]
-  last-update: 2026-11-09
+  burgee: east_lothian_yc.png
+  description: Pennant with a pale blue sky over a blue sea, and a green island with a rock arch in the hoist.
+  last-update: 2026-11-30
   last-validated: 2026-11-07
 - club:
   name: Axe Yacht Club
@@ -24495,7 +24507,9 @@
   focus: [racing, cruising, instruction, youth, social]
   guest-moorings: "Visitors' moorings and pontoons run by Brightlingsea Harbour Commissioners, with water taxi."
   boat-types: [sail, power, keelboat]
-  last-update: 2026-11-09
+  burgee: colne_yc.png
+  description: Blue pennant with the arms of Colchester near the hoist, a red shield with a white cross and three gold crowns.
+  last-update: 2026-11-30
   last-validated: 2026-11-07
 - club:
   name: Lochaber Yacht Club
@@ -32518,7 +32532,9 @@
   address: "16506 Northfork Farm Road, Northport, AL 35475"
   focus: [racing, social]
   boat-types: [sail]
-  last-update: 2026-11-19
+  burgee: tuscaloosa_sc.png
+  description: White pennant with a blue triangle in the upper hoist and a red triangle in the lower hoist, and the blue letters TSC.
+  last-update: 2026-11-30
   last-validated: 2026-11-19
 - club:
   name: Turtle Point Yacht & Country Club
@@ -34453,7 +34469,9 @@
   address: "5054 Liberty Avenue, Vermilion, OH 44089"
   phone: "(440) 967-4100"
   boat-types: [power, sail]
-  last-update: 2026-11-27
+  burgee: vermilion_pb.png
+  description: White pennant with a navy border and a yellow three-bladed propeller carrying the navy letters V, P and B.
+  last-update: 2026-11-30
   last-validated: 2026-11-27
 - club:
   name: Coeur d'Alene Sailing Club
@@ -34668,5 +34686,215 @@
   coordinates: [43.64, -72.14]
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-11-29
+  burgee: mascoma_sc.png
+  description: Light blue pennant with a dark navy lower part for the lake, green twin mountain peaks and a small white sailboat with a red hull in the hoist.
+  last-update: 2026-11-30
   last-validated: 2026-11-29
+- club:
+  name: Turun Pursiseura
+  uuid: 068acf23-9208-4ca9-ad13-91d88e0e6b52
+  city: Turku
+  state: Southwest Finland
+  country: Finland
+  founded: 1906
+  website: https://turunpursiseura.fi/
+  coordinates: [60.43, 22.22]
+  address: "Pursiseuranranta 30, 20100 Turku"
+  email: "toimisto@turunpursiseura.fi"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Espoon Pursiseura
+  uuid: a9ded999-e7d5-4785-b48c-c16203bd5e59
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1967
+  website: https://espoonpursiseura.fi/
+  coordinates: [60.16, 24.73]
+  address: "Nuottatie 19, 02230 Espoo"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Åländska Segelsällskapet
+  uuid: 23ecb876-c811-474b-a822-e9650aa62cae
+  city: Mariehamn
+  state: Åland
+  country: Finland
+  founded: 1897
+  website: https://segel.ax/
+  coordinates: [60.10, 19.93]
+  address: "Strandpromenaden, Västra Hamnen, 22100 Mariehamn"
+  phone: "+358 457 3434 170"
+  email: "info@segel.ax"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Naantalin Purjehdusseura
+  uuid: 0ecd95eb-617e-498a-9ee9-75cb8b8c9393
+  city: Naantali
+  state: Southwest Finland
+  country: Finland
+  founded: 1917
+  website: https://www.nps.fi/
+  coordinates: [60.47, 22.03]
+  address: "Lukkarinkatu 1, 21100 Naantali"
+  focus: [racing, cruising]
+  boat-types: [sail, power]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Marjaniemen Purjehtijat
+  uuid: 1b7c0fce-27ad-40e9-8036-8dc37899ad55
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.marjaniemen-purjehtijat.fi/
+  coordinates: [60.20, 25.07]
+  address: "Marjaniemenranta 1 A, 00930 Helsinki"
+  email: "marjaniemenpurjehtijat@gmail.com"
+  focus: [racing, cruising, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Usmas Jahtklubs
+  uuid: d1e57264-72f7-4daf-9214-a42d902e0e6f
+  city: Usma
+  state: Kurzeme
+  country: Latvia
+  founded: 1973
+  website: https://www.usmasjahtklubs.lv/
+  coordinates: [57.21, 22.17]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Burāšanas Klubs 360
+  uuid: 6527761a-2b49-4c32-8eaa-c1f65886a475
+  city: Riga
+  state: Riga
+  country: Latvia
+  founded: unknown
+  website: https://www.sailingclub360.lv/
+  coordinates: [56.95, 24.11]
+  address: "R. Feldmaņa iela 8A, Rīga, LV-1014"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Pilsētas Jahtklubs
+  uuid: 21e07bb8-8ebd-4d02-bea8-a5e8ed277275
+  city: Riga
+  state: Riga
+  country: Latvia
+  founded: unknown
+  website: https://pilsetasjahtklubs.lv/
+  coordinates: [56.952, 24.087]
+  email: "pilsetasjahtklubs@gmail.com"
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Club Náutico San Bernardino
+  uuid: 681398de-4d7c-4cd9-a171-d95a03fb4b37
+  city: San Bernardino
+  state: Cordillera
+  country: Paraguay
+  founded: 1945
+  website: https://cnsb.org.py/
+  coordinates: [-25.31, -57.30]
+  focus: [social]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Club Nacional de Regatas El Mbiguá
+  uuid: b45b732a-e92b-49b8-8f35-ff2fe07fc903
+  city: Asunción
+  state: Asunción
+  country: Paraguay
+  founded: 1902
+  website: https://www.facebook.com/ClubMbigua/
+  coordinates: [-25.28, -57.64]
+  phone: "+595 984 312546"
+  email: "club.mbigua1@gmail.com"
+  focus: [racing]
+  boat-types: [sail, rowing]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Lincoln Sailing Club
+  uuid: 0370c4a4-3926-40a2-96c3-ca0d0c960733
+  city: Raymond
+  state: Nebraska
+  country: USA
+  founded: 1968
+  website: https://sites.google.com/view/lincolnsailingclubv2
+  coordinates: [40.97, -96.87]
+  email: "lincolnsailingclub@gmail.com"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Bremerton Yacht Club
+  uuid: dd53e377-8f5c-47fe-a34a-bb3a24ecbf98
+  city: Bremerton
+  state: Washington
+  country: USA
+  founded: 1929
+  website: https://bremertonyachtclub.org/
+  coordinates: [47.59, -122.66]
+  focus: [social, cruising]
+  boat-types: [power, sail]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: South Sound Sailing Society
+  uuid: 694a457a-6c88-46b6-a021-556233722160
+  city: Olympia
+  state: Washington
+  country: USA
+  founded: 1971
+  website: https://www.ssssclub.com/
+  coordinates: [47.04, -122.90]
+  email: "outreach@ssssclub.com"
+  focus: [racing, cruising]
+  boat-types: [sail, dinghy]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Tyee Yacht Club (Seattle)
+  uuid: 1d456819-d723-4338-b2ba-3f1de6a808a2
+  city: Seattle
+  state: Washington
+  country: USA
+  founded: 1946
+  website: https://tyee.clubexpress.com/
+  coordinates: [47.64, -122.33]
+  focus: [cruising, social]
+  burgee: tyee_yc_wa.png
+  description: Red pennant with the upper part of the fly white.
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
+- club:
+  name: Yakima Valley Boat Club
+  uuid: 0b8273d6-4437-447e-8ca3-80e5cf85431b
+  city: Rimrock Lake
+  state: Washington
+  country: USA
+  founded: 1951
+  website: https://www.yakimavalleyboatclub.org/
+  coordinates: [46.65, -121.13]
+  last-update: 2026-11-30
+  last-validated: 2026-11-30
