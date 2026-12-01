@@ -169,6 +169,7 @@ Club Nautico Deportivo de Ribeira – Santa Uxia de Ribeira	site unreachable	nau
 Club Nautico do Caraminal	site unreachable	muport.es
 Club Nautico Haina	site unreachable	clubnauticohaina.com&
 Club Nautico of San Andres	site unreachable	clubnauticosai.org
+Club Nautico Orinoco	only an unofficial Facebook page	
 Club Nautico Poseidon	site unreachable	clubnauticoposeidon.pe
 Club Nautico Puerto Colon	site unreachable	cnpuertocolon.org
 Club Nautico San Isidro	site unreachable	cnsi.com.ar
@@ -177,7 +178,6 @@ Club Nautique Hellénique d'Alexandrie	searched, no website found
 Club Naval de Yates Micalvi	searched, no website found	
 Club Náutico Atlántico Sud	site unreachable	cnas.org.ar
 Club Náutico de Ibiza	site unreachable	www.clubnauticoibiza.com
-Club Náutico de Maracaibo	Instagram only	instagram.com/club_nautico
 Club Náutico Oceánico	site parked, hijacked or broken	cno.cl
 Club Náutico Tongoy	searched, no website found	
 Clube de Vela Atlantico	site unreachable	cvatlantico.com
@@ -331,6 +331,7 @@ Holyhead Sailing Club	site unreachable	holyheadsc.org.uk
 Hong Kong Catamaran Club	not a club (school, charter or business)	cata.hk
 Hong Kong Police Sailing Club	searched, no website found	
 Horizon Yacht Club	site unreachable	horizonyachtclub.com
+Housatonic Boat Club (Stratford, CT)	site parked, hijacked or broken	housatonicboatclub.org
 House of Lords Yacht Club	site unreachable	holyc.org.uk
 Hudson Cove Yacht Club	site unreachable	hudsoncove.com
 Hudson River Community Sailing	not a club (school, charter or business)	hudsonsailing.org
@@ -445,6 +446,7 @@ London Sailing Club	site unreachable	www.london-sailing-club.com
 Longshore Sailing School	not a club (school, charter or business)	www.longshoresailingschool.com
 Lorain Harbor Boat Club	site unreachable	www.lsyc.info
 Lord Calvert Yacht Club	site unreachable	lordcalvertyachtclub.com
+Los Andes Yacht Club	Instagram only	
 Lymington Yacht Haven	site unreachable	ltsc.org
 Lüderitz Yacht Club	searched, no website found	
 Madang Yacht Club	searched, no website found	
@@ -491,6 +493,7 @@ Mossel Bay Yacht and Boat Club	site unreachable	mbybc.co.za
 Mount Batten Centre for Watersports	not a club (school, charter or business)	mount-batten-centre.com
 Mount Sinai Sailing Association	site unreachable	mssa.org
 Mounts Bay Sailing Club	site unreachable	mbsc.freeyellow.com
+Muscat Yacht Club	not a club (school, charter or business)	muscatyachtclub.com
 Museum Shores Yacht Club	searched, no website found	
 Musket Cove Yacht Club	not a club (school, charter or business)	musketcovefiji.com
 Naftikos Omilos Chanion	site unreachable	nox.gr
@@ -514,7 +517,6 @@ Neshaminy Harbor Yacht Club	no website listed
 New Bern Grand Marina and Yacht Club	site parked, hijacked or broken	www.newberngrandmarinayachtclub.com
 New England Science & Sailing Foundation	not a club (school, charter or business)	nessf.org
 New Jersey Sailing School & Charter	not a club (school, charter or business)	njsailingschool.com
-New Mexico Sailing Club	site unreachable	nmsailing.org
 New York Athletic Club Yacht Club	site unreachable	www.nyac.org/yacht-club
 New York Sailing Center	not a club (school, charter or business)	newyorksailing.club
 New York Sailing Club	site parked, hijacked or broken	nysailingclub.com
@@ -662,6 +664,7 @@ Royal Akarana Yacht Club	site unreachable	rayc.org.nz
 Royal Albert Yacht Club	site unreachable	royalalbertyachtclub.org.uk
 Royal Artillery Yacht Club	site unreachable	rayc.org.uk
 Royal Bahamas Yacht Squadron	searched, no website found	
+Royal Belgian Naval Reserve Club	naval reserve association, not a yacht club	rbnrc.be
 Royal Channel Islands Yacht Club - Guernsey	site unreachable	rciyc.com
 Royal Club Nautique Sambre et Meuse	site unreachable	rcnsm.be
 Royal Clyde Yacht Club	site unreachable	royalclyde.org
@@ -892,7 +895,6 @@ Wasa Segelförening -Yacht Club	site unreachable	wasasegelforening.com
 Watauga Lake Sailing Club	searched, no website found	
 West Channel Yacht Club	site parked, hijacked or broken	west-channel.com
 West Coast Multihulls	not a club (school, charter or business)	www.charter-catamaran.com
-West Cove Yacht Club	no website listed	
 West Kootenay Sailing Club	site parked, hijacked or broken	ciao.org
 West Point Lake Sailing Club	searched, no website found	
 West Seattle Yacht Club	duplicate or parked	www.westseattleyachtclub.org

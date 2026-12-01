@@ -11716,7 +11716,9 @@
   address: "Langstone Road, Havant, Hampshire, PO9 1RD"
   focus: [racing, cruising]
   boat-types: [sail, power, dinghy, paddle]
-  last-update: 2026-11-08
+  burgee: langstone_sc.png
+  description: Dark blue pennant with a windmill at the hoist, a red tower with yellow sails.
+  last-update: 2026-12-01
   last-validated: 2026-11-07
 - club:
   name: Lantau Yacht Club
@@ -15654,7 +15656,9 @@
   phone: "(650) 952-0651"
   ownership: non-profit
   focus: [racing, cruising, social]
-  last-update: 2026-11-08
+  burgee: sierra_point_yc.png
+  description: Swallow-tailed flag, green at the hoist with a green tab into a blue fly that carries three small white triangles.
+  last-update: 2026-12-01
   last-validated: 2026-11-07
 - club:
   name: Siglingaklúbburinn Nökkvi
@@ -22760,7 +22764,9 @@
   email: "admin@hrsc.org.uk"
   focus: [racing, instruction, youth, social]
   boat-types: [sail, power, dinghy, keelboat]
-  last-update: 2026-11-09
+  burgee: hamble_river_sc.png
+  description: Pennant, white at the hoist with a red H and blue in the fly.
+  last-update: 2026-12-01
   last-validated: 2026-11-07
 - club:
   name: Itchenor Sailing Club
@@ -23924,7 +23930,9 @@
   email: "info@islandyachtclub.org.uk"
   focus: [racing, cruising, social]
   boat-types: [sail, power]
-  last-update: 2026-11-09
+  burgee: island_yc_canvey.png
+  description: Pennant, white at the hoist with a blue windmill and red in the fly.
+  last-update: 2026-12-01
   last-validated: 2026-11-07
 - club:
   name: Grimsby and Cleethorpes Yacht Club
@@ -24822,7 +24830,9 @@
   email: "office@bmyc.uk"
   focus: [racing, cruising, instruction, social]
   boat-types: [sail, power]
-  last-update: 2026-11-09
+  burgee: brighton_marina_yc.png
+  description: White pennant with a blue triangle in the lower hoist and a yellow rising sun over three blue waves.
+  last-update: 2026-12-01
   last-validated: 2026-11-07
 - club:
   name: Dell Quay Sailing Club
@@ -24923,7 +24933,9 @@
   email: "secretary@asyc.org.uk"
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail, power, dinghy]
-  last-update: 2026-11-09
+  burgee: aberdeen_stonehaven_yc.png
+  description: Blue pennant with gold bands across its three corners and a gold gateway of two towers.
+  last-update: 2026-12-01
   last-validated: 2026-11-07
 - club:
   name: Largs Sailing Club
@@ -25054,7 +25066,9 @@
   phone: "+34 986 385 000"
   focus: [racing, instruction]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: monte_real_cy.png
+  description: Red pennant with a white panel at the hoist bearing a red cross pattée.
+  last-update: 2026-12-01
   last-validated: 2026-11-07
 - club:
   name: Yacht Club Port Bourgas
@@ -26200,7 +26214,9 @@
   website: http://www.cnllanca.cat/
   coordinates: [42.36, 3.15]
   email: "club@cnllanca.cat"
-  last-update: 2026-11-09
+  burgee: cn_llanca.png
+  description: Dark blue pennant with a white saltire at the hoist and a red anchor on a white disc at its centre.
+  last-update: 2026-12-01
   last-validated: 2026-11-07
 - club:
   name: Club Nàutic Cambrils
@@ -27273,7 +27289,9 @@
   email: "secretaria@cyv.cl"
   focus: [instruction, youth]
   boat-types: [dinghy]
-  last-update: 2026-11-09
+  burgee: cy_valdivia.png
+  description: White pennant with a blue border and a red triangle pointing to the hoist.
+  last-update: 2026-12-01
   last-validated: 2026-11-07
 - club:
   name: Club Náutico Reloncaví
@@ -31302,7 +31320,9 @@
   email: "MemberNCSC@gmail.com"
   focus: [instruction, racing, cruising]
   boat-types: [sail]
-  last-update: 2026-11-15
+  burgee: new_castle_sc.png
+  description: Light blue pennant with a yellow lozenge running from the middle of the hoist to the tip.
+  last-update: 2026-12-01
   last-validated: 2026-11-15
 - club:
   name: Lake Monroe Sailing Association
@@ -33777,7 +33797,9 @@
   email: "secretaria@ycr.com.ar"
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-11-25
+  burgee: yc_rosario.png
+  description: Blue pennant with a red ship's wheel near the hoist.
+  last-update: 2026-12-01
   last-validated: 2026-11-25
 - club:
   name: Club Náutico Mar del Plata
@@ -34521,7 +34543,9 @@
   email: "jktatran@gmail.com"
   focus: [racing, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-29
+  burgee: jk_tatran.png
+  description: White pennant edged in gold, with a black anchor near the hoist and blue and red stripes along the lower edge.
+  last-update: 2026-12-01
   last-validated: 2026-11-29
 - club:
   name: Yacht Club Slovan Bratislava
@@ -34898,3 +34922,182 @@
   coordinates: [46.65, -121.13]
   last-update: 2026-11-30
   last-validated: 2026-11-30
+- club:
+  name: Koninklijke Yacht Club Nieuwpoort
+  uuid: 2e679251-a5f8-4551-a31f-0d8b0f4bb11c
+  city: Nieuwpoort
+  state: Flanders
+  country: Belgium
+  founded: 1932
+  website: https://www.kycn.be/
+  coordinates: [51.14, 2.74]
+  phone: "+32 58 23 44 13"
+  focus: [racing, instruction, cruising]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Koksijde Yachting Club
+  uuid: 65e821f2-e341-4d8c-a6f8-00b74fb1c0b5
+  city: Sint-Idesbald
+  state: Flanders
+  country: Belgium
+  founded: unknown
+  website: https://www.kyc.be/
+  coordinates: [51.11, 2.63]
+  focus: [social, instruction]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Royal Scarphout Yachtclub Blankenberge
+  uuid: 05925b5f-ce06-4202-a21a-e28e04fd1480
+  city: Blankenberge
+  state: Flanders
+  country: Belgium
+  founded: unknown
+  website: https://www.scarphout.be/
+  coordinates: [51.32, 3.13]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Koninklijke Yacht Club Gent
+  uuid: ace9efa3-8226-411c-b7dd-d4766f9f7be9
+  city: Ghent
+  state: Flanders
+  country: Belgium
+  founded: 1904
+  website: https://kycg.be/
+  coordinates: [51.05, 3.72]
+  address: "Eilanderskaai 9, 9000 Gent"
+  email: "info@kycg.be"
+  focus: [cruising, social]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Royal Yacht Club de la Meuse
+  uuid: 750c4220-1b9b-41aa-923f-41a123ae7699
+  city: Liège
+  state: Wallonia
+  country: Belgium
+  founded: 1928
+  website: https://www.rycm.be/
+  coordinates: [50.67, 5.63]
+  address: "Rue de l'Île Monsin 2, 4020 Liège"
+  focus: [racing, instruction]
+  boat-types: [sail, power, dinghy]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Hofstade Zeilclub
+  uuid: 7f21b403-90be-4cf3-b3a8-5abe9565d164
+  city: Hofstade
+  state: Flanders
+  country: Belgium
+  founded: unknown
+  website: https://www.hofstadezeilclub.be/
+  coordinates: [50.99, 4.50]
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Ras al Hamra Sailing Club
+  uuid: 650640b0-7de5-404a-8a4d-d5d2131a1d59
+  city: Muscat
+  state: Muscat
+  country: Oman
+  founded: unknown
+  website: https://www.rahtheclub.com/sports/sailing
+  coordinates: [23.63, 58.47]
+  phone: "+968 22455300"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, multihull, windsurf]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Castaway Sailing Club
+  uuid: ddadbe98-bd6e-4592-afc2-c13bab97ea7f
+  city: Muscat
+  state: Muscat
+  country: Oman
+  founded: unknown
+  website: https://www.facebook.com/castawaysailingmuscatoman/
+  coordinates: [23.59, 58.41]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Club Náutico de Maracaibo
+  uuid: 785268d9-543d-44ef-86f8-f7b61d606a3a
+  city: Maracaibo
+  state: Zulia
+  country: Venezuela
+  founded: unknown
+  website: https://www.nautico.com.ve/
+  coordinates: [10.68, -71.61]
+  address: "Avenida El Milagro, Maracaibo"
+  email: "info@nautico.com.ve"
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Club Puerto Azul
+  uuid: d78ce48c-b4e1-4123-b1ab-5865096f4e87
+  city: Naiguatá
+  state: La Guaira
+  country: Venezuela
+  founded: 1955
+  website: https://clubpuertoazul.com/
+  coordinates: [10.62, -66.74]
+  focus: [social]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: New Mexico Sailing Club
+  uuid: 008a2e13-40de-4e43-bff3-10db94b2c014
+  city: Los Ojos
+  state: New Mexico
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/NewMexicoSailingClub/
+  coordinates: [36.73, -106.56]
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: West Cove Yacht Club
+  uuid: 26394072-d154-4c3b-b13e-0c48a846823a
+  city: Noank
+  state: Connecticut
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/WestCoveYachtClub
+  coordinates: [41.33, -71.99]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Quassapaug Sailing Center
+  uuid: 1e773104-0593-4b10-9e20-1188e07ac7c5
+  city: Middlebury
+  state: Connecticut
+  country: USA
+  founded: unknown
+  website: https://www.qsailingcenter.org/
+  coordinates: [41.53, -73.13]
+  focus: [racing, youth]
+  boat-types: [sail, dinghy, paddle]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
+- club:
+  name: Windjammers Sailing Club
+  uuid: 80137ef5-50f7-4612-a3ba-e301678f385e
+  city: Milford
+  state: Connecticut
+  country: USA
+  founded: 1943
+  website: https://windjammers.org/
+  coordinates: [41.22, -73.06]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-01
+  last-validated: 2026-12-01
