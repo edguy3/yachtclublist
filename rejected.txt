@@ -61,6 +61,8 @@ Baltimore City Yacht Association	site parked, hijacked or broken	bcya.com
 Barnegat Bay Sailing School	not a club (school, charter or business)	www.barnegatbaysailing.com
 Barnum Bay Yacht Club	site parked, hijacked or broken	www.barnumbayyachtclub.com
 Barrie Yacht Club	site unreachable	byc.on.ca
+Base Nautique de l'Ouest	searched, no website found	
+Base Nautique des Mascareignes	searched, no website found	
 Batemans Bay Sailing Club	site unreachable	bbsc.org.au
 Bath Cruising Club	no website listed	
 Batumi Yacht Club	not a club (school, charter or business)	
@@ -177,6 +179,8 @@ Club Nautique	site unreachable	www.clubnautique.net
 Club Nautique Hellénique d'Alexandrie	searched, no website found	
 Club Naval de Yates Micalvi	searched, no website found	
 Club Náutico Atlántico Sud	site unreachable	cnas.org.ar
+Club Náutico de Arecibo	searched, no website found	
+Club Náutico de Boquerón	searched, no website found	
 Club Náutico de Ibiza	site unreachable	www.clubnauticoibiza.com
 Club Náutico Oceánico	site parked, hijacked or broken	cno.cl
 Club Náutico Tongoy	searched, no website found	
@@ -191,7 +195,7 @@ Cofradía Náutica de Frutillar	searched, no website found
 College Point Yacht Club	site unreachable	collegepointyc.com
 Columbia Corinthian Sailing Club	site unreachable	ccscsail.org
 Commodore Perry Yacht Club	site unreachable	commodoreperryyc.com
-Commonwealth Yacht Club	no website listed	
+Commonwealth Yacht Club	site unreachable	cycgtb.com
 Concord & Ryde Sailing Club	site unreachable	ozemail.com.au
 Conroe Yacht Club	site unreachable	conroeyc.com
 Convair Sailing Club	site unreachable	convair.org
@@ -360,7 +364,6 @@ Jachetní klub Kristýna Hrádek nad Nisou	searched, no website found
 Jachthaven Breskens	not a club (school, charter or business)	jachthavenbreskens.nl
 Jachtklub Morski Neptun	site parked, hijacked or broken	odkrywcaparkownarodowych.pl
 Jahtklubs Engure	site unreachable	sailingengure.lv
-Jakarta Offshore Sailing Club	site parked, hijacked or broken	josc.org
 Jeddah Yacht Club and Marina	site parked, hijacked or broken	jeddahyachtclubandmarina.com
 Jedrilicarski klub Delfin	no website listed	
 Jedriličarski klub Lahor	jklahor.com is a club in Kotor, Montenegro; not Croatian	jklahor.com
@@ -447,6 +450,7 @@ Longshore Sailing School	not a club (school, charter or business)	www.longshores
 Lorain Harbor Boat Club	site unreachable	www.lsyc.info
 Lord Calvert Yacht Club	site unreachable	lordcalvertyachtclub.com
 Los Andes Yacht Club	Instagram only	
+Ludlow Bromley Yacht Club	not a club (school, charter or business)	ludlowbromleyyacht.club
 Lymington Yacht Haven	site unreachable	ltsc.org
 Lüderitz Yacht Club	searched, no website found	
 Madang Yacht Club	searched, no website found	
@@ -468,6 +472,7 @@ Marina Sailing, San Diego	not a club (school, charter or business)	www.marinasai
 Marina Yacht Club de Albufeira	site unreachable	myca.com.pt
 Mariner Sailing School	not a club (school, charter or business)	www.saildc.com
 Marlboro Yacht Club (Marlboro, NY)	site found is the Maine club; no site for the New York club	
+Marlin Sailing School	not a club (school, charter or business)	
 Martinon Yacht Club	no website listed	
 Maryland Capital Yacht Club (Annapolis, MD)	already listed as Annapolis Maryland Capital Yacht Club	
 Maryland School of Sailing and Seamanship	not a club (school, charter or business)	www.mdschool.com
@@ -507,6 +512,7 @@ National Sailing Academy (Antigua)	not a club (school, charter or business)	nati
 Nautic Sailing School	not a club (school, charter or business)	www.nauticed.org
 Nautical Club of Kavala	site unreachable	www.nokavalas.gr
 Nautical Mile Yacht Club	site parked, hijacked or broken	nauticalmileyc.org
+Nauticlub Laleu	site unreachable	nauticlublaleu.re
 Nautilus Sailing	not a club (school, charter or business)	www.nautilussailing.com
 Naval Point Club Lyttelton	site unreachable	navalpoint.org
 Naval Postgraduate School Sailing Association	site unreachable	web.nps.navy.mil
@@ -955,6 +961,7 @@ Yacht Club Písek	searched, no website found
 Yacht Club Rheindelta	searched, no website found	
 Yacht Club Roja	site unreachable	rojasjahtklubs.lv
 Yacht Club Saint-Pierre (Club de Voile)	site unreachable	voilespm.org﻿
+Yacht Club TC	not a club (school, charter or business)	yachtclubtc.com
 Yacht Club Velden	site blocked automated check; not verified	ycv.at
 Yacht Club Venezia	site in maintenance mode	yachtclubvenezia.it
 Yacht club Vranovská přehrada	searched, no website found	

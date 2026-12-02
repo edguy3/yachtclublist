@@ -8559,7 +8559,9 @@
   focus: [cruising, social]
   guest-moorings: "50 ft of visitor wharfage, first-come, first-served, with more in summer; register at the kiosk."
   boat-types: [power]
-  last-update: 2026-11-08
+  burgee: capital_city_yc.png
+  description: Oval navy crest edged in gold, with a compass rose over waves, a small pennant with an anchor, laurel branches and a scroll reading C.C.Y.C.
+  last-update: 2026-12-02
   last-validated: 2026-11-07
 - club:
   name: Carlyle Yacht Club
@@ -15384,7 +15386,9 @@
   email: "info@siyc.org"
   focus: [cruising]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: sauvie_island_yc.png
+  description: Yellow pennant with a dark brown sailboat at the hoist and the dark brown letters SIYC.
+  last-update: 2026-12-02
   last-validated: 2026-11-07
 - club:
   name: Scarborough Bluffs Sailing Club
@@ -18084,7 +18088,9 @@
   email: "office@royal-southern.co.uk"
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail, power, dinghy]
-  last-update: 2026-11-09
+  burgee: royal_southern_yc.png
+  description: Blue pennant with a red cross, its upright near the hoist, and a gold crown where the arms meet.
+  last-update: 2026-12-02
   last-validated: 2026-11-07
 - club:
   name: Royal Thames Yacht Club
@@ -23052,7 +23058,9 @@
   email: "info@elyc.co.za"
   focus: [racing, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: east_london_yc.png
+  description: Pennant quartered red and white, with a red-flowered green aloe in the white upper quarter at the hoist.
+  last-update: 2026-12-02
   last-validated: 2026-11-07
 - club:
   name: Redhouse Yacht Club
@@ -23066,7 +23074,9 @@
   phone: "072-997-6968"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-08
+  burgee: redhouse_yc.png
+  description: Red pennant with a narrow white edge around a blue inner pennant, and a white five-pointed star near the hoist.
+  last-update: 2026-12-02
   last-validated: 2026-11-07
 - club:
   name: Deneysville Aquatic Club
@@ -31767,7 +31777,9 @@
   email: "office@uycwoe.at"
   focus: [racing, youth, instruction, social]
   boat-types: [sail]
-  last-update: 2026-11-17
+  burgee: union_yc_woerthersee.png
+  description: White pennant with a blue cross, its upright near the hoist and its arm running out to the tip, edged in blue.
+  last-update: 2026-12-02
   last-validated: 2026-11-17
 - club:
   name: Wiener Yacht Club
@@ -32048,7 +32060,9 @@
   phone: "(856) 935-7822"
   focus: [social]
   boat-types: [power, sail]
-  last-update: 2026-11-17
+  burgee: salem_bc.png
+  description: Red pennant with a large white star near the hoist carrying a black letter S.
+  last-update: 2026-12-02
   last-validated: 2026-11-17
 - club:
   name: Royal Gibraltar Yacht Club
@@ -35101,3 +35115,121 @@
   boat-types: [sail]
   last-update: 2026-12-01
   last-validated: 2026-12-01
+- club:
+  name: Karachi Boat Club
+  uuid: aba7a83c-8def-4879-8498-d62a65cae3ef
+  city: Karachi
+  state: Sindh
+  country: Pakistan
+  founded: 1881
+  website: https://kbc.org.pk/
+  coordinates: [24.86, 67.01]
+  phone: "+92 21 35610450"
+  email: "info@kbc.org.pk"
+  focus: [racing, social]
+  boat-types: [rowing]
+  last-update: 2026-12-02
+  last-validated: 2026-12-02
+- club:
+  name: Association Nautique de Saint-Pierre
+  uuid: 0a1f3002-fddb-4392-863d-7baed2b51e87
+  city: Saint-Pierre
+  state: Réunion
+  country: Réunion
+  founded: unknown
+  website: https://ansp.re/
+  coordinates: [-21.34, 55.48]
+  phone: "+262 262 25 26 32"
+  email: "anspbureau@gmail.com"
+  focus: [instruction, youth]
+  boat-types: [dinghy, keelboat, windsurf]
+  last-update: 2026-12-02
+  last-validated: 2026-12-02
+- club:
+  name: Club Nautique de Saint-Paul
+  uuid: 1be9652c-ce7b-48bd-a224-f21330caa2a1
+  city: Saint-Paul
+  state: Réunion
+  country: Réunion
+  founded: unknown
+  website: https://cnsp.re/
+  coordinates: [-21.01, 55.27]
+  phone: "+262 692 60 95 40"
+  email: "cnspreunion@gmail.com"
+  focus: [instruction, youth]
+  boat-types: [dinghy, multihull, paddle]
+  last-update: 2026-12-02
+  last-validated: 2026-12-02
+- club:
+  name: Club Nautique Portois
+  uuid: 4b382e6a-1d2f-4664-9214-dcf734f57f84
+  city: Le Port
+  state: Réunion
+  country: Réunion
+  founded: 2003
+  website: https://reunion-voile.fr/
+  coordinates: [-20.942, 55.283]
+  address: "22 rue Berthier, Le Port"
+  email: "cnp974@gmail.com"
+  focus: [racing, cruising]
+  boat-types: [keelboat]
+  last-update: 2026-12-02
+  last-validated: 2026-12-02
+- club:
+  name: Provo Sailing Academy
+  uuid: fab80468-db6a-4465-a948-e3c06fd08cd6
+  city: Providenciales
+  state: Providenciales
+  country: Turks and Caicos Islands
+  founded: unknown
+  website: https://www.facebook.com/psatci/
+  coordinates: [21.78, -72.27]
+  phone: "+1 649-246-1139"
+  email: "provosailingacademy@gmail.com"
+  ownership: non-profit
+  focus: [instruction]
+  boat-types: [dinghy, multihull]
+  last-update: 2026-12-02
+  last-validated: 2026-12-02
+- club:
+  name: Jakarta Offshore Sailing Club
+  uuid: 3cac6c7a-b28d-4fe4-8e3a-79d949bb0120
+  city: Jakarta
+  state: Jakarta
+  country: Indonesia
+  founded: unknown
+  website: https://www.facebook.com/JakartaOffshoreSailingClub/
+  coordinates: [-6.12, 106.79]
+  focus: [racing, cruising]
+  boat-types: [keelboat]
+  last-update: 2026-12-02
+  last-validated: 2026-12-02
+- club:
+  name: Louisville Boat Club
+  uuid: 4fbd77b0-3e83-48b4-8bea-9ee6f661a752
+  city: Louisville
+  state: Kentucky
+  country: USA
+  founded: 1879
+  website: https://louisvilleboatclub.clubhouseonline-e3.com/
+  coordinates: [38.27, -85.68]
+  address: "4200 River Road, Louisville, KY 40207"
+  phone: "(502) 896-0375"
+  focus: [social]
+  last-update: 2026-12-02
+  last-validated: 2026-12-02
+- club:
+  name: Nanticoke River Yacht Club
+  uuid: 3168dd3d-86f1-476a-b2d1-2fceb2b69bde
+  city: Seaford
+  state: Delaware
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/NRYCUS/
+  coordinates: [38.64, -75.61]
+  phone: "(302) 628-3187"
+  email: "nrycbladesde@gmail.com"
+  ownership: non-profit
+  focus: [social]
+  last-update: 2026-12-02
+  last-validated: 2026-12-02
