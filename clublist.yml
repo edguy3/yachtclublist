@@ -7938,7 +7938,9 @@
   coordinates: [40.70213, -73.25486]
   address: "20 West Shore Road, Bay Shore, NY 11706"
   email: "info@bsyc.com"
-  last-update: 2026-11-09
+  burgee: bay_shore_yc.png
+  description: Pennant divided by chevrons into red at the hoist, white in the middle and navy blue at the fly.
+  last-update: 2026-12-03
   last-validated: 2026-11-07
 - club:
   name: Beach Point Club
@@ -15447,7 +15449,9 @@
   address: "255 N Marina Dr, Long Beach, CA 90803"
   phone: "(562) 594-6337"
   email: "info@slbyc.com"
-  last-update: 2026-11-09
+  burgee: seal_beach_yc.png
+  description: Yellow pennant with a dark blue border and a dark blue seal at the hoist.
+  last-update: 2026-12-03
   last-validated: 2026-11-07
 - club:
   name: Seattle Singles Yacht Club
@@ -18410,7 +18414,9 @@
   vhf: "10"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy, keelboat]
-  last-update: 2026-11-09
+  burgee: fishers_island_yc.png
+  description: Navy blue pennant with a white diamond at the hoist.
+  last-update: 2026-12-03
   last-validated: 2026-11-07
 - club:
   name: Keystone Yacht Club
@@ -21131,7 +21137,9 @@
   focus: [racing, cruising, instruction, social]
   guest-moorings: "Visitors' moorings; see the club's visitors' page."
   boat-types: [sail, power, dinghy]
-  last-update: 2026-11-09
+  burgee: royal_northumberland_yc.png
+  description: Black pennant with a red border and a gold lion standing at the hoist.
+  last-update: 2026-12-03
   last-validated: 2026-11-07
 - club:
   name: Royal St. Lawrence Yacht Club
@@ -24055,7 +24063,9 @@
   website: https://kotkanpursiseura.fi/
   coordinates: [60.47, 26.95]
   focus: [racing]
-  last-update: 2026-11-08
+  burgee: kotkan_pursiseura.png
+  description: Black oval badge with a gold rope border, a gold crown with a red band, a gold sailboat and the gold letters K S.
+  last-update: 2026-12-03
   last-validated: 2026-11-07
 - club:
   name: Carenero Yacht Club
@@ -28128,7 +28138,9 @@
   address: "Box 909, Provincetown, MA 02657"
   email: "provincetownyachtclub@gmail.com"
   boat-types: [sail, paddle]
-  last-update: 2026-11-09
+  burgee: provincetown_yc.png
+  description: Navy blue pennant with a red cross toward the hoist and a white disc at its centre.
+  last-update: 2026-12-03
   last-validated: 2026-11-08
 - club:
   name: Courageous Sailing
@@ -30032,7 +30044,9 @@
   website: https://www.spyc.de/
   coordinates: [52.53, 13.2]
   email: "info@spyc.de"
-  last-update: 2026-11-09
+  burgee: spandauer_yc.png
+  description: Red pennant with a white saltire; the triangle at the hoist between its arms is black.
+  last-update: 2026-12-03
   last-validated: 2026-11-09
 - club:
   name: Kinsale Yacht Club
@@ -30057,7 +30071,9 @@
   website: https://www.royalcork.com/
   coordinates: [51.8, -8.29]
   phone: "+353 21 483 1023"
-  last-update: 2026-11-10
+  burgee: royal_cork_yc.png
+  description: Round white badge with a gold crowned harp, ringed by the words ROYAL CORK YACHT CLUB and the year 1720.
+  last-update: 2026-12-03
   last-validated: 2026-11-10
 - club:
   name: Cove Sailing Club
@@ -30435,7 +30451,9 @@
   founded: unknown
   website: https://www.saaremaamerispordiselts.ee/
   coordinates: [58.25, 22.48]
-  last-update: 2026-11-11
+  burgee: saaremaa_merispordi_selts.png
+  description: Round white badge with a blue ring showing a gold Viking ship on blue waves under a green sail with a red stripe bearing the letters SMS.
+  last-update: 2026-12-03
   last-validated: 2026-11-11
 - club:
   name: Tartu Kalevi Jahtklubi
@@ -31275,7 +31293,9 @@
   coordinates: [32.79, -79.86]
   address: "180 Hobcaw Drive, Mt. Pleasant, SC 29464"
   boat-types: [sail]
-  last-update: 2026-11-15
+  burgee: hobcaw_yc.png
+  description: Navy blue pennant with a white-edged red panel at the hoist bearing a white H.
+  last-update: 2026-12-03
   last-validated: 2026-11-15
 - club:
   name: Beaufort Yacht and Sailing Club
@@ -31641,7 +31661,9 @@
   email: "ycb@ycb.at"
   focus: [racing, youth, social]
   boat-types: [sail, keelboat, dinghy]
-  last-update: 2026-11-17
+  burgee: yc_bregenz.png
+  description: White pennant with a black cross edged in red toward the hoist and a white disc at its centre bearing the black letters YCB.
+  last-update: 2026-12-03
   last-validated: 2026-11-17
 - club:
   name: Yachtclub Zell am See
@@ -33306,7 +33328,9 @@
   ownership: non-profit
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-11-22
+  burgee: galveston_bay_ca.png
+  description: Blue pennant with four white sails in a row.
+  last-update: 2026-12-03
   last-validated: 2026-11-22
 - club:
   name: Seabrook Sailing Club
@@ -35233,3 +35257,287 @@
   focus: [social]
   last-update: 2026-12-02
   last-validated: 2026-12-02
+- club:
+  name: Corozal Bay Sailing Club
+  uuid: ca2b4ce3-648d-4205-9898-f05ce76b46d1
+  city: Corozal
+  state: Corozal District
+  country: Belize
+  founded: unknown
+  website: https://www.corozalbaysailingclub.com/
+  coordinates: [18.39, -88.39]
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Caye Caulker Sailing Club
+  uuid: 69b2747d-b03e-40ef-82a8-27c335f9d599
+  city: Caye Caulker
+  state: Belize District
+  country: Belize
+  founded: 2013
+  website: https://cayecaulkersailingclub.wordpress.com/
+  coordinates: [17.75, -88.03]
+  focus: [racing, youth]
+  type: [junior]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: San Pedro Sailing Club
+  uuid: 9100702b-4c0b-4e71-ad11-87049a8e5b25
+  city: San Pedro
+  state: Belize District
+  country: Belize
+  founded: unknown
+  website: https://www.facebook.com/p/San-Pedro-Sailing-Club-100063361500163/
+  coordinates: [17.92, -87.96]
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Placencia Sailing Club
+  uuid: be10a190-8265-44ea-ab44-19aea88c3111
+  city: Placencia
+  state: Stann Creek District
+  country: Belize
+  founded: unknown
+  website: https://www.facebook.com/PlacenciaSailingClub/
+  coordinates: [16.51, -88.37]
+  boat-types: [sail]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Sailing Club Bofor
+  uuid: 0d1c0dac-5603-44b5-b355-6984e56ac75d
+  city: Ohrid
+  state: Southwestern
+  country: North Macedonia
+  founded: 1947
+  website: https://sailingclubbofor.blogspot.com/
+  coordinates: [41.12, 20.80]
+  address: "Kej Marshal Tito b.b., 6000 Ohrid"
+  email: "sailingclubbofor@yahoo.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Black Sea Yacht Club
+  uuid: 27f4fcb5-8f7a-4db5-a6dc-92870ee95d74
+  city: Odesa
+  state: Odesa Oblast
+  country: Ukraine
+  founded: 1875
+  website: https://bsyc.odessa.ua/
+  coordinates: [46.48, 30.73]
+  focus: [racing]
+  boat-types: [sail, keelboat, dinghy]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Yacht Club Mykolaiv
+  uuid: 6517eeeb-37db-4014-8acc-00c25634a92b
+  city: Mykolaiv
+  state: Mykolaiv Oblast
+  country: Ukraine
+  founded: 1887
+  website: https://www.yacht-club.mk.ua/
+  coordinates: [46.97, 31.99]
+  address: "vul. Sportyvna 7, Mykolaiv"
+  phone: "+380 512 447 640"
+  email: "saill1887@ukr.net"
+  focus: [racing, instruction, youth]
+  type: [junior]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Cherkasy Cruising Yacht Club Parus
+  uuid: 9e48a357-15bb-489a-b135-c6922477f4d4
+  city: Cherkasy
+  state: Cherkasy Oblast
+  country: Ukraine
+  founded: 1980
+  website: https://parus.ck.ua/
+  coordinates: [49.44, 32.06]
+  address: "vul. Kniazia Olherda 7, Cherkasy"
+  phone: "+380 97 390 7070"
+  email: "uaparusck@gmail.com"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Kyiv Palace of Children and Youth Yacht Club
+  uuid: 8e02d994-c3f3-4788-a0c8-6dbed45a78f0
+  city: Vyshhorod
+  state: Kyiv Oblast
+  country: Ukraine
+  founded: unknown
+  website: https://palace.kyiv.ua/viddily/yaht-klub/
+  coordinates: [50.58, 30.49]
+  address: "vul. Parusna 7A, Vyshhorod, Kyiv Oblast"
+  email: "kpdu@ukr.net"
+  focus: [instruction, racing, youth]
+  type: [junior]
+  boat-types: [sail, dinghy, rowing]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Grand Baie Yacht Club
+  uuid: c5856dc9-efb9-4988-b136-dc343a34fc33
+  city: Grand Baie
+  state: Rivière du Rempart
+  country: Mauritius
+  founded: 1941
+  website: https://www.facebook.com/grandbaieyachtclub/
+  coordinates: [-20.01, 57.58]
+  address: "Route Côtière, Grand Baie"
+  phone: "+230 263 8568"
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Great Salt Lake Yacht Club
+  uuid: 0ab55e64-0db4-4949-bf11-1c311a3834e4
+  city: Magna
+  state: Utah
+  country: USA
+  founded: 1877
+  website: https://gslyc.org/
+  coordinates: [40.73, -112.21]
+  boat-types: [sail]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Utah Lake Yacht Club
+  uuid: e0d44f28-7c97-4474-8c91-3dc7c8cc8945
+  city: Provo
+  state: Utah
+  country: USA
+  founded: unknown
+  website: http://ulyc.org/
+  coordinates: [40.23, -111.66]
+  focus: [instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Ninnescah Sailing Association
+  uuid: b1f3370b-0374-44b1-b1e5-6e5f7516866e
+  city: Pretty Prairie
+  state: Kansas
+  country: USA
+  founded: 1965
+  website: https://www.ninnescah.org/
+  coordinates: [37.78, -98.02]
+  address: "Sailboat Cove, Pretty Prairie, KS 67570"
+  phone: "+1 316 729 5757"
+  email: "administrativesecretary@ninnescah.org"
+  ownership: non-profit
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Walnut Valley Sailing Club
+  uuid: aa5e9bf4-f464-4e82-8a32-bfa88129e6d8
+  city: El Dorado
+  state: Kansas
+  country: USA
+  founded: 1937
+  website: https://wvsailingclub.com/
+  coordinates: [37.82, -96.86]
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Shawnee Yacht Club
+  uuid: b5ff0170-b6fc-4b59-b440-211f2957c9c9
+  city: Topeka
+  state: Kansas
+  country: USA
+  founded: 1941
+  website: https://www.shawneeyachtclub.org/
+  coordinates: [39.00, -95.63]
+  address: "3724 SE Yacht Court, Topeka, KS 66605"
+  focus: [racing, instruction, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Southwind Yacht Club
+  uuid: 7e8c9aa1-779d-4cc2-906c-398d2ef16af3
+  city: Milford
+  state: Kansas
+  country: USA
+  founded: 1969
+  website: https://sites.google.com/southwindyachtclub.com/home
+  coordinates: [39.17, -96.91]
+  email: "southwindyachtclub@gmail.com"
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Johnson County Sailing Society
+  uuid: c8aa489a-2411-4ba5-8537-25498d8ed641
+  city: Shawnee
+  state: Kansas
+  country: USA
+  founded: 1969
+  website: https://sites.google.com/site/johnsoncountysailingsociety
+  coordinates: [39.02, -94.72]
+  address: "7700 Renner Road, Shawnee Mission Park, Shawnee, KS"
+  email: "secretary@jocosailing.com"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: Lake Quivira Yacht Club
+  uuid: d9bc9a4d-b0fa-4ae6-97c0-89a7aa94e236
+  city: Lake Quivira
+  state: Kansas
+  country: USA
+  founded: unknown
+  website: https://lqyc.com/
+  coordinates: [39.04, -94.77]
+  address: "100 Crescent Blvd, Lake Quivira, KS 66217"
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: KU Sailing Club
+  uuid: fec79be4-a465-409f-a268-5b006010bec8
+  city: Lawrence
+  state: Kansas
+  country: USA
+  founded: unknown
+  website: https://sites.google.com/view/kusailingclub/home
+  coordinates: [38.97, -95.24]
+  email: "kusailing@gmail.com"
+  focus: [racing]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03
+- club:
+  name: University of Oregon Sailing Club
+  uuid: 507e31c9-ac03-4b6e-848a-86ef99b0cb33
+  city: Eugene
+  state: Oregon
+  country: USA
+  founded: unknown
+  website: https://clubsports.uoregon.edu/sailing
+  coordinates: [44.05, -123.09]
+  email: "sailing@uoregon.edu"
+  focus: [racing]
+  type: [collegiate]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-03
+  last-validated: 2026-12-03

@@ -40,15 +40,15 @@ Devin Beliveau used the data to create a modern website listing clubs across the
 
 ## Status
 
-Devin Beliveau focused on clubs in the US first. The list now covers clubs worldwide, in 117 countries and territories:
+Devin Beliveau focused on clubs in the US first. The list now covers clubs worldwide, in 120 countries and territories:
 
 * North America: USA, Canada, Mexico, Bermuda
-* Central America and the Caribbean: Anguilla, Antigua and Barbuda, Bahamas, Barbados, British Virgin Islands, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominican Republic, Grenada, Honduras, Jamaica, Martinique, Saint Lucia, Sint Maarten, Trinidad and Tobago, Turks and Caicos Islands
+* Central America and the Caribbean: Anguilla, Antigua and Barbuda, Bahamas, Barbados, Belize, British Virgin Islands, Cayman Islands, Costa Rica, Cuba, Curaçao, Dominican Republic, Grenada, Honduras, Jamaica, Martinique, Saint Lucia, Sint Maarten, Trinidad and Tobago, Turks and Caicos Islands
 * South America: Argentina, Brazil, Chile, Colombia, Ecuador, Paraguay, Peru, Uruguay, Venezuela
-* Europe: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Georgia, Germany, Gibraltar, Greece, Guernsey, Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Latvia, Lithuania, Luxembourg, Malta, Monaco, Montenegro, Netherlands, Norway, Poland, Portugal, Romania, Russia, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Ukraine, United Kingdom
+* Europe: Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Georgia, Germany, Gibraltar, Greece, Guernsey, Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Latvia, Lithuania, Luxembourg, Malta, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Ukraine, United Kingdom
 * Asia: Bangladesh, Brunei, China, India, Indonesia, Japan, Malaysia, Pakistan, Philippines, Singapore, South Korea, Sri Lanka, Thailand
 * Middle East: Bahrain, Israel, Jordan, Kuwait, Lebanon, Oman, Saudi Arabia, Turkey, United Arab Emirates
-* Africa and the South Atlantic: Algeria, Botswana, Egypt, Ghana, Kenya, Mozambique, Namibia, Nigeria, Réunion, Saint Helena, Senegal, South Africa, Tanzania
+* Africa and the South Atlantic: Algeria, Botswana, Egypt, Ghana, Kenya, Mauritius, Mozambique, Namibia, Nigeria, Réunion, Saint Helena, Senegal, South Africa, Tanzania
 * Oceania: Australia, Fiji, French Polynesia, Marshall Islands, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Vanuatu
 
 ## Contact & usage
