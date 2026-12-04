@@ -8594,7 +8594,9 @@
   email: "cathlametyachtclub@gmail.com"
   focus: [racing, cruising]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: cathlamet_yc.png
+  description: Navy blue pennant with a thin white inner border, a white anchor over crossed oars at the hoist and a gold star toward the fly.
+  last-update: 2026-12-04
   last-validated: 2026-11-07
 - club:
   name: Cedar Lake Yacht Club
@@ -14481,7 +14483,9 @@
   address: "5228 Bush Road, Jamestown, PA, 16134"
   focus: [racing, youth]
   boat-types: [sail, power]
-  last-update: 2026-11-08
+  burgee: pymatuning_yc.png
+  description: Pennant split horizontally into gold over navy blue, with a white shark fin rising from the line near the hoist.
+  last-update: 2026-12-04
   last-validated: 2026-11-07
 - club:
   name: Quartermaster Yacht Club
@@ -16219,7 +16223,9 @@
   email: "tbyc.commodore@gmail.com"
   focus: [racing, instruction, youth, social]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: tawas_bay_yc.png
+  description: White pennant with a broad blue border and the red letters TBYC.
+  last-update: 2026-12-04
   last-validated: 2026-11-07
 - club:
   name: Temple Reef Sailing Club
@@ -16512,7 +16518,9 @@
   founded: unknown
   website: https://www.tayk.org.tr/
   coordinates: [40.97139, 28.87419]
-  last-update: 2026-11-05
+  burgee: tayk.png
+  description: Red pennant with a white three-pointed star pointing to the fly.
+  last-update: 2026-12-04
   last-validated: 2026-11-07
 - club:
   name: Tuscarora Yacht Club
@@ -20755,7 +20763,9 @@
   focus: [racing, cruising, youth, social]
   guest-moorings: "Temporary berthing may be available from time to time."
   boat-types: [sail, keelboat]
-  last-update: 2026-11-09
+  burgee: middle_harbour_yc.png
+  description: Red pennant with a white cross, its upright set toward the hoist.
+  last-update: 2026-12-04
   last-validated: 2026-11-07
 - club:
   name: Mississauga Sailing Club
@@ -21349,7 +21359,9 @@
   phone: "04 77 88 9730"
   focus: [racing, instruction]
   boat-types: [sail, dinghy, multihull]
-  last-update: 2026-11-08
+  burgee: sugarloaf_sc.png
+  description: White swallowtail burgee with two white sails before a green hill above blue waves, and the words SUGARLOAF Sailing Club.
+  last-update: 2026-12-04
   last-validated: 2026-11-07
 - club:
   name: Sydney Amateur Sailing Club
@@ -27127,7 +27139,9 @@
   coordinates: [43.55, 7.01]
   address: "Granito/CNPC - Gare Maritime CS 60009, 06414 CANNES"
   focus: [racing]
-  last-update: 2026-11-08
+  burgee: cn_port_cannes.png
+  description: White pennant with a blue border, the blue letters CNP CANNES, a red sail outline at the hoist and blue and red waves.
+  last-update: 2026-12-04
   last-validated: 2026-11-07
 - club:
   name: Société Nautique de la Baie de Saint-Malo
@@ -28985,7 +28999,9 @@
   address: "555 North Harbor Drive, Redondo Beach, CA"
   phone: "(310) 372-3960"
   email: "manager@pryc.club"
-  last-update: 2026-11-09
+  burgee: port_royal_yc.png
+  description: Pennant in three horizontal stripes of red, white and blue.
+  last-update: 2026-12-04
   last-validated: 2026-11-09
 - club:
   name: White River Yacht Club
@@ -29638,7 +29654,9 @@
   founded: unknown
   website: https://www.foweygallantssc.co.uk/
   coordinates: [50.33, -4.64]
-  last-update: 2026-11-09
+  burgee: fowey_gallants_sc.png
+  description: Yellow pennant with a blue border, a blue sailing ship on waves at the hoist and the blue letters FGSC.
+  last-update: 2026-12-04
   last-validated: 2026-11-09
 - club:
   name: Gravesend Sailing Club
@@ -29781,7 +29799,9 @@
   founded: unknown
   website: https://www.wyc.org.uk/
   coordinates: [51.36, 1.03]
-  last-update: 2026-11-09
+  burgee: whitstable_yc.png
+  description: Navy blue pennant with a white shield bearing a red cross at the hoist.
+  last-update: 2026-12-04
   last-validated: 2026-11-09
 - club:
   name: Grafham Water Sailing Club
@@ -33515,7 +33535,9 @@
   focus: [racing, social]
   type: [military]
   boat-types: [sail]
-  last-update: 2026-11-22
+  burgee: dahlgren_yc.png
+  description: Pennant split horizontally into light aqua over blue, with the fly cut in a swallowtail notch and white italic letters DYC across the middle.
+  last-update: 2026-12-04
   last-validated: 2026-11-22
 - club:
   name: Claytor Lake Sailing Association
@@ -34007,7 +34029,9 @@
   email: "info@kereked.hu"
   focus: [racing, youth, instruction]
   boat-types: [sail]
-  last-update: 2026-11-25
+  burgee: kereked_vk.png
+  description: Navy blue pennant edged in yellow with a white Nordic cross.
+  last-update: 2026-12-04
   last-validated: 2026-11-25
 - club:
   name: Procelero Sportegyesület
@@ -35541,3 +35565,197 @@
   boat-types: [sail, dinghy]
   last-update: 2026-12-03
   last-validated: 2026-12-03
+- club:
+  name: Fairfield Bay Yacht Club
+  uuid: 04f7793c-67dc-42fa-b85b-adac0dcfc5e7
+  city: Fairfield Bay
+  state: Arkansas
+  country: USA
+  founded: 1988
+  website: https://ffbyc.pages.dev/
+  coordinates: [35.59, -92.28]
+  address: "Fairfield Bay Marina, Fairfield Bay, AR 72088"
+  focus: [cruising, social]
+  boat-types: [sail, power]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Yacht Club Ancón
+  uuid: 20312cdf-4bf6-44a4-bf78-7e0d3dc21063
+  city: Ancón
+  state: Lima
+  country: Peru
+  founded: 1950
+  website: https://www.yca.org.pe/
+  coordinates: [-11.77, -77.18]
+  address: "Malecón San Martín 873, Ancón"
+  phone: "+51 1 488 3071"
+  email: "info@yca.org.pe"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat, windsurf, paddle]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Club de Regatas Lima
+  uuid: b03a5988-c75c-4da0-8182-7758179fb3a8
+  city: Chorrillos
+  state: Lima
+  country: Peru
+  founded: 1875
+  website: https://crl.pe/
+  coordinates: [-12.17, -77.02]
+  phone: "+51 1 213 4567"
+  email: "atencionalasociado@clubregatas.org.pe"
+  focus: [racing, instruction, youth]
+  boat-types: [rowing, sail, dinghy, windsurf, paddle]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Clube dos Jangadeiros
+  uuid: 1e0e9918-090c-40e2-9701-0deee95ddbb5
+  city: Porto Alegre
+  state: Rio Grande do Sul
+  country: Brazil
+  founded: 1941
+  website: https://www.jangadeiros.com.br/
+  coordinates: [-30.03, -51.23]
+  address: "Rua Ernesto Paiva, 139, Tristeza, Porto Alegre, RS"
+  phone: "+55 51 3268-0080"
+  email: "jangadeiros@jangadeiros.com.br"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Iate Clube Guaíba
+  uuid: 414f627e-afa3-4053-9a1b-9541944ef9f7
+  city: Porto Alegre
+  state: Rio Grande do Sul
+  country: Brazil
+  founded: 1930
+  website: https://iateclubeguaiba.com.br/
+  coordinates: [-30.03, -51.23]
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Yacht Clube da Bahia
+  uuid: 0253537c-69fb-4183-9fb0-a5489edacb6d
+  city: Salvador
+  state: Bahia
+  country: Brazil
+  founded: 1935
+  website: https://www.yachtclubedabahia.com.br/
+  coordinates: [-12.97, -38.50]
+  address: "Av. Sete de Setembro, 3252, Ladeira da Barra, Barra, Salvador, BA, 40130-001"
+  phone: "+55 71 2105-9112"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat, multihull, paddle]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Aratu Iate Clube
+  uuid: fc6d917c-1d87-434d-af53-d1097449c60b
+  city: Simões Filho
+  state: Bahia
+  country: Brazil
+  founded: 1961
+  website: https://www.aratuiateclube.com.br/
+  coordinates: [-12.78, -38.40]
+  address: "Rua do Aratu Iate Clube, 707, Ilha de São João, Simões Filho, BA, 43724-500"
+  phone: "+55 71 3216-7107"
+  email: "contato@aratuiateclube.com.br"
+  vhf: "68, 16"
+  focus: [racing, cruising, instruction]
+  guest-moorings: "The club states it accepts foreign sailboats for long stays, subject to Capitania dos Portos and Receita Federal requirements."
+  boat-types: [sail, keelboat, dinghy]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Iate Clube de Fortaleza
+  uuid: ea17e3ea-c490-4f3f-b2ed-c616955e203c
+  city: Fortaleza
+  state: Ceará
+  country: Brazil
+  founded: 1954
+  website: https://www.iateclubedefortaleza.com.br/
+  coordinates: [-3.73, -38.52]
+  address: "Av. Vicente de Castro, 4813, Cais do Porto, Fortaleza, CE"
+  phone: "+55 85 3032-0791"
+  focus: [instruction, youth, social]
+  boat-types: [sail, power, paddle]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Yacht Club de Ilhabela
+  uuid: bda58719-4e6a-4b4f-9f9a-751468b0fd04
+  city: Ilhabela
+  state: São Paulo
+  country: Brazil
+  founded: 1956
+  website: https://www.yci.com.br/
+  coordinates: [-23.78, -45.36]
+  address: "Avenida Força Expedicionária Brasileira, 299, Ilhabela, SP, 11635-300"
+  phone: "+55 12 3896-9160"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Yacht Club Paulista
+  uuid: 86f5c098-507c-48a7-8209-756d36b2ba5a
+  city: São Paulo
+  state: São Paulo
+  country: Brazil
+  founded: 1932
+  website: https://www.ycp.com.br/
+  coordinates: [-23.55, -46.63]
+  address: "Rua Itupú, 1077, Chácara Vista Alegre, São Paulo, SP, 04922-100"
+  phone: "+55 11 5514-6911"
+  email: "secretaria@ycp.com.br"
+  focus: [instruction, social]
+  boat-types: [sail, rowing, paddle]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Ubatuba Iate Clube
+  uuid: 1d9c5cbc-c70e-49d8-b486-71f71669071c
+  city: Ubatuba
+  state: São Paulo
+  country: Brazil
+  founded: 1961
+  website: https://www.ubatubaiateclube.com.br/
+  coordinates: [-23.43, -45.07]
+  address: "Rua Plínio França, 378, Saco da Ribeira, Ubatuba, SP, 11685-716"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Iate Clube de Paranaguá
+  uuid: 78d45eaf-e21b-4089-a40d-1970d1e7f977
+  city: Paranaguá
+  state: Paraná
+  country: Brazil
+  founded: 1952
+  website: https://www.iateclubedeparanagua.com.br/
+  coordinates: [-25.52, -48.51]
+  address: "Rua Benjamin Constant, 423, Paranaguá, PR, 83203-190"
+  phone: "+55 41 3422-5622"
+  email: "administrativo@iateclubedeparanagua.com.br"
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
+- club:
+  name: Iate Clube de Itacuruçá
+  uuid: dfe09281-be14-401d-ac39-6f329ba1137f
+  city: Mangaratiba
+  state: Rio de Janeiro
+  country: Brazil
+  founded: 1945
+  website: https://iateitacuruca.com.br/
+  coordinates: [-22.92, -43.90]
+  address: "Rua Evelina, 30, Itacuruçá, Mangaratiba, RJ"
+  email: "comodoriaici@gmail.com"
+  last-update: 2026-12-04
+  last-validated: 2026-12-04
