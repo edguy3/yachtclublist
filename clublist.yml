@@ -11855,7 +11855,9 @@
   email: "info@lcyc-csef.org"
   focus: [racing, youth]
   boat-types: [sail, power, dinghy, rowing]
-  last-update: 2026-11-09
+  burgee: little_cranberry_yc.png
+  description: "Triangular burgee divided diagonally, white at the upper hoist (\"fog\") and green toward the fly (\"land\"), with red cranberries on both parts."
+  last-update: 2026-12-05
   last-validated: 2026-11-07
 - club:
   name: Little Ships Fleet Yacht Club
@@ -13483,7 +13485,9 @@
   coordinates: [47.11832, -88.49386]
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: onigaming_yc.png
+  description: Triangular burgee with a red diagonal band from the upper hoist to the lower edge bearing a white fouled anchor, between dark blue sections.
+  last-update: 2026-12-05
   last-validated: 2026-11-07
 - club:
   name: Orcas Island Yacht Club
@@ -22632,7 +22636,9 @@
   email: "info@gbsc.ie"
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail, power, dinghy, keelboat, paddle]
-  last-update: 2026-11-09
+  burgee: galway_bay_sc.png
+  description: Long blue pennant with a gold lymphad (galley) seen from the bow at the hoist.
+  last-update: 2026-12-05
   last-validated: 2026-11-07
 - club:
   name: Sligo Yacht Club
@@ -26373,7 +26379,9 @@
   website: http://www.lilliputsc.org.uk/
   coordinates: [50.74, -1.95]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: lilliput_sc.png
+  description: "Yellow triangular burgee with a blue disc bearing a yellow \"L\" at the hoist and two blue diagonal stripes near the fly."
+  last-update: 2026-12-05
   last-validated: unknown
 - club:
   name: Locks Sailing Club
@@ -28724,7 +28732,9 @@
   address: "Durand de la Penne, 14, 16035 Rapallo"
   phone: "0185 51281"
   email: "segreteria@circolonauticorapallo.it"
-  last-update: 2026-11-09
+  burgee: circolo_nautico_rapallo.png
+  description: "White triangular burgee with a blue cross edged in yellow, its horizontal arm running to the fly, and the blue monogram \"CNR\" in the lower hoist."
+  last-update: 2026-12-05
   last-validated: 2026-11-08
 - club:
   name: Club Nautico Rimini
@@ -33433,7 +33443,9 @@
   ownership: non-profit
   focus: [racing, cruising, instruction, social]
   boat-types: [sail, multihull]
-  last-update: 2026-11-22
+  burgee: broad_bay_sa.png
+  description: Light blue triangular burgee with a navy border and a white sailboat silhouette near the hoist.
+  last-update: 2026-12-05
   last-validated: 2026-11-22
 - club:
   name: Cruising Club of Virginia
@@ -36059,5 +36071,567 @@
   ownership: non-profit
   focus: [racing, youth]
   boat-types: [rowing]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Royal Jamaica Yacht Club
+  uuid: 4f47b32c-dd91-4764-b8e7-d6c19f8eed1a
+  city: Kingston
+  state: Kingston
+  country: Jamaica
+  founded: unknown
+  website: https://www.facebook.com/RJYC.ORG.JM
+  coordinates: [17.94, -76.77]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Kinabalu Yacht Club
+  uuid: f44bd621-a9dc-4a5e-b15b-4e3a8014c0f0
+  city: Kota Kinabalu
+  state: Sabah
+  country: Malaysia
+  founded: 1952
+  website: https://www.facebook.com/kinabaluyachtclubofficial/
+  coordinates: [5.95, 116.05]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Sandakan Yacht Club
+  uuid: ac12c37a-e6f3-4888-a515-c500b254d642
+  city: Sandakan
+  state: Sabah
+  country: Malaysia
+  founded: unknown
+  website: https://www.facebook.com/sandakanyachtclub/
+  coordinates: [5.84, 118.12]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Piasau Boat Club
+  uuid: 2ee391f4-66e2-4627-a0be-991bba2c3873
+  city: Miri
+  state: Sarawak
+  country: Malaysia
+  founded: unknown
+  website: https://www.piasauboatclub.com/
+  coordinates: [4.40, 113.99]
+  phone: "+60 85 640063"
+  boat-types: [sail, windsurf, rowing]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Matopos Sailing Club
+  uuid: 6d61db47-e707-4958-95b5-c8bff7d28676
+  city: Matopos
+  state: Matabeleland South
+  country: Zimbabwe
+  founded: unknown
+  website: https://www.facebook.com/matoposailingclub/
+  coordinates: [-20.40, 28.50]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Mazowe Sailing Club
+  uuid: 030fb507-ae0f-4168-a45d-c52cd5e03016
+  city: Mazowe
+  state: Mashonaland Central
+  country: Zimbabwe
+  founded: unknown
+  website: https://www.facebook.com/p/Mazowe-sailing-club-100054551946452/
+  coordinates: [-17.52, 30.99]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Golden Isles Sailing Club
+  uuid: acec5f86-eeb2-4cd5-ad0a-04269296f441
+  city: St. Simons Island
+  state: Georgia
+  country: USA
+  founded: 1978
+  website: https://gisc.clubexpress.com/
+  coordinates: [31.15, -81.39]
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Augusta Sailing Club
+  uuid: a200c578-f34e-4594-bd14-42a83e60bb43
+  city: Appling
+  state: Georgia
+  country: USA
+  founded: 1953
+  website: https://augustasailingclub.com/
+  coordinates: [33.55, -82.32]
+  ownership: non-profit
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Oconee Sailing and Yacht Club
+  uuid: 9e5e6fdb-53c9-411b-ac56-0fdc4a6cc6fd
+  city: Milledgeville
+  state: Georgia
+  country: USA
+  founded: unknown
+  website: https://osyc.net/wp/
+  coordinates: [33.08, -83.23]
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Southern Sailing Club of Lake Lanier
+  uuid: 29df7c08-2b45-4f65-850d-9132dc0d6a1b
+  state: Georgia
+  country: USA
+  founded: unknown
+  website: https://www.southernsailing.org/
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Savannah Sailing Center
+  uuid: 4aa2e488-6171-4f8a-86b8-d25b5cf4abbf
+  city: Savannah
+  state: Georgia
+  country: USA
+  founded: unknown
+  website: http://savannahsailingcenter.org/
+  coordinates: [32.08, -81.09]
+  address: "Lake Mayer Park, 1850 East Montgomery Crossroads, Savannah, GA"
+  ownership: non-profit
+  focus: [instruction, youth, racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Skidaway Island Boating Club
+  uuid: 74b3b515-1f41-43e7-bd8b-b30ed9c4b11b
+  city: Savannah
+  state: Georgia
+  country: USA
+  founded: 2015
+  website: https://www.skidawayislandboatingclub.org/
+  coordinates: [31.94, -81.05]
+  email: "siboatingclub@gmail.com"
+  focus: [social, instruction, racing]
+  boat-types: [power, sail, keelboat, paddle]
+  burgee: skidaway_island_boating_club.png
+  description: Triangular burgee with a white hoist bearing a red wavy S-shaped line, a narrow red vertical stripe and a navy blue fly.
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Lake Eustis Sailing Club
+  uuid: 693cc92e-8304-4f0b-b6d3-393266edef4e
+  city: Eustis
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://lescfl.org/
+  coordinates: [28.87, -81.69]
+  address: "1310 County Road 452, Eustis, FL 32726"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Lake Monroe Sailing Association
+  uuid: 860c6f14-e4e0-4037-a089-9a95fe5b07e4
+  city: Sanford
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://flalmsa.org/
+  coordinates: [28.81, -81.27]
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: St. Charles Yacht Club
+  uuid: c8b4daec-8c58-44c8-b4f6-8fd8e544210c
+  city: Fort Myers
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://stcharlesyc.com/
+  coordinates: [26.64, -81.87]
+  address: "15900 St. Charles Harbour Blvd., Fort Myers, FL 33908"
+  phone: "239.466.2007"
+  focus: [social, cruising]
+  boat-types: [paddle]
+  burgee: st_charles_yc.png
+  description: Triangular navy burgee with a gold border, a gold rampant lion at the hoist and the gold letters "St.CYC".
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: The Moorings Yacht & Country Club
+  uuid: dc91159a-ba53-4e29-bd07-8497cdea0e3e
+  city: Vero Beach
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://www.themooringsclub.com/
+  coordinates: [27.64, -80.40]
+  address: "100 Harbour Drive, Vero Beach, FL 32963"
+  phone: "(772) 231-1004"
+  focus: [social]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Amelia Island Sailing Club
+  uuid: 5251bd7d-68ad-436d-a44e-fc0b594da73c
+  city: Fernandina Beach
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://ameliaislandsailingclub.wildapricot.org/
+  coordinates: [30.67, -81.46]
+  address: "PO Box 16143, Fernandina Beach, FL 32035"
+  email: "ameliaislandsailingclub@gmail.com"
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Emerald Coast Sailing Association
+  uuid: bcf9c597-39b7-40ea-a042-ad84d566f840
+  city: Fort Walton Beach
+  state: Florida
+  country: USA
+  founded: 1992
+  website: https://ecsasailing.com/
+  coordinates: [30.42, -86.62]
+  ownership: non-profit
+  focus: [instruction, youth, racing]
+  type: [sailing-school]
+  boat-types: [dinghy, windsurf]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Englewood Sailing Association
+  uuid: 423135a1-3511-41cc-8e77-ccca3ff0cb45
+  city: Englewood
+  state: Florida
+  country: USA
+  founded: 2002
+  website: https://www.englewoodsailing.org/
+  coordinates: [26.96, -82.35]
+  email: "info@englewoodsailing.org"
+  focus: [instruction, youth, racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Halifax Sailing Association
+  uuid: f4bc384b-c286-4da7-86d7-9f4929171052
+  city: Daytona Beach
+  state: Florida
+  country: USA
+  founded: 1957
+  website: https://www.halifaxsailing.org/
+  coordinates: [29.21, -81.02]
+  focus: [racing, instruction]
+  boat-types: [dinghy, multihull, keelboat]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Hillsboro Inlet Sailing Club
+  uuid: 39f235be-3d06-40ff-b193-e5972cb37e37
+  city: Pompano Beach
+  state: Florida
+  country: USA
+  founded: 1971
+  website: https://www.hisc.org/
+  coordinates: [26.24, -80.12]
+  focus: [racing, cruising, social, youth]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Ocala Sailing Club
+  uuid: 96f468cd-1369-4d0e-ada4-d68c8f659720
+  city: Summerfield
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://ocalasailingclub.org/
+  coordinates: [28.97, -82.04]
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: The Sailing Club
+  uuid: 65082f43-6dd0-47ab-9a63-4436ae04e6f6
+  city: Winter Park
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://thesailingclub.us/
+  coordinates: [28.60, -81.34]
+  focus: [racing, social, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Titusville Sailing Club
+  uuid: a9b83815-1bfb-4a04-83a2-7a5bd6437b89
+  city: Titusville
+  state: Florida
+  country: USA
+  founded: 1975
+  website: https://sailtitusville.com/
+  coordinates: [28.61, -80.81]
+  address: "P.O. Box 2791, Titusville, FL 32781"
+  email: "thetitusvillesailingclub@gmail.com"
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Venice Sailing Squadron
+  uuid: 3b3e80d9-494f-47c9-a414-dea1762ba558
+  city: Venice
+  state: Florida
+  country: USA
+  founded: 1973
+  website: https://venicesailingsquadron.org/
+  coordinates: [27.10, -82.45]
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: The Villages Sailing Club
+  uuid: a95ec94d-b0d7-4557-b8ad-0cb266fc99bb
+  city: The Villages
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://www.sailthevillages.org/
+  coordinates: [28.93, -81.96]
+  focus: [cruising, social, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Key West Community Sailing Center
+  uuid: ef3a7260-1070-4491-be35-1d3d4634659f
+  city: Key West
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://kwcsc.org/
+  coordinates: [24.56, -81.78]
+  address: "705 Palm Ave., Key West, FL"
+  phone: "(305) 292-5993"
+  email: "info@kwcsc.org"
+  ownership: non-profit
+  focus: [instruction, youth, racing, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Little Traverse Yacht Club
+  uuid: 3ca65602-1cdb-4147-8ceb-9732aafdfb77
+  city: Harbor Springs
+  state: Michigan
+  country: USA
+  founded: 1895
+  website: https://ltyc.org/
+  coordinates: [45.43, -84.99]
+  address: "343 East Bay Street, Harbor Springs, MI 49740"
+  phone: "+1 231-526-7906"
+  email: "info@ltyc.org"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  burgee: little_traverse_yc.png
+  description: Black triangular burgee with a long gold lozenge running along its centre line from the hoist to the fly.
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Lake Fenton Sailing Club
+  uuid: e79e9e3f-55dc-4c20-92fd-07e43456fb5d
+  city: Fenton
+  state: Michigan
+  country: USA
+  founded: 1937
+  website: https://sites.google.com/view/lakefentonsailingclub
+  coordinates: [42.85, -83.71]
+  email: "lfsc.board@gmail.com"
+  ownership: non-profit
+  focus: [racing]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Marquette Junior Yacht Club
+  uuid: a298356f-0afc-4ffa-a511-36beb44e30b8
+  city: Marquette
+  state: Michigan
+  country: USA
+  founded: 2007
+  website: https://www.mqtjyc.org/
+  coordinates: [46.54, -87.40]
+  focus: [instruction, youth, racing]
+  type: [junior]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Pontiac Yacht Club
+  uuid: 28875c50-746c-4aaf-91af-17c06d90cc2c
+  city: Orchard Lake Village
+  state: Michigan
+  country: USA
+  founded: 1934
+  website: https://www.pyc54.org/
+  coordinates: [42.62, -83.37]
+  phone: "+1 248-682-8020"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Monroe Boat Club
+  uuid: ad8deadf-3db6-4b03-94d9-c56502455074
+  city: Monroe
+  state: Michigan
+  country: USA
+  founded: 1945
+  website: https://www.monroeboatclub.org/
+  coordinates: [41.92, -83.40]
+  focus: [social]
+  boat-types: [power, sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Swan Boat Club
+  uuid: b52c390c-0607-4b7d-8276-e390e91390a3
+  city: Newport
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://www.swanboatclub.com/
+  coordinates: [41.99, -83.31]
+  address: "6332 Brancheau Rd, Newport, MI 48166"
+  phone: "+1 734-586-2002"
+  focus: [social]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Detroit Beach Boat Club
+  uuid: 178bee6d-71cf-4b0c-afa7-d9994782a4a6
+  city: Monroe
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://www.detroitbeachboatclub.com/
+  coordinates: [41.93, -83.34]
+  address: "3028 Harborview St, Monroe, MI 48162"
+  phone: "+1 734-289-3222"
+  email: "info@detroitbeachboatclub.com"
+  vhf: "69"
+  focus: [social]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Elba-Mar Boat Club
+  uuid: 312123e7-85fc-4141-9e06-48c21ea139be
+  city: Grosse Ile
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://www.elba-mar.com/
+  coordinates: [42.13, -83.15]
+  address: "28817 E River Rd, Grosse Ile, MI 48138"
+  focus: [social]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: West Shore Sail Club
+  uuid: c413b1ad-7175-4e2d-8e84-8ad149ff48f0
+  city: Trenton
+  state: Michigan
+  country: USA
+  founded: 1972
+  website: https://westshoresailclub.org/
+  coordinates: [42.14, -83.18]
+  email: "info@westshoresailclub.org"
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  burgee: west_shore_sail_club.png
+  description: White triangular burgee with a blue double border, a blue curved sail shape at the hoist and the red letters "WSSC".
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Clinton River Boat Club
+  uuid: 843d51cd-0b2d-41b6-985b-e084ad617b5b
+  city: Clay Township
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://clubisland.org/
+  coordinates: [42.61, -82.70]
+  phone: "+1 248-325-8226"
+  focus: [social]
+  burgee: clinton_river_bc.png
+  description: Red triangular burgee with a white vertical band near the hoist, crossed by a navy blue horizontal band.
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Albatross Yacht Club
+  uuid: e4df27c9-7929-4564-b827-d1f9ff41075f
+  city: Harrison Township
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://www.sailayc.org/
+  coordinates: [42.59, -82.83]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Grand River Sailing Club
+  uuid: 3df7a59d-9b8d-4d72-ad50-2d71c7ef0cd9
+  city: Grand Haven
+  state: Michigan
+  country: USA
+  founded: 1980
+  website: https://www.grandriversailingclub.com/
+  coordinates: [43.06, -86.23]
+  address: "219 N. Harbor, Grand Haven, MI 49417"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Great Lakes Steel Boat Club
+  uuid: 0c1bc60a-cf04-460a-9628-0cedcf28c40a
+  city: River Rouge
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: http://www.glsbc.com/
+  coordinates: [42.27, -83.13]
+  vhf: "9"
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Idle Hour Yacht Club
+  uuid: 1fda7d91-e0bf-4dab-b93b-61c9817cc3dd
+  city: Harsens Island
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://idlehouryachtclub.com/
+  coordinates: [42.59, -82.58]
   last-update: 2026-12-05
   last-validated: 2026-12-05
