@@ -9985,7 +9985,9 @@
   coordinates: [42.87111, -97.39728]
   focus: [racing, instruction, youth]
   boat-types: [sail, multihull]
-  last-update: 2026-11-08
+  burgee: gavins_point_yc.png
+  description: Light blue pennant with a red square letter G whose crossbar extends into an arrow pointing to the fly.
+  last-update: 2026-12-05
   last-validated: 2026-11-07
 - club:
   name: Gay Sailing & Cruising Association
@@ -12568,7 +12570,9 @@
   focus: [racing, cruising, instruction, youth, social]
   guest-moorings: "Visitors must check in with the office or dock master."
   boat-types: [sail, dinghy, paddle]
-  last-update: 2026-11-08
+  burgee: miles_river_yc.png
+  description: Red pennant with a dark blue hoist panel divided by a red horizontal bar, each half holding a white outlined shape.
+  last-update: 2026-12-05
   last-validated: 2026-11-07
 - club:
   name: Milford Cruising Club
@@ -14312,7 +14316,9 @@
   email: "office@portofinoharbour.com"
   focus: [social]
   guest-moorings: "Transient slips at $1.50 per foot."
-  last-update: 2026-11-09
+  burgee: portofino_harbour_yc.png
+  description: Pennant in vertical thirds of dark green, white and red, with the white letters PHYC on the green and a grey dolphin on the white.
+  last-update: 2026-12-05
   last-validated: 2026-11-07
 - club:
   name: Poulsbo Yacht Club
@@ -16629,7 +16635,9 @@
   coordinates: [44.90761, -93.64011]
   address: "4580 Enchanted Pt Shorewood, MN 55364-9360"
   focus: [instruction]
-  last-update: 2026-11-08
+  burgee: upper_minnetonka_yc.png
+  description: White oval crest ringed in navy with the words UPPER MINNETONKA YACHT CLUB around a navy oval holding a white sail cut by horizontal stripes.
+  last-update: 2026-12-05
   last-validated: 2026-11-07
 - club:
   name: Varbergs Segelsällskap
@@ -26734,7 +26742,9 @@
   founded: unknown
   website: http://www.langebaanyc.co.za/
   coordinates: [-33.09, 18.03]
-  last-update: 2026-11-07
+  burgee: langebaan_yc.png
+  description: Blue pennant with a white border and a white flamingo with red wings flying toward the hoist.
+  last-update: 2026-12-05
   last-validated: 2026-11-07
 - club:
   name: Bristol Avon Sailing Club
@@ -26883,7 +26893,9 @@
   focus: [racing, instruction, youth, social]
   guest-moorings: "No designated visitor moorings; visitors may pick up a suitable vacant mooring for a short stay."
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: strangford_sc.png
+  description: Navy blue pennant with a white castle tower near the hoist.
+  last-update: 2026-12-05
   last-validated: 2026-11-07
 - club:
   name: Brokey Yacht Club
@@ -32114,7 +32126,9 @@
   founded: unknown
   website: https://www.rgyc.gi/
   coordinates: [36.14, -5.35]
-  last-update: 2026-11-18
+  burgee: royal_gibraltar_yc.png
+  description: White pennant with a dark blue cross, bearing a crown above a red three-towered castle and a gold key at the crossing.
+  last-update: 2026-12-05
   last-validated: 2026-11-18
 - club:
   name: Eilat Sailing Club
@@ -34957,7 +34971,9 @@
   email: "outreach@ssssclub.com"
   focus: [racing, cruising]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-30
+  burgee: south_sound_sailing_society.png
+  description: Pennant edged in gold rope, light blue over dark blue with four white sails, shown in its 50th-anniversary form with a gold laurel wreath and 1971 - 2021.
+  last-update: 2026-12-05
   last-validated: 2026-11-30
 - club:
   name: Tyee Yacht Club (Seattle)
@@ -35759,3 +35775,289 @@
   email: "comodoriaici@gmail.com"
   last-update: 2026-12-04
   last-validated: 2026-12-04
+- club:
+  name: Jadralni klub Burja
+  uuid: a8120403-599a-48f0-a6f9-734c06e5719b
+  city: Izola
+  state: Izola
+  country: Slovenia
+  founded: 1954
+  website: https://www.jadralniklub-burja.si/
+  coordinates: [45.54, 13.66]
+  address: "Dantejeva 22, 6310 Izola"
+  phone: "+386 5 64 16 330"
+  email: "info@jadralniklub-burja.si"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Jadralni klub Jadro Koper
+  uuid: c3bb25c9-de4d-4c2b-8614-aab964f28e0a
+  city: Koper
+  state: Koper
+  country: Slovenia
+  founded: unknown
+  website: https://www.jadrokoper.si/
+  coordinates: [45.55, 13.73]
+  address: "Kopališko nabrežje 3, 6000 Koper"
+  phone: "+386 5 630 09 90"
+  email: "info@jadrokoper.si"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Jadralni klub Olimpic
+  uuid: fe1c5401-bf7d-4722-9c70-938e02f103f1
+  city: Izola
+  state: Izola
+  country: Slovenia
+  founded: unknown
+  website: https://jk-olimpic.si/
+  coordinates: [45.54, 13.66]
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Jadralni klub Ljubljana
+  uuid: 48db6b2c-a034-4af6-8dbe-7a45bd8faa32
+  city: Ljubljana
+  state: Ljubljana
+  country: Slovenia
+  founded: 1949
+  website: https://www.jadralni-klub.si/
+  coordinates: [46.05, 14.51]
+  address: "Livada 31, p.p. 4147, 1000 Ljubljana"
+  phone: "+386 41 608 974"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Jadralni klub Odisej
+  uuid: 16a1106b-0f55-4aa7-8875-a66425e9553e
+  city: Ljubljana
+  state: Ljubljana
+  country: Slovenia
+  founded: unknown
+  website: https://www.odisej.org/
+  coordinates: [46.05, 14.51]
+  focus: [racing, instruction, social]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Jadralni klub Kermar
+  uuid: f5af7108-34be-45a2-a77d-86cf87c25687
+  city: Ljubljana
+  state: Ljubljana
+  country: Slovenia
+  founded: unknown
+  website: https://kermar.info/
+  coordinates: [46.10, 14.53]
+  address: "Cesta 24. junija 21A, 1231 Ljubljana-Črnuče"
+  phone: "+386 31 299 849"
+  email: "info.kermar@gmail.com"
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Jadralni klub Loka Timing
+  uuid: 218932c5-03ca-4c07-9a46-261458396b34
+  city: Škofja Loka
+  state: Škofja Loka
+  country: Slovenia
+  founded: unknown
+  website: https://www.lokatiming.com/
+  coordinates: [46.17, 14.31]
+  address: "Frankovo naselje 99, 4220 Škofja Loka"
+  phone: "+386 51 671 952"
+  email: "jk.lokatiming@gmail.com"
+  focus: [racing, social]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Brodarsko društvo Sidro
+  uuid: a6785034-0bdd-44d2-a4e9-6e9579c6dcff
+  city: Bresternica
+  state: Maribor
+  country: Slovenia
+  founded: 1950
+  website: https://www.bdsidro.si/
+  coordinates: [46.57, 15.57]
+  address: "K čolnarni 41, 2354 Bresternica"
+  email: "info@bdsidro.si"
+  focus: [racing]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Klub vodnih športov Velenje
+  uuid: 14065ccb-8c0b-42a2-be40-ac7eee3133e5
+  city: Velenje
+  state: Velenje
+  country: Slovenia
+  founded: unknown
+  website: https://www.kvs-velenje.si/
+  coordinates: [46.36, 15.11]
+  address: "Šaleška cesta 3, 3320 Velenje"
+  phone: "+386 31 887 751"
+  email: "info@kvs-velenje.si"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Youth Sailing Curaçao
+  uuid: 169e8666-b451-4d31-a61b-2b3766877c76
+  city: Willemstad
+  country: Curaçao
+  founded: 2001
+  website: https://ysco.org/
+  coordinates: [12.08, -68.86]
+  email: "info@ysco.org"
+  focus: [racing, instruction, youth]
+  type: [junior]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Apia Yacht Club
+  uuid: 05104d87-2471-47c9-abd1-54dd545621aa
+  city: Apia
+  state: Tuamasaga
+  country: Samoa
+  founded: 1936
+  website: https://www.facebook.com/AYCSamoa/
+  coordinates: [-13.82, -171.78]
+  email: "aycsamoa@gmail.com"
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail, dinghy, multihull]
+  burgee: apia_yc.png
+  description: Pennant with a blue hoist triangle bearing five white stars of the Southern Cross, a white chevron with black letters AYC, and a red fly with the white word SAMOA.
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Virginia Boat Club
+  uuid: ed4bf341-fc79-410e-9749-d7a487a39da6
+  city: Richmond
+  state: Virginia
+  country: USA
+  founded: 1876
+  website: https://virginiaboatclub.org/
+  coordinates: [37.54, -77.44]
+  address: "4708 Old Main Street, Richmond, VA 23231"
+  email: "admin@virginiaboatclub.org"
+  ownership: non-profit
+  focus: [racing, instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Occoquan Boat Club
+  uuid: 3428c96b-1345-41ed-989f-6c00a58bfdeb
+  city: Fairfax Station
+  state: Virginia
+  country: USA
+  founded: 1979
+  website: https://www.rowobc.org/
+  coordinates: [38.80, -77.33]
+  address: "PO Box 182, Occoquan, VA 22125"
+  focus: [racing, instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Rivanna Rowing Club
+  uuid: 25b7ce5e-a21c-4cdb-bdb6-afa0afc22deb
+  city: Charlottesville
+  state: Virginia
+  country: USA
+  founded: unknown
+  website: https://sites.google.com/rivannarowing.org/rivanna-rowing-club/home
+  coordinates: [38.03, -78.48]
+  address: "276 Woodlands Rd, Charlottesville, VA 22901"
+  email: "info@rivannarowing.org"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Edenton Yacht Club
+  uuid: 697b3ce0-347f-4135-901d-0f937037f7c5
+  city: Edenton
+  state: North Carolina
+  country: USA
+  founded: 1975
+  website: https://www.edentonyachtclub.org/
+  coordinates: [36.06, -76.61]
+  address: "PO Box 1101, Edenton, NC 27932"
+  email: "info@edentonyachtclub.org"
+  focus: [racing, cruising, social]
+  boat-types: [sail, power, dinghy, paddle]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Southport Yacht Club
+  uuid: c7bc9781-9ff1-4c31-a009-ac310827d502
+  city: Southport
+  state: North Carolina
+  country: USA
+  founded: 2014
+  website: https://www.sycnc.org/
+  coordinates: [33.92, -78.02]
+  email: "Sycncweb@gmail.com"
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Asheville Sailing Club
+  uuid: 06484680-11b7-4c8b-94aa-82872cc5fccb
+  city: Arden
+  state: North Carolina
+  country: USA
+  founded: 1969
+  website: https://www.ashevillesailing.org/
+  coordinates: [35.47, -82.52]
+  address: "37 Lake Julian Road, Arden, NC 28704"
+  focus: [racing, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Neuse Yacht Racing Association
+  uuid: 1a90adc9-a23e-4595-aef3-92d180ce3565
+  city: New Bern
+  state: North Carolina
+  country: USA
+  founded: unknown
+  website: http://nyra.org/wordpress/
+  coordinates: [35.11, -77.04]
+  ownership: non-profit
+  focus: [racing, instruction, social]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05
+- club:
+  name: Elizabeth City Rowing Club
+  uuid: 9d4526e4-ce31-46db-8dcb-fc3887b40b64
+  city: Elizabeth City
+  state: North Carolina
+  country: USA
+  founded: unknown
+  website: http://elizabethcityrowing.club/
+  coordinates: [36.30, -76.22]
+  address: "708 Riverside Ave, Elizabeth City, NC 27909"
+  phone: "(252) 340-3638"
+  email: "elizabethcityrowingclubnc@gmail.com"
+  ownership: non-profit
+  focus: [racing, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-05
+  last-validated: 2026-12-05

@@ -75,13 +75,15 @@ Belmont 16ft Sailing Club	site unreachable	belmont16footers.com.au
 Belmont Yacht Club	site parked, hijacked or broken	www.belmontyc.org
 Benicia Yacht Club	site parked, hijacked or broken	www.beniciayachtclub.com
 Bentota Windsurfing Club	searched, no website found	
-Bequia Sailing Club	club's Facebook page unavailable; only the Bequia Easter Regatta page	bequiasailingclub.com
+Bequia Sailing Club	club's Facebook page unavailable; only the Bequia Easter Regatta page; bequiaregatta.com hijacked	bequiasailingclub.com
+Bequia Youth Sailors	site unreachable	bequiayouthsailors.org
 Bergens Seilforening	site unreachable	bsail.no
 Bewl Valley Sailing Club	site unreachable	bewl-valley-sc.org.uk
 Bewley Sailing	not a club (school, charter or business)	www.seabc.com
 Big Water Sailing Club	site unreachable	bigwatersailingclub.org
 Birch Bay Village Yacht Club	site unreachable	bbvyc.org
 Biscayne Bay Sailing Academy	not a club (school, charter or business)	www.sailventuresinc.com
+Black Hills Sailing Association	searched, no website found	
 Black Hills Sailing Association (BHSA)	site unreachable	blackhillssailing.com
 Black Rock Sailing School	not a club (school, charter or business)	www.BlackRockSailingSchool.com
 Blackwater Yacht Racing Association	searched, no website found	
@@ -224,7 +226,7 @@ Cruising Club de Suisse	site unreachable	ccs-cruising.ch
 Cruising Yacht Club of Australia	site unreachable	cyca.com.au
 Cruising Yacht Club of South Australia	site unreachable	www.cycsa.com.au
 Cuttyhunk Yacht Club	site parked, hijacked or broken	www.cuttyhunkyachtclub.org
-Daingerfield Island Sailing Club	site compromised with injected casino spam	discsailing.org
+Daingerfield Island Sailing Club	site parked, hijacked or broken	discsailing.org
 Dale Yacht Club	site parked, hijacked or broken	daleyc.co.uk
 Danat Al Bahrain Yacht Club	not a club (school, charter or business)	db-yachtclub.com
 Dangerfield Island Sailing Club	site parked, hijacked or broken	dicf.org
@@ -242,6 +244,7 @@ Dillon Marina	not a club (school, charter or business)	www.dillonmarina.com
 Discover Sailing School	not a club (school, charter or business)	www.discoversailing.school
 Discovery Bay Marina Club	site unreachable	dbmc.com.hk
 Diversey Yacht Club	site parked, hijacked or broken	diverseyyachtclub.org
+Dixie Boat Club	Facebook page unavailable	facebook.com
 Dnipro Cruising Yacht Club	site unreachable	club-dnipro.io.ua
 Dobroyd Aquatic Club	site unreachable	sydney.dialix.oz.au
 Dobson Yacht Club	site unreachable	dobsonyachtclub.ca
@@ -258,7 +261,6 @@ East Rand Yacht Club	site unreachable	sailrsa.org.za
 East Rockaway Yacht Club (East Rockaway, NY)	reported closed	
 Eastern Shore Sailing Association	site unreachable	essasailing.com
 Eatons Light Yacht Club (Northport, NY)	searched, no website found	
-Edenton Yacht Club	searched, no website found	
 Edison Sailing Center	not a club (school, charter or business)	www.edisonsailingcenter.org
 Elk Lake Yacht Club	searched, no website found	
 Elk River Yacht Club	site unreachable	elkryc.com
@@ -381,13 +383,17 @@ J World Performance Sailing	not a club (school, charter or business)	sailing-jwo
 Jachetní klub Kristýna Hrádek nad Nisou	searched, no website found	
 Jachthaven Breskens	not a club (school, charter or business)	jachthavenbreskens.nl
 Jachtklub Morski Neptun	site parked, hijacked or broken	odkrywcaparkownarodowych.pl
+Jadralni klub Ravbar Domžale	site unreachable	jkravbar.si
+Jadralni klub Skipper Maribor	site unreachable	yacht-club-skipper.si
 Jahtklubs Engure	site unreachable	sailingengure.lv
+Jahtni klub Portorož	site unreachable	ycp-klub.si
 Jeddah Yacht Club and Marina	site parked, hijacked or broken	jeddahyachtclubandmarina.com
 Jedrilicarski klub Delfin	no website listed	
 Jedriličarski klub Lahor	jklahor.com is a club in Kotor, Montenegro; not Croatian	jklahor.com
 Jedriličarski klub Opatija	site unreachable	jk-opatija.hr
 Jervis Bay Cruising Yacht Club	no website listed	
 JIB SET Sailing Club	site parked, hijacked or broken	v3boats.club
+JK MIPC	site parked, hijacked or broken	mipc.si
 Johnson Lake Yacht Club	searched, no website found	
 Joseph Conrad Yacht Club	site parked, hijacked or broken	www.jcycchicago.com
 Jumbles Sailing Club	site unreachable	jumbles.org.uk
@@ -425,6 +431,7 @@ Lae Yacht Club	site parked, hijacked or broken	laeyachtclub.com.pg
 Lafayette Sailing Club	site unreachable	lafayettesailingclub.org
 Laguna Yacht Club	no website listed	
 LaHave River Yacht Club	site unreachable	www.lryc.ca
+Lake Anna Yacht Club	not a club (school, charter or business)	lakeannayachtclub.com
 Lake Arthur Sailing Club	site unreachable	lakearthursailingclub.org
 Lake Arthur Yacht Club	searched, no website found	
 Lake Chelan Yacht Club	site parked, hijacked or broken	lakechelanyachtclub.com
@@ -573,6 +580,7 @@ Northeast Harbor Sailing School	not a club (school, charter or business)	nehss.o
 Northern Alberta Sailing College	not a club (school, charter or business)	www.northernalbertasailingcollege.com
 Northern Breezes Sailing School	not a club (school, charter or business)	northernbreezessailing.com
 Northern Lights Sailing Club	site unreachable	steggy.minn.net
+Northern Neck Sailing Association	site parked, hijacked or broken	nnsa-sailing.com
 Northern Virginia Sailing School	not a club (school, charter or business)	www.sailwoodbridge.com
 NorthWest Sailing Association	site unreachable	nwsail.org
 Nottingham Sailing Club	site unreachable	homepages.rya-online.net
@@ -599,6 +607,7 @@ Pacific Mariners Yacht Club	site unreachable	pmyc.org
 Pacific Sail	not a club (school, charter or business)	www.pacificsail.com
 Pago Pago Yacht Club	site unreachable	sportingpulse.com
 Palacios Yacht Club	site unreachable	palaciosyachtclub.org
+Pamlico Sailing Club	searched, no website found	
 Panama Canal Yacht Club	club closed (clubhouse demolished 2015)	
 Papercourt Sailing Club	site unreachable	papercourt.org.uk
 Parkdale Yacht Club	site parked, hijacked or broken	parkdaleyc.com
@@ -652,7 +661,7 @@ Queenborough Yacht Club	site unreachable	queenboroughyc.org.uk
 Quoile Yacht Club	site parked, hijacked or broken	quoileyc.com
 R&R Charters and Sail School	not a club (school, charter or business)	www.randrchartersandsailschool.net
 Rahway Yacht Club (Rahway, NJ)	searched, no website found	
-Rainbow Spinnakers Sailing Club	site unreachable	rainbowspinnakers.com
+Rainbow Spinnakers Sailing Club	searched, no website found	
 RAM Marina (Río Dulce, Guatemala)	not a club (school, charter or business)	
 Ras Al Hamra Boat Club	site unreachable	rahbc.com
 Ras Al Khaimah Sailing Association	site parked, hijacked or broken	raksa.org
@@ -819,6 +828,7 @@ South Shore Yacht Club	Facebook page only, could not be verified
 Southern Most Sailing School	not a club (school, charter or business)	southernmostsailingschool.com
 Southern Sailing Club	site unreachable	www.southernsailing.org
 Southern Shore Yacht Club	searched, no website found	
+SOV Asiento	sovasiento.com parked; Facebook page describes a sports and recreation venue, not a sailing club	sovasiento.com
 Spinnaker Island Yacht Club (Hull, MA)	searched, no website found	
 Spinnaker Sailing, California	not a club (school, charter or business)	www.spinnaker-sailing.com
 Spinnaker Yacht Club	site unreachable	www.spinnakeryachtclub.org
@@ -932,6 +942,7 @@ Wallaroo Sailing Club	site unreachable	websites.sportstg.com
 Warwick Sailing Club	site unreachable	halenet.com.au
 Wasa Segelförening -Yacht Club	site unreachable	wasasegelforening.com
 Watauga Lake Sailing Club	searched, no website found	
+Watersportvereniging Jan Sofat	searched, no website found	
 West Channel Yacht Club	site parked, hijacked or broken	west-channel.com
 West Coast Multihulls	not a club (school, charter or business)	www.charter-catamaran.com
 West Kootenay Sailing Club	site parked, hijacked or broken	ciao.org
@@ -1013,3 +1024,4 @@ Yinhai International Yacht Club (Qingdao, China)	site unreachable	yinhai.com.cn
 Yonkers Corinthian Yacht Club	no website listed	
 Zaporizhzhia Yacht Club	searched, no website found	
 Örnsköldsviks Segelsällskap	searched, no website found	
+Športno društvo Piran – Sekcija jadranje	site unreachable	sailpiran.si
