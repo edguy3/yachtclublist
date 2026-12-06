@@ -10218,7 +10218,9 @@
   coordinates: [41.01703, -74.48054]
   address: "7 Dawson Drive Newfoundland, NJ 07435"
   email: "greenpondyachtclub@gmail.com"
-  last-update: 2026-11-09
+  burgee: green_pond_nj_yc.png
+  description: Dark green triangular burgee with a white triangle pointing to the fly.
+  last-update: 2026-12-06
   last-validated: 2026-11-07
 - club:
   name: Greenhaven Yacht Club
@@ -15579,7 +15581,9 @@
   focus: [cruising]
   guest-moorings: "Guest moorage on Oakland Bay."
   boat-types: [power]
-  last-update: 2026-11-09
+  burgee: shelton_yc.png
+  description: Dark green triangular burgee with a white evergreen tree at the hoist.
+  last-update: 2026-12-06
   last-validated: 2026-11-07
 - club:
   name: Sherborn Yacht Club
@@ -22326,7 +22330,9 @@
   address: "Pirita tee 17, 11911 TALLINN"
   phone: "+372 623 9154"
   email: "info@kjk.ee"
-  last-update: 2026-11-09
+  burgee: kalev_yc.png
+  description: Blue shield edged in white and black with a white anchor between the letters "K" and "K", a white sail and white waves.
+  last-update: 2026-12-06
   last-validated: 2026-11-07
 - club:
   name: Hellerup Sejlklub
@@ -24007,7 +24013,9 @@
   email: "info@wbyc.co.uk"
   focus: [racing, instruction, social]
   boat-types: [sail, windsurf]
-  last-update: 2026-11-09
+  burgee: weston_bay_yc.png
+  description: Blue triangular burgee with a white horizontal stripe running to the fly, a white vertical stripe near the hoist and a white disc in the upper hoist.
+  last-update: 2026-12-06
   last-validated: 2026-11-07
 - club:
   name: Malahide Yacht Club
@@ -24038,7 +24046,9 @@
   focus: [racing, cruising, social]
   guest-moorings: "Some visitor moorings by prior arrangement."
   boat-types: [sail, dinghy, rowing, paddle]
-  last-update: 2026-11-09
+  burgee: coquet_yc.png
+  description: Triangular burgee bordered in red and yellow, with a navy field split by a white band and white stepped shapes at the hoist.
+  last-update: 2026-12-06
   last-validated: 2026-11-07
 - club:
   name: Mayo Sailing Club
@@ -24361,7 +24371,9 @@
   coordinates: [35.34, 25.13]
   email: "info@heryc.gr"
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: heraklion_sc.png
+  description: Badge with the Greek club name arched in blue around a cream disc holding a stylised dark and light blue sail, over a cream panel reading "ΗΡΑΚΛΕΙΟΥ".
+  last-update: 2026-12-06
   last-validated: 2026-11-07
 - club:
   name: Marianas Yacht Club
@@ -24443,7 +24455,9 @@
   focus: [racing, cruising, instruction, social]
   guest-moorings: "Short-term visitor mooring at £21 per night, including clubhouse facilities."
   boat-types: [sail, power]
-  last-update: 2026-11-09
+  burgee: arun_yc.png
+  description: Yellow triangular burgee with a black diamond at the hoist.
+  last-update: 2026-12-06
   last-validated: 2026-11-07
 - club:
   name: Cowes Corinthian Yacht Club
@@ -29799,7 +29813,9 @@
   founded: unknown
   website: https://rgyc.org.uk/
   coordinates: [55.96, -4.82]
-  last-update: 2026-11-09
+  burgee: royal_gourock_yc.png
+  description: Yellow shield with a red cross pattée, under a red and gold crown.
+  last-update: 2026-12-06
   last-validated: 2026-11-09
 - club:
   name: Hill Head Sailing Club
@@ -31238,7 +31254,9 @@
   founded: unknown
   website: https://www.facebook.com/RPDYC/
   coordinates: [2.52, 101.80]
-  last-update: 2026-11-13
+  burgee: royal_port_dickson_yc.png
+  description: Round badge with the club name and "Negeri Sembilan" around a blue, yellow and white ring, enclosing a brown stag lying between green laurel sprays above the word "SIRUSA".
+  last-update: 2026-12-06
   last-validated: 2026-11-13
 - club:
   name: Yacht Club Carmelo
@@ -31664,7 +31682,9 @@
   website: https://www.pibyc.org/
   coordinates: [41.65, -82.82]
   address: "536 W. Bayview Avenue, Put-in-Bay, OH 43456"
-  last-update: 2026-11-16
+  burgee: put_in_bay_yc.png
+  description: Navy triangular burgee with a white disc under a white crescent arc.
+  last-update: 2026-12-06
   last-validated: 2026-11-16
 - club:
   name: Point Place Boat Club
@@ -33202,7 +33222,9 @@
   email: "info@lwyclub.com"
   focus: [social]
   boat-types: [sail, power]
-  last-update: 2026-11-21
+  burgee: lake_wallenpaupack_yc.png
+  description: Round emblem with a white sail over light blue sky, green hills and two shades of blue water.
+  last-update: 2026-12-06
   last-validated: 2026-11-21
 - club:
   name: Moraine Sailing Club
@@ -33676,7 +33698,9 @@
   ownership: non-profit
   focus: [racing, cruising, instruction, social]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-23
+  burgee: tucson_sc.png
+  description: Triangular burgee, red over navy, with a white "T" at the hoist.
+  last-update: 2026-12-06
   last-validated: 2026-11-23
 - club:
   name: Grand Lake Sailing Club
@@ -34366,7 +34390,9 @@
   email: "stss@stss.se"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy, keelboat]
-  last-update: 2026-11-26
+  burgee: stenungsunds_ss.png
+  description: Round badge with a gold ring carrying the club name and "Tjörn Runt" in black, around a white field with a black Viking ship under three wavy orange sails.
+  last-update: 2026-12-06
   last-validated: 2026-11-26
 - club:
   name: Wisby Segelsällskap
@@ -36635,3 +36661,67 @@
   coordinates: [42.59, -82.58]
   last-update: 2026-12-05
   last-validated: 2026-12-05
+- club:
+  name: Lake Havasu Yacht Club
+  uuid: 9f8a0066-97d8-4ed0-bb8b-5c4e392998db
+  city: Lake Havasu City
+  state: Arizona
+  country: USA
+  founded: unknown
+  website: https://lakehavasuyachtclub.net/
+  coordinates: [34.48, -114.32]
+  address: "631 London Bridge Road, Lake Havasu City, AZ 86403"
+  phone: "(928) 453-5005"
+  email: "office@lakehavasuyachtclub.net"
+  focus: [social, cruising]
+  boat-types: [sail, power]
+  last-update: 2026-12-06
+  last-validated: 2026-12-06
+- club:
+  name: Sailing at ASU
+  uuid: 6ab577bb-055f-432c-ad46-1c7c9497411e
+  city: Tempe
+  state: Arizona
+  country: USA
+  founded: unknown
+  website: https://sundevilcentral.eoss.asu.edu/sailing/home/
+  coordinates: [33.43, -111.94]
+  email: "asusailingclub@gmail.com"
+  focus: [racing, instruction]
+  type: [collegiate]
+  boat-types: [dinghy]
+  last-update: 2026-12-06
+  last-validated: 2026-12-06
+- club:
+  name: University of Delaware Sailing Team
+  uuid: a6264fb2-c4e4-4df7-a5d2-45a866977f8d
+  city: Newark
+  state: Delaware
+  country: USA
+  founded: unknown
+  website: https://sites.udel.edu/delawaresailing/
+  coordinates: [39.68, -75.75]
+  focus: [racing]
+  type: [collegiate]
+  boat-types: [dinghy]
+  burgee: delaware_sailing.png
+  description: Blue triangular burgee with an inner yellow and blue border, two blue stars at the hoist and a blue diamond holding a yellow Gothic "D" on a yellow field.
+  last-update: 2026-12-06
+  last-validated: 2026-12-06
+- club:
+  name: South Flathead Yacht Club
+  uuid: d8f0add0-058c-48e3-9c1b-43abf5bb29b1
+  city: Dayton
+  state: Montana
+  country: USA
+  founded: unknown
+  website: https://www.southflatheadyachtclub.org/
+  coordinates: [47.86, -114.28]
+  address: "PO Box 202, Dayton, MT 59914"
+  email: "southflatheadyc@gmail.com"
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  burgee: south_flathead_yc.png
+  description: Teal blue triangular burgee with a white stylised sail and the white letters "SFYC".
+  last-update: 2026-12-06
+  last-validated: 2026-12-06
