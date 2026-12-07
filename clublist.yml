@@ -9284,7 +9284,9 @@
   focus: [racing, cruising, youth, social]
   guest-moorings: "Guest slips."
   boat-types: [sail, multihull]
-  last-update: 2026-11-08
+  burgee: dana_point_yc.png
+  description: Triangular burgee, yellow over blue, with a red triangle at the hoist.
+  last-update: 2026-12-07
   last-validated: 2026-11-07
 - club:
   name: Dana West Yacht Club
@@ -23753,7 +23755,9 @@
   address: "High Street, Kenton, Exeter, EX6 8ND"
   focus: [racing, cruising, instruction, youth]
   boat-types: [sail, dinghy, multihull]
-  last-update: 2026-11-08
+  burgee: starcross_yc.png
+  description: White triangular burgee edged in navy, with a navy cross and a gold star at its centre.
+  last-update: 2026-12-07
   last-validated: 2026-11-07
 - club:
   name: Topsham Sailing Club
@@ -25905,7 +25909,9 @@
   phone: "+44 (0)29 2066 6627"
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail, power, dinghy, keelboat]
-  last-update: 2026-11-08
+  burgee: cardiff_bay_yc.png
+  description: Blue triangular burgee with a white outline of a bear's head and the letters "CBYC".
+  last-update: 2026-12-07
   last-validated: 2026-11-07
 - club:
   name: Manta Yacht Club
@@ -27009,7 +27015,9 @@
   phone: "08 97913914"
   focus: [racing, instruction, youth, social]
   boat-types: [sail, keelboat]
-  last-update: 2026-11-08
+  burgee: koombana_bay_sc.png
+  description: Blue triangular burgee with a yellow cross and a yellow anchor in the upper hoist.
+  last-update: 2026-12-07
   last-validated: 2026-11-07
 - club:
   name: Mersey Yacht Club
@@ -27054,7 +27062,9 @@
   email: "office@pdyc.org.au"
   focus: [racing, instruction]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: port_dalrymple_yc.png
+  description: Blue triangular burgee with a white cross and the letters "P", "D", "Y" and "C" in white in its quarters.
+  last-update: 2026-12-07
   last-validated: 2026-11-07
 - club:
   name: Spring Bay Boat Club
@@ -29078,7 +29088,9 @@
   website: https://cnrt.it/
   coordinates: [42.09, 11.79]
   address: "Km 67.850 Via Aurelia, 00053 Civitavecchia RM"
-  last-update: 2026-11-09
+  burgee: cn_riva_di_traiano.png
+  description: Navy triangular burgee with a white triangle bearing a red lighthouse marked "CNRT".
+  last-update: 2026-12-07
   last-validated: 2026-11-09
 - club:
   name: San Carlos Yacht Club
@@ -30560,7 +30572,9 @@
   coordinates: [-33.03, -71.57]
   phone: "+56 32 262 1344"
   email: "secretaria@ycch.cl"
-  last-update: 2026-11-11
+  burgee: yacht_club_de_chile.png
+  description: Red triangular burgee with a white star on a blue disc at the hoist.
+  last-update: 2026-12-07
   last-validated: 2026-11-11
 - club:
   name: Club de Yates de Algarrobo
@@ -30574,7 +30588,9 @@
   address: "Avenida Carlos Alessandri 2447, Algarrobo"
   phone: "+56 35 248 3438"
   email: "contacto@cya.cl"
-  last-update: 2026-11-11
+  burgee: algarrobo_cy.png
+  description: Triangular burgee in horizontal bands of blue, white and red, with "CYA" in white on the blue.
+  last-update: 2026-12-07
   last-validated: 2026-11-11
 - club:
   name: Club Náutico de Taltal
@@ -31069,7 +31085,9 @@
   founded: unknown
   website: https://www.sct.ch/
   coordinates: [47.04, 8.31]
-  last-update: 2026-11-13
+  burgee: tribschenhorn_sc.png
+  description: White burgee edged in blue, with the letters "SCT" down a blue hoist and three blue sails.
+  last-update: 2026-12-07
   last-validated: 2026-11-13
 - club:
   name: Yacht-Club Luzern
@@ -32264,7 +32282,9 @@
   focus: [social, racing, instruction]
   guest-moorings: "Transient slips subject to availability; contact ahead to arrange a slip. Loopers and other boat clubs welcome; register via the transient form."
   boat-types: [sail, power, pontoon]
-  last-update: 2026-11-18
+  burgee: ivy_club.png
+  description: Burgee with a red hoist and a navy fly, and a white diamond bearing a green ivy leaf.
+  last-update: 2026-12-07
   last-validated: 2026-11-18
 - club:
   name: Commodore Decatur Yacht Club
@@ -35843,7 +35863,9 @@
   email: "info@jadrokoper.si"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-05
+  burgee: jadro_koper.png
+  description: Swallow-shaped pennant in wavy blue and yellow stripes, lettered "JK Jadro Koper" in blue script.
+  last-update: 2026-12-07
   last-validated: 2026-12-05
 - club:
   name: Jadralni klub Olimpic
@@ -35900,7 +35922,9 @@
   email: "info.kermar@gmail.com"
   focus: [racing, instruction, social]
   boat-types: [sail]
-  last-update: 2026-12-05
+  burgee: kermar_jk.png
+  description: Round emblem with a ship's wheel around a white, blue and red lifebuoy, lettered "Športno društvo" and "Jadralni klub Kermar".
+  last-update: 2026-12-07
   last-validated: 2026-12-05
 - club:
   name: Jadralni klub Loka Timing
@@ -36725,3 +36749,19 @@
   description: Teal blue triangular burgee with a white stylised sail and the white letters "SFYC".
   last-update: 2026-12-06
   last-validated: 2026-12-06
+- club:
+  name: Guayaquil Yacht Club
+  uuid: 742ef43a-4813-40f0-adbb-37b74e470d68
+  city: Guayaquil
+  state: Guayas
+  country: Ecuador
+  founded: 1928
+  website: https://gyc.ec/
+  coordinates: [-2.19, -79.89]
+  address: "Cdla. Puerto Azul, Rivera del Estero, Guayaquil"
+  phone: "+593 4 371 0307"
+  email: "info@gyc.ec"
+  burgee: guayaquil_yc.png
+  description: Blue triangular burgee with a white cross.
+  last-update: 2026-12-07
+  last-validated: 2026-12-07

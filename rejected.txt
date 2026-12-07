@@ -324,7 +324,6 @@ Great Slave Sailing Club	site parked, hijacked or broken	www.greatslavesailingcl
 Green Wyvern Yachting Club	site unreachable	gwyc.org.uk
 Greenhaven Sailing Club	site unreachable	www.greenhavensailing.com
 GT Sailing School	not a club (school, charter or business)	www.gtsailing.com
-Guayaquil Yacht Club	site unreachable	guayaquilyachtclub.com
 Gulf Atlantic Yacht Club	site unreachable	adventureclub.info
 Gulf Sailing Club	site unreachable	ww4.choice.net
 Halcyon Sailing	not a club (school, charter or business)	halcyonsailing.net
@@ -968,6 +967,7 @@ Western Yacht Club	site unreachable	westernyachtclub.com&
 Westlake Yachting Club	site parked, hijacked or broken	westlakeyachtingclub.com
 Weymouth & Portland National Sailing Academy	not a club (school, charter or business)	www.wpnsa.org.uk
 Whangarei Cruising Club	site unreachable	whangareicruisingclub.org.nz
+Wheeling Yacht Club	site parked, hijacked or broken	wheelingyachtclub.com
 White Cliffs Motor & Yacht Club	site unreachable	wcmyc.co.uk&
 White Rocks Yacht Club	no website listed	
 Whitefriars Sailing Club	site unreachable	wfsc.co.uk
