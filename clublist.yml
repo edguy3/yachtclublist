@@ -14357,7 +14357,9 @@
   email: "powerslakeyachtclub@gmail.com"
   focus: [instruction]
   boat-types: [sail, power]
-  last-update: 2026-11-09
+  burgee: powers_lake_yc.png
+  description: Triangular burgee, blue at the hoist with a white lozenge to the fly bearing a red letter "P".
+  last-update: 2026-12-08
   last-validated: 2026-11-07
 - club:
   name: Presidio Yacht Club
@@ -16726,7 +16728,9 @@
   ownership: non-profit
   focus: [cruising, social]
   boat-types: [pontoon]
-  last-update: 2026-11-09
+  burgee: vero_beach_yc.png
+  description: Blue triangular burgee with an orange lozenge holding a blue ring and an orange disc.
+  last-update: 2026-12-08
   last-validated: 2026-11-07
 - club:
   name: Veteran Sailing Association
@@ -18828,7 +18832,9 @@
   email: "admin@rwyc.org"
   focus: [racing, cruising, social]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: royal_western_yc_england.png
+  description: Navy blue triangular burgee with a gold and red crown.
+  last-update: 2026-12-08
   last-validated: 2026-11-07
 - club:
   name: Royal Brighton Yacht Club
@@ -20407,7 +20413,9 @@
   email: "webmaster@gulfstreamsailingclub.org"
   focus: [racing, cruising, instruction]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: gulfstream_sc.png
+  description: Yellow triangular burgee with a white sail above navy waves at the lower hoist.
+  last-update: 2026-12-08
   last-validated: 2026-11-07
 - club:
   name: Haarlemsche Jachtclub
@@ -22763,7 +22771,9 @@
   focus: [racing, cruising, youth, social]
   guest-moorings: "Visitor berths available when berth holders are away."
   boat-types: [sail, dinghy]
-  last-update: 2026-11-08
+  burgee: parkstone_yc.png
+  description: Navy triangular burgee with a white cross formy edged in red, bearing a gold dolphin.
+  last-update: 2026-12-08
   last-validated: 2026-11-07
 - club:
   name: Lymington Town Sailing Club
@@ -23085,7 +23095,9 @@
   focus: [racing, instruction, social]
   guest-moorings: "Visiting boats accommodated on the pontoons, rafting at busy times."
   boat-types: [sail, power, dinghy, keelboat, multihull]
-  last-update: 2026-11-09
+  burgee: otago_yc.png
+  description: Long white triangular burgee with a blue cross.
+  last-update: 2026-12-08
   last-validated: 2026-11-07
 - club:
   name: East London Yacht Club
@@ -23773,7 +23785,9 @@
   email: "secretary@topsham-sc.org.uk"
   focus: [racing, social]
   boat-types: [sail, paddle]
-  last-update: 2026-11-09
+  burgee: topsham_sc.png
+  description: Triangular burgee, navy at the hoist with a yellow fouled anchor, and a yellow fly.
+  last-update: 2026-12-08
   last-validated: 2026-11-07
 - club:
   name: Helensburgh Sailing Club
@@ -24290,7 +24304,9 @@
   focus: [social]
   guest-moorings: "Moorings for visiting yachts, inspected and serviced."
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: niue_yc.png
+  description: Yellow triangular burgee with a green outline of Niue marked 19° South and 169.55° West, and the black letters "NYC".
+  last-update: 2026-12-08
   last-validated: 2026-11-07
 - club:
   name: Hout Bay Yacht Club
@@ -24547,7 +24563,9 @@
   email: "office@cyc.co.uk"
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail, dinghy, rowing, paddle]
-  last-update: 2026-11-09
+  burgee: chichester_yc.png
+  description: Blue triangular burgee with a gold castle inside a double gold ring at the hoist.
+  last-update: 2026-12-08
   last-validated: 2026-11-07
 - club:
   name: Castle Cove Sailing Club
@@ -28131,7 +28149,9 @@
   address: "PO Box 5708, Annapolis, MD 21403"
   phone: "(410) 798-4098"
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: singles_on_sailboats.png
+  description: Triangular burgee, yellow with an orange-red horizontal band bearing black letters "S S" either side of a white oval with a black sailboat.
+  last-update: 2026-12-08
   last-validated: 2026-11-08
 - club:
   name: St. Mary's River Yacht Club
@@ -30176,7 +30196,9 @@
   founded: unknown
   website: https://whsc.ie/
   coordinates: [52.15, -6.99]
-  last-update: 2026-11-10
+  burgee: waterford_harbour_sc.png
+  description: Round blue badge with three striped blue sails in a white centre, the words "Waterford Harbour Sailing Club" and "Estd 1934" in white.
+  last-update: 2026-12-08
   last-validated: 2026-11-10
 - club:
   name: Dungarvan Harbour Sailing Club
@@ -33960,7 +33982,9 @@
   email: "secretaria@cvsi.org.ar"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-25
+  burgee: veleros_san_isidro.png
+  description: Triangular burgee divided diagonally light blue, white and light blue, with a black ship's wheel on the white band.
+  last-update: 2026-12-08
   last-validated: 2026-11-25
 - club:
   name: Club Náutico Olivos
@@ -36765,3 +36789,286 @@
   description: Blue triangular burgee with a white cross.
   last-update: 2026-12-07
   last-validated: 2026-12-07
+- club:
+  name: Real Club Náutico de Valencia
+  uuid: 0876c86e-34f6-470f-84c3-fb946c87ce29
+  city: Valencia
+  state: Valencian Community
+  country: Spain
+  founded: unknown
+  website: https://www.rcnv.es/
+  coordinates: [39.47, -0.38]
+  address: "Camino del Canal 91, 46024 Valencia"
+  phone: "+34 963 679 011"
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Real Club Náutico de Dénia
+  uuid: a71a4bf4-3f06-4a7c-a7a3-ae7af5acee43
+  city: Dénia
+  state: Valencian Community
+  country: Spain
+  founded: 1968
+  website: https://www.cndenia.es/
+  coordinates: [38.84, 0.11]
+  address: "Ctra. Dénia a Xàbia 1, 03700 Dénia (Alicante)"
+  phone: "+34 965 780 989"
+  email: "info@cndenia.es"
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Real Club Náutico de Gandia
+  uuid: c46c739f-0686-46ab-bee2-b55a506ad7c8
+  city: Gandia
+  state: Valencian Community
+  country: Spain
+  founded: unknown
+  website: https://www.nauticogandia.com/
+  coordinates: [38.97, -0.18]
+  address: "Passeig Marítim de Neptú 2, 46730 Gandia"
+  phone: "+34 962 841 050"
+  email: "info@nauticogandia.com"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail, dinghy, rowing]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Real Club Astur de Regatas
+  uuid: 733df92b-d0af-4074-8f61-c420107086b2
+  city: Gijón
+  state: Asturias
+  country: Spain
+  founded: 1911
+  website: https://www.rcar.es/
+  coordinates: [43.54, -5.66]
+  address: "Avenida de la Salle 2, 33201 Gijón"
+  phone: "+34 985 344 202"
+  email: "info@rcar.es"
+  focus: [racing, instruction, social]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Real Club Marítimo de Santander
+  uuid: 30ebac6a-e626-46c5-93df-bf57dc97d79c
+  city: Santander
+  state: Cantabria
+  country: Spain
+  founded: unknown
+  website: https://www.rcmsantander.com/
+  coordinates: [43.46, -3.81]
+  address: "Puerto Chico s/n, 39004 Santander"
+  phone: "+34 942 214 050"
+  email: "rcmsantander@rcmsantander.com"
+  focus: [racing, instruction, social]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Club Náutico de Jávea
+  uuid: b63ff094-3dc7-42eb-957f-b30a1be1d74c
+  city: Jávea
+  state: Valencian Community
+  country: Spain
+  founded: unknown
+  website: https://www.cnjavea.net/
+  coordinates: [38.79, 0.17]
+  address: "Muelle Norte s/n, 03730 Jávea"
+  phone: "+34 965 791 025"
+  email: "info@cnjavea.net"
+  focus: [cruising, instruction]
+  boat-types: [sail, dinghy, rowing]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Real Club Náutico de Calpe
+  uuid: e13fbf6d-7002-45ca-9a14-4f5ccd76b605
+  city: Calpe
+  state: Valencian Community
+  country: Spain
+  founded: unknown
+  website: https://www.rcnc.es/
+  coordinates: [38.64, 0.04]
+  address: "Avenida Puerto Pesquero s/n, 03710 Calpe"
+  focus: [instruction, youth]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Real Club Náutico de Castellón
+  uuid: 2ee4a3f5-8fac-4b60-b012-8a01f4b939d6
+  city: Castellón de la Plana
+  state: Valencian Community
+  country: Spain
+  founded: unknown
+  website: https://www.rcncastellon.es/
+  coordinates: [39.99, -0.05]
+  address: "Escollera de Poniente s/n, 12100 Castelló de la Plana"
+  phone: "+34 964 282 520"
+  email: "capitania@rcncastellon.es"
+  boat-types: [sail, dinghy, paddle]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Real Club Náutico de Laredo
+  uuid: 24ccbdb8-35a2-45d3-954f-c0cf6cb2416f
+  city: Laredo
+  state: Cantabria
+  country: Spain
+  founded: 1945
+  website: http://www.rcnlaredo.es/
+  coordinates: [43.41, -3.42]
+  address: "Avenida Emilio Caprile Poloni 1, 39770 Laredo"
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail, dinghy, windsurf, paddle]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Real Club Náutico de Motril
+  uuid: f1a97589-40f5-4fa1-94b8-e31174f3e651
+  city: Motril
+  state: Andalusia
+  country: Spain
+  founded: 1960
+  website: http://www.realclubnauticomotril.es/
+  coordinates: [36.75, -3.52]
+  address: "Muelle de Poniente s/n, 18600 Motril (Granada)"
+  phone: "+34 958 600 037"
+  email: "gerencia@realclubnauticomotril.es"
+  focus: [cruising, instruction, youth]
+  boat-types: [sail, dinghy, windsurf, paddle]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Malta Young Sailors Club
+  uuid: 2baf4903-cf16-46ab-991e-ffb4327661a3
+  city: St. Paul's Bay
+  country: Malta
+  founded: unknown
+  website: https://www.maltayoungsailors.com/
+  coordinates: [35.95, 14.40]
+  address: "Tax-Xama, St. Paul's Bay"
+  phone: "+356 7934 0740"
+  email: "info@maltayoungsailors.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Birzebbuga Sailing Club
+  uuid: 20d39dd3-a6ae-437a-a618-a0323956170f
+  city: Birżebbuġa
+  country: Malta
+  founded: unknown
+  website: https://bscsailing.club/
+  coordinates: [35.83, 14.53]
+  focus: [racing, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Vikings Sailing Club
+  uuid: 689ddae2-62b6-4eec-bbb9-9dd3bb9fb921
+  city: Floriana
+  country: Malta
+  founded: 1984
+  website: https://www.vikings.mt/
+  coordinates: [35.89, 14.51]
+  address: "Xatt it-Tiben, Floriana"
+  email: "sailing@vikings.mt"
+  focus: [racing, social, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Malta Cruising Club
+  uuid: adf26af6-9aa7-4b77-ac75-13e08e46d170
+  country: Malta
+  founded: 2005
+  website: https://maltacruisingclub.org/
+  email: "info@maltacruisingclub.org"
+  focus: [cruising, social]
+  boat-types: [sail, power]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Taal Lake Yacht Club
+  uuid: 93475971-46f3-4576-975b-a2a83ac28e61
+  city: Talisay
+  state: Batangas
+  country: Philippines
+  founded: unknown
+  website: https://tlyc.com/
+  coordinates: [14.10, 121.02]
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, multihull, paddle]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Nagawicka Lake Yacht Club
+  uuid: 4ea8fbc9-9164-40b4-a972-d9894b721399
+  city: Delafield
+  state: Wisconsin
+  country: USA
+  founded: 1895
+  website: https://sailnlyc.sportngin.com/
+  coordinates: [43.06, -88.40]
+  phone: "262-367-8863"
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Lauderdale Lakes Sailing Club
+  uuid: 8659d78b-8e32-4926-8b02-56651d4f6b47
+  state: Wisconsin
+  country: USA
+  founded: unknown
+  website: https://sites.google.com/view/lauderdalesailingclub/home
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Coasters Harbor Navy Yacht Club
+  uuid: c298f2e2-e236-40b5-a688-4b38927c39aa
+  city: Newport
+  state: Rhode Island
+  country: USA
+  founded: unknown
+  website: https://chnyc.us/
+  coordinates: [41.51, -71.32]
+  address: "17 Perry Road, US Naval Station Newport, Newport, RI 02841"
+  phone: "401-841-3283"
+  vhf: "9"
+  focus: [racing, cruising, instruction, social]
+  type: [military]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: Twenty Hundred Club
+  uuid: 9d51d602-2667-4a8d-9edd-3a7ed8c75bdc
+  city: Middletown
+  state: Rhode Island
+  country: USA
+  founded: unknown
+  website: https://twentyhundredclub.org/
+  coordinates: [41.55, -71.29]
+  email: "info@twentyhundredclub.org"
+  focus: [racing, social]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08
+- club:
+  name: URI Sailing Club
+  uuid: 149f37c0-dc55-431f-bb2c-118f8eb37551
+  city: Wakefield
+  state: Rhode Island
+  country: USA
+  founded: unknown
+  website: https://web.uri.edu/campusrec/sailing/sailing-club/
+  coordinates: [41.44, -71.50]
+  focus: [instruction, social]
+  type: [collegiate]
+  boat-types: [sail, paddle]
+  last-update: 2026-12-08
+  last-validated: 2026-12-08

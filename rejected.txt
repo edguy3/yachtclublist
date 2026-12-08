@@ -1,7 +1,7 @@
 151 Riccione	not a club (school, charter or business)	151riccione.com
 700 Yacht Club	site unreachable	700yachtclub.com
 Abaco Club	not a club (school, charter or business)	theabacoclub.com
-Abanico Yacht Club	site unreachable	abanicoyachtclub.com
+Abanico Yacht Club	now a restaurant and bar open to the public	abanicoyachtclub.com
 Able Sail	not a club (school, charter or business)	www.ablesail.ca/support.html
 Abu Dhabi Sailing & Yacht Club	site parked, hijacked or broken	adsyc.ae
 Admirals Annapolis Yacht Club	site parked, hijacked or broken	aaycmaryland.com
@@ -57,7 +57,7 @@ Baldwin Harbor Yacht Club (Freeport, NY)	searched, no website found; may be clos
 Baltimore Annapolis Sailing Club	site unreachable	mdsailing.com
 Baltimore City Yacht Association	site parked, hijacked or broken	bcya.com
 Barnegat Bay Sailing School	not a club (school, charter or business)	www.barnegatbaysailing.com
-Barnum Bay Yacht Club	site parked, hijacked or broken	www.barnumbayyachtclub.com
+Barnum Bay Yacht Club	searched, no website found	
 Barrie Yacht Club	site unreachable	byc.on.ca
 Base Nautique de l'Ouest	searched, no website found	
 Base Nautique des Mascareignes	searched, no website found	
@@ -165,15 +165,16 @@ Club de Yates Valdivia	site unreachable	clubdeyatesvaldivia.cl
 Club de Yates y Pesca de Panama	site unreachable	clubdeyates.com.pa
 Club del Mare	site unreachable	clubdelmare.isoladelba.it
 Club Habana	no official site found	clubhabana.com
+Club Marítimo de Luanco	site parked, hijacked or broken	maritimoluanco.com
+Club Marítimo Luarca	only a blog abandoned in 2012	clubmaritimoluarca.blogspot.com
 Club Nautico Colon	searched, no website found	
 Club Nautico de Barbate	site unreachable	cnbarbate.es
 Club Nautico de Montevideo	site unreachable	clubnautico.com.uy
-Club Nautico de Motril	site unreachable	realclubnauticomotril.com
 Club Nautico de Porto Cristo	site parked, hijacked or broken	cnportocristo.com
 Club Nautico de Santo Domingo	site unreachable	clubnauticosd.com
 Club Nautico de Sevilla	site unreachable	nauticosevilla.es
 Club Nautico Deportivo de Ribeira – Santa Uxia de Ribeira	site unreachable	nauticoribeira.com
-Club Nautico do Caraminal	site unreachable	muport.es
+Club Nautico do Caraminal	muport.es is the marina operator's site, not the club's	muport.es
 Club Nautico Haina	site unreachable	clubnauticohaina.com&
 Club Nautico of San Andres	site unreachable	clubnauticosai.org
 Club Nautico Orinoco	only an unofficial Facebook page	
@@ -199,7 +200,6 @@ Clube de Vela de Lagos	site unreachable	cvlagos.org
 Clube Naval da Horta	site unreachable	cnhorta.org
 Clube Naval de Portimao	site unreachable	clubenavaldeportimao.pt
 Coastal Carolina Sailing School	not a club (school, charter or business)	www.ccsailingschool.com
-Coasters Harbor Navy Yacht Club	site unreachable	chnyc.us
 Coffs Harbour Yacht Club	site parked, hijacked or broken	whoops.memberjungle.com
 Cofradía Náutica de Frutillar	searched, no website found	
 College Point Yacht Club	site unreachable	collegepointyc.com
@@ -212,9 +212,11 @@ Conroe Yacht Club	site unreachable	conroeyc.com
 Convair Sailing Club	site unreachable	convair.org
 Cook Bay Yacht Club	site unreachable	cookbayyachtclub.ca
 Cooking Lake Sail Club	site unreachable	cookinglakesailclub.ca
+Corinthia Yacht Club	not a club (school, charter or business)	corinthiayachtclub.qa
 Corinthian Yacht Club of Philadelphia	site parked, hijacked or broken	corinthianyachtclub.clubhouseonline-e3.com
 Corinthian Yacht Club of Portland	searched, no website found	
 Cortez Yacht Club	site unreachable	cortezyachtclub.wixsite.com
+Costa Rica Sailing Center	not a club (school, charter or business)	costaricasailing.com
 Courtown Sailing Club	site unreachable	courtownsailingclub.com
 Cove Yacht Club	no website listed	
 Cowes Combined Clubs	site unreachable	cowesbusiness.org.uk
@@ -253,6 +255,7 @@ Dnipro Cruising Yacht Club	site unreachable	club-dnipro.io.ua
 Dobroyd Aquatic Club	site unreachable	sydney.dialix.oz.au
 Dobson Yacht Club	site unreachable	dobsonyachtclub.ca
 Dog Town Yacht Club	site unreachable	dtyc.org
+Doha Marine Sports Club	Instagram only	
 Doha Sailing Club	searched, no website found	
 Dominica Yacht Club	site parked, hijacked or broken	dominicayachtclub.com
 Down Cruising Club	site unreachable	www.downcruisingclub.co.uk
@@ -436,6 +439,7 @@ Kuivižu Jahtklubs	not a club (school, charter or business)	kapteinuosta.lv
 Kuwait Sea Sport Club	national sports body, not a club	
 L'Union Nationale pour la Course au Large (closed)	not a club (school, charter or business)	
 Lac Deschênes Sailing Club	site unreachable	clal.ca
+Lac La Belle Yacht Club	searched, no website found	
 Lae Yacht Club	site parked, hijacked or broken	laeyachtclub.com.pg
 Lafayette Sailing Club	site unreachable	lafayettesailingclub.org
 Laguna Yacht Club	no website listed	
@@ -460,6 +464,7 @@ Lake Pueblo Sailing Club	site unreachable	lakepueblosailingclub.org
 Lake Region Sailing Club	searched, no website found	
 Lake St. Clair Sailing School	not a club (school, charter or business)	www.lakestclairsailingschool.com
 Lake Waconia Yacht Club	site parked, hijacked or broken	lwyc.org
+Lake Wissota Yacht Club	searched, no website found	
 Lakr Champlain Community Center	not a club (school, charter or business)	communitysailingcenter.org
 Land's End Sailing School	not a club (school, charter or business)	www.landsend.bc.ca
 Landmark Yacht Club	site unreachable	landmarkyc.com
@@ -498,6 +503,7 @@ Manhattan Sailing School	not a club (school, charter or business)	sailmanhattan.
 Mar Marine Yacht Club (Río Dulce, Guatemala)	not a club (school, charter or business)	marmarine.com
 Margate Yacht Club	site unreachable	margateyachtclub.org
 Marina del Sol	not a club (school, charter or business)	marinadelsolph.com/yacht-club
+Marina del Sol Yacht Club	not a club (school, charter or business)	marinadelsolph.com
 Marina Sailing, Channel Islands	not a club (school, charter or business)	www.marinasailing.com
 Marina Sailing, Long Beach	not a club (school, charter or business)	www.marinasailing.com
 Marina Sailing, Marina del Rey	not a club (school, charter or business)	www.marinasailing.com
@@ -639,6 +645,7 @@ Pickwick Sailing and Cruising Association	site parked, hijacked or broken	pickwi
 Pictou Yacht Club	site unreachable	pictouyachtclub.ca
 Pinda Nautica Yacht Club	site unreachable	pindaiateclube.org.br
 Pinedale Boat Club (Pinedale, WY)	club inactive since 2018; regatta now run by Pinedale Lions Club	pinedaleonline.com
+Pineview Yacht Club	searched, no website found	
 Planet Hope (PHLAS Sailing)	not a club (school, charter or business)	www.planet-hope.org
 Pleasant Harbour Yacht Club	site unreachable	pleasantharboryc.net
 Point Lookout Yacht Club	no website listed	
@@ -660,7 +667,7 @@ Prince William Sound Yacht Club	no website listed
 Prospect Bay Yacht Club	site parked, hijacked or broken	www.pbyc.info
 Prouts Neck Yacht Club	no website listed	
 Prouts Neck Yacht Club (Prouts Neck, ME)	searched, no website found	
-Punta Fuego Yacht Club	no website listed	
+Punta Fuego Yacht Club	not a club (school, charter or business)	clubpuntafuego.com.ph
 Pymatuning Sailing Club	site unreachable	sites.google.com/site/pymatuningsailingclub
 Qingdao International Yacht Club	searched, no website found	
 Qingdao Maywind Yacht Club (Qingdao, China)	searched, no website found	
@@ -676,10 +683,9 @@ Ras Al Hamra Boat Club	site unreachable	rahbc.com
 Ras Al Khaimah Sailing Association	site parked, hijacked or broken	raksa.org
 Ready About Sailing	not a club (school, charter or business)	www.readyaboutsailing.com
 Real Club Nautico Arenal	site unreachable	ccnarenal.com
-Real Club Nautico de Denia	site unreachable	cndenia.es
 Real Club Nautico de Santander	site unreachable	rcnsantander.com
-Real Club Nautico de Valencia	site unreachable	rcnv.es
-Real Club Nautico Gandia	site unreachable	rcngandia.com
+Real Club Náutico de Algeciras	searched, no website found	
+Real Club Náutico de La Línea	searched, no website found	
 Red Bay Marina and Yacht Club	site unreachable	redbaymarina.com
 Red Brook Harbor Yacht Club	site unreachable	rbhyc.com
 Red Eye Yacht Club	site parked, hijacked or broken	www.reyc.org
