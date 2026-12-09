@@ -7548,7 +7548,9 @@
   ownership: non-profit
   focus: [racing, cruising]
   boat-types: [sail, power]
-  last-update: 2026-11-09
+  burgee: anacapa_yc.png
+  description: Pennant divided by a wavy line, white over navy blue, with an arched letter A counterchanged across the line, navy above and white below.
+  last-update: 2026-12-09
   last-validated: 2026-11-07
 - club:
   name: Anchor Yacht Club
@@ -9767,7 +9769,9 @@
   coordinates: [42.38477, -76.87307]
   focus: [racing, social]
   boat-types: [sail, power]
-  last-update: 2026-11-08
+  burgee: finger_lakes_yc.png
+  description: Swallowtail divided horizontally, green over blue, with yellow letters FL on the green and YC on the blue.
+  last-update: 2026-12-09
   last-validated: 2026-11-07
 - club:
   name: Fishing Bay Yacht Club
@@ -11701,7 +11705,9 @@
   phone: "(216) 432-3270"
   focus: [youth, social]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: lakeside_yc.png
+  description: Blue pennant with a red triangle from the middle of the hoist to the point, bearing the white letters LYC.
+  last-update: 2026-12-09
   last-validated: 2026-11-07
 - club:
   name: Langley Yacht Club
@@ -15845,7 +15851,9 @@
   focus: [racing, cruising, youth, social]
   type: [corinthian]
   boat-types: [sail, power, dinghy]
-  last-update: 2026-11-08
+  burgee: south_coast_corinthian_yc.png
+  description: Blue pennant with a white-edged red cross set toward the hoist, its arm running out to the point, and a white anchor in the upper hoist.
+  last-update: 2026-12-09
   last-validated: 2026-11-07
 - club:
   name: South Haven Yacht Club
@@ -16067,7 +16075,9 @@
   website: https://www.stonybrookyachtclub.org/
   coordinates: [40.92064, -73.15047]
   email: "office@stonybrookyachtclub.org"
-  last-update: 2026-11-09
+  burgee: stony_brook_yc.png
+  description: Navy blue pennant with a red border and a white diamond at the hoist.
+  last-update: 2026-12-09
   last-validated: 2026-11-07
 - club:
   name: Subic Bay Yacht Club
@@ -23723,7 +23733,9 @@
   phone: "(843) 795-6060"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy, paddle]
-  last-update: 2026-11-08
+  burgee: james_island_yc.png
+  description: Navy blue pennant with a white chevron pointing toward the fly.
+  last-update: 2026-12-09
   last-validated: 2026-11-07
 - club:
   name: Gosport Cruising Club
@@ -28955,7 +28967,9 @@
   coordinates: [32.69, -117.18]
   address: "30 N Caribe Cay Blvd, Coronado, CA 92118"
   phone: "(619) 429-0133"
-  last-update: 2026-11-09
+  burgee: coronado_cays_yc.png
+  description: Royal blue pennant with a white flying seagull.
+  last-update: 2026-12-09
   last-validated: 2026-11-09
 - club:
   name: Coronado Yacht Club
@@ -30055,7 +30069,9 @@
   founded: unknown
   website: https://www.ycbg.de/
   coordinates: [52.42, 13.57]
-  last-update: 2026-11-09
+  burgee: ycbg_berlin_grunau.png
+  description: White pennant with blue horizontal stripes and a blue border, and a white triangular sail outlined in blue at the hoist.
+  last-update: 2026-12-09
   last-validated: 2026-11-09
 - club:
   name: Yachtclub Möhnesee
@@ -31710,7 +31726,9 @@
   coordinates: [41.68, -82.81]
   address: "1679 Fox Road, Middle Bass, OH 43446"
   vhf: "9"
-  last-update: 2026-11-16
+  burgee: middle_bass_island_yc.png
+  description: Blue swallowtail with three white outline fish standing upright side by side, the middle one topped by a red rosette with a white centre.
+  last-update: 2026-12-09
   last-validated: 2026-11-16
 - club:
   name: Put-in-Bay Yacht Club
@@ -32765,7 +32783,9 @@
   email: "info@csyc.org"
   focus: [racing, cruising, instruction, social]
   boat-types: [sail, keelboat, dinghy]
-  last-update: 2026-11-19
+  burgee: colorado_sail_yc.png
+  description: Navy blue pennant with a white horizontal stripe running from the hoist toward the fly, and a red C around a yellow disc at the hoist, after the Colorado state flag.
+  last-update: 2026-12-09
   last-validated: 2026-11-19
 - club:
   name: Salty Dog Sailing Club
@@ -32866,7 +32886,9 @@
   email: "info@iop.gr"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy, keelboat]
-  last-update: 2026-11-20
+  burgee: iop_piraeus.png
+  description: Navy blue pennant with a yellow eight-pointed compass star at the hoist.
+  last-update: 2026-12-09
   last-validated: 2026-11-20
 - club:
   name: Sailing Club of Thessaloniki
@@ -35080,7 +35102,9 @@
   founded: 1951
   website: https://www.yakimavalleyboatclub.org/
   coordinates: [46.65, -121.13]
-  last-update: 2026-11-30
+  burgee: yakima_valley_bc.png
+  description: White swallowtail with a maroon Y above a V at the hoist and a red apple in the fly.
+  last-update: 2026-12-09
   last-validated: 2026-11-30
 - club:
   name: Koninklijke Yacht Club Nieuwpoort
@@ -37072,3 +37096,164 @@
   boat-types: [sail, paddle]
   last-update: 2026-12-08
   last-validated: 2026-12-08
+- club:
+  name: Marmara Yelken Spor Kulübü
+  uuid: 3a48511f-ed36-4514-a0f2-bd935b8b83ae
+  city: Istanbul
+  state: Istanbul
+  country: Turkey
+  founded: unknown
+  website: https://marmarayelken.org.tr/
+  coordinates: [40.96, 29.06]
+  address: "Caddebostan, Galippaşa Cami Sok. No:17, 34728 Kadıköy/İstanbul"
+  phone: "+90 216 355 48 13"
+  email: "myk@marmarayelken.org.tr"
+  focus: [instruction, youth]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09
+- club:
+  name: Marina Dragos Yelken İhtisas Spor Kulübü
+  uuid: 047a9eaf-ac31-4f44-a063-030eb3ab127e
+  city: Istanbul
+  state: Istanbul
+  country: Turkey
+  founded: 1998
+  website: https://marinadragos.org/
+  coordinates: [40.90, 29.15]
+  address: "Orhantepe Mahallesi, Çetin Emeç Bulvarı, Sahil Yolu Tekel İskelesi Yanı No: 16, 34865 Kartal, İstanbul"
+  phone: "+90 216 489 48 22"
+  email: "info@marinadragos.org"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09
+- club:
+  name: Çeşmealtı Windsurf ve Yelken Kulübü
+  uuid: dc4affcd-40f3-4829-88aa-f975aab064f5
+  city: Urla
+  state: İzmir
+  country: Turkey
+  founded: unknown
+  website: http://www.cesmealtiwindsurf.com/
+  coordinates: [38.30, 26.62]
+  address: "Yalı Cad. No: 65, Çeşmealtı, Urla, İzmir"
+  focus: [instruction]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09
+- club:
+  name: Arkas Çeşme Yelken Spor Kulübü
+  uuid: 7bd754ef-9eaf-444d-8ac8-a5b75ff1883d
+  city: Çeşme
+  state: İzmir
+  country: Turkey
+  founded: unknown
+  website: https://www.arkascesmeyelken.org/
+  coordinates: [38.31, 26.37]
+  address: "Yıldız Burnu, 5253 Sokak No: 6/A, Ilıca, Çeşme, İzmir"
+  phone: "+90 552 038 13 18"
+  email: "bilgi@arkascesmeyelken.org"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09
+- club:
+  name: Foça Yelken İhtisas Kulübü
+  uuid: 05c8dd8c-a037-48bb-a072-0347dde8a1e1
+  city: Foça
+  state: İzmir
+  country: Turkey
+  founded: 1990
+  website: https://fyik.org/
+  coordinates: [38.67, 26.75]
+  phone: "+90 530 301 65 75"
+  email: "info@fyik.org.tr"
+  focus: [instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09
+- club:
+  name: Gökova Yelken Spor Kulübü
+  uuid: 30bda250-3467-49e5-bc07-877b75770bc6
+  city: Marmaris
+  state: Muğla
+  country: Turkey
+  founded: unknown
+  website: https://www.gokovayelken.com/
+  coordinates: [36.85, 28.27]
+  address: "Karaca Mah. Söğüt Sok. No 104, Marmaris, Muğla"
+  phone: "+90 252 465 51 47"
+  email: "info@gokovayelken.com"
+  boat-types: [sail]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09
+- club:
+  name: Yalıkavak Yelken Kulübü
+  uuid: c7decf58-aa78-4f40-b999-0b186cdc0951
+  city: Yalıkavak
+  state: Muğla
+  country: Turkey
+  founded: 2006
+  website: https://yalikavakyelken.com/
+  coordinates: [37.10, 27.29]
+  email: "info@yalikavakyelken.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09
+- club:
+  name: Samsun Yelken Kulübü
+  uuid: ff620700-fec9-446e-b840-3828a11cb104
+  city: Samsun
+  state: Samsun
+  country: Turkey
+  founded: 1961
+  website: https://www.samsunyelken.org.tr/
+  coordinates: [41.29, 36.33]
+  address: "Cedit Mah. Atatürk Bulv. No:67, İlkadım, Samsun"
+  phone: "+90 362 445 15 15"
+  email: "info@samsunyelken.org.tr"
+  boat-types: [sail]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09
+- club:
+  name: Lake Bluff Yacht Club
+  uuid: 5cd5deb4-daf8-47ca-a036-bd2208e192b6
+  city: Lake Bluff
+  state: Illinois
+  country: USA
+  founded: unknown
+  website: https://www.lakebluffyachtclub.org/
+  coordinates: [42.28, -87.83]
+  email: "lakebluffyachtclub@gmail.com"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, paddle]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09
+- club:
+  name: Lake Forest Yacht Club
+  uuid: db0a8004-2338-4733-9122-1ba168509320
+  city: Lake Forest
+  state: Illinois
+  country: USA
+  founded: unknown
+  website: https://lfyc.clubexpress.com/
+  coordinates: [42.26, -87.84]
+  focus: [social]
+  boat-types: [sail]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09
+- club:
+  name: Illinois Sailing
+  uuid: 83c0d46e-2567-4806-9263-2aaec50cf910
+  city: Urbana
+  state: Illinois
+  country: USA
+  founded: unknown
+  website: https://one.illinois.edu/IllinoisSailing/
+  coordinates: [40.11, -88.21]
+  focus: [instruction, racing]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-09
+  last-validated: 2026-12-09

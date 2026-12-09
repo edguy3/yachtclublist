@@ -91,12 +91,14 @@ Blue Marsh Sailing Association	site parked, hijacked or broken	bluemarshsailing.
 Blue Pacific Yachting	not a club (school, charter or business)	www.bluepacificboating.com
 Blue Water Sailing School	not a club (school, charter or business)	www.bwss.com
 Bocas Yacht Club & Marina	not a club (school, charter or business)	
+Bodrum Açıkdeniz Yelken Kulübü	site unreachable	bayk.org.tr
 Bohicket Yacht Club	not a club (school, charter or business)	bohicket.com
 Bonaire Sailing Club	site parked, hijacked or broken	bonairesailingclub.org
 Bonneville School of Sailing	not a club (school, charter or business)	www.bonnevillesailing.com
 Bora Bora Yacht Club	site unreachable	boraborayachtclub.net
 Boston Public Sailing	site unreachable	bostonpublicsailing.org
 Bow to Stern Sailing School	not a club (school, charter or business)	learnsailing.com
+Branched Oak Yacht Club	searched, no website found	
 Brazos Sailing Club	site unreachable	brazossailing.org
 Breton Woods Yacht Club (Breton Woods, NJ)	searched, no website found	
 British Boat Club	searched, no website found	
@@ -183,6 +185,7 @@ Club Nautico Puerto Colon	site unreachable	cnpuertocolon.org
 Club Nautico San Isidro	site unreachable	cnsi.com.ar
 Club Nautique	site unreachable	www.clubnautique.net
 Club Nautique de Casablanca	booking app only, no club site	club-nautique-de-casablanca.wkti.app
+Club Nautique de Hammam Sousse	searched, no website found	
 Club Nautique de Pointe d'Esny	searched, no website found	
 Club Nautique Hellénique d'Alexandrie	searched, no website found	
 Club Nautique Plage de Rabat	not a club (school, charter or business)	cnprrabat.my.canva.site
@@ -410,6 +413,7 @@ Joseph Conrad Yacht Club	site parked, hijacked or broken	www.jcycchicago.com
 Jumbles Sailing Club	site unreachable	jumbles.org.uk
 Junior Sailing Academy Bequia	searched, no website found	
 Jupiter Yacht Club	not a club (school, charter or business)	jycmarina.com
+Kalamış Yelken Kulübü	site unreachable	kalamisyelken.com.tr
 Kalpitiya Windsports Club	searched, no website found	
 Kampot Yacht Club	not a club (restaurant)	facebook.com/kampotyachtclub
 Kangaroo Island Yacht Club	site unreachable	nexus.edu.au
@@ -885,6 +889,7 @@ Swan Creek Yacht Club (Rock Hall, MD)	searched, no website found
 Swan Yacht Club (East Patchogue, NY)	searched, no website found	
 Swannsborough Yacht Club	site unreachable	swannsboroughyachtclub.com
 Swansea Yacht & Sub-Aqua Club	site unreachable	sysac.org.uk
+Sæfari (Ísafjörður)	searched, no website found	
 Tahiti Yacht Club	site parked, hijacked or broken	tahitiyachtclub.com
 Tahoe Sailing School	not a club (school, charter or business)	www.tahoe-sailing.com
 Tahoe Sierra Yacht Club	site unreachable	tahoesierrayachtclub.com
