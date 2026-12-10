@@ -7486,7 +7486,9 @@
   focus: [cruising, social]
   guest-moorings: "Docking for reciprocal club members, as space allows; guest berthing fees after 72 hours."
   boat-types: [sail, power, rowing, paddle]
-  last-update: 2026-11-08
+  burgee: aeolian_yc.png
+  description: Red triangular burgee with a diagonal navy blue band from the upper hoist carrying three white stars.
+  last-update: 2026-12-10
   last-validated: 2026-11-07
 - club:
   name: Allatoona Yacht Club
@@ -11462,7 +11464,9 @@
   ownership: non-profit
   focus: [racing, youth, social]
   boat-types: [sail, power, dinghy, multihull]
-  last-update: 2026-11-09
+  burgee: lake_arrowhead_yc.png
+  description: Blue triangular burgee with a white chevron pointing to the hoist, a blue arrowhead on the white near the hoist.
+  last-update: 2026-12-10
   last-validated: 2026-11-07
 - club:
   name: Lake Belton Yacht Club
@@ -15916,7 +15920,9 @@
   coordinates: [44.31024, -73.35086]
   focus: [racing]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-08
+  burgee: split_rock_yc.png
+  description: Blue triangular burgee with a red Scandinavian cross edged in white.
+  last-update: 2026-12-10
   last-validated: 2026-11-07
 - club:
   name: Spring Cove Yacht Club
@@ -22091,7 +22097,9 @@
   focus: [racing, instruction, youth, social]
   guest-moorings: "No open transient slips."
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: macatawa_bay_yc.png
+  description: Red triangular burgee with a large white diamond near the hoist, surrounded by four small white diamonds.
+  last-update: 2026-12-10
   last-validated: 2026-11-07
 - club:
   name: Prairie Harbor Yacht Club
@@ -22997,7 +23005,9 @@
   email: "info@zyc.co.za"
   focus: [social]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: zululand_yc.png
+  description: Triangular burgee with a black hoist triangle bearing a white pelican, yellow above, red below and blue at the fly.
+  last-update: 2026-12-10
   last-validated: 2026-11-07
 - club:
   name: Walvis Bay Yacht Club
@@ -23088,7 +23098,9 @@
   email: "info@nelsonyachtclub.org.nz"
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail, dinghy, keelboat, windsurf]
-  last-update: 2026-11-09
+  burgee: nelson_yc.png
+  description: Blue triangular burgee with a yellow Scandinavian cross offset toward the hoist and a red square at its centre.
+  last-update: 2026-12-10
   last-validated: 2026-11-07
 - club:
   name: Otago Yacht Club
@@ -29452,7 +29464,9 @@
   coordinates: [38.72, -9.14]
   phone: "+351 213 469 354"
   email: "info@clubenavaldelisboa.pt"
-  last-update: 2026-11-09
+  burgee: clube_naval_de_lisboa.png
+  description: Red triangular burgee edged in gold with a black cross, a gold anchor and the white shield of Portugal with five blue escutcheons at the crossing.
+  last-update: 2026-12-10
   last-validated: 2026-11-09
 - club:
   name: Clube de Vela Atlântico
@@ -30748,7 +30762,9 @@
   coordinates: [13.14, 123.75]
   address: "Legazpi Boulevard, Legazpi City, Albay"
   email: "info@albayyachtclub.org"
-  last-update: 2026-11-11
+  burgee: albay_ysc.png
+  description: Blue triangular burgee with a white pall (Y) and a small blue roundel in the white at the hoist.
+  last-update: 2026-12-10
   last-validated: 2026-11-11
 - club:
   name: Layag Bugsay Dabaw
@@ -31635,7 +31651,9 @@
   founded: unknown
   website: https://www.bayboatclub.org/
   coordinates: [41.48, -81.92]
-  last-update: 2026-11-16
+  burgee: bay_boat_club.png
+  description: Navy blue swallowtail pennant with the white letters "BBC".
+  last-update: 2026-12-10
   last-validated: 2026-11-16
 - club:
   name: Conneaut Boat Club
@@ -32400,7 +32418,9 @@
   email: "info@jk3maj.hr"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy, keelboat]
-  last-update: 2026-11-19
+  burgee: jk_3_maj.png
+  description: Triangular burgee quartered blue and white, white over blue at the hoist and blue over white at the fly, with a white sail outlined at the hoist.
+  last-update: 2026-12-10
   last-validated: 2026-11-19
 - club:
   name: Jedriličarski klub Zenta
@@ -33851,7 +33871,9 @@
   email: "info.neusesailingassociation@gmail.com"
   focus: [cruising, social]
   boat-types: [sail]
-  last-update: 2026-11-24
+  burgee: neuse_sa.png
+  description: Red triangular burgee with a white heading at the hoist and the white letters "NSA".
+  last-update: 2026-12-10
   last-validated: 2026-11-24
 - club:
   name: Sailing Club of Oriental
@@ -34823,7 +34845,9 @@
   address: "Leopard's Cove, Msasani Bay, Dar es Salaam"
   phone: "+255 22 260 0137"
   email: "office@daryachtclub.co.tz"
-  last-update: 2026-11-29
+  burgee: dar_es_salaam_yc.png
+  description: Navy blue triangular burgee with a white dhow under lateen sail.
+  last-update: 2026-12-10
   last-validated: 2026-11-29
 - club:
   name: Tanga Yacht Club
@@ -37257,3 +37281,267 @@
   boat-types: [sail]
   last-update: 2026-12-09
   last-validated: 2026-12-09
+- club:
+  name: Narva-Jõesuu Jahtklubi
+  uuid: 5b03d51f-3b4e-4dd4-bf19-50c9630a461b
+  city: Narva-Jõesuu
+  state: Ida-Viru County
+  country: Estonia
+  founded: unknown
+  website: https://njjahtklubi.ee/
+  coordinates: [59.4598, 28.0565]
+  address: "Kalda 20, Narva-Jõesuu"
+  phone: "+372 5569 9195"
+  email: "info@njjahtklubi.ee"
+  focus: [instruction]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Toila Jahtklubi
+  uuid: 7c416b34-aefb-4667-932e-14fae1f6a9b2
+  city: Toila
+  state: Ida-Viru County
+  country: Estonia
+  founded: unknown
+  website: https://www.facebook.com/toila.jahtklubi/
+  coordinates: [59.42, 27.51]
+  address: "Sadama tee 2/1, Toila alevik, Toila vald, 41702 Ida-Virumaa"
+  email: "toilajahtklubi@gmail.com"
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Hara Seilamise Selts
+  uuid: 6c81f5fb-8d97-4446-8624-c9068ea942ed
+  city: Hara
+  state: Harju
+  country: Estonia
+  founded: 2018
+  website: https://harasadam.ee/seilamise-selts/
+  coordinates: [59.59, 25.62]
+  address: "Hara sadam, Hara küla, Kuusalu vald, 74810 Harjumaa"
+  email: "selts@harasadam.ee"
+  focus: [instruction, racing, youth]
+  boat-types: [dinghy]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Sailing Club of the Chesapeake
+  uuid: 251ebd39-af28-4481-ae7f-c81b8f8f277e
+  city: Annapolis
+  state: Maryland
+  country: USA
+  founded: 1944
+  website: https://scc1944.clubexpress.com/
+  coordinates: [38.98, -76.49]
+  address: "P.O. Box 4337, Annapolis, MD 21403"
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Indian Landing Boat Club
+  uuid: ff027cd2-c301-41d1-b9c5-b55a85240384
+  city: Millersville
+  state: Maryland
+  country: USA
+  founded: 1906
+  website: http://www.indianlandingboatclub.com/
+  coordinates: [39.06, -76.62]
+  focus: [social, youth]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Kent Island Racing Fleet
+  uuid: d0dbe36f-60c2-425c-bc6a-f7aff1fabd02
+  city: Stevensville
+  state: Maryland
+  country: USA
+  founded: 2001
+  website: http://kentislandsailing.org/
+  coordinates: [38.98, -76.32]
+  email: "kentislandsailing@gmail.com"
+  focus: [racing]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Chesapeake Shorthanded Sailing Society
+  uuid: 63e94eb7-83a4-49d4-9616-f723158f1ac8
+  state: Maryland
+  country: USA
+  founded: unknown
+  website: https://chesss.clubexpress.com/
+  email: "info@chbaysss.org"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Baltimore Area Boardsailing Association
+  uuid: 0f331e0a-6253-49ed-8978-aa116a5473e4
+  city: Baltimore
+  state: Maryland
+  country: USA
+  founded: unknown
+  website: http://windsurfbaba.org/
+  coordinates: [39.29, -76.61]
+  boat-types: [windsurf]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Cerritos Bahia Yacht Club
+  uuid: 6b73eaf9-9765-4e89-8d80-f3324ce304bb
+  city: Long Beach
+  state: California
+  country: USA
+  founded: unknown
+  website: http://www.cerritosbahiayachtclub.com/
+  coordinates: [33.75, -118.11]
+  address: "6291 E. Pacific Coast Highway, Long Beach, CA 90803"
+  phone: "(310) 995-9206"
+  email: "cbyc90803@gmail.com"
+  focus: [cruising, social]
+  boat-types: [power, sail]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Challenged Sailors San Diego
+  uuid: adbba3f3-6135-4a13-aa51-ba378c5aaca0
+  city: San Diego
+  state: California
+  country: USA
+  founded: unknown
+  website: https://challengedsailors.org/
+  coordinates: [32.72, -117.17]
+  boat-types: [sail]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Channel Islands Women's Sailing Association
+  uuid: 884c32fe-7b9d-4e44-b9a4-7d07cf66a668
+  city: Oxnard
+  state: California
+  country: USA
+  founded: 2010
+  website: https://ciwsa.net/
+  coordinates: [34.17, -119.22]
+  focus: [social, racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Cortez Racing Association
+  uuid: 59166dc6-68fc-4713-b185-8a761b26e5de
+  city: San Diego
+  state: California
+  country: USA
+  founded: unknown
+  website: http://cortezracing.com/
+  coordinates: [32.72, -117.17]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Harbour Island Yacht Club
+  uuid: 832a4c69-d099-47d4-99bc-6f68c8e00ed7
+  city: Oxnard
+  state: California
+  country: USA
+  founded: 1994
+  website: http://harbourislandyc.com/
+  coordinates: [34.17, -119.22]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Long Beach Singles Yacht Club
+  uuid: fd0560a8-7aaf-4996-8417-b0233fd0b98c
+  city: Long Beach
+  state: California
+  country: USA
+  founded: unknown
+  website: http://lbsyc.org/
+  coordinates: [33.77, -118.19]
+  focus: [social, instruction]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Long Beach Women's Sailing Association
+  uuid: c3a5b85d-5f11-47a6-aa50-40758cdc05cd
+  city: Long Beach
+  state: California
+  country: USA
+  founded: unknown
+  website: https://www.lbwsa.com/
+  coordinates: [33.77, -118.19]
+  focus: [social]
+  boat-types: [sail]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Navy Yacht Club San Diego
+  uuid: f332804a-9f7d-45fe-8ed5-7bd09d1e3e1d
+  city: Coronado
+  state: California
+  country: USA
+  founded: 1964
+  website: https://www.nycsd.club/
+  coordinates: [32.68, -117.18]
+  address: "Fiddler's Cove Marina, PO Box 182111, Coronado, CA 92178"
+  focus: [racing, social]
+  type: [military]
+  boat-types: [sail]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Newport Harbor Elks Yacht Club
+  uuid: 8df36247-854c-4d42-a4ad-7ddef14690dd
+  city: Newport Beach
+  state: California
+  country: USA
+  founded: unknown
+  website: https://nheyc1767.com/
+  coordinates: [33.62, -117.93]
+  address: "3456 Via Oporto, Newport Beach, CA 92663"
+  focus: [social]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Santa Barbara Sailing Club
+  uuid: 1b98cee6-6fe8-468b-bfd6-7391d72a1512
+  city: Santa Barbara
+  state: California
+  country: USA
+  founded: 1959
+  website: https://www.sailsbsc.org/
+  coordinates: [34.41, -119.69]
+  address: "P.O. Box 1542, Santa Barbara, CA 93102"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: SeaGate Yacht Club
+  uuid: 9ea79af2-f86c-4c03-ac4c-bc351d9ba70f
+  city: Huntington Beach
+  state: California
+  country: USA
+  founded: 1976
+  website: https://www.seagateyachtclub.com/
+  coordinates: [33.72, -118.06]
+  address: "16011 Bonaire Circle, Huntington Beach, CA 92649"
+  focus: [social]
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
+- club:
+  name: Club Náutico Baja
+  uuid: c4d372ef-bda4-4e3b-a148-68b4569a3159
+  city: Ensenada
+  state: Baja California
+  country: Mexico
+  founded: unknown
+  website: https://clubnauticobaja.mx/
+  coordinates: [31.86, -116.60]
+  email: "clubnauticobaja@gmail.com"
+  last-update: 2026-12-10
+  last-validated: 2026-12-10
