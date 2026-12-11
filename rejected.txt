@@ -454,6 +454,7 @@ Lae Yacht Club	site parked, hijacked or broken	laeyachtclub.com.pg
 Lafayette Sailing Club	site unreachable	lafayettesailingclub.org
 Laguna Yacht Club	no website listed	
 LaHave River Yacht Club	site unreachable	www.lryc.ca
+Lahore Marina Boat Club	not a club (school, charter or business)	lahoremarina.com
 Lake Anna Yacht Club	not a club (school, charter or business)	lakeannayachtclub.com
 Lake Arthur Sailing Club	site unreachable	lakearthursailingclub.org
 Lake Arthur Yacht Club	searched, no website found	
@@ -483,7 +484,6 @@ Larnaca Nautical Club	site unreachable	larnacanauticalclub.org
 Lattakia Marina (Syrian Yacht Club)	site unreachable	syrianyachtclub.com
 Latvijas Jahtklubs	site parked, hijacked or broken	latvijasjahtklubs.lv
 Laucala Bay Sailing Club	searched, no website found	
-Laxey Sailing Club	site unreachable	laxeysailingclub.com
 Learn to Sail San Diego	not a club (school, charter or business)	www.learntosailsandiego.com
 Learn to Sail Texas	not a club (school, charter or business)	www.sailing88.com
 Lebanese Yacht Club	site parked, hijacked or broken	lebaneseyachtclub.org
@@ -634,6 +634,7 @@ Oyster Point Yacht Club	site unreachable	home.earthlink.net
 Ozark Yacht Club	not a club (school, charter or business)	ozarkyachtclub.com
 Pacific Mariners Yacht Club	site unreachable	pmyc.org
 Pacific Sail	not a club (school, charter or business)	www.pacificsail.com
+PAF Yacht Club	searched, no website found	
 Pago Pago Yacht Club	site unreachable	sportingpulse.com
 Palacios Yacht Club	site unreachable	palaciosyachtclub.org
 Pamlico Sailing Club	searched, no website found	
@@ -865,7 +866,6 @@ Spinnaker Sailing, California	not a club (school, charter or business)	www.spinn
 Spinnaker Yacht Club	site unreachable	www.spinnakeryachtclub.org
 Spokane Yacht Club	site parked, hijacked or broken	spokaneyachtclub.com
 Sport Nautique d'Alger	searched, no website found	
-Springfield Sailing Club	searched, no website found	
 Squamish Yacht Club	site unreachable	squamishyachtclub.com
 St. Augustine Sailing	not a club (school, charter or business)	www.sta-sail.com
 St. Bart's Sailing	site unreachable	stbartssailing.org

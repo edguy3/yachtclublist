@@ -9743,7 +9743,9 @@
   focus: [cruising, social]
   guest-moorings: "Two 50-ft and two 35-ft visitor docks; not a Customs dock."
   boat-types: [sail, power]
-  last-update: 2026-11-09
+  burgee: fairport_yc_ontario.png
+  description: Triangular burgee with a white triangle at the hoist, red above and blue below.
+  last-update: 2026-12-11
   last-validated: 2026-11-07
 - club:
   name: Fairwind Yacht Club
@@ -11081,7 +11083,9 @@
   focus: [youth, social]
   guest-moorings: "No club berths noted; transient moorage is handled by the City and Borough of Juneau."
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: juneau_yc.png
+  description: Navy blue swallowtail burgee with a white polar bear on a light blue ice floe at the hoist.
+  last-update: 2026-12-11
   last-validated: 2026-11-07
 - club:
   name: Kanagio Yacht Club
@@ -13304,7 +13308,9 @@
   email: "clubmanager@ocyc.org"
   focus: [racing, youth, social]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: ocean_city_yc_nj.png
+  description: Red triangular burgee with a white triangle based on the hoist.
+  last-update: 2026-12-11
   last-validated: 2026-11-07
 - club:
   name: Ocean County College Sailing Club
@@ -15755,7 +15761,9 @@
   address: "3900 Beach Boulevard Pascagoula, MS 39567"
   phone: "(228) 769-1876"
   focus: [social]
-  last-update: 2026-11-08
+  burgee: singing_river_yc.png
+  description: Light blue triangular burgee with three small sailboats with red, black and yellow hulls and the letters SRYC in navy blue.
+  last-update: 2026-12-11
   last-validated: 2026-11-07
 - club:
   name: Skaneateles Sailing Club
@@ -16714,7 +16722,9 @@
   focus: [racing, cruising, youth, social]
   guest-moorings: "240-ft guest dock for members and visitors from clubs with reciprocity."
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: ventura_yc.png
+  description: Blue triangular burgee with a red chevron pointing to the fly.
+  last-update: 2026-12-11
   last-validated: 2026-11-07
 - club:
   name: Vermilion Yacht Club
@@ -22538,7 +22548,9 @@
   email: "club@lsc.de"
   focus: [racing, youth, social]
   boat-types: [sail, dinghy, keelboat]
-  last-update: 2026-11-09
+  burgee: lindauer_sc.png
+  description: Triangular burgee quartered white and green, with the letters LSC in the white upper hoist.
+  last-update: 2026-12-11
   last-validated: 2026-11-07
 - club:
   name: Circolo della Vela Bari
@@ -24256,7 +24268,9 @@
   coordinates: [51.21, 3.23]
   email: "info@bzyc.be"
   vhf: "12"
-  last-update: 2026-11-09
+  burgee: bzyc_brugge.png
+  description: Navy blue triangular burgee with a white triangle at the hoist bearing a royal crown.
+  last-update: 2026-12-11
   last-validated: 2026-11-07
 - club:
   name: Vlaamse Yachthaven Nieuwpoort
@@ -25653,7 +25667,9 @@
   coordinates: [39.6, -9.07]
   address: "Apartado 54, 2451-909 Nazaré"
   email: "vela@cnnazare.pt"
-  last-update: 2026-11-09
+  burgee: cn_nazare.png
+  description: Light blue triangular burgee edged in white, with a white anchor between two gold dolphins.
+  last-update: 2026-12-11
   last-validated: 2026-11-07
 - club:
   name: Joinville Iate Clube
@@ -28312,7 +28328,9 @@
   website: https://bluewatersc.clubexpress.com/
   type: [paper]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: blue_water_sc.png
+  description: Blue triangular burgee with a white gull flying toward the fly.
+  last-update: 2026-12-11
   last-validated: 2026-11-08
 - club:
   name: Pelagic Sailing Club
@@ -30215,7 +30233,9 @@
   founded: unknown
   website: https://mbsc.ie/
   coordinates: [51.84, -8.33]
-  last-update: 2026-11-10
+  burgee: monkstown_bay_sc.png
+  description: Black swallowtail burgee with a gold anchor.
+  last-update: 2026-12-11
   last-validated: 2026-11-10
 - club:
   name: Waterford Harbour Sailing Club
@@ -31679,7 +31699,9 @@
   coordinates: [41.75, -81.27]
   address: "1177 High Street, Fairport Harbor, OH 44077"
   email: "admin@fhyc.com"
-  last-update: 2026-11-16
+  burgee: fairport_harbor_yc.png
+  description: Blue triangular burgee with a white lozenge bearing the letters FHYC in blue, and red at the upper fly.
+  last-update: 2026-12-11
   last-validated: 2026-11-16
 - club:
   name: Indian Hill Boat Club
@@ -33450,7 +33472,9 @@
   address: "180 Yacht Club, Canyon Lake, TX 78133"
   focus: [racing, instruction, youth, social]
   boat-types: [sail, keelboat, dinghy, multihull]
-  last-update: 2026-11-22
+  burgee: lake_canyon_yc.png
+  description: Swallowtail burgee with horizontal stripes of yellow, red, white, red and yellow, with the letters LCYC in black on the white stripe.
+  last-update: 2026-12-11
   last-validated: 2026-11-22
 - club:
   name: Hill Country Yacht Club
@@ -37545,3 +37569,167 @@
   email: "clubnauticobaja@gmail.com"
   last-update: 2026-12-10
   last-validated: 2026-12-10
+- club:
+  name: Creve Coeur Sailing Association
+  uuid: 74d4eb76-c1cf-4652-b350-3e93dcd86e68
+  city: Maryland Heights
+  state: Missouri
+  country: USA
+  founded: unknown
+  website: https://www.sailccsa.com/
+  coordinates: [38.72, -90.49]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Springfield Sailing Club
+  uuid: ad94d775-5aff-4aa7-b32a-8016dcf70e75
+  city: Springfield
+  state: Missouri
+  country: USA
+  founded: unknown
+  website: https://springfieldsailingclub.com/
+  coordinates: [37.21, -93.29]
+  email: "springfieldsailingclub@gmail.com"
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Capital City Sailing Association
+  uuid: be17ab51-6290-43a9-a6c8-57a1052733e0
+  city: Jefferson City
+  state: Missouri
+  country: USA
+  founded: 2009
+  website: https://jcsailing.org/
+  coordinates: [38.58, -92.17]
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Mark Twain Lake Sailing Association
+  uuid: dc2d854f-8a8e-45c5-a20a-2605d644a1ed
+  city: Perry
+  state: Missouri
+  country: USA
+  founded: 1988
+  website: https://sites.google.com/site/mtlsasailors/
+  coordinates: [39.43, -91.67]
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Lake Flaming Gorge Yacht Club
+  uuid: ea75098a-f534-417e-9b69-3d3b9ac0b192
+  city: Manila
+  state: Utah
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/people/Lake-Flaming-Gorge-Yacht-Club/100063527710731/
+  coordinates: [40.99, -109.72]
+  address: "Lucerne Valley Marina, Manila, UT"
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Utah Sailing Association
+  uuid: 68edf903-fae8-4c60-9e85-6cca8e437bec
+  state: Utah
+  country: USA
+  founded: unknown
+  website: https://utahsailing.com/
+  focus: [racing, social]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Grand Forks Yacht Club
+  uuid: e18deb76-0931-40bf-914f-2cdd66031d78
+  city: Grand Forks
+  state: North Dakota
+  country: USA
+  founded: 1870
+  website: https://www.grandforksyachtclub.com/
+  coordinates: [47.93, -97.03]
+  focus: [social]
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Mulungushi Boat Club
+  uuid: b385dd28-2046-4a38-912b-e2001177a5b8
+  city: Kabwe
+  state: Central
+  country: Zambia
+  founded: unknown
+  website: https://www.facebook.com/mulungushiboatclub/
+  coordinates: [-14.67, 28.83]
+  phone: "+260 977 415214"
+  email: "mulungushibc@gmail.com"
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Ndola Boating and Sailing Club
+  uuid: 5d21cfc4-e30d-4395-81b4-6ca2eb42f4ca
+  city: Ndola
+  state: Copperbelt
+  country: Zambia
+  founded: unknown
+  website: https://www.facebook.com/theboatingclub/
+  coordinates: [-12.97, 28.64]
+  address: "Depot Road, Ndola"
+  email: "ndolaboatclub@gmail.com"
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Mufulira Boating Club
+  uuid: 10ec9fb4-4626-4d4c-9d2c-d1a6faa6bcef
+  city: Mufulira
+  state: Copperbelt
+  country: Zambia
+  founded: unknown
+  website: https://www.facebook.com/61579608635354/
+  coordinates: [-12.55, 28.24]
+  email: "mufuliraboatingc@gmail.com"
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Rokana Sailing and Boating Club
+  uuid: c64a5a64-7b88-4d16-bac5-533e909b2616
+  city: Kitwe
+  state: Copperbelt
+  country: Zambia
+  founded: unknown
+  website: https://www.facebook.com/Rokanaevents/
+  coordinates: [-12.81, 28.21]
+  address: "Mindolo Dam, Kitwe"
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Laxey Sailing Club
+  uuid: 44cfae59-18b4-461b-9be0-99d58a4223c4
+  city: Laxey
+  country: Isle of Man
+  founded: unknown
+  website: https://www.facebook.com/LaxeySailingClub/
+  coordinates: [54.23, -4.40]
+  address: "Tent Road, Laxey, Isle of Man IM4 7DB"
+  email: "laxeysailingclubsocial@gmail.com"
+  focus: [social]
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
+- club:
+  name: Sailing Club Albania
+  uuid: a74c68eb-37f2-40d6-9ff2-588f9d816567
+  city: Vlorë
+  state: Vlorë County
+  country: Albania
+  founded: unknown
+  website: https://www.facebook.com/Sailing-Club-Albania-108058761393074/
+  coordinates: [40.47, 19.49]
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-11
+  last-validated: 2026-12-11
