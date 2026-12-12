@@ -4,6 +4,7 @@ Abaco Club	not a club (school, charter or business)	theabacoclub.com
 Abanico Yacht Club	now a restaurant and bar open to the public	abanicoyachtclub.com
 Able Sail	not a club (school, charter or business)	www.ablesail.ca/support.html
 Abu Dhabi Sailing & Yacht Club	site parked, hijacked or broken	adsyc.ae
+Acushnet River Safe Boating Club	arsbc.org fails its TLS certificate check	arsbc.org
 Admirals Annapolis Yacht Club	site parked, hijacked or broken	aaycmaryland.com
 Afterguard Sailing Academy	not a club (school, charter or business)	www.afterguard.net
 Agmenticus Yacht Club (York Harbor, ME)	already listed as Agamenticus Yacht Club	
@@ -67,6 +68,7 @@ Batumi Yacht Club	not a club (school, charter or business)
 Bay Area Sailing School	not a club (school, charter or business)	www.bayareasailing.com
 Bay of Rest Yacht Club	site unreachable	bayofrest.com
 Bayview Harbour Yacht Squadron	site unreachable	bayview-harbour.com.au
+Beaumont Yacht Club	now Beaumont RV & Marina, a private business	beaumontrvmarina.com
 Beaver Park Yacht Club	site unreachable	beaverparkyachtclub.com
 Bedford Basin Yacht Club	site unreachable	bbyc.ns.ca
 Belize City Sailing Club	searched, no website found	
@@ -565,6 +567,7 @@ Naples Boat Club	site parked, hijacked or broken	naplesboatclub.com
 Narragansett Sailing & Charters	not a club (school, charter or business)	www.narragansettsailing.com
 Narragansett Yacht Club (Edgewood, RI)	searched, no club by this name found	
 Narrasketuck Yacht Club	no website listed	
+Nassau Bay Yacht Club	homeowners association marina, no club website	nassaubay.com
 National Sailing Academy (Antigua)	not a club (school, charter or business)	nationalsailingacademy.org
 Nautic Sailing School	not a club (school, charter or business)	www.nauticed.org
 Nautical Club of Kavala	site unreachable	www.nokavalas.gr
@@ -947,6 +950,7 @@ Tsawwassen Yacht Club	site unreachable	telus.net
 Turkey Head Sailing Association	site unreachable	thsa.bc.ca
 Turku Yacht Club Guest Harbour (Turun Pursiseura)	site unreachable	turunpursiseura.fi
 Two Can Sail	not a club (school, charter or business)	twocansail.com
+Tórshavnar Bátafelag (Tórshavn, Faroe Islands)	searched, no website found	
 U-SAIL of Central Florida	not a club (school, charter or business)	usailflorida.com
 Umeå Segelsällskap	searched, no website found	
 Umguza Yacht Club	reported closed (dam polluted by sewage)	facebook.com/umguzayatchclub

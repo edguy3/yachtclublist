@@ -7627,7 +7627,9 @@
   focus: [racing, instruction, youth]
   guest-moorings: "Five transient moorings: two up to 42 ft and three up to 50 ft."
   boat-types: [sail, power, dinghy, paddle]
-  last-update: 2026-11-09
+  burgee: annisquam_yc.png
+  description: Triangular burgee divided vertically blue at the hoist, a narrow white band, and red to the fly.
+  last-update: 2026-12-12
   last-validated: 2026-11-07
 - club:
   name: Apalachee Bay Yacht Club
@@ -9185,7 +9187,9 @@
   address: "12555 Crescent Rd, Surrey, BC V4A 2V4"
   phone: "(604) 538-9666"
   email: "info@cbyachtclub.ca"
-  last-update: 2026-11-09
+  burgee: crescent_beach_yc.png
+  description: White triangular burgee edged in navy, with a yellow crescent at the hoist, a navy wavy line across the middle, and red letters CB above and YC below.
+  last-update: 2026-12-12
   last-validated: 2026-11-07
 - club:
   name: Crescent Sail Yacht Club
@@ -9259,7 +9263,9 @@
   coordinates: [29.79604, -91.5015]
   address: "Box 11407, New Iberia, LA 70562"
   focus: [racing]
-  last-update: 2026-11-08
+  burgee: cypremort_yc.png
+  description: Swallow-tailed burgee with a white triangle at the hoist bearing orange letters CYC, navy above and dark red below.
+  last-update: 2026-12-12
   last-validated: 2026-11-07
 - club:
   name: Dagmars Yacht Club
@@ -11101,7 +11107,9 @@
   email: "kanagiofleet2@gmail.com"
   ownership: non-profit
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: kanagio_yc.png
+  description: Blue triangular burgee with a white-edged red triangle at the hoist bearing a white K, a white line to the fly, and white letters Y and C above and below it.
+  last-update: 2026-12-12
   last-validated: 2026-11-07
 - club:
   name: Kanata Sailing Club
@@ -12768,7 +12776,9 @@
   email: "manager@mountdorayachtclub.com"
   focus: [racing, social]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: mount_dora_yc.png
+  description: Red triangular burgee edged in navy, with a white triangle at the hoist bearing a red D and a navy line from it to the fly.
+  last-update: 2026-12-12
   last-validated: 2026-11-07
 - club:
   name: Mount Sinai Yacht Club
@@ -14839,7 +14849,9 @@
   ownership: non-profit
   guest-moorings: "Limited transient slips and moorings, first-come, first-served; no permanent visitor docks, and short stays only at the loading dock."
   boat-types: [sail, paddle]
-  last-update: 2026-11-09
+  burgee: rockcliffe_yc.png
+  description: Red triangular burgee with a white tower and star at the hoist and the white letters RYC.
+  last-update: 2026-12-12
   last-validated: 2026-11-07
 - club:
   name: Rockport Yacht Club
@@ -29546,7 +29558,9 @@
   coordinates: [37.1, -8.67]
   phone: "+351 282 762 256"
   email: "clubevelalagos@gmail.com"
-  last-update: 2026-11-09
+  burgee: cv_lagos.png
+  description: White triangular burgee with a horizontal blue stripe and a blue shield edged in gold at the hoist bearing the white letters CVL and a white sailing yacht.
+  last-update: 2026-12-12
   last-validated: 2026-11-09
 - club:
   name: Yacht Club de Toulon
@@ -31471,7 +31485,9 @@
   coordinates: [38.59, -75.29]
   phone: "+1 302-945-3606"
   focus: [social]
-  last-update: 2026-11-15
+  burgee: indian_river_yc.png
+  description: Blue triangular burgee with a white-edged red triangle at the hoist bearing the white letters IRYC reading downward.
+  last-update: 2026-12-12
   last-validated: 2026-11-15
 - club:
   name: Rehoboth Bay Sailing Association
@@ -31487,7 +31503,9 @@
   ownership: non-profit
   focus: [instruction, racing, youth]
   boat-types: [dinghy, multihull, paddle]
-  last-update: 2026-11-15
+  burgee: rehoboth_bay_sa.png
+  description: White triangular burgee with green diagonal stripes and a green ring at the hoist enclosing a green sailboat.
+  last-update: 2026-12-12
   last-validated: 2026-11-15
 - club:
   name: New Castle Sailing Club
@@ -31571,7 +31589,9 @@
   phone: "+31 229 213540"
   focus: [racing, youth]
   boat-types: [sail, rowing]
-  last-update: 2026-11-16
+  burgee: wsv_hoorn.png
+  description: White tapered pennant with a blunt fly, a red block in the upper fly, and a red hunting horn with a black cord at the hoist.
+  last-update: 2026-12-12
   last-validated: 2026-11-16
 - club:
   name: Túravitorlás Sportklub
@@ -32484,7 +32504,9 @@
   coordinates: [43.51, 16.44]
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy, keelboat]
-  last-update: 2026-11-19
+  burgee: jk_mornar.png
+  description: Triangular burgee white over navy, with a yellow disc at the hoist bearing two white sails above navy wave stripes.
+  last-update: 2026-12-12
   last-validated: 2026-11-19
 - club:
   name: Jedriličarski klub Uskok
@@ -37515,7 +37537,9 @@
   focus: [racing, social]
   type: [military]
   boat-types: [sail]
-  last-update: 2026-12-10
+  burgee: navy_yc_san_diego.png
+  description: Blue triangular burgee with a yellow horizontal band and, near the hoist, a red sailboat inside a ring of eight red stars.
+  last-update: 2026-12-12
   last-validated: 2026-12-10
 - club:
   name: Newport Harbor Elks Yacht Club
@@ -37733,3 +37757,65 @@
   boat-types: [sail]
   last-update: 2026-12-11
   last-validated: 2026-12-11
+- club:
+  name: Derby City Sailing Club
+  uuid: 8d3124b9-5728-4af9-9d0d-f0293082bc38
+  city: Louisville
+  state: Kentucky
+  country: USA
+  founded: 1976
+  website: https://dcsc.club/
+  coordinates: [38.25, -85.76]
+  email: "contact@dcsc.club"
+  focus: [racing, cruising]
+  boat-types: [sail, keelboat]
+  burgee: derby_city_sc.png
+  description: White swallow-tailed burgee with three blue arcs at the hoist and red letters DCSC.
+  last-update: 2026-12-12
+  last-validated: 2026-12-12
+- club:
+  name: Chapoquoit Yacht Club
+  uuid: e583d351-7aa3-425d-8b3d-bc9d9f69cf29
+  city: West Falmouth
+  state: Massachusetts
+  country: USA
+  founded: 1903
+  website: https://www.chapoquoityachtclub.com/
+  coordinates: [41.60, -70.64]
+  address: "PO Box 453, West Falmouth, MA 02574"
+  email: "info@chapoquoityachtclub.com"
+  focus: [instruction, racing, youth]
+  boat-types: [sail, dinghy]
+  burgee: chapoquoit_yc.png
+  description: Navy triangular burgee with a white letter C around a red disc at the hoist.
+  last-update: 2026-12-12
+  last-validated: 2026-12-12
+- club:
+  name: West Falmouth Boat Club
+  uuid: 306a61aa-e294-4a38-8425-865b18726576
+  city: West Falmouth
+  state: Massachusetts
+  country: USA
+  founded: unknown
+  website: https://www.westfalmouthbc.com/
+  coordinates: [41.60, -70.64]
+  guest-moorings: "The club manages a guest mooring in West Falmouth Harbor, booked through its website."
+  last-update: 2026-12-12
+  last-validated: 2026-12-12
+- club:
+  name: Pleasant Bay Community Boating
+  uuid: a222ef29-9550-42c6-a2e9-ed1531caf839
+  city: East Harwich
+  state: Massachusetts
+  country: USA
+  founded: 2003
+  website: https://pbcb.cc/
+  coordinates: [41.70, -69.98]
+  address: "2287 Route 28, East Harwich, MA 02645"
+  phone: "508-945-7245"
+  ownership: non-profit
+  focus: [instruction, youth]
+  type: [sailing-school]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-12
+  last-validated: 2026-12-12
