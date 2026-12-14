@@ -45,7 +45,7 @@ Asociația Club Sportiv Wind Hunters	searched, no website found
 Asociația Clubul Sportiv Black Sea Competition	searched, no website found	
 Asociația Yacht Club Eforie	searched, no website found	
 Atlanta Athletic Club Yacht Club	site unreachable	aacyc.com
-Atlanta Inland Sailing Club	site unreachable	lakelaniersailing.com
+Atlanta Inland Sailing Club	site unreachable	aiscracing.com
 Atlantis Marina & Yacht Club	site unreachable	atlantismarinasi.com
 Atlas Yacht Club (Bayonne, NJ)	searched, no website found	
 Au Gres Yacht Club	site unreachable	www.augresyachtclubinc.com
@@ -208,6 +208,7 @@ Clube de Vela Atlantico	site unreachable	cvatlantico.com
 Clube de Vela de Lagos	site unreachable	cvlagos.org
 Clube Naval da Horta	site unreachable	cnhorta.org
 Clube Naval de Portimao	site unreachable	clubenavaldeportimao.pt
+Clube Náutico da Beira	site unreachable	clubenauticobeira.com
 Coastal Carolina Sailing School	not a club (school, charter or business)	www.ccsailingschool.com
 Coffs Harbour Yacht Club	site parked, hijacked or broken	whoops.memberjungle.com
 Cofradía Náutica de Frutillar	searched, no website found	
@@ -349,7 +350,6 @@ Harbour West Sailing Club	site unreachable	sailing.harbourwest.com
 Hat Island Yachts and Golf Club	site parked, hijacked or broken	www.hatislandyachtclub.com
 Havana Yacht Club	closed club, no site	
 Haven Yacht Club	no website listed	
-Hawaii Kai Boat Club	site parked, hijacked or broken	hawaiikaiboatclub.com
 Hayling Ferry Sailing Club	site unreachable	hfsc.co.uk&
 Hebgen Lake Yacht Club	Instagram only	instagram.com/hebgenlakeyacht
 Hermanus Yacht Club	site unreachable	hermanusyachtclub.com
@@ -379,7 +379,6 @@ Iate Clube de Aracaju	domain only redirects to a Linktree	icaju.com.br
 Iate Clube do Espirito Santo	site unreachable	icesvitoria.com.br
 Iate Clube do Natal	site unreachable	iateclubedonatal.com.br
 Iate Clube do Pará	searched, no website found	
-Iate Clube Icarai	site unreachable	iateclubeicarai.com.br
 Iate Clube Lago de Itaipu	site unreachable	icli.com.br
 Iate Clube Pajussara	site unreachable	iateclubepajussara.com.br
 Iate Clube Petrolina	site unreachable	iateclubepetrolina.com.br

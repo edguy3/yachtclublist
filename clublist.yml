@@ -9131,7 +9131,9 @@
   email: "secretary@corsairyc.com"
   focus: [cruising, social]
   boat-types: [power]
-  last-update: 2026-11-09
+  burgee: corsair_yc.png
+  description: Yellow burgee edged in black with a bold black letter C at the hoist.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Cortlandt Yacht Club
@@ -9703,7 +9705,9 @@
   focus: [cruising, social]
   guest-moorings: "Guest dock, closed during some club events."
   boat-types: [power]
-  last-update: 2026-11-08
+  burgee: everett_yc.png
+  description: Red burgee with a white triangle pointing to the hoist and a blue star in it.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Fair Haven Yacht Club
@@ -15281,7 +15285,9 @@
   ownership: non-profit
   focus: [cruising, instruction, social]
   boat-types: [sail, power]
-  last-update: 2026-11-08
+  burgee: san_juan_island_yc.png
+  description: Burgee in five stripes, navy and yellow alternating, narrowing to the point; navy at top and bottom.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: San Leandro Yacht Club
@@ -19792,7 +19798,9 @@
   phone: "(228) 467-4592"
   focus: [racing, instruction, youth, social]
   boat-types: [sail, power, dinghy]
-  last-update: 2026-11-08
+  burgee: bay_waveland_yc.png
+  description: Burgee divided vertically, navy at the hoist with white letters BW and red at the fly with white letters YC; white edging.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Berkeley Yacht Club
@@ -20278,7 +20286,9 @@
   phone: "(256) 392-9372"
   focus: [racing, cruising, youth, social]
   boat-types: [sail, power, dinghy]
-  last-update: 2026-11-08
+  burgee: dixie_sc.png
+  description: Blue burgee with a red border and white letters DSC inside a ring of seven white stars.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Double Bay Sailing Club
@@ -20761,7 +20771,9 @@
   email: "info@lbyc.org.nz"
   focus: [racing, cruising, instruction]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: lowry_bay_yc.png
+  description: Burgee with a white hoist panel showing a red lattice beacon on waves with two gulls, and a red fly; red edging.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Looe Sailing Club
@@ -21131,7 +21143,9 @@
   focus: [racing, cruising, instruction, social]
   guest-moorings: "Limited transient slips; contact the Harbor Master before arrival or use the request form."
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: port_huron_yc.png
+  description: Blue burgee with two white stars at the hoist and a white triangle toward the fly bearing red letters PHYC.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Port Lincoln Yacht Club
@@ -23882,7 +23896,9 @@
   focus: [racing, cruising, instruction, social]
   guest-moorings: "Visitor berths on application to the Bosun."
   boat-types: [sail, power, dinghy]
-  last-update: 2026-11-09
+  burgee: axe_yc.png
+  description: Light blue burgee with a black axe lying lengthwise, its blade at the hoist.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: "Pasadena Yacht & Country Club"
@@ -27798,7 +27814,9 @@
   website: https://www.yyc.or.jp/
   coordinates: [35.45, 139.63]
   phone: "045-751-1304"
-  last-update: 2026-11-07
+  burgee: yokohama_yc.png
+  description: Navy burgee with a white cross, the upright near the hoist, and a red disc where the arms meet.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Le Yacht Club Beirut
@@ -28680,7 +28698,9 @@
   address: "Lungomare Caboto 93, 04024 Gaeta"
   phone: "+39 375 903 2550"
   email: "info@yachtclubgaeta.it"
-  last-update: 2026-11-09
+  burgee: yc_gaeta.png
+  description: Red burgee with an off-centre white cross, the upright near the hoist, and a gold crown where the arms meet.
+  last-update: 2026-12-14
   last-validated: 2026-11-08
 - club:
   name: Yacht Club Olbia
@@ -29883,7 +29903,9 @@
   founded: unknown
   website: https://www.rutlandsailingclub.co.uk/
   coordinates: [52.64, -0.63]
-  last-update: 2026-11-09
+  burgee: rutland_sc.png
+  description: Yellow burgee with a green horseshoe framing a sail above green letters RSC.
+  last-update: 2026-12-14
   last-validated: 2026-11-09
 - club:
   name: Strangford Lough Yacht Club
@@ -31826,7 +31848,9 @@
   coordinates: [41.70, -83.49]
   ownership: member-owned
   guest-moorings: "Seven guest slips at the club's 249-dock marina on the Ottawa River."
-  last-update: 2026-11-16
+  burgee: river_view_yc.png
+  description: Burgee divided horizontally, white over red, with navy letters RVYC across the middle.
+  last-update: 2026-12-14
   last-validated: 2026-11-16
 - club:
   name: Yacht Club Bregenz
@@ -37819,3 +37843,78 @@
   boat-types: [sail, dinghy]
   last-update: 2026-12-12
   last-validated: 2026-12-12
+- club:
+  name: Cayman Islands Sailing Club
+  uuid: 5e9a9a28-6366-495e-a64d-bf8b8e2718c3
+  city: Red Bay
+  state: Grand Cayman
+  country: Cayman Islands
+  founded: 1965
+  website: https://www.sailing.ky/
+  coordinates: [19.28, -81.34]
+  address: "244 Spinnaker Road, Red Bay, Grand Cayman"
+  phone: "+1 345 947 7913"
+  email: "admin@sailing.ky"
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
+- club:
+  name: Clube Internacional de Regatas
+  uuid: ae28d247-43b4-427f-8368-ec180eab5e18
+  city: Santos
+  state: São Paulo
+  country: Brazil
+  founded: 1898
+  website: https://www.intersantos.com.br/
+  coordinates: [-23.98, -46.30]
+  address: "Av. Rei Pelé, 05, Ponta da Praia, Santos, SP, 11030-400"
+  phone: "+55 13 3269-6900"
+  email: "secretaria@inter.org.br"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
+- club:
+  name: Iate Clube Icaraí
+  uuid: d9c18326-063f-402a-9ca9-d932ab654d75
+  city: Niterói
+  state: Rio de Janeiro
+  country: Brazil
+  founded: 1935
+  website: https://www.iateclubeicarai.com.br/
+  coordinates: [-22.92, -43.10]
+  address: "Estrada Leopoldo Fróes, 450, São Francisco, Niterói, RJ, 24360-005"
+  phone: "+55 21 2711-4022"
+  email: "ici@iateclubeicarai.com.br"
+  focus: [racing]
+  boat-types: [sail, power]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
+- club:
+  name: Hawaii Kai Boat Club
+  uuid: 7365c6e2-f0c6-473a-81ed-878672fa737f
+  city: Honolulu
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://hawaiikaiboatclub.wildapricot.org/
+  coordinates: [21.28, -157.71]
+  email: "hawaiikaiboatclub@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat, windsurf]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
+- club:
+  name: Na Hoa Holomoku of Hawaii Yacht Club
+  uuid: dc04eeb2-0ef7-4139-877c-e8eae625eb9e
+  city: Hilo
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: http://www.hilo-sailing.org/
+  coordinates: [19.72, -155.08]
+  focus: [instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
