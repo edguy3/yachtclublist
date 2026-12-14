@@ -474,6 +474,7 @@ Lake Norman Sailing Club	searched, no website found
 Lake Pend Oreille Yacht Club	site parked, hijacked or broken	lpoyc.org
 Lake Pueblo Sailing Club	site unreachable	lakepueblosailingclub.org
 Lake Region Sailing Club	searched, no website found	
+Lake Sammamish Yacht Club	site parked, hijacked or broken	sammamishyacht.com
 Lake St. Clair Sailing School	not a club (school, charter or business)	www.lakestclairsailingschool.com
 Lake Waconia Yacht Club	site parked, hijacked or broken	lwyc.org
 Lake Wissota Yacht Club	searched, no website found	
@@ -842,6 +843,7 @@ Simply Sailing	not a club (school, charter or business)	www.simplysailing.ca
 Sinclair Inlet Yacht Club	site unreachable	sinclairinletyachtclub.org
 Small Point Yacht Club	site unreachable	www.smallpointyachtclub.com
 SmarterSail	not a club (school, charter or business)	www.smartersail.com
+Smiltynės Jachtklubas	not a club (school, charter or business)	smiltynesjachtklubas.lt
 Smith Mountain Yacht Club	site unreachable	smithmountainyachtclub.com
 Snug Harbor Yacht Club (Amityville, NY)	searched, no website found	
 Societe des Regates de Marseille	site unreachable	srmarseille.com

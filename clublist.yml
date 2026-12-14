@@ -7566,7 +7566,9 @@
   address: "1232 1/2 Pine Grove St, Bristol, PA 19007"
   phone: "(215) 788-9757"
   boat-types: [power]
-  last-update: 2026-11-08
+  burgee: anchor_yc.png
+  description: Burgee divided red over dark blue with a white anchor at the hoist.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Anchorage Marina & Yacht Club
@@ -8416,7 +8418,9 @@
   ownership: non-profit
   focus: [racing, instruction, social]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: butte_sc.png
+  description: Maroon burgee with a yellow sky band along the top edge over a mesa skyline, three white sails at the hoist and the letters BSC.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Cairns Yacht Club
@@ -15302,7 +15306,9 @@
   phone: "(510) 351-3102"
   focus: [social]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: san_leandro_yc.png
+  description: White burgee with a red border, divided by thin red lines into four parts, with a red eight-pointed compass star at the crossing.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: San Luis Yacht Club
@@ -16345,7 +16351,9 @@
   focus: [racing, instruction, youth]
   type: [corinthian]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-08
+  burgee: texas_corinthian_yc.png
+  description: Red burgee with a dark blue triangle from the hoist to the point and a white star at the hoist.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Texoma Sailing Club
@@ -20954,7 +20962,9 @@
   focus: [racing, cruising, social]
   type: [paper]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: nockamixon_sc.png
+  description: Burgee divided blue over white along a white arrow, with a blue disc at the hoist bearing a white sailboat and the letters NSC.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: North Florida Cruising Club
@@ -24474,7 +24484,9 @@
   phone: "(671) 477-3533"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy, keelboat, paddle]
-  last-update: 2026-11-08
+  burgee: marianas_yc.png
+  description: White burgee with a dark blue border and a dark blue latte stone bearing a white palm tree.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Société Nautique de Sète
@@ -24825,7 +24837,9 @@
   email: "info@yealmyachtclub.co.uk"
   focus: [racing, cruising, instruction, social]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: yealm_yc.png
+  description: Dark blue burgee with a thin gold cross and a gold letter Y in the upper hoist.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Pembrokeshire Yacht Club
@@ -27789,7 +27803,9 @@
   founded: 1932
   website: https://lagosyc.org/
   coordinates: [6.46, 3.39]
-  last-update: 2026-11-07
+  burgee: lagos_yc.png
+  description: Dark blue burgee with a red cross and a green interlaced six-pointed star at the crossing.
+  last-update: 2026-12-14
   last-validated: 2026-11-07
 - club:
   name: Hayama Marina Yacht Club
@@ -28064,7 +28080,9 @@
   phone: "(410) 255-1414"
   vhf: "78A"
   boat-types: [sail, dinghy, keelboat, windsurf]
-  last-update: 2026-11-09
+  burgee: gibson_island_ys.png
+  description: White burgee with a black cross and a red canton bearing a white cross bottony.
+  last-update: 2026-12-14
   last-validated: 2026-11-08
 - club:
   name: Herring Bay Yacht Club
@@ -29697,7 +29715,9 @@
   founded: unknown
   website: https://www.sr-antibes.fr/
   coordinates: [43.58, 7.12]
-  last-update: 2026-11-09
+  burgee: sr_antibes.png
+  description: Dark blue burgee with a red vertical stripe, a white horizontal band reading S.R. ANTIBES, a small shield at the crossing and a white star in the upper hoist.
+  last-update: 2026-12-14
   last-validated: 2026-11-09
 - club:
   name: Cercle de la Voile d'Arcachon
@@ -29892,7 +29912,9 @@
   founded: unknown
   website: https://www.royal-welsh.com/
   coordinates: [53.14, -4.27]
-  last-update: 2026-11-09
+  burgee: royal_welsh_yc.png
+  description: Dark blue burgee with the Prince of Wales's feathers in a gold coronet beneath a royal crown at the hoist.
+  last-update: 2026-12-14
   last-validated: 2026-11-09
 - club:
   name: Rutland Sailing Club
@@ -30515,7 +30537,9 @@
   founded: unknown
   website: https://www.sandefjordseilforening.no/
   coordinates: [59.13, 10.22]
-  last-update: 2026-11-11
+  burgee: sandefjord_seilforening.png
+  description: Dark blue pennant with a thin white edge, the words SANDEFJORD SEILFORENING in white and a small red flag bearing a white Viking ship.
+  last-update: 2026-12-14
   last-validated: 2026-11-11
 - club:
   name: Risør Seilforening
@@ -37916,5 +37940,89 @@
   coordinates: [19.72, -155.08]
   focus: [instruction, social]
   boat-types: [sail]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
+- club:
+  name: Royal Nassau Sailing Club
+  uuid: d191141c-085e-4726-bf32-ba4b4709ad41
+  city: Nassau
+  state: New Providence
+  country: Bahamas
+  founded: 1924
+  website: https://www.royalnassausailingclub.com/
+  coordinates: [25.07, -77.31]
+  address: "Montague Foreshore, Eastern Road, P.O. Box SS6891, Nassau"
+  phone: "(242) 393-0145"
+  email: "manager@royalnassausailingclub.com"
+  focus: [instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
+- club:
+  name: Hope Town Sailing Club
+  uuid: 12fbdfec-d75b-452c-a503-0ae2ac7229ad
+  city: Hope Town
+  state: Hope Town
+  country: Bahamas
+  founded: 1964
+  website: https://www.hopetownsailingclub.com/
+  coordinates: [26.54, -76.96]
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
+- club:
+  name: Vilniaus Jachtklubas
+  uuid: 41f1002a-7b14-43ea-a932-c6d6a6c1f79c
+  city: Trakai
+  state: Vilnius County
+  country: Lithuania
+  founded: 1926
+  website: https://www.vilniausjachtklubas.lt/
+  coordinates: [54.65, 24.93]
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
+- club:
+  name: Seabornia Yacht Club
+  uuid: e5df53b1-78d6-494f-9be5-765e560d2f74
+  city: Miura
+  state: Kanagawa
+  country: Japan
+  founded: 1968
+  website: https://syc.or.jp/
+  coordinates: [35.163, 139.617]
+  address: "1286 Misakicho Koajiro, Miura, Kanagawa 238-0225"
+  phone: "+81 46-874-7344"
+  email: "office@syc.or.jp"
+  boat-types: [sail, power]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
+- club:
+  name: Fidalgo Yacht Club
+  uuid: 87b98847-a9e5-4caa-9a3e-9220a661da77
+  city: Anacortes
+  state: Washington
+  country: USA
+  founded: unknown
+  website: https://www.fidalgoyachtclub.org/
+  coordinates: [48.5, -122.68]
+  address: "6046 Sands Way, Anacortes, WA 98221"
+  focus: [cruising, social]
+  last-update: 2026-12-14
+  last-validated: 2026-12-14
+- club:
+  name: Telluride Yacht Club
+  uuid: 9424b030-19c9-4796-bb12-05692edcf95a
+  city: Telluride
+  state: Colorado
+  country: USA
+  founded: 2023
+  website: https://www.tellurideyachtclub.org/
+  coordinates: [37.94, -107.81]
+  address: "PO Box 3235, Telluride, CO 81435"
+  focus: [racing, cruising]
+  boat-types: [sail, paddle]
   last-update: 2026-12-14
   last-validated: 2026-12-14
