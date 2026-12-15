@@ -12925,7 +12925,9 @@
   ownership: non-profit
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail, power, dinghy, paddle]
-  last-update: 2026-11-08
+  burgee: namequoit_sa.png
+  description: Red blunt-ended burgee with a dark blue triangle at the hoist bearing a white letter N.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: National Yacht Club
@@ -14582,7 +14584,9 @@
   coordinates: [47.64357, -122.31655]
   address: "2608 Boyer Avenue East Seattle, WA 98102"
   phone: "(206) 709-2000"
-  last-update: 2026-11-07
+  burgee: queen_city_yc_wa.png
+  description: Red burgee with a white disc at the hoist bearing a blue five-pointed star.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Queen's Harbour Yacht and Country Club
@@ -17303,7 +17307,9 @@
   coordinates: [39.9298, -75.60692]
   phone: "(410) 417-7321"
   boat-types: [power]
-  last-update: 2026-11-08
+  burgee: worton_point_yc.png
+  description: Green burgee with a slanting white band edged in blue, bearing the letters WP in blue.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Wyncote Club
@@ -21123,7 +21129,9 @@
   focus: [racing, cruising, youth, social]
   guest-moorings: "Reciprocal members may use available docks; no permanent visitor docks."
   boat-types: [sail, power, dinghy, paddle]
-  last-update: 2026-11-09
+  burgee: pointe_claire_yc.png
+  description: Dark blue burgee with a white cross.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Port Edgar Yacht Club
@@ -22085,7 +22093,9 @@
   phone: "(418) 681-4617"
   ownership: non-profit
   focus: [instruction, social]
-  last-update: 2026-11-08
+  burgee: yc_quebec.png
+  description: Burgee divided vertically red, white and dark blue, with a gold star on the white panel.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: "Ashbridge's Bay Yacht Club"
@@ -24693,7 +24703,9 @@
   focus: [racing, instruction, social]
   guest-moorings: "One visitor mooring, for a charge."
   boat-types: [sail, power, dinghy, keelboat]
-  last-update: 2026-11-09
+  burgee: lochaber_yc.png
+  description: Dark blue burgee with a white Lochaber axe at the hoist.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Brightlingsea Sailing Club
@@ -26970,7 +26982,9 @@
   email: "secretary@penarthyachtclub.co.uk"
   focus: [racing, instruction, social]
   boat-types: [sail, dinghy, rowing]
-  last-update: 2026-11-09
+  burgee: penarth_yc.png
+  description: White burgee with a red cross edged in blue and a gold harp at the crossing.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Sovereign Harbour Yacht Club
@@ -27818,7 +27832,9 @@
   coordinates: [35.27, 139.59]
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: hayama_marina_yc.png
+  description: Blue burgee with a white cross bearing the letters HMYC in blue.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Yokohama Yacht Club
@@ -30019,7 +30035,9 @@
   founded: unknown
   website: https://chipsteadsc.org.uk/
   coordinates: [51.28, 0.16]
-  last-update: 2026-11-09
+  burgee: chipstead_sc.png
+  description: Blue burgee with a white unicorn's head and the words Chipstead Sailing Club in white.
+  last-update: 2026-12-15
   last-validated: 2026-11-09
 - club:
   name: Royal Victoria Yacht Club
@@ -31125,7 +31143,9 @@
   founded: unknown
   website: https://odensesejlklub.dk/
   coordinates: [55.40, 10.39]
-  last-update: 2026-11-13
+  burgee: odense_sejlklub.png
+  description: White burgee with a blue fleur-de-lis above two blue stars at the hoist.
+  last-update: 2026-12-15
   last-validated: 2026-11-13
 - club:
   name: Aalborg Sejlklub
@@ -31149,7 +31169,9 @@
   website: https://nyborgsejlforening.dk/
   coordinates: [55.31, 10.79]
   focus: [racing, cruising, instruction, social]
-  last-update: 2026-11-13
+  burgee: nyborg_sejlforening.png
+  description: Red burgee with a thin white inner border, a white six-pointed star and a white crescent.
+  last-update: 2026-12-15
   last-validated: 2026-11-13
 - club:
   name: Rungsted Sejlklub
@@ -38024,5 +38046,562 @@
   address: "PO Box 3235, Telluride, CO 81435"
   focus: [racing, cruising]
   boat-types: [sail, paddle]
-  last-update: 2026-12-14
+  burgee: telluride_yc.png
+  description: White burgee with a wide dark blue border and a red miner's pickaxe.
+  last-update: 2026-12-15
   last-validated: 2026-12-14
+- club:
+  name: Ålesunds Seilforening
+  uuid: c95a9777-12ce-44a2-ae3b-ea2dc3e6da04
+  city: Ålesund
+  state: Møre og Romsdal
+  country: Norway
+  founded: 1927
+  website: https://aasf.no/
+  coordinates: [62.47, 6.15]
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Christianssands Seilforening
+  uuid: dc58069c-0595-4dfc-b39c-7dd6512dc3c8
+  city: Kristiansand
+  state: Agder
+  country: Norway
+  founded: 1881
+  website: https://www.csf.no/
+  coordinates: [58.15, 8.00]
+  email: "styret@csf.no"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Asker Seilforening
+  uuid: 9e4ccfcd-6b09-4bcc-b968-078c0c550377
+  city: Asker
+  state: Akershus
+  country: Norway
+  founded: 1932
+  website: https://www.askerseil.no/
+  coordinates: [59.83, 10.43]
+  email: "post@askerseil.no"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Båtlaget Njord/Tysnes
+  uuid: 5b756108-8667-4e1b-b6bc-23a0f80262e6
+  city: Tysnes
+  state: Vestland
+  country: Norway
+  founded: 1935
+  website: https://www.njordtysnes.no/
+  coordinates: [60.02, 5.50]
+  email: "post@njordtysnes.no"
+  focus: [racing, youth]
+  boat-types: [sail, paddle]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Bergens Seilforening
+  uuid: 235d500a-f892-449d-a88a-06bc53af41cf
+  city: Bergen
+  state: Vestland
+  country: Norway
+  founded: 1872
+  website: https://www.bergens-seilforening.no/
+  coordinates: [60.26, 5.24]
+  address: "Hjellestadvegen 247, 5259 Hjellestad"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Brevik Seilforening
+  uuid: 7a148639-27e6-4a96-bc27-6621f0af5430
+  city: Porsgrunn
+  state: Telemark
+  country: Norway
+  founded: 1918
+  website: https://brevikseilforening.no/
+  coordinates: [59.05, 9.70]
+  address: "Seivallveien 62, 3949 Porsgrunn"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Drøbaksund Seilforening
+  uuid: ea09090a-6785-4edb-afdf-a55955d13f6f
+  city: Drøbak
+  state: Akershus
+  country: Norway
+  founded: 1963
+  website: https://dssf.no/
+  coordinates: [59.66, 10.63]
+  address: "Postboks 170, 1441 Drøbak"
+  email: "post@dssf.no"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Færder Seilforening
+  uuid: 38d373f3-6c74-438a-8430-23c5207e234a
+  city: Færder
+  state: Vestfold
+  country: Norway
+  founded: unknown
+  website: https://farderseil.no/
+  coordinates: [59.11, 10.40]
+  email: "post@farderseil.no"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Fjordbyen Seilforening
+  uuid: 023659d8-53ab-4cc7-8a21-84ab6ba3059a
+  city: Drammen
+  state: Buskerud
+  country: Norway
+  founded: 2022
+  website: https://fseil.no/
+  coordinates: [59.74, 10.23]
+  email: "seiling@fseil.no"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Fredrikstad Seilforening
+  uuid: 683c01fc-74bc-44ee-9e57-ab6d08f6c17a
+  city: Fredrikstad
+  state: Østfold
+  country: Norway
+  founded: 1882
+  website: https://www.fredrikstad-seilforening.no/
+  coordinates: [59.21, 10.94]
+  email: "post@fredrikstad-seilforening.no"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Hvitsten Seilforening
+  uuid: de101bc6-cb33-4fec-ad30-a9c1e270cedc
+  city: Hvitsten
+  state: Akershus
+  country: Norway
+  founded: unknown
+  website: https://www.hvitstenseilforening.no/
+  coordinates: [59.59, 10.65]
+  address: "Fjordveien 1, 1545 Hvitsten"
+  email: "post@hvitstenseilforening.no"
+  focus: [youth]
+  boat-types: [sail, dinghy, windsurf, paddle]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Karmøy Seilforening
+  uuid: 719250c5-7114-4602-ba06-d593f7e43ca9
+  city: Kopervik
+  state: Rogaland
+  country: Norway
+  founded: unknown
+  website: https://karmseil.no/
+  coordinates: [59.28, 5.31]
+  address: "Gofarnesvegen 44, 4250 Kopervik"
+  email: "styret@karmseil.no"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Lillesand Seilforening
+  uuid: 4f631614-9449-4b24-afb6-542e4fbd8e85
+  city: Lillesand
+  state: Agder
+  country: Norway
+  founded: unknown
+  website: https://www.lillesand-seilforening.no/
+  coordinates: [58.25, 8.38]
+  email: "styret@lillesand-seilforening.no"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Malvik og Stjørdal Seilforening
+  uuid: 34c1bd62-dfb9-4841-99c1-dad6d2ba198b
+  city: Stjørdal
+  state: Trøndelag
+  country: Norway
+  founded: unknown
+  website: https://www.mss-seil.no/
+  coordinates: [63.47, 10.92]
+  address: "Havnegata, 7502 Stjørdal"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Mandal Seilforening
+  uuid: 4d8d6849-9a59-4573-b7b2-ae049c3cb562
+  city: Mandal
+  state: Agder
+  country: Norway
+  founded: 1974
+  website: https://www.mandal-seilforening.no/
+  coordinates: [58.03, 7.45]
+  address: "Postboks 211, 4503 Mandal"
+  email: "msf@mandal-seilforening.no"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Milde Båtlag
+  uuid: 32790402-6dfd-409e-be92-2585ea1d2d9a
+  city: Bergen
+  state: Vestland
+  country: Norway
+  founded: unknown
+  website: https://www.mildebatlag.org/
+  coordinates: [60.25, 5.27]
+  address: "Skipanesvegen 12, 5259 Hjellestad"
+  email: "styret@mildebatlag.org"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Molde Seilforening
+  uuid: c08a6c94-d7ed-4a31-9cf5-cd58eb24a00c
+  city: Molde
+  state: Møre og Romsdal
+  country: Norway
+  founded: unknown
+  website: https://www.moldeseilforening.no/
+  coordinates: [62.74, 7.16]
+  email: "post@moldeseilforening.no"
+  focus: [racing, cruising]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Nesodden Seilforening
+  uuid: ba8cd7fd-d898-4fe6-821c-d2735c483279
+  city: Nesodden
+  state: Akershus
+  country: Norway
+  founded: unknown
+  website: https://nesoddenseilforening.no/
+  coordinates: [59.86, 10.66]
+  email: "info@nesodden-seilforening.no"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Nordhordland Seilforening
+  uuid: 6ca004fa-582d-468d-b7f7-72a47bc61e42
+  state: Vestland
+  country: Norway
+  founded: unknown
+  website: https://www.nordhordlandseilforening.org/
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: RAN Seilforening
+  uuid: 601c3c50-07e7-46a1-867f-b339b1144b48
+  city: Straume
+  state: Vestland
+  country: Norway
+  founded: unknown
+  website: https://www.ranseil.no/
+  coordinates: [60.36, 5.12]
+  address: "Anglaviksvegen 115, 5354 Straume"
+  email: "post@ranseil.no"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Røyken Seilforening
+  uuid: b6cbe94b-86d0-4f4b-a88a-239f8c4de4ba
+  city: Nærsnes
+  state: Akershus
+  country: Norway
+  founded: 1976
+  website: https://www.rsf.no/
+  coordinates: [59.76, 10.51]
+  address: "Seilforeningsveien 10, 3478 Nærsnes"
+  email: "post@rsf.no"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Åsgårdstrand Seilforening
+  uuid: e5a0d337-b8ec-4bf0-b563-e83bd1710dbb
+  city: Åsgårdstrand
+  state: Vestfold
+  country: Norway
+  founded: 1935
+  website: http://www.seilforeningen.no/
+  coordinates: [59.35, 10.47]
+  address: "Havnegaten 20, 3179 Åsgårdstrand"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Sarpsborg Seilforening
+  uuid: 2918023b-a273-4aa5-b9d7-afe25923c728
+  city: Sarpsborg
+  state: Østfold
+  country: Norway
+  founded: 1939
+  website: https://www.sarpsborg-seilforening.no/
+  coordinates: [59.28, 11.11]
+  email: "post@sarpsborg-seilforening.no"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Seilforeningen 1928
+  uuid: d78e29b9-53d7-48e1-aa84-60c23a13454d
+  city: Stavanger
+  state: Rogaland
+  country: Norway
+  founded: 1928
+  website: https://www.sf1928.no/
+  coordinates: [58.97, 5.73]
+  focus: [racing, cruising]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Soon Seilforening
+  uuid: 93794889-b1a5-4ae9-a1b4-a475cdc088ad
+  city: Son
+  state: Akershus
+  country: Norway
+  founded: unknown
+  website: https://www.soonseilforening.no/
+  coordinates: [59.52, 10.69]
+  address: "Storgata 29B, Son"
+  email: "kontoret@soonsf.no"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Tromsø Seilforening
+  uuid: 5f5995d0-b376-44cd-99ce-8da88f3b6197
+  city: Tromsø
+  state: Troms
+  country: Norway
+  founded: 1976
+  website: https://tromsoseil.no/
+  coordinates: [69.65, 18.96]
+  address: "Nordøstpassasjen 34, 9008 Tromsø"
+  email: "post@tromsoseil.no"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Trondhjems Seilforening
+  uuid: 72d626e4-6f8a-41f5-acd5-4e688d042f28
+  city: Trondheim
+  state: Trøndelag
+  country: Norway
+  founded: 1895
+  website: https://trondhjems-seilforening.no/
+  coordinates: [63.43, 10.40]
+  address: "Nedre Ila 10, 7018 Trondheim"
+  focus: [racing, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Ullern Seilforening
+  uuid: 85c0e24f-f49e-47dc-b908-86fd97742cb5
+  city: Oslo
+  state: Oslo
+  country: Norway
+  founded: 1988
+  website: https://ullernseilforening.no/
+  coordinates: [59.92, 10.65]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Vågsbygd Seilforening
+  uuid: 2e88bd09-1c48-499b-b8d4-93ee8c4652cf
+  city: Kristiansand
+  state: Agder
+  country: Norway
+  founded: unknown
+  website: https://vagsbygd-seilforening.webnode.page/
+  coordinates: [58.12, 7.97]
+  address: "Bredalsholmen, Kristiansand"
+  email: "post@vsf.no"
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Hamar Seilforening
+  uuid: 60824310-4911-4f20-a406-f404b8b16eac
+  city: Hamar
+  state: Innlandet
+  country: Norway
+  founded: unknown
+  website: https://hamarseilforening.no/
+  coordinates: [60.79, 11.07]
+  email: "post@hamarseilforening.no"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Hjellestad Seilforening
+  uuid: 374b8a1d-161c-48b4-8a2e-1668a6fc8db5
+  city: Bergen
+  state: Vestland
+  country: Norway
+  founded: 1915
+  website: https://hjs.no/
+  coordinates: [60.25, 5.24]
+  address: "Hjellestadvegen 311, 5259 Hjellestad"
+  email: "post@hjs.no"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Holmestrand Seilforening
+  uuid: db835888-e3b4-45d9-a84f-ac7c8c23618b
+  city: Holmestrand
+  state: Vestfold
+  country: Norway
+  founded: 1974
+  website: https://www.holmestrandseil.no/
+  coordinates: [59.49, 10.31]
+  email: "medlem@holmestrandseil.no"
+  focus: [racing, cruising, social]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Grimstad Seilforening
+  uuid: cb52afab-5e71-43d5-890e-1b0b173078cd
+  city: Grimstad
+  state: Agder
+  country: Norway
+  founded: 1902
+  website: https://www.seilforening.no/
+  coordinates: [58.34, 8.59]
+  email: "post@seilforening.no"
+  focus: [racing, cruising]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Hvaler Seilforening
+  uuid: 157d5bab-8c20-4def-84f1-03352e2b02ee
+  city: Hvaler
+  state: Østfold
+  country: Norway
+  founded: unknown
+  website: https://hvaler-seilforening.no/
+  coordinates: [59.07, 11.03]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Royal Madras Yacht Club
+  uuid: 73182d5e-f4c0-4aa6-948f-3586dc3c3ca7
+  city: Chennai
+  state: Tamil Nadu
+  country: India
+  founded: 1911
+  website: https://rmycindia.com/
+  coordinates: [13.09, 80.29]
+  phone: "+91 9791487051"
+  focus: [cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Madras Boat Club
+  uuid: 84a39ede-0c26-4176-a809-61828d54ce20
+  city: Chennai
+  state: Tamil Nadu
+  country: India
+  founded: 1867
+  website: https://www.madrasboatclub.com/
+  coordinates: [13.02, 80.25]
+  address: "No. 2, 3rd Avenue, Boat Club Road, Raja Annamalai Puram, Chennai 600 028"
+  phone: "+91 44 2435 4751"
+  email: "info@madrasboatclub.in"
+  focus: [racing, social]
+  boat-types: [rowing]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Yangon Sailing Club
+  uuid: 81f715f5-ab57-41e6-9dd7-406cf46160ea
+  city: Yangon
+  state: Yangon Region
+  country: Myanmar
+  founded: 1924
+  website: https://www.facebook.com/YangonSailingClub/
+  coordinates: [16.84, 96.14]
+  address: "132 Inya Road, Yangon"
+  phone: "+95 9 253 558 239"
+  email: "yscmanager1924@gmail.com"
+  boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Lake Winnipesaukee Sailing Association
+  uuid: 1e457b5e-a175-45fe-a209-fc5e9185684d
+  city: Gilford
+  state: New Hampshire
+  country: USA
+  founded: 1988
+  website: https://www.lwsa.org/
+  coordinates: [43.55, -71.41]
+  address: "25 Davis Road, Gilford, NH 03249"
+  email: "info@lwsa.org"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  type: [sailing-school]
+  boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Drammensfjorden Seilforening
+  uuid: 4b4d3817-fbaa-4994-947a-898c3b99c107
+  city: Drammen
+  state: Buskerud
+  country: Norway
+  founded: unknown
+  website: https://www.dsf.no/
+  coordinates: [59.74, 10.20]
+  address: "Svelvikveien 183, 3037 Drammen"
+  boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
