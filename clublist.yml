@@ -9284,7 +9284,9 @@
   coordinates: [48.01232, -122.17789]
   phone: "(206) 359-6633"
   focus: [cruising, social]
-  last-update: 2026-11-08
+  burgee: dagmars_yc.png
+  description: Triangular burgee divided horizontally, navy over green, with a white letter D near the hoist.
+  last-update: 2026-12-16
   last-validated: 2026-11-07
 - club:
   name: Dana Point Yacht Club
@@ -9366,7 +9368,9 @@
   email: "deauville.yacht.club@wanadoo.fr"
   focus: [racing, cruising, instruction]
   boat-types: [keelboat]
-  last-update: 2026-11-09
+  burgee: deauville_yc.png
+  description: Triangular burgee quartered by a white cross, navy with a gold lion and red above, red and navy below.
+  last-update: 2026-12-16
   last-validated: 2026-11-07
 - club:
   name: Deep Bay Yacht Club
@@ -12578,7 +12582,9 @@
   ownership: non-profit
   focus: [racing, cruising, social]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: michigan_city_yc.png
+  description: Round red emblem with the letters MCYC interlaced inside a ring.
+  last-update: 2026-12-16
   last-validated: 2026-11-07
 - club:
   name: Middle River Yacht Club
@@ -20420,7 +20426,9 @@
   ownership: non-profit
   focus: [racing, instruction, social]
   boat-types: [sail, keelboat]
-  last-update: 2026-11-08
+  burgee: grande_maumelle_sc.png
+  description: White triangular burgee with a blue sky over green hills, divided by a white line and a tall white sail.
+  last-update: 2026-12-16
   last-validated: 2026-11-07
 - club:
   name: Grand Traverse Yacht Club
@@ -25706,7 +25714,9 @@
   focus: [racing, cruising, instruction, social]
   guest-moorings: "Three moorings available by prior arrangement to visiting yachts."
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: port_stephens_yc.png
+  description: Orange triangular burgee with a black ship's cannon.
+  last-update: 2026-12-16
   last-validated: 2026-11-07
 - club:
   name: Clube Naval Povoense
@@ -26542,7 +26552,9 @@
   email: "contact@lockssc.co.uk"
   focus: [racing, instruction, social]
   boat-types: [sail, power, dinghy, paddle]
-  last-update: 2026-11-09
+  burgee: locks_sc.png
+  description: Triangular burgee divided horizontally, red over white.
+  last-update: 2026-12-16
   last-validated: 2026-11-07
 - club:
   name: Solway Yacht Club
@@ -30447,7 +30459,9 @@
   coordinates: [52.23, 21.01]
   phone: "+48 602 773 990"
   email: "biuro@ykp.pl"
-  last-update: 2026-11-10
+  burgee: yacht_klub_polski.png
+  description: Long white triangular pennant with a red diagonal cross at the hoist, outlined by a thin blue line.
+  last-update: 2026-12-16
   last-validated: 2026-11-10
 - club:
   name: Yacht Klub Polski Szczecin
@@ -35024,7 +35038,9 @@
   coordinates: [41.49, -80.44]
   focus: [racing, instruction, social]
   boat-types: [sail]
-  last-update: 2026-11-29
+  burgee: pymatuning_century_club.png
+  description: Round navy badge lettered with the club name and 1950, around a turquoise centre with a white sailboat and the words "PCC more than a sailing club".
+  last-update: 2026-12-16
   last-validated: 2026-11-29
 - club:
   name: Pinchot Sailing Club
@@ -35772,7 +35788,9 @@
   address: "3724 SE Yacht Court, Topeka, KS 66605"
   focus: [racing, instruction, social]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-03
+  burgee: shawnee_yc.png
+  description: Navy triangular burgee carrying a sailboat with white sails, a red S on the mainsail and a red hull that overhangs the hoist.
+  last-update: 2026-12-16
   last-validated: 2026-12-03
 - club:
   name: Southwind Yacht Club
@@ -37644,7 +37662,9 @@
   coordinates: [33.62, -117.93]
   address: "3456 Via Oporto, Newport Beach, CA 92663"
   focus: [social]
-  last-update: 2026-12-10
+  burgee: newport_harbor_elks_yc.png
+  description: White triangular burgee with a navy border and a navy roundel of an elk's head near the hoist.
+  last-update: 2026-12-16
   last-validated: 2026-12-10
 - club:
   name: Santa Barbara Sailing Club
@@ -38256,7 +38276,9 @@
   email: "styret@lillesand-seilforening.no"
   focus: [racing, cruising, instruction]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-15
+  burgee: lillesand_seilforening.png
+  description: White triangular burgee with a blue star at the hoist and red borders along the upper and lower edges, outlined in blue.
+  last-update: 2026-12-16
   last-validated: 2026-12-15
 - club:
   name: Malvik og Stjørdal Seilforening
@@ -38839,3 +38861,423 @@
   address: "608 1st Street, Parkersburg, WV"
   last-update: 2026-12-15
   last-validated: 2026-12-15
+- club:
+  name: Tihanyi Hajós Egylet
+  uuid: 94e2def4-5508-482a-b077-893f8b9fc115
+  city: Tihany
+  state: Veszprém
+  country: Hungary
+  founded: unknown
+  website: https://www.thesail.hu/
+  coordinates: [46.91, 17.89]
+  address: "Kenderföld u. 19., 8237 Tihany"
+  phone: "+36 87 448 707"
+  focus: [racing, instruction, youth]
+  guest-moorings: "Four visitor berths among 70 in the club harbour, charged by boat length per night or for a day stay; phone the harbour first."
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Hungária Yacht Club
+  uuid: 3d2e4f8e-7ba2-47e4-9426-0978bbe6b37e
+  city: Balatonfüred
+  state: Veszprém
+  country: Hungary
+  founded: 1933
+  website: https://hyc.hu/
+  coordinates: [46.96, 17.89]
+  address: "Zákonyi F. u. 6., Balatonfüred"
+  phone: "+36 87 481 727"
+  focus: [racing]
+  guest-moorings: "The club's 40-berth harbour does not take guests."
+  boat-types: [sail]
+  burgee: hungaria_yc.png
+  description: Blue triangular burgee with a white-edged red cross, its upright toward the hoist.
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Balatonfői Yacht Club
+  uuid: fa0e87c8-f676-4631-bfa5-ee66a788248a
+  city: Balatonkenese
+  state: Veszprém
+  country: Hungary
+  founded: unknown
+  website: https://bfyc.hu/
+  coordinates: [47.024606, 18.12875]
+  address: "Főnix tér 3., 8174 Balatonkenese"
+  phone: "+36 70 380 1676"
+  email: "recepcio@bfyc.hu"
+  focus: [racing, social]
+  guest-moorings: "Visiting boats are welcome by day or overnight at marked guest berths in the nearly 200-berth harbour."
+  boat-types: [sail, power]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Kenese Marina-Port Vízisport Egyesület
+  uuid: 56f23e91-0178-47b9-b95f-6857d61b23d0
+  city: Balatonkenese
+  state: Veszprém
+  country: Hungary
+  founded: unknown
+  website: https://kenesemarinaport.hu/sportegyesulet
+  coordinates: [47.031445, 18.107472]
+  address: "Kikötő u. 2., 8174 Balatonkenese"
+  phone: "+36 88 481 453"
+  email: "kikoto@yacht.hu"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Katamarán Sportegyesület
+  uuid: 11f5809e-882b-4c9c-8b4a-c704a502a65f
+  city: Balatonakarattya
+  state: Veszprém
+  country: Hungary
+  founded: unknown
+  website: https://katamaran.hu/
+  coordinates: [47.02, 18.15]
+  address: "Aligai utca, 8172 Balatonakarattya"
+  focus: [racing, instruction]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Fonyódi Kormoránok Vitorlás Egyesület
+  uuid: e239b055-6d34-4f86-994b-f702c1c22f3f
+  city: Fonyód
+  state: Somogy
+  country: Hungary
+  founded: unknown
+  website: https://fonyodikormoranok.hu/
+  coordinates: [46.75, 17.55]
+  email: "fonyodikormoranok@gmail.com"
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Balatonfenyvesi Vitorlás Egyesület
+  uuid: f9705326-2a65-4bf5-8d74-a84668fc1635
+  city: Balatonfenyves
+  state: Somogy
+  country: Hungary
+  founded: 1996
+  website: https://fenyvesvit.hu/
+  coordinates: [46.71, 17.49]
+  focus: [racing]
+  guest-moorings: "Balatonfenyves harbour, where members keep their boats, offers paid visitor berths."
+  boat-types: [sail]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Túravitorlás Egyesület Balatonmáriafürdő
+  uuid: 6a5e6e0c-9f31-48de-b471-b002d848f1a8
+  city: Balatonmáriafürdő
+  state: Somogy
+  country: Hungary
+  founded: 1988
+  website: https://mariaturavitorlas.hu/
+  coordinates: [46.7105, 17.38333]
+  address: "Bernáth Aurél sétány 6., 8647 Balatonmáriafürdő"
+  phone: "+36 30 422 1718"
+  email: "turavitorlas@gmail.com"
+  focus: [cruising, racing, social]
+  guest-moorings: "Visitor berths in the club harbour for boats up to 35 ft and about 150 cm draft, booked by phone with the harbourmaster."
+  boat-types: [sail]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Vízisport és Vitorlás Egyesület Balatonföldvár
+  uuid: 0929b3ed-3f8a-4893-98db-f237b379d35b
+  city: Balatonföldvár
+  state: Somogy
+  country: Hungary
+  founded: 2003
+  website: https://egyesulet.vveb.hu/
+  coordinates: [46.85, 17.88]
+  address: "Gábor Áron utca 8., 8623 Balatonföldvár"
+  email: "vveb2026@gmail.com"
+  focus: [instruction, racing, youth]
+  boat-types: [sail, rowing, paddle]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Ponton Klub
+  uuid: 2e34b39f-ee8f-44f3-998d-8beac3eaf0b8
+  city: Gárdony
+  state: Fejér
+  country: Hungary
+  founded: unknown
+  website: https://pontonklub.hu/
+  coordinates: [47.19, 18.62]
+  address: "Bartók Béla út 29., 1114 Budapest"
+  email: "pontonklubegyesulet@gmail.com"
+  focus: [instruction, youth, racing]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Miskolc-Mályi Vitorlás Sport Club
+  uuid: 14cb7f30-5738-4402-91cf-f41d0b1a8db7
+  city: Mályi
+  state: Borsod-Abaúj-Zemplén
+  country: Hungary
+  founded: 1994
+  website: https://www.mmvsc.hu/
+  coordinates: [48.01, 20.83]
+  address: "Kővári u. 4., 3434 Mályi"
+  email: "mmvsc2014@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: AMAALA Yacht Club
+  uuid: 8cf2fd5d-fe3e-4b48-9333-3048eaffc0e0
+  city: Amaala
+  state: Tabuk Region
+  country: Saudi Arabia
+  founded: unknown
+  website: https://www.amaala.com/en/amaala-yacht-club
+  coordinates: [26.64778, 36.21389]
+  email: "Hello@amaalayachtclub.sa"
+  vhf: "16, 76"
+  focus: [social, racing, instruction]
+  boat-types: [sail, power]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Minneapolis Sailing Center
+  uuid: 0a93c9cf-1974-4067-8fc3-01dd876dce86
+  city: Minneapolis
+  state: Minnesota
+  country: USA
+  founded: 1989
+  website: https://sailmpls.org/
+  coordinates: [44.95, -93.31]
+  address: "3010 East Bde Maka Ska Parkway, Minneapolis, MN 55408"
+  phone: "612-470-7245"
+  email: "info@sailmpls.org"
+  ownership: non-profit
+  focus: [instruction, youth, racing, social]
+  type: [sailing-school]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Twin Cities Sailing Club
+  uuid: bb48d730-7c35-4170-92d9-e7284ab5ef05
+  city: Minneapolis
+  state: Minnesota
+  country: USA
+  founded: unknown
+  website: https://tcsailing.org/
+  coordinates: [44.93, -93.31]
+  email: "info@tcsailing.com"
+  focus: [instruction, racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Minnesota Boat Club
+  uuid: 824a8746-7d82-46ee-89dd-4074dd786a00
+  city: Saint Paul
+  state: Minnesota
+  country: USA
+  founded: 1870
+  website: https://www.minnesotaboatclub.org/
+  coordinates: [44.94, -93.09]
+  address: "Raspberry Island, 1 Wabasha Street South, Saint Paul, MN 55107"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Red Wing Yacht Club
+  uuid: c1cbf883-20cb-4d13-bea5-df5aad45cb5f
+  city: Red Wing
+  state: Minnesota
+  country: USA
+  founded: 1903
+  website: https://www.redwingyachtclub.com/
+  coordinates: [44.56, -92.53]
+  address: "PO Box 546, Red Wing, MN 55066"
+  email: "RWYC1903@gmail.com"
+  ownership: non-profit
+  focus: [social]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Hub's Yacht Club & Marina
+  uuid: fe21f2e8-c64a-451e-bfc2-3bbfe4ec2c7a
+  city: Hastings
+  state: Minnesota
+  country: USA
+  founded: unknown
+  website: https://www.hubsyachtclub.com/
+  coordinates: [44.74, -92.85]
+  address: "6 Spiral View Loop Rd, Hastings, MN 55033"
+  email: "marinamanager@hubsyachtclub.com"
+  ownership: member-owned
+  focus: [social]
+  guest-moorings: "Non-members can rent seasonal tie-along space, launch passes and personal watercraft ports; slips are leased by their member owners."
+  boat-types: [power]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Gull Lake Yacht Club
+  uuid: dcdaed57-0919-45a0-85f7-9702d487260a
+  city: Brainerd
+  state: Minnesota
+  country: USA
+  founded: 1947
+  website: https://www.glyc.com/
+  coordinates: [46.36, -94.20]
+  address: "19696 Love Lake Road, Brainerd, MN 56401"
+  ownership: non-profit
+  focus: [instruction, youth, racing]
+  boat-types: [sail]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Meriden Motor Boat Club
+  uuid: c3301ec8-fcb8-4455-8108-92b1e9da652c
+  city: Portland
+  state: Connecticut
+  country: USA
+  founded: 1908
+  website: https://www.mmbc.us/
+  coordinates: [41.57, -72.64]
+  address: "267 Airline Ave, Portland, CT 06480"
+  email: "mmbc@mmbc.us"
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Mystic River Mudhead Sailing Association
+  uuid: 88d59c08-c20c-4f20-894c-6bef785ba2f1
+  city: West Mystic
+  state: Connecticut
+  country: USA
+  founded: 1976
+  website: https://mudhead.org/
+  coordinates: [41.35, -71.98]
+  address: "PO Box 117, West Mystic, CT 06388-0117"
+  email: "mudhead@mudhead.org"
+  focus: [racing, social]
+  boat-types: [sail, keelboat]
+  burgee: mudhead_sa.png
+  description: Triangular burgee, blue over black, with two yellow upturned legs standing on the dividing line as if someone had dived into the mud.
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Off Soundings Club
+  uuid: d85eedb4-9415-4fe5-88d1-34acec102b37
+  state: Connecticut
+  country: USA
+  founded: 1933
+  website: https://www.offsoundings.org/
+  email: "membership@offsoundings.org"
+  focus: [racing, social]
+  boat-types: [sail]
+  burgee: off_soundings_club.png
+  description: White triangular burgee edged in blue, with three blue breaking waves that shrink toward the fly across its lower half.
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: National Park Boat Club
+  uuid: 252ac2d2-8d62-4143-95d6-25400a10d428
+  city: National Park
+  state: New Jersey
+  country: USA
+  founded: unknown
+  website: https://www.nationalparkboatclub.com/
+  coordinates: [39.87, -75.18]
+  address: "57 Riverview Dr., P.O. Box 112, National Park, NJ 08063"
+  phone: "856-845-9749"
+  email: "npbcriverrat@comcast.net"
+  ownership: non-profit
+  focus: [social]
+  guest-moorings: "Visiting boats are asked to send a docking request form first so the club can check it has space."
+  burgee: national_park_boat_club.png
+  description: Yellow triangular burgee with a green sideways Y separating a green N, P and BC.
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Raccoon Creek Boat Club
+  uuid: 8ebd040e-f3f9-40f2-84fe-b7ea471d7d60
+  city: Bridgeport
+  state: New Jersey
+  country: USA
+  founded: unknown
+  website: https://www.raccooncreekboatclub.com/
+  coordinates: [39.80, -75.35]
+  address: "62 Island Road, Bridgeport, NJ 08014"
+  phone: "(856) 467-1166"
+  email: "info@raccooncreekboatclub.com"
+  focus: [social]
+  burgee: raccoon_creek_boat_club.png
+  description: Red triangular burgee with a thin white inner border and the white letters RC and BC.
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Yapewi Aquatic Club
+  uuid: f8287cb6-1298-4468-8f53-6bdd97e36597
+  city: Bordentown
+  state: New Jersey
+  country: USA
+  founded: 1892
+  website: https://www.facebook.com/yapewi.aquatic.club
+  coordinates: [40.15, -74.71]
+  address: "P.O. Box 21, Bordentown, NJ 08505"
+  phone: "(609) 298-0844"
+  focus: [social]
+  boat-types: [power]
+  burgee: yapewi_aquatic_club.png
+  description: White triangular burgee with a red border and a blue winged fish near the hoist.
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Union Lake Sailing & Tennis Club
+  uuid: d5964112-6486-47fc-a520-7dce1eaa9431
+  city: Millville
+  state: New Jersey
+  country: USA
+  founded: unknown
+  website: https://www.ulstc.club/
+  coordinates: [39.40, -75.04]
+  address: "1200 Starling Drive, Millville, NJ 08332"
+  phone: "856-825-9870"
+  email: "ulstc2015@gmail.com"
+  focus: [racing, social, instruction]
+  boat-types: [sail, pontoon, paddle]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Packanack Yacht Club
+  uuid: 03834a60-98e5-424f-9082-3da8f7dcc93d
+  city: Wayne
+  state: New Jersey
+  country: USA
+  founded: 1939
+  website: https://packanackyachtclub.com/
+  coordinates: [40.94, -74.25]
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
+- club:
+  name: Red Bank Yacht Club
+  uuid: d98d4fd5-08b6-4d3a-878a-c34d0ab29201
+  city: Red Bank
+  state: New Jersey
+  country: USA
+  founded: 1896
+  website: https://redbankyachtclub.com/
+  coordinates: [40.35, -74.06]
+  focus: [social]
+  last-update: 2026-12-16
+  last-validated: 2026-12-16
