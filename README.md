@@ -2,6 +2,8 @@
 
 Browse the data at <https://edguy3.github.io/yachtclublist/>
 
+Source data and code are on GitHub at <https://github.com/edguy3/yachtclublist>
+
 Around 2024, original author Devin Beliveau wanted to create an easily accessible collection of yacht and boat club information. In 2026, while making a cruiser contest web page for Liberty Yacht Club, Ed Guy leveraged this page for that work. Since that time, the project has grown further, greatly expanding the number of clubs listed and the functionality.
 
 To be listed, a yacht or boat club needs only a name and a live official website (or Facebook page). Every other field is included when known.
