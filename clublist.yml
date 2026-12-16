@@ -11966,7 +11966,9 @@
   founded: 1965
   website: https://www.lochsportboatclub.com.au/
   coordinates: [-38.05459, 147.56551]
-  last-update: 2026-11-05
+  burgee: loch_sport_boat_club.png
+  description: Dark blue burgee with a white pelican.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Lochcarron Sailing Club
@@ -12863,7 +12865,9 @@
   ownership: non-profit
   focus: [instruction]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: muscle_shoals_sc.png
+  description: White burgee with a red saltire.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Muskegon Yacht Club
@@ -19550,7 +19554,9 @@
   coordinates: [59.96, 30.16]
   phone: "8 (812) 324-22-55"
   email: "info@yacht-club-spb.ru"
-  last-update: 2026-11-09
+  burgee: yc_st_petersburg_ru.png
+  description: White burgee with a blue cross and the club's crowned coat of arms in the upper hoist.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Bayerischer Yacht-Club
@@ -21197,7 +21203,9 @@
   email: "secretary@pmyc.asn.au"
   focus: [instruction]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
+  burgee: port_melbourne_yc.png
+  description: Red burgee with a blue cross.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Portsmouth Boat Club
@@ -22865,7 +22873,9 @@
   email: "office@ltsc.co.uk"
   focus: [racing, cruising, instruction, social]
   boat-types: [sail, power, dinghy, keelboat, paddle]
-  last-update: 2026-11-09
+  burgee: lymington_town_sc.png
+  description: Dark blue burgee with a white fly and a white medieval ship at the hoist.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Bembridge Sailing Club
@@ -22983,7 +22993,9 @@
   email: "admin@tamesisclub.co.uk"
   focus: [racing, instruction, youth, social]
   boat-types: [sail, dinghy, paddle]
-  last-update: 2026-11-09
+  burgee: tamesis_club.png
+  description: Blue burgee with a wide white band carrying a blue fouled anchor.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Upper Thames Sailing Club
@@ -24257,7 +24269,9 @@
   coordinates: [53.94, 10.86]
   address: "Auf dem Baggersand 15, 23570 Travemünde"
   phone: "+49 4502 / 2125"
-  last-update: 2026-11-07
+  burgee: yc_fischereihafen.png
+  description: White burgee with a blue and red border, a blue sail emblem and the letters YFT.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Royal Yacht Club Oostende
@@ -27161,7 +27175,9 @@
   address: "145 Lymington Road, Cygnet TAS 7112"
   focus: [racing, cruising, youth]
   boat-types: [sail, rowing]
-  last-update: 2026-11-08
+  burgee: port_cygnet_sc.png
+  description: Black burgee with a black swan on a white disc and the letters PCSC in white.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Port Dalrymple Yacht Club
@@ -27237,7 +27253,9 @@
   phone: "+33231988713"
   ownership: non-profit
   focus: [racing, instruction, youth]
-  last-update: 2026-11-08
+  burgee: cn_honfleur.png
+  description: Red burgee with a yellow cross, a yellow longship in the upper hoist and the letters CNH in the lower hoist.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Cercle Nautique et Touristique du Lacydon
@@ -27961,7 +27979,9 @@
   email: "ghanasailclub@gmail.com"
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: ghana_sc.png
+  description: Orange burgee with a black star that has a small white emblem at its center.
+  last-update: 2026-12-15
   last-validated: 2026-11-07
 - club:
   name: Larnaca Nautical Club
@@ -37220,7 +37240,9 @@
   email: "info@twentyhundredclub.org"
   focus: [racing, social]
   boat-types: [sail, keelboat]
-  last-update: 2026-12-08
+  burgee: twenty_hundred_club.png
+  description: Red burgee with a white triangle at the hoist carrying two crossed red ellipses, and a white diamond at the fly.
+  last-update: 2026-12-15
   last-validated: 2026-12-08
 - club:
   name: URI Sailing Club
@@ -37701,7 +37723,9 @@
   coordinates: [38.58, -92.17]
   focus: [racing, instruction]
   boat-types: [sail]
-  last-update: 2026-12-11
+  burgee: capital_city_sa_mo.png
+  description: Maroon and white burgee with a gray capitol dome, the letters CCSA in blue and a maroon sailboat on a blue wave.
+  last-update: 2026-12-15
   last-validated: 2026-12-11
 - club:
   name: Mark Twain Lake Sailing Association
@@ -38603,5 +38627,215 @@
   coordinates: [59.74, 10.20]
   address: "Svelvikveien 183, 3037 Drammen"
   boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Spanish Point Boat Club
+  uuid: 229953f9-78ed-4831-8681-63028c059eaa
+  city: Pembroke
+  country: Bermuda
+  founded: 1943
+  website: https://www.spanishpointboatclub.com/
+  coordinates: [32.31, -64.81]
+  address: "1 Spanish Point Road, Pembroke HM 01"
+  phone: "+1 441-295-1030"
+  email: "info@spanishpointboatclub.com"
+  focus: [social]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: St. George's Dinghy & Sports Club
+  uuid: e888b36f-572e-4442-808e-08ae5c0089e1
+  city: St. George's
+  country: Bermuda
+  founded: 1946
+  website: https://www.stgdsc.com/
+  coordinates: [32.38, -64.68]
+  address: "24 Cut Road, St. George's GE04"
+  phone: "+1 441-297-1612"
+  email: "stgdsc.bda@gmail.com"
+  focus: [racing, social]
+  guest-moorings: "Visiting yachts can berth at the club's marina, with water, shore power, showers and laundry."
+  burgee: st_georges_dinghy_sports_club.png
+  description: White burgee with a red border and a red cross, with a quartered shield lettered SGDSC at the crossing.
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Sandys Boat Club
+  uuid: 92a25df1-377e-487a-b1b4-dd8a37403ae1
+  city: Somerset
+  country: Bermuda
+  founded: 1937
+  website: https://www.sandysboatclub.com/
+  coordinates: [32.30, -64.86]
+  address: "8 Mangrove Bay Road, Mangrove Bay MA01"
+  phone: "+1 441-799-2248"
+  email: "info@sandysboatclub.com"
+  focus: [racing, social]
+  guest-moorings: "Visiting boats can anchor in Mangrove Bay and use the showers and fresh water as overseas members."
+  burgee: sandys_boat_club.png
+  description: Blue burgee with a white cross edged in gold.
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Cairo Yacht Club
+  uuid: 8e8b0b16-c5a7-4610-99a6-eebbce35eb5f
+  city: Dokki
+  state: Giza
+  country: Egypt
+  founded: unknown
+  website: https://www.cairoyachtclub.eg/
+  coordinates: [30.04, 31.21]
+  address: "120 Nile Street, Dokki, Giza"
+  phone: "+20 2 3748 9415"
+  email: "info@cairoyachtclub.eg"
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Chebeague Island Yacht Club
+  uuid: 19e0af0c-c01f-444a-a630-565706e64769
+  city: Chebeague Island
+  state: Maine
+  country: USA
+  founded: unknown
+  website: https://chebeagueyachtclub.com/
+  coordinates: [43.74, -70.11]
+  focus: [racing, instruction, social]
+  burgee: chebeague_island_yc.png
+  description: White burgee with a green fly and a green arc over a short vertical bar at the hoist.
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Great Pond Yacht Club
+  uuid: 8cbaf893-cedf-4799-b027-50effa6b02fc
+  city: Belgrade Lakes
+  state: Maine
+  country: USA
+  founded: 2011
+  website: https://greatpondyachtclub.com/
+  coordinates: [44.53, -69.88]
+  address: "PO Box 618, Belgrade Lakes, ME 04918"
+  email: "sail@greatpondyachtclub.com"
+  focus: [racing, instruction, social]
+  boat-types: [sail, dinghy]
+  burgee: great_pond_yc.png
+  description: Blue burgee with two wavy gold stripes.
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Lincolnville Boat Club
+  uuid: 5012ea0f-0f8a-4cf8-8def-76fd20f9b044
+  city: Lincolnville
+  state: Maine
+  country: USA
+  founded: 2006
+  website: https://lincolnvilleboatclub.com/
+  coordinates: [44.28, -69.01]
+  address: "209 Main Street, Lincolnville, ME 04849"
+  email: "info@lincolnvilleboatclub.com"
+  focus: [instruction]
+  boat-types: [sail, dinghy]
+  burgee: lincolnville_boat_club.png
+  description: Black and yellow quartered burgee, yellow at the upper hoist and lower fly, with a black border.
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: North Haven Casino
+  uuid: 6d635653-8a71-4b84-91ef-b0df03ed80bf
+  city: North Haven
+  state: Maine
+  country: USA
+  founded: 1912
+  website: https://northhavencasino.org/
+  coordinates: [44.13, -68.87]
+  address: "P.O. Box 337, North Haven, ME 04853"
+  phone: "(207) 867-4696"
+  email: "admin@northhavencasino.org"
+  focus: [racing, instruction, social]
+  guest-moorings: "No overnight docking or rental moorings; members of other yacht clubs may tie up for about 30 minutes."
+  burgee: north_haven_casino.png
+  description: White burgee with a dark blue cross pattée.
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Passamaquoddy Yacht Club
+  uuid: 19dc8ca0-a6d7-4f6b-9fcf-c4148c1f1a44
+  city: Lubec
+  state: Maine
+  country: USA
+  founded: unknown
+  website: https://www.passamaquoddyyachtclub.org/
+  coordinates: [44.86, -66.98]
+  address: "P.O. Box 272, Lubec, ME 04652"
+  email: "info@passamaquoddyyachtclub.org"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  burgee: passamaquoddy_yc.png
+  description: Dark blue burgee with a red cross edged in white and a white star in the upper hoist.
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Portsmouth Navy Yacht Club
+  uuid: c9bea06b-3dff-422a-b175-020d663aedf8
+  city: Kittery
+  state: Maine
+  country: USA
+  founded: unknown
+  website: https://www.pnyc.org/
+  coordinates: [43.08, -70.74]
+  focus: [social]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Sorrento Yacht Club
+  uuid: 06a46244-1da5-47c6-a20f-01cb3cd14a6f
+  city: Sorrento
+  state: Maine
+  country: USA
+  founded: unknown
+  website: https://www.sorrentovia.org/yacht-club
+  coordinates: [44.47, -68.18]
+  email: "sorrentovia@gmail.com"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  burgee: sorrento_yc.png
+  description: Navy blue burgee with a red star.
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Southwest Harbor Fleet
+  uuid: 56a41bde-a89a-4302-b23f-3a8308f2c2ea
+  city: Southwest Harbor
+  state: Maine
+  country: USA
+  founded: 1959
+  website: https://swhfleet.org/
+  coordinates: [44.28, -68.33]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Holiday Yacht Club
+  uuid: 0cd78976-dcae-4ca5-9dda-e7688651b4e3
+  city: Chester
+  state: West Virginia
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/Holidayyachtclub/
+  coordinates: [40.61, -80.56]
+  phone: "(330) 385-5221"
+  last-update: 2026-12-15
+  last-validated: 2026-12-15
+- club:
+  name: Parkersburg Yacht Club
+  uuid: a09778ee-14a0-41a7-818f-10a208822b46
+  city: Parkersburg
+  state: West Virginia
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/p/Parkersburg-Yacht-Club-100054338779460/
+  coordinates: [39.27, -81.56]
+  address: "608 1st Street, Parkersburg, WV"
   last-update: 2026-12-15
   last-validated: 2026-12-15
