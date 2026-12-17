@@ -12548,7 +12548,9 @@
   website: https://www.merionethyachtclub.com/
   coordinates: [52.71869, -4.05249]
   address: "The Quay, Barmouth, Gwynedd, LL42 1HB"
-  last-update: 2026-11-07
+  burgee: merioneth_yc.png
+  description: Round white club emblem with a green sailboat, a red Welsh dragon on the mainsail, and the club name in Welsh and English.
+  last-update: 2026-12-17
   last-validated: 2026-11-07
 - club:
   name: Meydenbauer Bay Yacht Club
@@ -14611,7 +14613,9 @@
   phone: "(904) 221-8859"
   focus: [social]
   boat-types: [sail, paddle]
-  last-update: 2026-11-08
+  burgee: queens_harbour_yc.png
+  description: Club crest with a red cross and crossed blue anchors inside a gold laurel wreath, below a gold and red crown.
+  last-update: 2026-12-17
   last-validated: 2026-11-07
 - club:
   name: Queenscliff Cruising Yacht Club
@@ -18138,7 +18142,9 @@
   focus: [social]
   guest-moorings: "256-berth marina open to visitors, guests and members."
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: royal_papua_yc.png
+  description: Blue club crest with a crown above a ship's wheel holding a native sailing craft, inside a wreath.
+  last-update: 2026-12-17
   last-validated: 2026-11-07
 - club:
   name: Royal Selangor Yacht Club
@@ -20676,7 +20682,9 @@
   vhf: "68"
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail, keelboat, paddle]
-  last-update: 2026-11-09
+  burgee: kingston_yc_ontario.png
+  description: White pennant with a navy cross and yellow KYC lettering at its centre.
+  last-update: 2026-12-17
   last-validated: 2026-11-07
 - club:
   name: Lagoon City Yacht Club
@@ -32037,7 +32045,9 @@
   email: "office@uyc-wolfgangsee.at"
   focus: [racing, youth, instruction]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-17
+  burgee: union_yc_wolfgangsee.png
+  description: White pennant with a blue cross and border, and a crowned red-white-red shield where the arms meet.
+  last-update: 2026-12-17
   last-validated: 2026-11-17
 - club:
   name: Union-Yacht-Club Attersee
@@ -34581,7 +34591,9 @@
   focus: [racing, instruction, youth]
   guest-moorings: "The Dragsö harbour takes guest boats up to 12 x 4 m in four fixed guest berths and in free member berths marked green, with free electricity, water, showers and laundry, from 250 SEK per day."
   boat-types: [sail, dinghy, keelboat]
-  last-update: 2026-11-26
+  burgee: karlskrona_ss.png
+  description: Blue pennant with a white triangle at the hoist bearing blue letters K, S and S.
+  last-update: 2026-12-17
   last-validated: 2026-11-26
 - club:
   name: Ljungskile Segelsällskap
@@ -37607,7 +37619,9 @@
   founded: 1994
   website: http://harbourislandyc.com/
   coordinates: [34.17, -119.22]
-  last-update: 2026-12-10
+  burgee: harbour_island_yc.png
+  description: Blue swallowtail burgee with a white sailboat.
+  last-update: 2026-12-17
   last-validated: 2026-12-10
 - club:
   name: Long Beach Singles Yacht Club
@@ -39281,3 +39295,368 @@
   focus: [social]
   last-update: 2026-12-16
   last-validated: 2026-12-16
+- club:
+  name: Falkland Islands Yacht Club
+  uuid: daa7092d-c12b-4d52-b316-ece42d28d41f
+  city: Stanley
+  country: Falkland Islands
+  founded: 2010
+  website: https://falklandsailing.com/Yacht-Club/yacht-club.html
+  coordinates: [-51.69, -57.86]
+  email: "sailing@horizon.co.fk"
+  focus: [social]
+  burgee: falkland_islands_yc.png
+  description: Navy swallowtail burgee with a yellow anchor and rope beside yellow FIYC lettering.
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: SAF Yacht Club
+  uuid: d5e2d248-822b-402b-8f6e-2b79f9ce0f82
+  city: Singapore
+  country: Singapore
+  founded: 1967
+  website: https://www.facebook.com/SAFYachtClub/
+  coordinates: [1.46, 103.82]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Royal Channel Islands Yacht Club (Guernsey)
+  uuid: c5df9ea4-28e1-43ee-a9ba-893fc2880b39
+  city: St Peter Port
+  country: Guernsey
+  founded: 1862
+  website: https://rciyc.com/
+  coordinates: [49.46, -2.54]
+  address: "45-47 North Plantation, St Peter Port, Guernsey, GY1 2LH"
+  phone: "+44 (0)7781 119011"
+  email: "club@rciyc.com"
+  focus: [racing, cruising, social]
+  burgee: royal_channel_islands_yc_guernsey.png
+  description: Navy pennant with a crown above a red shield bearing three gold lions, near the hoist.
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Alderney Sailing Club
+  uuid: 7452dbe3-7488-43d4-8039-3a98d0764a34
+  city: Alderney
+  country: Guernsey
+  founded: 1964
+  website: https://www.alderneysailingclub.com/
+  coordinates: [49.72, -2.20]
+  address: "Braye Harbour, Alderney"
+  phone: "01481 822758"
+  email: "info@alderneysailingclub.com"
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail, dinghy, power]
+  burgee: alderney_sc.png
+  description: Navy-edged pennant with a white panel at the hoist, a navy band bearing a yellow lion, and a white fly.
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Guernsey Rowing Club
+  uuid: 64db21ba-1a9b-4840-b7a8-abc4215d7a87
+  city: St Sampson
+  country: Guernsey
+  founded: 1973
+  website: https://www.guernseyrowingclub.org.gg/
+  coordinates: [49.48, -2.52]
+  address: "The Boathouse, Mont Crevelt, Bulwer Avenue, St Sampson, Guernsey, GY2 4LH"
+  email: "captain@guernseyrowingclub.org.gg"
+  focus: [racing, social]
+  boat-types: [rowing]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Aruba Nautical Club
+  uuid: 708f256c-cf9a-4458-99bf-0edc17b58ded
+  city: Oranjestad
+  country: Aruba
+  founded: unknown
+  website: https://www.facebook.com/ArubaNauticalClub
+  coordinates: [12.52, -70.04]
+  burgee: aruba_nautical_club.png
+  description: Club emblem, a red and blue shield with a leaping marlin over a black anchor with yellow rope.
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Windracers Club of Aruba
+  uuid: 9abe6017-84fa-4341-8063-3d404fd3b619
+  country: Aruba
+  founded: unknown
+  website: https://www.facebook.com/windracersclubaruba/
+  focus: [racing]
+  boat-types: [windsurf]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Arkansas Boathouse Club
+  uuid: b73afba7-9e23-48ad-917a-1bc4c5210708
+  city: Little Rock
+  state: Arkansas
+  country: USA
+  founded: unknown
+  website: https://rowarkansas.org/
+  coordinates: [34.75, -92.29]
+  address: "River Mountain Road, Little Rock, Arkansas"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Wissinoming Yacht Club
+  uuid: 50c29a51-7226-4b0e-a319-d47b82b7cbcd
+  city: Philadelphia
+  state: Pennsylvania
+  country: USA
+  founded: unknown
+  website: https://www.wissinomingyc.com/
+  coordinates: [40.02, -75.06]
+  address: "5200 Devereaux St., Philadelphia, PA 19135"
+  phone: "215-331-4530"
+  email: "Info@wissinomingyc.com"
+  ownership: non-profit
+  focus: [social]
+  burgee: wissinoming_yc.png
+  description: Blue swallowtail with an orange triangle at the hoist and white letters W, Y and C.
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Quaker City Yacht Club
+  uuid: 89f97cdc-e5e3-43a4-8204-1cc144f18309
+  city: Philadelphia
+  state: Pennsylvania
+  country: USA
+  founded: unknown
+  website: https://qcyc.wordpress.com/
+  coordinates: [40.02, -75.04]
+  address: "7101 N. Delaware Avenue, Philadelphia, PA 19135"
+  phone: "215-624-9811"
+  focus: [social]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: West End Boat Club
+  uuid: e1c4f144-a47c-413a-aa55-1a9d380530e6
+  city: Essington
+  state: Pennsylvania
+  country: USA
+  founded: 1898
+  website: https://www.westendboatclub.com/
+  coordinates: [39.86, -75.30]
+  address: "500 West 2nd Street, Essington, PA 19029"
+  phone: "(610) 521-4747"
+  focus: [social]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Edgely Boat Club
+  uuid: fba21c52-2b8f-454e-ba3d-1ab3e03d8e7e
+  city: Edgely
+  state: Pennsylvania
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/EdgelyBoatClub/
+  coordinates: [40.13, -74.83]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Commodore Perry Yacht Club
+  uuid: cae8f217-999c-47b0-b472-52e20db0872f
+  city: Erie
+  state: Pennsylvania
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/commodoreperryyachtclub
+  coordinates: [42.13, -80.10]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Vesper Boat Club
+  uuid: fb44d32f-3dd4-4329-b06d-9d7ab81654b2
+  city: Philadelphia
+  state: Pennsylvania
+  country: USA
+  founded: 1865
+  website: https://www.vesperboatclub.org/
+  coordinates: [39.97, -75.19]
+  address: "10 Kelly Drive, Philadelphia, PA 19130"
+  focus: [racing]
+  boat-types: [rowing]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Crescent Boat Club
+  uuid: e7b1dac2-1169-4daf-b43b-73b13073bca9
+  city: Philadelphia
+  state: Pennsylvania
+  country: USA
+  founded: 1867
+  website: https://crescentboatclub.org/
+  coordinates: [39.97, -75.19]
+  address: "5 Kelly Drive, Philadelphia, PA 19130"
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Malta Boat Club
+  uuid: 6f6bf06b-1bef-4688-bb88-145c78a427f1
+  city: Philadelphia
+  state: Pennsylvania
+  country: USA
+  founded: 1860
+  website: https://maltaboatclub.com/
+  coordinates: [39.97, -75.19]
+  address: "9 Boathouse Row, Philadelphia, PA 19130"
+  phone: "(215) 769-9030"
+  focus: [racing, social]
+  boat-types: [rowing]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Bachelors Barge Club
+  uuid: 08110a0b-8739-4808-86fa-22f0cfafc673
+  city: Philadelphia
+  state: Pennsylvania
+  country: USA
+  founded: 1853
+  website: https://www.bachelorsbargeclub.org/
+  coordinates: [39.97, -75.19]
+  email: "BachelorsBargeClub@drexel.edu"
+  focus: [racing, instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: University Barge Club
+  uuid: 8d73547d-3d56-4f70-b280-57bb6d8e4913
+  city: Philadelphia
+  state: Pennsylvania
+  country: USA
+  founded: 1854
+  website: https://universitybargeclub.com/
+  coordinates: [39.97, -75.19]
+  focus: [racing]
+  boat-types: [rowing]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Undine Barge Club
+  uuid: 1eb82548-5d98-4902-8000-300658587e05
+  city: Philadelphia
+  state: Pennsylvania
+  country: USA
+  founded: 1856
+  website: https://undine.com/
+  coordinates: [39.97, -75.19]
+  address: "13 Boathouse Row, Philadelphia, PA 19130"
+  phone: "(215) 765-9244"
+  focus: [racing]
+  boat-types: [rowing]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Whitemarsh Boat Club
+  uuid: d8760358-850d-45b9-8b1f-8034f676ebbc
+  city: Conshohocken
+  state: Pennsylvania
+  country: USA
+  founded: 2005
+  website: https://whitemarshboatclub.org/
+  coordinates: [40.08, -75.30]
+  address: "801 Washington St., Conshohocken, PA 19428"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Three Rivers Rowing Association
+  uuid: 1cc42294-2e3f-4718-aa59-8b66a5aa03bb
+  city: Pittsburgh
+  state: Pennsylvania
+  country: USA
+  founded: unknown
+  website: https://www.threeriversrowing.org/
+  coordinates: [40.46, -79.98]
+  address: "300 Waterfront Drive, Pittsburgh, PA 15222"
+  phone: "412-231-8772"
+  email: "info@threeriversrowing.org"
+  focus: [racing, instruction, youth]
+  boat-types: [rowing, paddle]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Anchor Boat Club
+  uuid: 30e9d4f2-c948-47b2-beb4-e23d8e2d7a6f
+  city: Springfield
+  state: Illinois
+  country: USA
+  founded: 1940
+  website: https://anchorboatclub.net/
+  coordinates: [39.70, -89.62]
+  address: "407 East Lake Shore Drive, Springfield, Illinois 62712"
+  phone: "(217) 529-1174"
+  focus: [social]
+  boat-types: [power]
+  burgee: anchor_bc.png
+  description: Round club emblem with a black anchor on white, inside a navy ring with the club name and a rope border.
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Danville Boat Club
+  uuid: 77a1ebab-f987-4cdd-b437-d6afaaf1a3cf
+  city: Danville
+  state: Illinois
+  country: USA
+  founded: 1937
+  website: https://danvilleboatclub.com/
+  coordinates: [40.17, -87.65]
+  address: "15750 Boat Club Rd, Danville, IL 61834"
+  phone: "(217) 442-4021"
+  email: "manager@danvilleboatclub.com"
+  focus: [social]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Peoria Boat Club
+  uuid: eba87ac1-b0eb-47e5-a395-0e81a049100e
+  city: Peoria
+  state: Illinois
+  country: USA
+  founded: 1875
+  website: https://peoriaboatclub.org/
+  coordinates: [40.69976, -89.57316]
+  address: "100 Spring Street, Peoria, IL 61603"
+  phone: "(309) 676-9485"
+  ownership: member-owned
+  guest-moorings: "Short-term slips for visiting boats when available, $1 per foot per night, with shore power, water, showers and WiFi. Reserve with the vice commodore."
+  burgee: peoria_bc.png
+  description: Round white club emblem with a navy ship's wheel, PBC at its hub and M.M. 163.7 below.
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Alton Motor Boat Club
+  uuid: c3e7a424-5dc9-4612-a3a4-d7534e845c59
+  city: Godfrey
+  state: Illinois
+  country: USA
+  founded: 1941
+  website: https://www.facebook.com/altonmotorboatclub
+  coordinates: [38.96, -90.22]
+  address: "11134 Harbor Dell, Godfrey, IL 62035"
+  boat-types: [power]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
+- club:
+  name: Belmont Yacht Club
+  uuid: 996465d1-69fa-4aee-9077-6120ba99ce31
+  city: Chicago
+  state: Illinois
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/BelmontYachtClub/
+  coordinates: [41.94, -87.64]
+  last-update: 2026-12-17
+  last-validated: 2026-12-17
