@@ -29501,8 +29501,10 @@
   phone: "+1 242 355 2024"
   email: "info@stanielcay.com"
   vhf: "16"
-  last-update: 2026-11-09
-  last-validated: 2026-11-09
+  burgee: staniel_cay_yc.png
+  description: Red pennant edged in white and blue, with blue SC on a white triangle at the hoist.
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
 - club:
   name: Yankee Cruising Club
   uuid: 76233f93-0291-4503-8f02-ccd4f6b227bf
@@ -29811,8 +29813,10 @@
   website: https://www.srva.info/
   coordinates: [45.9, 6.13]
   email: "srva@srva.info"
-  last-update: 2026-11-09
-  last-validated: 2026-11-09
+  burgee: srv_annecy.png
+  description: Round navy club emblem with a white lifebuoy lettered SRV Annecy around a red, white and red flag bearing a navy anchor.
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
 - club:
   name: La Rochelle Nautique
   uuid: 28ff5dea-4356-40f4-bfcf-0097e2f93e41
@@ -30088,8 +30092,10 @@
   founded: unknown
   website: https://www.rvyc.org.uk/
   coordinates: [50.73, -1.21]
-  last-update: 2026-11-09
-  last-validated: 2026-11-09
+  burgee: royal_victoria_yc_england.png
+  description: Red pennant with a yellow crowned anchor between the letters V and R.
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
 - club:
   name: Lee on Solent Sailing Club
   uuid: 89f1a814-eb50-4886-970b-ef3b7449fee5
@@ -33724,8 +33730,10 @@
   coordinates: [37.03, -76.35]
   focus: [racing, instruction, social]
   boat-types: [sail]
-  last-update: 2026-11-22
-  last-validated: 2026-11-22
+  burgee: cruising_club_of_virginia.png
+  description: White pennant edged in blue, with a red X at the hoist and a solid blue fly beyond the crossing.
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
 - club:
   name: Potomac River Sailing Association
   uuid: 9a0760cd-29d1-4eea-a005-c5d6e1e19d49
@@ -34359,8 +34367,10 @@
   email: "info@balatoniyachtclub.hu"
   focus: [racing, youth, instruction]
   boat-types: [sail]
-  last-update: 2026-11-25
-  last-validated: 2026-11-25
+  burgee: balatoni_yc.png
+  description: Yellow pennant with a blue Y lying on its side, edged in white, opening from the hoist toward the fly.
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
 - club:
   name: Alsóörsi Marina Vitorlás Klub
   uuid: ba8b218f-2498-4a55-8a74-912bd0799d28
@@ -34486,8 +34496,10 @@
   email: "fdlsailingclub@gmail.com"
   focus: [racing, social]
   boat-types: [sail]
-  last-update: 2026-11-25
-  last-validated: 2026-11-25
+  burgee: fond_du_lac_sc.png
+  description: Pennant of red and white vertical stripes, with a blue sailboat on a white disc near the hoist.
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
 - club:
   name: Lake Saint Louis Sailing & Paddling Club
   uuid: 0b9291a6-1909-4db6-86fe-5e5b7bc4667f
@@ -39660,3 +39672,2725 @@
   coordinates: [41.94, -87.64]
   last-update: 2026-12-17
   last-validated: 2026-12-17
+- club:
+  name: Handbjerg Sejlklub
+  uuid: 8014d75b-fd62-447d-be57-b39ba8455702
+  city: Handbjerg
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://handbjergmarina.com/da/klubliv/sejlklub/
+  coordinates: [56.47963, 8.72138]
+  address: "Handbjerg Marina 10, 7500 Holstebro"
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Vejle Windsurf & SUP Klub
+  uuid: 20cdafed-0d99-455b-816b-c208bb0c5761
+  city: Vejle
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://vejlesurf.dk/
+  coordinates: [55.70531, 9.60275]
+  address: "Dampskibsvejen 23, 7120 Vejle Ø"
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: KØS Sejlsport
+  uuid: e99c6460-f816-4b93-ad71-e828d96913f9
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://www.kossejlsport.dk/
+  coordinates: [55.71813, 12.58807]
+  address: "Svaneknoppen 5, 2100 København Ø"
+  email: "bestyrelsen@kossejlsport.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Nordjydsk Windsurfing Klub
+  uuid: ad739a80-0df7-4fb1-ad6d-067d5d6c3e58
+  city: Aalborg
+  state: North Jutland
+  country: Denmark
+  founded: 1992
+  website: https://nwk.dk/
+  coordinates: [57.07, 9.89]
+  focus: [racing, instruction, youth]
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Rønnerhavnens Bådelaug
+  uuid: 6b9979ec-cbb2-43f7-8034-8dc4fd14b7f1
+  city: Frederikshavn
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://roennerhavnens-baadelaug.dk/
+  coordinates: [57.45739, 10.54090]
+  address: "Nordre Strandvej 40, 9900 Frederikshavn"
+  email: "post@roennerhavnens-baadelaug.dk"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Kolding Windsurfing Klub
+  uuid: 7e87e8b2-ae1e-44e9-ade4-3014eef53c9e
+  city: Kolding
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1992
+  website: https://kwk.dk/
+  coordinates: [55.48, 9.52]
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Odense Yachtklub
+  uuid: 6c32d672-043c-4856-a14b-529003e08104
+  city: Odense
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1943
+  website: https://www.odenseyachtklub.dk/
+  coordinates: [55.44, 10.42]
+  focus: [cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Marselisborg Sejlklub
+  uuid: c23fa15f-76f0-49dc-b557-0c6edba5de0a
+  city: Aarhus
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://marselisborgsejlklub.dk/
+  coordinates: [56.14, 10.22]
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sakskøbing Bådelaug & Sejlklub
+  uuid: e601754f-bd03-464a-80ec-7b6a917a8728
+  city: Sakskøbing
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.saxbaad.dk/
+  coordinates: [54.80, 11.63]
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejl- og Motorbådsklubben Frem
+  uuid: 4d6ddd34-e2e7-490a-bee7-d4b08cf6f8e3
+  city: Odense
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://msfrem.dk/
+  coordinates: [55.41018, 10.37528]
+  address: "Gammelsø 49, 5000 Odense C"
+  email: "info@msfrem.dk"
+  boat-types: [sail, power]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Søspejdernes Sejlklub
+  uuid: c46c6c50-d15c-403d-8257-22f3bc642ded
+  country: Denmark
+  founded: unknown
+  website: https://www.ssejlklub.dk/
+  email: "kontakt@ssejlklub.dk"
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Kolding Bådelaug
+  uuid: 74190c2e-5d3f-4394-8e3f-bee3f6c844b6
+  city: Kolding
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://koldingbaadelaug.dk/
+  coordinates: [55.49, 9.49]
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: SurfHorsens
+  uuid: 08e68ada-f6e5-4cac-83dc-2aef5c1967a0
+  city: Horsens
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://www.surfhorsens.dk/
+  coordinates: [55.85831, 9.91810]
+  address: "Husoddevej 85, 8700 Horsens"
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Gjøl Sejlklub
+  uuid: 8b23a9f1-32bf-4a7e-8fd8-e8d120a0aada
+  city: Gjøl
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://gjol-sejlklub.dk/
+  coordinates: [57.06, 9.70]
+  email: "info@gjol-sejlklub.dk"
+  focus: [cruising, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Øresunds Sejlklub Frem
+  uuid: 0e2427f9-613f-4055-869f-86bd18d8e4a9
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: 1897
+  website: https://oesf.dk/
+  coordinates: [55.71412, 12.58764]
+  address: "Strandvænget 65, 2100 København Ø"
+  email: "frem@oesf.dk"
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Sundet
+  uuid: 609f2b69-0f5b-4ee3-b4ba-e0a5117941a1
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://sundet.dk/
+  coordinates: [55.71765, 12.58770]
+  address: "Svaneknoppen 2, 2100 København Ø"
+  email: "mail@sundet.dk"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Lynetten
+  uuid: 34d51a2f-602e-42b1-81d1-0745b7a26d6c
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://lynetten.dk/
+  coordinates: [55.69, 12.62]
+  email: "info@lynetten.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sundby Sejlforening
+  uuid: 1b583358-fb19-49c2-80e5-0763b1cf99ad
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://sundby-sejlforening.dk/
+  coordinates: [55.66461, 12.63177]
+  address: "Amager Strandvej 15, 2300 København S"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Hvidovre Sejlklub Suset
+  uuid: 4735011b-2ad6-46bf-a3c7-ada6c94e1e1d
+  city: Hvidovre
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://www.hvidovresejlklub.dk/
+  coordinates: [55.63, 12.50]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Brøndby Strands Sejlklub
+  uuid: 0c250a98-9fcd-4f62-a5e5-d402b9d76765
+  city: Brøndby Strand
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://bss.dk/
+  coordinates: [55.60972, 12.44305]
+  address: "Brøndby Havnevej 20, 2650 Hvidovre"
+  email: "bss@bss.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Vallensbæk Sejlklub
+  uuid: d4754d3b-8571-4144-9af8-47e4d406fd00
+  city: Vallensbæk Strand
+  state: Capital Region
+  country: Denmark
+  founded: 1958
+  website: https://vallensbaek-sejlklub.dk/
+  coordinates: [55.61, 12.40]
+  email: "sekretariat@vallensbaek-sejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Greve Strand
+  uuid: f1c4e0bb-c907-4b34-870d-2183021e941f
+  city: Greve
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://sgs-greve.dk/
+  coordinates: [55.57, 12.29]
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Dragør Sejlklub
+  uuid: 1ed7e5e7-7264-4747-91aa-e231d8a3511b
+  city: Dragør
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://dragorsejlklub.partner.onboard.blue/
+  coordinates: [55.59416, 12.67549]
+  address: "Strandlinien 1b, 2791 Dragør"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Yachtklubben Furesøen
+  uuid: d7fe18ab-2eac-4a64-9d67-e640ee516cd0
+  city: Holte
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://yachtklubben.dk/
+  coordinates: [55.81, 12.44]
+  email: "info@yachtklubben.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Kvindelig Sejlklub
+  uuid: 185dd8ea-971c-4d34-88c3-837742e1a0e9
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://www.kvindelig-sejlklub.dk/
+  coordinates: [55.71277, 12.59022]
+  address: "Sundkrogskaj 19, 2100 København Ø"
+  email: "info@kvindelig-sejlklub.dk"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Taarbæk Sejlklub
+  uuid: 8b67509a-c12a-4815-899c-e789dd4606d1
+  city: Klampenborg
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: http://www.taarbaek-sejlklub.dk/
+  coordinates: [55.78773, 12.59513]
+  address: "Havnevej 6, 2930 Klampenborg"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Vedbæk Sejlklub
+  uuid: cbe236e8-1337-46f3-bbbd-986c0ab0c055
+  city: Vedbæk
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://www.vedbaek-sejlklub.dk/
+  coordinates: [55.85, 12.57]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Nivå Bådelaug
+  uuid: cc31dce4-1d51-4636-bf1f-f6489f78bf66
+  city: Nivå
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://nivaabaadelaug.klub-modul.dk/
+  coordinates: [55.94, 12.53]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Helsingør Sejlklub
+  uuid: d020e366-50b6-46d4-a73c-be3d7d197fa3
+  city: Helsingør
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://helsingorsejlklub.dk/
+  coordinates: [56.04203, 12.61325]
+  address: "Strandpromenaden 6, 3000 Helsingør"
+  email: "mail@helsingorsejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sletten Bådeklub
+  uuid: 36139e87-2a32-4a56-9f05-2c5e9486e730
+  city: Humlebæk
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: http://www.slettenbaadeklub.dk
+  coordinates: [55.95338, 12.53568]
+  address: "Sletten Havn 10, 3050 Humlebæk"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Espergærde Sejlklub
+  uuid: 08345437-e6b2-4f27-aaa2-b6dfb6e7615d
+  city: Espergærde
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://essejlsport.dk/
+  coordinates: [55.99, 12.56]
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Snekkersten Skotterup Sejlklub
+  uuid: 80539a6d-f810-47d2-8d33-0f55dd3a1814
+  city: Snekkersten
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: http://sssejlklub.dk/
+  coordinates: [56.01, 12.59]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Hornbæk Bådeklub
+  uuid: c22963a5-c73e-47bb-8838-9ec3852fc778
+  city: Hornbæk
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://hbklub.dk/
+  coordinates: [56.09331, 12.45704]
+  address: "Havnevej 30, 3100 Hornbæk"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Gilleleje Sejlklub
+  uuid: dbdabf43-a231-44f8-864a-2a6e9d1cad39
+  city: Gilleleje
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://www.gillelejesejlklub.dk/
+  coordinates: [56.12538, 12.31187]
+  address: "Beddingskajen 4, 3250 Gilleleje"
+  email: "info@gillelejesejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Frederiksværk Sejlklub
+  uuid: e0b172d0-b8b8-463a-85b0-f6a6717aa3da
+  city: Frederiksværk
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://frv-sejl.dk/
+  coordinates: [55.96583, 11.99948]
+  address: "Havnelinien 25, 3300 Frederiksværk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Lynæs Sejl- og Kajakklub
+  uuid: 752d58fa-b534-44e6-8188-aed8b7c9a61d
+  city: Hundested
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://www.lynaes.dk/
+  coordinates: [55.94398, 11.86545]
+  address: "Lynæs Havnevej 3A, 3390 Hundested"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, paddle]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Hillerød Sejlklub
+  uuid: b336a97c-70c7-4f0c-874d-750240abae1a
+  city: Nødebo
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: http://hillerodsejlklub.dk/
+  coordinates: [55.98, 12.35]
+  email: "hillerodsejl@gmail.com"
+  focus: [cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Esrum Sø
+  uuid: 162a0444-54b0-4f1f-b920-cbb727e4605a
+  city: Fredensborg
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://sesinfo.dk/
+  coordinates: [55.98, 12.38]
+  email: "info@sesinfo.dk"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Farum Sejlklub
+  uuid: 61eed191-839f-4c2d-b3a8-baaf1468a2f9
+  city: Farum
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://farumsejlklub.dk/
+  coordinates: [55.80, 12.39]
+  email: "info@farumsejlklub.dk"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Frederikssund Sejlklub
+  uuid: 7b1f7a87-2663-413a-9bdf-ad0925a25e3d
+  city: Frederikssund
+  state: Capital Region
+  country: Denmark
+  founded: 1921
+  website: http://www.frederikssundsejlklub.dk/
+  coordinates: [55.82889, 12.06061]
+  address: "Kalvøvej 15, 3600 Frederikssund"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Marbæk Sejl- og Motorbådsklub
+  uuid: 7fbc9b0e-d713-4173-9dcb-638e6020a3a8
+  city: Frederikssund
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://msm-klub.dk/
+  coordinates: [55.83, 12.06]
+  focus: [racing, cruising, instruction]
+  boat-types: [sail, power]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Skærbæk Bådeklub
+  uuid: 0bd28598-0a07-4b51-93da-235cff0b1659
+  city: Skærbæk
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://s-b-k.dk/
+  coordinates: [55.51355, 9.62692]
+  address: "Fjordvejen 20, 7000 Fredericia"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Herslev Strand Sejlklub
+  uuid: 3a57711b-618d-4592-b9ec-43b07f0c2571
+  city: Herslev
+  state: Region Zealand
+  country: Denmark
+  founded: 1969
+  website: https://www.herslevsejlklub.dk/
+  coordinates: [55.67734, 11.98737]
+  address: "Herslev Strandvej 10, 4000 Roskilde"
+  email: "hssklub@gmail.com"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Jyllinge Sejlklub
+  uuid: e0208d78-18fd-4cfd-981f-a39441778ef8
+  city: Jyllinge
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.jyllingesejlklub.dk/
+  coordinates: [55.74644, 12.09782]
+  address: "Strandpromenaden 2, 4040 Jyllinge"
+  email: "info@jyllingesejlklub.dk"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Roskilde Sejlklub
+  uuid: dab0ff09-66d8-486d-aa44-fd57b9ea849a
+  city: Roskilde
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.rosejl.dk/
+  coordinates: [55.65, 12.07]
+  email: "klub@rosejl.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Veddelev Strands Bådelaug
+  uuid: d13fe779-56d8-4f03-ab2c-d0797cfc97dd
+  city: Roskilde
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://vsb.dk/
+  coordinates: [55.68000, 12.07208]
+  address: "Fiskervejen 75, 4000 Roskilde"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Bramsnæs Sejlklub
+  uuid: 8e4cf398-f4da-4ee4-8627-c7accfcb76f7
+  city: Ejby
+  state: Region Zealand
+  country: Denmark
+  founded: 1971
+  website: https://bramsejl.dk/
+  coordinates: [55.69, 11.84]
+  email: "bestyrelsen@bramsejl.dk"
+  focus: [instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Korsør Sejlklub
+  uuid: 15817ecc-db3c-46e4-ac9e-0b60de168ddc
+  city: Korsør
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.korsoersejlklub.dk/
+  coordinates: [55.33, 11.13]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Skælskør Amatør-Sejlklub
+  uuid: 5463b0c6-0ddf-4b0e-bfd4-a199d96e99a3
+  city: Skælskør
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://sejlsas.dk/
+  coordinates: [55.25283, 11.28584]
+  address: "Gammelgade 23, 4230 Skælskør"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Bisserup Sejlklub
+  uuid: c1275a04-3326-452a-b077-2cf21a81f1eb
+  city: Bisserup
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://bisserupsejlklub.dk/
+  coordinates: [55.19989, 11.49231]
+  address: "Bisserup Havnevej 70, 4243 Rude"
+  email: "bisserupsejlklub@gmail.com"
+  focus: [cruising, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Holbæk Sejlklub
+  uuid: 71c8642a-b266-4146-b425-fc5dcc90f274
+  city: Holbæk
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://sites.google.com/site/shsejlklub/
+  coordinates: [55.72177, 11.76121]
+  address: "Strandmøllevej 249, 4300 Holbæk"
+  email: "bestyrelse@holbaek-sejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Kalundborg Sejlklub
+  uuid: 986baf62-e83e-43bc-a35d-4baf6d2b4123
+  city: Kalundborg
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://kalundborg-sejlklub.dk/
+  coordinates: [55.67722, 11.07149]
+  address: "Radiovej 3, 4400 Kalundborg"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Nykøbing Sjælland Sejlklub
+  uuid: 6f68621b-7bdf-4241-be7a-992b38471d48
+  city: Nykøbing Sjælland
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://nk-s.dk/
+  coordinates: [55.91502, 11.67195]
+  address: "Snekkevej 11, 4500 Nykøbing Sjælland"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Rørvig Sejlklub
+  uuid: 521e66f7-6e21-424d-827e-4d080b61e193
+  city: Rørvig
+  state: Region Zealand
+  country: Denmark
+  founded: 1965
+  website: https://www.roervig-sejlklub.dk/
+  coordinates: [55.94427, 11.76539]
+  address: "Toldbodvej 85, 4581 Rørvig"
+  focus: [instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Køge Motor- & Sejlklub
+  uuid: fcaf67c7-2786-446b-898b-187022636ef2
+  city: Køge
+  state: Region Zealand
+  country: Denmark
+  founded: 1935
+  website: https://www.kmskoege.dk/
+  coordinates: [55.47, 12.19]
+  focus: [racing, cruising]
+  boat-types: [sail, power]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Rødvig Stevns
+  uuid: ca6cd074-8050-494c-b199-b41e92674ceb
+  city: Rødvig
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://srstevns.dk/
+  coordinates: [55.25, 12.38]
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Næstved Sejlklub
+  uuid: d6812d45-f0f8-4698-a697-1d6b47ccb8f2
+  city: Næstved
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.nsk.dk/
+  coordinates: [55.20772, 11.71556]
+  address: "Kanalvej 65, 4700 Næstved"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Præstø Sejlklub
+  uuid: 8edb6990-18b1-4b18-a7ae-25e3a9e25d42
+  city: Præstø
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.psk.dk/
+  coordinates: [55.12, 12.04]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Snekken
+  uuid: ceefc04b-3d8c-4613-8dd9-29bcb7b93722
+  city: Vordingborg
+  state: Region Zealand
+  country: Denmark
+  founded: 1923
+  website: https://sejlklubben-snekken.dk/
+  coordinates: [55.00452, 11.91411]
+  address: "Nordhavnsvej 24, 4760 Vordingborg"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Ulvsund
+  uuid: 7205355f-c8b1-42c9-8b9b-55fedd3b5a7a
+  city: Kalvehave
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: http://www.ulvsund.dk/
+  coordinates: [55.00, 12.17]
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlforeningen Vikingen
+  uuid: 96a936bb-df0a-4d04-b436-a7269a3ac5da
+  city: Nykøbing Falster
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://sf-vikingen.dk/
+  coordinates: [54.77118, 11.86036]
+  address: "Sophieholmen 19, 4800 Nykøbing F"
+  email: "info@sf-vikingen.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejl- & Motorbådsklubben Grønsund
+  uuid: 41b92819-27f1-4408-ad80-d0239bb014e7
+  city: Stubbekøbing
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://groensund.dk/
+  coordinates: [54.89080, 12.04810]
+  address: "Jernbanestien 1, 4850 Stubbekøbing"
+  focus: [racing, cruising]
+  boat-types: [sail, power]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Nakskov Sejlklub
+  uuid: cf07d767-687c-44e3-b73c-1ee2f0240c65
+  city: Nakskov
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: http://www.nakskovsejlklub.dk/
+  coordinates: [54.83, 11.09]
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Bandholm Sejlklub
+  uuid: 4e1fe329-bcfe-4b16-ab74-388b4399d1e8
+  city: Bandholm
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: http://bandholmsejlklub.dk/
+  coordinates: [54.83623, 11.48868]
+  address: "Panumsgade 3, 4941 Bandholm"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Egensedybet
+  uuid: 98ebc2b3-c1d2-4484-813a-ef71eeaf8abf
+  city: Otterup
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://www.sejlklubben-egensedybet.dk/
+  coordinates: [55.53, 10.47]
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Middelfart Sejlklub
+  uuid: 9e3cbac1-0fcb-4110-8feb-f79bc904cc38
+  city: Middelfart
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1910
+  website: https://www.middelfartsejlklub.dk/
+  coordinates: [55.49153, 9.73056]
+  address: "Østre Hougvej 112, 5500 Middelfart"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Faaborg Sejlklub
+  uuid: 77451370-f7c0-43a6-b98c-05c0442e23d8
+  city: Faaborg
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: http://www.faaborg-sejlklub.dk/
+  coordinates: [55.10, 10.24]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Assens Sejlklub
+  uuid: 1a3c9ac8-9a81-42dd-ad2b-8e20dc225f8c
+  city: Assens
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://assens-sejlklub.dk/
+  coordinates: [55.26802, 9.88376]
+  address: "Næsvej 25, 5610 Assens"
+  email: "kontakt@assens-sejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Faldsled Sejl- og Motorbådsklub
+  uuid: d5690dac-bfa6-4b7d-999d-8d28e177883e
+  city: Faldsled
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://faldsled.com/
+  coordinates: [55.15, 10.14]
+  focus: [racing, cruising]
+  boat-types: [sail, power]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Svendborg Amatør Sejlklub
+  uuid: ebc50269-2a55-4d16-8da9-c6bcf36eadea
+  city: Svendborg
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1920
+  website: https://www.sva1.dk/
+  coordinates: [55.05, 10.61]
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Svendborg Sunds Sejlklub
+  uuid: 6f76511a-2424-41ac-8d14-d13cf5ff3ca4
+  city: Svendborg
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1866
+  website: http://sss.dk/
+  coordinates: [55.04, 10.54]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Thurø Sejlklub
+  uuid: 14b3ce96-c3dd-495a-8a5f-f6878b53f6a4
+  city: Thurø
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://thuroesejlklub.dk/
+  coordinates: [55.04, 10.67]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Troense Bådelaug
+  uuid: 495690c2-f4cf-44f2-b0d2-79989828b665
+  city: Troense
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: http://www.troense-baadelaug.dk/
+  coordinates: [55.03, 10.65]
+  focus: [cruising, youth]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Fjellebroen Sejlklub
+  uuid: c47a176d-850c-4894-a23a-9dcf05d8694c
+  city: Fjællebroen
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1965
+  website: https://fjellebroen-sejlklub.dk/
+  coordinates: [55.06, 10.38]
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Rudkøbing Sejlklub
+  uuid: 71f57d05-385d-420f-9c1f-a956130f71c3
+  city: Rudkøbing
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1926
+  website: https://rudkobingsejlklub.dk/
+  coordinates: [54.94220, 10.71285]
+  address: "Skudehavnen 67, 5900 Rudkøbing"
+  email: "rudkoebingsejlklub@gmail.com"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Haderslev Sejl-Club
+  uuid: 8eb39895-2e86-4a41-bf9b-aff94f2b839a
+  city: Haderslev
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1899
+  website: https://haderslevsejlclub.dk/
+  coordinates: [55.25, 9.50]
+  focus: [cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Aabenraa Sejl Club
+  uuid: c604cb4a-0bb7-4b7b-9b87-c37921b0e5b9
+  city: Aabenraa
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://aabenraa-sejlclub.dk/
+  coordinates: [55.03496, 9.42294]
+  address: "Kystvej 55, 6200 Aabenraa"
+  email: "asc@aabenraa-sejlclub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sønderborg Yacht-Club
+  uuid: a80377d5-b982-4660-a1f6-cd2ed08fe5f4
+  city: Sønderborg
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://www.syc.dk/
+  coordinates: [54.90, 9.79]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Dyvig Bådelaug
+  uuid: 0b6ee9cb-3056-4c1f-9a6b-9a04dc832213
+  city: Nordborg
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1956
+  website: https://www.db-dyvig.dk/
+  coordinates: [55.04, 9.71]
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Augustenborg Sejlklub
+  uuid: 65c39c2a-413e-485c-bd39-ed67f7aafc62
+  city: Augustenborg
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://ask.gomember.dk/
+  coordinates: [54.94463, 9.86892]
+  address: "Havnen 10, 6440 Augustenborg"
+  email: "ask-sejlklub@augustenborghavn.dk"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Ringkjøbing Sejlklub
+  uuid: b4aa513d-f1be-4b82-a622-f4b5639819b2
+  city: Ringkøbing
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://ringkjoebingsejlklub.dk/
+  coordinates: [56.08698, 8.24021]
+  address: "Fiskerstræde 60, 6950 Ringkøbing"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Neptun Vejle
+  uuid: 77d416b1-643d-4d9a-88aa-1ffd500289f4
+  city: Vejle
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1881
+  website: https://snv.dk/
+  coordinates: [55.70785, 9.55596]
+  address: "Stævnen 53, 7100 Vejle"
+  email: "info@snv.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Juelsminde Sejlklub
+  uuid: 4e3a5428-81be-45f8-8505-f61e8d6ab072
+  city: Juelsminde
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://juelsmindesejlklub.dk/
+  coordinates: [55.71544, 10.01600]
+  address: "Havnegade 15, 7130 Juelsminde"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Lemvig Sejlklub
+  uuid: 719905e0-e19d-4297-a2a2-31ffc7d54058
+  city: Lemvig
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://lemvigsejlklub.dk/
+  coordinates: [56.57, 8.30]
+  email: "info@lemvigsejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Thisted Sejlklub
+  uuid: f95c9569-7f78-4cef-9454-36a9b9f3b6ad
+  city: Thisted
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://thisted-sejlklub.dk/
+  coordinates: [56.95, 8.70]
+  email: "kontakt@thisted-sejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Morsø Sejlklub & Marina
+  uuid: 4c1a8042-f23f-4304-88d3-9f2410f3ce0f
+  city: Nykøbing Mors
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://msogm.dk/
+  coordinates: [56.79269, 8.86401]
+  address: "Holmen 19, 7900 Nykøbing M"
+  email: "post@msogm.dk"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Bugten Århus
+  uuid: 59b8eb11-1be9-409a-acfb-7d1c4e5eaf5b
+  city: Aarhus
+  state: Central Jutland
+  country: Denmark
+  founded: 1913
+  website: https://bugten.dk/
+  coordinates: [56.16540, 10.22284]
+  address: "Kystpromenaden 1, 8000 Århus C"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Norsminde Yachtklub
+  uuid: 92263102-b43d-43d9-8340-bc2dd12477ca
+  city: Norsminde
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://norsmindeyachtklub.dk/
+  coordinates: [55.98, 10.25]
+  email: "info@norsmindeyachtklub.dk"
+  focus: [cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Ebeltoft Vig
+  uuid: 1c272cff-61c0-485e-bd56-623a5de5fe5a
+  city: Ebeltoft
+  state: Central Jutland
+  country: Denmark
+  founded: 1966
+  website: https://www.sejlklubben-ev.dk/
+  coordinates: [56.19281, 10.66891]
+  address: "Skudehavnen 2A, 8400 Ebeltoft"
+  email: "info@sejlklubben-ev.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Nappedam Bådelaug
+  uuid: 2c488d52-eb48-4214-8f50-4b526942dc98
+  city: Rønde
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://www.nappedam.dk/
+  coordinates: [56.27809, 10.49369]
+  address: "Molsvej 33, 8410 Rønde"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Grenaa Sejlklub
+  uuid: 8666c701-7d13-48a7-ba1b-59dfca5acbe1
+  city: Grenaa
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://www.grenaasejlklub.dk/
+  coordinates: [56.40530, 10.92616]
+  address: "Skakkes Holm, 8500 Grenaa"
+  email: "info@grenaasejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Kaløvig Bådelaug
+  uuid: 0fc66c31-9183-4990-aa57-610f3b38dda7
+  city: Skødstrup
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://kblsail.dk/
+  coordinates: [56.24, 10.34]
+  email: "kbl@kblsail.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Silkeborg Sejlklub
+  uuid: a9c93e36-fbfe-4c48-baf1-fdae34c197df
+  city: Silkeborg
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://silkeborg-sejlklub.dk/
+  coordinates: [56.15, 9.58]
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Skanderborg Sejl- og Motorbådsklub
+  uuid: 203f2a9f-3ef2-40ac-a50f-8e33c22eb73d
+  city: Skanderborg
+  state: Central Jutland
+  country: Denmark
+  founded: 1911
+  website: https://www.ss-m.dk/
+  coordinates: [56.04406, 9.93474]
+  address: "Sølystvej 32, 8660 Skanderborg"
+  focus: [racing]
+  boat-types: [sail, power]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Birkerød Sejlklub
+  uuid: b0294f02-ffa6-480c-b5bf-17aad9dcd093
+  city: Birkerød
+  state: Capital Region
+  country: Denmark
+  founded: 1976
+  website: https://birkerodsejlklub.dk/
+  coordinates: [55.81627, 12.43326]
+  address: "Plantagevej 80 A, 3460 Birkerød"
+  email: "info@bisk.dk"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Viborg Sejlklub
+  uuid: 514f2f77-cf2f-4ac1-b6d4-1e33c1026d30
+  city: Hjarbæk
+  state: Central Jutland
+  country: Denmark
+  founded: 1941
+  website: https://viborgsejlklub.dk/
+  coordinates: [56.53, 9.32]
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Randers Sejlklub
+  uuid: 86465b13-fe0d-4032-889e-d80479dc4cbd
+  city: Randers
+  state: Central Jutland
+  country: Denmark
+  founded: 1877
+  website: https://randerssejlklub.dk/
+  coordinates: [56.46256, 10.05242]
+  address: "Toldbodgade 14, 8930 Randers NØ"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Uggelhuse Sejlklub
+  uuid: 9fdecea9-adb1-47be-89d5-28626da24595
+  city: Uggelhuse
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: http://www.uggelhusesejlklub.dk/
+  coordinates: [56.47087, 10.20627]
+  address: "Engvej 1, 8960 Randers Sø"
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Mariager Sejlklub
+  uuid: b9112003-f123-46f0-8e82-eb735bb3df3e
+  city: Mariager
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://www.mariager-sejlklub.dk/
+  coordinates: [56.65350, 9.98347]
+  address: "Fjordgade 11, 9550 Mariager"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Limfjorden
+  uuid: ca529306-b452-4c59-bf70-b468e7013848
+  city: Aalborg
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://sejlklubbenlimfjorden.dk/
+  coordinates: [57.05749, 9.90108]
+  address: "Bådehavnsvej 14, 9000 Aalborg"
+  email: "mail@sejlklubbenlimfjorden.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sæby Sejlklub
+  uuid: bff85f42-9456-4bc0-87d6-5f5383038c01
+  city: Sæby
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://saeby-sejlklub.dk/
+  coordinates: [57.33439, 10.52989]
+  address: "Havnen 9, 9300 Sæby"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Hals Bådelaug
+  uuid: 7d268d0f-c6e5-446b-bcd5-f16f0c41d497
+  city: Hals
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://halsbaadelaug.dk/
+  coordinates: [56.99140, 10.30626]
+  address: "Havnen 11, 9370 Hals"
+  email: "info@halsbaadelaug.dk"
+  focus: [cruising]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Hadsund Sejlklub
+  uuid: 08a472f4-3102-4d0a-8812-c6621222dd2e
+  city: Hadsund
+  state: North Jutland
+  country: Denmark
+  founded: 1943
+  website: https://hadsundsejlklub.dk/
+  coordinates: [56.71, 10.11]
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Nautilus
+  uuid: 9c571a93-019e-4f38-b0d4-787023d8afe7
+  city: Hvalpsund
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://nautilus-hvalpsund.dk/
+  coordinates: [56.70360, 9.20062]
+  address: "Fjordvej 1a, 9640 Farsø"
+  email: "info@nautilus-hvalpsund.dk"
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Skagen Sejlklub
+  uuid: 71679e46-5b95-4892-96c3-01a2981a6452
+  city: Skagen
+  state: North Jutland
+  country: Denmark
+  founded: 1966
+  website: https://skagensejlklub.dk/
+  coordinates: [57.72, 10.59]
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Fyns Windsurfing Klub
+  uuid: 21efe608-8c59-47d6-b072-9225524e9a3a
+  city: Assens
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://fwk.dk/
+  coordinates: [55.27049, 9.88334]
+  address: "Næsvej, 5610 Assens"
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlforeningen Mellemfortet
+  uuid: 63c91b7e-8866-4e28-8b90-399e1b9adbfe
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: http://mellemfortet.dk/
+  coordinates: [55.63775, 12.54234]
+  address: "Sejlklubvej 6, 2450 København SV"
+  email: "sf@mellemfortet.dk"
+  focus: [cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Fur Bådelaug
+  uuid: 5aa8679b-8a7a-452e-a88a-d182114366c8
+  city: Fur
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://furbaadelaug.dk/
+  coordinates: [56.80, 9.06]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Lundeborg Sejlklub
+  uuid: be4e5cdd-3cf1-476a-963c-e30aa6080477
+  city: Lundeborg
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://www.lundeborgsejlklub.dk/
+  coordinates: [55.14, 10.78]
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Nivå Tursejlere
+  uuid: 82f2a750-39db-4089-8a72-1caf0bbf9deb
+  city: Nivå
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://www.nivaa-tursejlere.dk/
+  coordinates: [55.93882, 12.52685]
+  address: "Nivå Strandpark 15, 2990 Nivå"
+  email: "kontakt@nivaa-tursejlere.dk"
+  focus: [cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Bådklubben Molen
+  uuid: 0beba905-4f54-4e64-b9ed-704c3246184e
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://molen.dk/
+  coordinates: [55.63677, 12.54073]
+  address: "Sydløbsvej 3, 2450 København SV"
+  email: "molen@molen.dk"
+  focus: [cruising]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Hørby Bådelaug
+  uuid: a89823b8-5e4d-477b-b47a-2fd325ab6463
+  city: Hørby
+  state: Region Zealand
+  country: Denmark
+  founded: 1974
+  website: https://www.hoerby-havn.dk/
+  coordinates: [55.73, 11.71]
+  focus: [youth]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Christianshavns Bådelaug
+  uuid: 5e79453a-c1c4-4d73-b46f-0cdbc9304f17
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: 1976
+  website: https://www.christianshavnsbaadelaug.dk/
+  coordinates: [55.67602, 12.59684]
+  address: "Overgaden Oven Vandet 98 Z, 1415 København K"
+  email: "info@christianshavnsbaadelaug.dk"
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: DTU Sailing
+  uuid: cab40cda-f346-44cd-8b79-9c2c3bfdcbb8
+  city: Kongens Lyngby
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://dtusailing.dk/
+  coordinates: [55.78636, 12.52299]
+  address: "Anker Engelunds Vej 1, 2800 Kgs. Lyngby"
+  focus: [racing, cruising, instruction, youth]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Bogø Sejlklub
+  uuid: 93d0585e-15cf-4848-8fc0-65224d457b24
+  city: Bogø By
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.xn--bogsejlklub-igb.dk/
+  coordinates: [54.91, 12.05]
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Furesøbad Windsurfingklub
+  uuid: 9438f67d-01ba-4005-ab65-663a53dae78a
+  city: Farum
+  state: Capital Region
+  country: Denmark
+  founded: 1976
+  website: http://www.furesurf.dk/
+  coordinates: [55.80278, 12.38683]
+  address: "Frederiksborgvej 101, 3500 Værløse"
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Bork Bådelaug
+  uuid: 6113bf3b-e36e-4a03-a55d-39241d082c42
+  city: Bork Havn
+  state: Central Jutland
+  country: Denmark
+  founded: 1974
+  website: https://www.borkbaadelaug.dk/
+  coordinates: [55.84864, 8.27782]
+  address: "Bryggen 9, 6893 Hemmet"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Ringkøbing Surfklub
+  uuid: 48c69597-90c2-489d-a63e-1c4fc8306fd9
+  city: Ringkøbing
+  state: Central Jutland
+  country: Denmark
+  founded: 1988
+  website: http://www.surfklub.dk/
+  coordinates: [56.07360, 8.27000]
+  address: "Vellingvej, 6950 Ringkøbing"
+  email: "info@surfklub.dk"
+  focus: [youth]
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Toreby Sejlklub
+  uuid: 89da9b30-e5a9-4ed9-b880-223a047973d7
+  city: Nykøbing Falster
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://toreby-sejlklub.dk/
+  coordinates: [54.76052, 11.85976]
+  address: "Dæmningen 2, 4800 Nykøbing F"
+  email: "post@toreby-sejlklub.dk"
+  focus: [cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Strandby Sejlklub
+  uuid: 0a2f9e2e-ea38-4f05-a7b9-5f9b5e98a208
+  city: Strandby
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: http://www.strandbysejlklub.dk/
+  coordinates: [57.49, 10.50]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Bogense Sejlklub
+  uuid: 8fdb8be0-d8be-4837-b1e3-ddb095cc8876
+  city: Bogense
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: about 1972
+  website: https://bogense-sejlklub.dk/
+  coordinates: [55.56528, 10.08002]
+  address: "Sejlerkajen 4, 5400 Bogense"
+  email: "bs@bogense-sejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlforeningen Enighed
+  uuid: 1ad10f2c-1835-44dc-a307-50c3be888453
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://enighed.dk/
+  coordinates: [55.64158, 12.54073]
+  address: "Bådehavnsgade 41, 2450 København SV"
+  email: "bestyrelsen@enighed.dk"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Fjorden Odense
+  uuid: 17c0c750-d01a-4838-bee6-b8848625f267
+  city: Odense
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://sejlklubben-fjorden.dk/
+  coordinates: [55.44096, 10.42267]
+  address: "Østre Kanalvej 12, 5000 Odense C"
+  email: "info@sejlklubben-fjorden.dk"
+  focus: [cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Køge Sejlklub
+  uuid: 1f52a789-0119-4a83-9bc6-fc96e0733ec4
+  city: Køge
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://koegesejlklub.dk/
+  coordinates: [55.47037, 12.19519]
+  address: "Bådehavnen 6, 4600 Køge"
+  email: "info@koegesejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Møn
+  uuid: 2d2262dc-9978-45da-b0c4-02d7505f1e44
+  city: Stege
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: http://www.sejlklubbenmoen.dk/
+  coordinates: [54.98, 12.28]
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Struer Sejlklub
+  uuid: 8993641c-2d6f-4d45-9f17-2e2705acdd3f
+  city: Struer
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://struersejlklub.dk/
+  coordinates: [56.49, 8.59]
+  email: "struersejlklub@struersejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Brejning Båd Klub
+  uuid: 1f824bac-f726-4a56-be2d-91fa247a42ee
+  city: Brejning
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1972
+  website: https://brejninghavn.dk/
+  coordinates: [55.67, 9.69]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Hou Sejlklub
+  uuid: e0e57a63-0e58-48c6-936a-8edecb0b2300
+  city: Hou
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://www.housejlklub.dk/
+  coordinates: [55.91219, 10.25456]
+  address: "Strandgade 13, 8300 Odder"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Virksund Sejlklub
+  uuid: 30ba1709-c685-4142-a879-b299873617ed
+  city: Virksund
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://virksundsejlklub.dk/
+  coordinates: [56.61, 9.29]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Ishøj Surfklub
+  uuid: 0d96a59d-6d89-4e93-99a7-eba31ac0ea4a
+  city: Ishøj
+  state: Capital Region
+  country: Denmark
+  founded: 1984
+  website: http://www.ishojsurfklub.dk/
+  coordinates: [55.61, 12.39]
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Strib Bådeklub
+  uuid: 187ec3e9-47fe-4b6a-9423-8da0a4097855
+  city: Strib
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://www.stribbaadeklub.dk/
+  coordinates: [55.53861, 9.76326]
+  address: "Strandvejen 271, 5500 Middelfart"
+  email: "bestyrelsen@stribbaadeklub.dk"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Fakse Ladeplads Sejlklub
+  uuid: 8de66de9-0a38-4684-8b4e-ce46eab93519
+  city: Fakse Ladeplads
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.flsk.dk/
+  coordinates: [55.21410, 12.15943]
+  address: "Strandvejen 5, 4654 Fakse Ladeplads"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Helgoland Surfers
+  uuid: a247963b-0d82-4aed-84f3-f5cc387786da
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://helgolandsurfers.dk/
+  coordinates: [55.65456, 12.64785]
+  address: "Jollevej 10, 2300 København S"
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Reersø Bådeklub
+  uuid: 70660166-6470-4e48-8168-7e04a0d544b3
+  city: Reersø
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://reersoe-baadeklub.dk/
+  coordinates: [55.52, 11.12]
+  email: "info@reersoe-baadeklub.dk"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Gåbense Bådelaug
+  uuid: a190d153-d405-451d-9092-e7285448433d
+  city: Gåbense
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.gaabense-havn.dk/
+  coordinates: [54.94338, 11.87971]
+  address: "Gåbense Strandvej 65, 4840 Nørre Alslev"
+  focus: [cruising]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Nibe Sejlklub
+  uuid: af1ef2f6-c9f1-4590-94fe-64caaa92109b
+  city: Nibe
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://nibe-sejlklub.dk/
+  coordinates: [56.98853, 9.63442]
+  address: "Bryggen 70, 9240 Nibe"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Ho Bugt Sejlklub
+  uuid: 7a1f22aa-60cf-4513-8e3e-8ff5fa481880
+  city: Hjerting
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://www.hobugtsejlklub.dk/
+  coordinates: [55.53289, 8.34531]
+  address: "Sanatorievej 2, Hjerting, 6710 Esbjerg V"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Hejlsminde Bådelaug
+  uuid: 6cfeb583-236f-4d05-a0f4-178514037974
+  city: Hejlsminde
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://hejlsmindehavn.klub-modul.dk/
+  coordinates: [55.36256, 9.60035]
+  address: "Havnevej 4, 6094 Hejls"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben Køge Bugt
+  uuid: 4604c4fb-9d5f-444a-8196-b003bf79efe5
+  city: Greve
+  state: Region Zealand
+  country: Denmark
+  founded: 1977
+  website: https://www.skb.dk/
+  coordinates: [55.59263, 12.35383]
+  address: "Hejren 21, 2670 Greve"
+  email: "info@skb.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Rønbjerg Sejlklub
+  uuid: 8dfadc21-7bc2-440a-9699-9e8c4d78d1fa
+  city: Rønbjerg
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: http://ronbjergsejlklub.dk/
+  coordinates: [56.89132, 9.16511]
+  address: "Livøvej 143, 9681 Ranum"
+  focus: [cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Kragenæs Sejlklub
+  uuid: 9b1d3c28-f601-4279-abe2-dacdf7c5ee37
+  city: Kragenæs
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.ks-sejlklub.dk/
+  coordinates: [54.92, 11.36]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sydkystens Sejlklub
+  uuid: 1847d09d-4fa9-4ef2-a154-2cc34428e921
+  city: Ishøj
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://www.sydkystenssejlklub.dk/
+  coordinates: [55.60965, 12.38860]
+  address: "Søhesten 51, 2635 Ishøj"
+  email: "bestyrelsen@sydkystenssejlklub.dk"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Ishøj Sejlklub
+  uuid: 6cdf9c17-f08b-4894-a97c-2c8d397e302f
+  city: Ishøj
+  state: Capital Region
+  country: Denmark
+  founded: 1972
+  website: https://ishoejsejlklub.dk/
+  coordinates: [55.60986, 12.38588]
+  address: "Hummeren 17, 2635 Ishøj"
+  email: "ishojsejl@gmail.com"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Skanderborg Junior Sejlklub
+  uuid: bd79d4ed-2c58-419a-977f-55d7bc3086fc
+  city: Skanderborg
+  state: Central Jutland
+  country: Denmark
+  founded: 1981
+  website: https://www.juniorsejlklub.dk/
+  coordinates: [56.04, 9.93]
+  focus: [racing, youth]
+  type: [junior]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Amtoft Lystbådelaug
+  uuid: 1b2abd47-13d5-4c50-9b66-862e54f5e20e
+  city: Amtoft
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://amtoftlystbaadelaug.dk/
+  coordinates: [57.00645, 8.94238]
+  address: "Gårdbækvej 12, 7742 Vesløs"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sunds Sejlklub
+  uuid: fc7a08e6-8b6c-401c-8842-5b87b846b6db
+  city: Sunds
+  state: Central Jutland
+  country: Denmark
+  founded: 1975
+  website: https://www.sunds-sejlklub.dk/
+  coordinates: [56.22, 9.01]
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sønderborg Sejl- og Motorbådsklub
+  uuid: 990a5c01-72a7-4a7d-baf0-a2b9ad163df9
+  city: Sønderborg
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://s-sm.dk/
+  coordinates: [54.90, 9.79]
+  email: "sejlogmotor@gmail.com"
+  focus: [cruising]
+  boat-types: [sail, power]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sønderballe Baadelaug
+  uuid: 4cbf89a5-0016-4af3-9f1c-f668ceab3482
+  city: Sønderballe
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://sonderballebaadelaug.dk/
+  coordinates: [55.12967, 9.48209]
+  address: "Sønderballe Strand 85, 6100 Haderslev"
+  focus: [cruising]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sydhavnens Windsurfer Club
+  uuid: c2cb3e95-f6db-41a0-8de3-7e2e075cd383
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: unknown
+  website: https://swc.klub-modul.dk/
+  coordinates: [55.63755, 12.51936]
+  address: "Hammelstrupvej 50, 2450 Valby"
+  email: "swc@swc.dk"
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sejlklubben København
+  uuid: 501b51c0-325f-4eba-b79e-6fedd0d5c1ff
+  city: Copenhagen
+  state: Capital Region
+  country: Denmark
+  founded: 2008
+  website: https://sejlklubbenkbh.dk/
+  coordinates: [55.71263, 12.59032]
+  address: "Sundkrogskaj 19, 2100 København Ø"
+  email: "info@sejlklubbenkbh.dk"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Norsminde Sejlklub
+  uuid: 46181973-407f-428e-ae0d-17c3b08ec8e6
+  city: Norsminde
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://www.norsminde-sejlklub.dk/
+  coordinates: [56.02, 10.26]
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Thyborøn Sejlklub
+  uuid: 54c83bf7-d89d-4ee0-a426-4f6ba74240b7
+  city: Thyborøn
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://thybsejl.dk/
+  coordinates: [56.69, 8.22]
+  focus: [youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Gråsten Sejlforening
+  uuid: 4d5705ca-3c0f-4523-9364-0b98fa11f120
+  city: Gråsten
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://www.graasten-sejlforening.dk/
+  coordinates: [54.91, 9.60]
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Snaptun Sejlklub
+  uuid: 32269894-2399-4520-b6b4-5758d707d36f
+  city: Snaptun
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://snaptunsejlklub.dk/
+  coordinates: [55.82228, 10.05090]
+  address: "Snaptun Strandvej 15, 7130 Juelsminde"
+  email: "info@snaptunsejlklub.dk"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Ebeltoft Windsurfing Klub
+  uuid: e65e7c29-11f4-48fb-8ae7-869df8e42ee6
+  city: Ebeltoft
+  state: Central Jutland
+  country: Denmark
+  founded: 2019
+  website: https://www.ewk.dk/
+  coordinates: [56.20, 10.68]
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Samsø Sejlklub
+  uuid: 17538ead-fe8f-430e-9239-a7b62943d2ae
+  city: Ballen
+  state: Central Jutland
+  country: Denmark
+  founded: unknown
+  website: https://www.samsosejlklub.dk/
+  coordinates: [55.82, 10.64]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Attrup Bådelaug
+  uuid: d4ff4898-4eb3-44cf-89b2-95f46ffe9d20
+  city: Attrup
+  state: North Jutland
+  country: Denmark
+  founded: unknown
+  website: https://attruphavn.dk/
+  coordinates: [57.03911, 9.45546]
+  address: "Ladepladsen 8, 9640 Brovst"
+  email: "info@attruphavn.dk"
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Alssurferne
+  uuid: fc23886e-9598-46a3-8c33-9ef34828ef4b
+  city: Høruphav
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: 1995
+  website: https://alssurferne.dk/
+  coordinates: [54.90975, 9.89442]
+  address: "Bøgelyvej 11, 6470 Sydals"
+  email: "info@alssurferne.dk"
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Havnsø Sejlklub
+  uuid: ef4ebf14-bd6f-42b4-a93e-c041a192f11d
+  city: Havnsø
+  state: Region Zealand
+  country: Denmark
+  founded: unknown
+  website: https://www.havnsoe-sejlklub.dk/
+  coordinates: [55.75, 11.33]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Bådklubben Vidå
+  uuid: cbf3ce42-b6fe-475a-8907-6dbe755d549e
+  city: Tønder
+  state: Region of Southern Denmark
+  country: Denmark
+  founded: unknown
+  website: https://baadklubbenvidaa.dk/
+  coordinates: [54.91, 8.83]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Montevideo Rowing Club
+  uuid: 8882101a-f656-4dab-a047-40501c5be11f
+  city: Montevideo
+  state: Montevideo
+  country: Uruguay
+  founded: 1874
+  website: https://www.facebook.com/MontevideoRowingClub/
+  coordinates: [-34.90, -56.19]
+  boat-types: [rowing]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Clube Naval da Horta
+  uuid: 2507c206-0a74-4d21-8866-11f759b2e248
+  city: Horta
+  state: Azores
+  country: Portugal
+  founded: unknown
+  website: https://www.facebook.com/clube.navaldahorta/
+  coordinates: [38.53, -28.63]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Clube Naval de Santa Maria
+  uuid: 124bd350-86fa-4dee-a368-d58f07ee6792
+  city: Vila do Porto
+  state: Azores
+  country: Portugal
+  founded: 1988
+  website: https://www.cnsantamaria.pt/
+  coordinates: [36.95, -25.15]
+  address: "Cais de Vila do Porto S/N, Marina de Vila do Porto, 9580-501 Vila do Porto"
+  phone: "+351 296 883 230"
+  email: "geral@cnsantamaria.pt"
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Clube Náutico de São Martinho do Porto
+  uuid: cb52d067-9db0-4893-a475-6a86b7078dd5
+  city: São Martinho do Porto
+  state: Leiria
+  country: Portugal
+  founded: unknown
+  website: https://cnsmp.pt/
+  coordinates: [39.51, -9.13]
+  address: "Rua Cândido dos Reis (Cais), 2460-637 São Martinho do Porto"
+  phone: "+351 262 980 290"
+  email: "cnauticosmp@gmail.com"
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Clube Náutico de Tavira
+  uuid: 54219b3f-626c-4cdb-9390-0f402235344e
+  city: Tavira
+  state: Faro
+  country: Portugal
+  founded: unknown
+  website: https://www.facebook.com/ClubeNauticoDeTavira/
+  coordinates: [37.13, -7.65]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Clube Nortada Aventura
+  uuid: 9ab31273-fa67-48b3-8650-5ed6e7e232ca
+  city: Murtosa
+  state: Aveiro
+  country: Portugal
+  founded: unknown
+  website: https://www.facebook.com/nortada.aventura/
+  coordinates: [40.76, -8.67]
+  focus: [instruction]
+  boat-types: [windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Associação Nacional de Cruzeiros
+  uuid: 62150c67-9199-4367-a5c9-d2ace1834713
+  city: Lisbon
+  state: Lisbon
+  country: Portugal
+  founded: unknown
+  website: https://ancruzeiros.pt/
+  coordinates: [38.69, -9.20]
+  address: "Edifício de apoio à Náutica de Recreio, Avenida Brasília, 1300-598 Lisboa"
+  phone: "+351 213 955 117"
+  email: "geral@ancruzeiros.pt"
+  focus: [cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Cercle Nautique La Baule Le Pouliguen Pornichet
+  uuid: b8ceda17-1731-4a55-9bae-841511db2677
+  city: Le Pouliguen
+  state: Pays de la Loire
+  country: France
+  founded: 1872
+  website: https://www.cnbpp.fr/
+  coordinates: [47.27, -2.43]
+  address: "77 rue François Bougouin, 44510 Le Pouliguen"
+  phone: "02 40 42 32 11"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Yacht Club de la Mer du Nord
+  uuid: 26826ea2-9988-4a96-8eea-381b7d1e884c
+  city: Dunkerque
+  state: Hauts-de-France
+  country: France
+  founded: unknown
+  website: https://www.ycmn.fr/
+  coordinates: [51.04, 2.37]
+  phone: "+33 3 28 66 79 90"
+  email: "secretariat@ycmn.com"
+  guest-moorings: "The club runs the Le Vieux Cormoran marina in Dunkerque, with a visitor pontoon open all year."
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Yacht Club Chambéry Le Bourget-du-Lac
+  uuid: 1152ffa0-21d2-4426-97df-fb594f69e07b
+  city: Le Bourget-du-Lac
+  state: Auvergne-Rhône-Alpes
+  country: France
+  founded: unknown
+  website: https://www.ycbl.fr/
+  coordinates: [45.65, 5.86]
+  address: "221-223 Boulevard Ernest Coudurier, 73370 Le Bourget-du-Lac"
+  phone: "04 79 25 21 66"
+  email: "info@ycbl.fr"
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Yacht Club de Saint-Briac
+  uuid: 6fea8e22-f6ec-4215-8ea5-5ae7984b7ae9
+  city: Saint-Briac-sur-Mer
+  state: Brittany
+  country: France
+  founded: 1948
+  website: https://www.ycsb.fr/
+  coordinates: [48.62, -2.13]
+  address: "Chemin des Essarts, Anse de la petite Salinette, 35800 Saint-Briac-sur-Mer"
+  phone: "02 99 88 31 45"
+  email: "yachtclub@ycsb.fr"
+  focus: [instruction]
+  boat-types: [sail, multihull, dinghy, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Yacht Club de Barneville-Carteret
+  uuid: 40885307-765e-456b-bae9-e8afe487c471
+  city: Barneville-Carteret
+  state: Normandy
+  country: France
+  founded: 1996
+  website: https://www.ycbc.fr/
+  coordinates: [49.37, -1.79]
+  email: "contact@ycbc.fr"
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Club de Voile Saint-Quentin
+  uuid: 17a299a5-1da4-454e-ae1c-748937f5490a
+  city: Trappes
+  state: Île-de-France
+  country: France
+  founded: unknown
+  website: https://www.cvsq.fr/
+  coordinates: [48.79, 2.02]
+  address: "Rond-Point Eric Tabarly, RD912, 78190 Trappes"
+  phone: "01 30 58 91 74"
+  email: "contact@cvsq.fr"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Centre Nautique de Lorient
+  uuid: 3c1825be-ac5a-4c7d-8223-80547ab4bc8a
+  city: Lorient
+  state: Brittany
+  country: France
+  founded: unknown
+  website: https://www.cnlorient.com/
+  coordinates: [47.74236, -3.35351]
+  address: "Rue Didier Bestin, Quai Éric Tabarly, 56100 Lorient"
+  phone: "02 97 84 81 30"
+  email: "bienvenue@cnlorient.com"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Régates de Royan
+  uuid: 79f0772b-aca7-496f-a042-e7615a7bda26
+  city: Royan
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1851
+  website: https://www.regatesderoyan.com/
+  coordinates: [45.62, -1.03]
+  phone: "05 46 05 44 13"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Société Nautique d'Avignon
+  uuid: 75fb779b-32ce-47b4-96b1-00675f8fd069
+  city: Avignon
+  state: Provence-Alpes-Côte d'Azur
+  country: France
+  founded: 1947
+  website: https://snavignon.fr/
+  coordinates: [43.95500, 4.81320]
+  address: "462 Chemin des Canotiers, Base Jérémie Azou, 84000 Avignon"
+  phone: "+33 6 11 65 31 10"
+  email: "snavignon@gmail.com"
+  focus: [racing, instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Yacht Club de Mèze
+  uuid: b9750657-5247-4816-9960-b7c6fb31f5d0
+  city: Mèze
+  state: Occitanie
+  country: France
+  founded: 1966
+  website: https://www.ycmeze.com/
+  coordinates: [43.41980, 3.60078]
+  address: "15 Rue de la Méditerranée, 34140 Mèze"
+  phone: "04 67 43 59 51"
+  email: "contact@ycmeze.com"
+  focus: [instruction, racing]
+  boat-types: [sail, dinghy, multihull, windsurf]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Sport Nautique et Plaisance du Havre
+  uuid: 3f1d9066-587e-4f04-aacc-540d63377757
+  city: Le Havre
+  state: Normandy
+  country: France
+  founded: unknown
+  website: https://www.snph.org/
+  coordinates: [49.49153, 0.09627]
+  address: "Quai Eric Tabarly, 76600 Le Havre"
+  phone: "02 35 21 01 41"
+  email: "snph@snph.org"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Yacht Club Île-de-France
+  uuid: 2d960124-13bf-4d56-bc1e-8138451cd4f3
+  city: Les Mureaux
+  state: Île-de-France
+  country: France
+  founded: 1902
+  website: https://ycif.fr/
+  coordinates: [49.00, 1.91]
+  address: "23 CR N°2 du Rouillard, 78130 Les Mureaux"
+  phone: "01 34 74 02 77"
+  email: "contact@ycif.fr"
+  focus: [racing, social]
+  boat-types: [sail, keelboat, dinghy]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Cercle Nautique de Sciez
+  uuid: 4c6bba52-4939-42bf-babf-d63a228c2355
+  city: Sciez
+  state: Auvergne-Rhône-Alpes
+  country: France
+  founded: 1981
+  website: https://cnsciez.fr/
+  coordinates: [46.34, 6.39]
+  address: "311 chemin de la Renouillère, 74140 Sciez"
+  email: "contact@cnsciez.fr"
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Société Nautique du Léman Français
+  uuid: 4a87d117-0316-4d65-ba9a-fe3cc4853fbf
+  city: Thonon-les-Bains
+  state: Auvergne-Rhône-Alpes
+  country: France
+  founded: unknown
+  website: https://voilethonon.com/
+  coordinates: [46.38, 6.48]
+  phone: "04 50 71 07 29"
+  focus: [instruction, racing]
+  boat-types: [sail]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Battery Park Yacht Club
+  uuid: e0364f43-135c-4399-9536-32f5a90dc567
+  city: Sandusky
+  state: Ohio
+  country: USA
+  founded: 2017
+  website: https://bpyachtclub.com/
+  coordinates: [41.46039, -82.70274]
+  address: "701 East Water Street, Sandusky, OH 44870"
+  focus: [cruising, social]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Catawba West Harbor Yacht Club
+  uuid: c53632d8-daaf-488d-a37b-3f6ae7d8ab12
+  city: Port Clinton
+  state: Ohio
+  country: USA
+  founded: 1964
+  website: https://www.cwhyc.com/
+  coordinates: [41.51, -82.94]
+  focus: [cruising, social]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Chagrin River Yacht Club
+  uuid: 13ec8b80-6e22-43bc-8890-11e203c0eb84
+  city: Eastlake
+  state: Ohio
+  country: USA
+  founded: unknown
+  website: https://www.crycohio.com/
+  coordinates: [41.67, -81.43]
+  address: "35943 Lakeshore Blvd., Eastlake, OH 44095"
+  email: "cryceastlake@outlook.com"
+  focus: [social]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Cincinnati Rowing Club
+  uuid: 48b225d1-9ab1-4d49-82cf-fbe3d12156dc
+  city: Cincinnati
+  state: Ohio
+  country: USA
+  founded: unknown
+  website: https://www.cincinnatirowing.org/
+  coordinates: [39.10, -84.51]
+  email: "membership@cincinnatirowing.org"
+  focus: [racing, instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Dayton Boat Club
+  uuid: e57c2582-55c8-4ce0-a466-9a0befebe5f2
+  city: Moraine
+  state: Ohio
+  country: USA
+  founded: unknown
+  website: https://www.daytonboatclub.org/
+  coordinates: [39.71, -84.23]
+  address: "3301 East River Road, Moraine, OH 45439"
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Gravel Bar Yacht Club
+  uuid: 255cf696-113a-4393-9cc1-446c2162c6c0
+  city: Marblehead
+  state: Ohio
+  country: USA
+  founded: 1960
+  website: https://www.gravelbaryachtclub.com/
+  coordinates: [41.54028, -82.79111]
+  address: "8565 Gravel Bar Blvd., P.O. Box 151, Marblehead, OH 43440"
+  focus: [social, cruising]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Greater Columbus Rowing Association
+  uuid: 8fb9d6a0-e3c6-40ac-b8b5-6e40cbad4bf7
+  city: Columbus
+  state: Ohio
+  country: USA
+  founded: 1984
+  website: https://www.columbusrowing.org/
+  coordinates: [40.02242, -83.09591]
+  address: "3033 Thoburn Road, Columbus, OH 43221"
+  ownership: non-profit
+  focus: [instruction, racing]
+  boat-types: [rowing]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Harbor Yacht Club of Ashtabula
+  uuid: 8a8b9672-5756-4950-8aa3-1ad39a278887
+  city: Ashtabula
+  state: Ohio
+  country: USA
+  founded: 1986
+  website: https://www.harboryachtclubofashtabula.com/
+  coordinates: [41.88719, -80.79534]
+  address: "1833 Giannel Avenue, Ashtabula, OH 44004"
+  email: "secretaryhyca@gmail.com"
+  guest-moorings: "Seasonal and transient dockage available on the Ashtabula River; contact the club for rates and availability."
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Huron Yacht Club
+  uuid: d39ac42d-040f-4ad9-b0ed-8ca6067484e5
+  city: Huron
+  state: Ohio
+  country: USA
+  founded: 1955
+  website: https://www.huronyachtcluboh.com/website/
+  coordinates: [41.39170, -82.55561]
+  address: "350 Huron Street, Huron, OH 44839"
+  phone: "(419) 433-3113"
+  email: "membership@huronyachtcluboh.com"
+  focus: [social, cruising]
+  guest-moorings: "Transient slips for visiting boaters through the Huron Boat Basin marina."
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: InterCity Yacht Club
+  uuid: 894474f9-dcab-481b-b9b3-a76b201b0d98
+  city: Cleveland
+  state: Ohio
+  country: USA
+  founded: 1968
+  website: https://www.intercityyachtclub.org/
+  coordinates: [41.53, -81.65]
+  address: "7301 North Marginal Road, Cleveland, OH 44103"
+  focus: [social]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Lorain Harbor Boat Club
+  uuid: cc82ecb3-496b-45b5-9dca-2e695a8b7dc4
+  city: Lorain
+  state: Ohio
+  country: USA
+  founded: 1928
+  website: https://www.lorainhbc.org/
+  coordinates: [41.47111, -82.17669]
+  address: "108 Alabama Ave, Lorain, OH 44052"
+  email: "secretary@lorainhbc.org"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail, power, keelboat]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Maumee River Yacht Club
+  uuid: 1b93d8aa-7fc7-47a1-aa00-05b258b5205c
+  city: Toledo
+  state: Ohio
+  country: USA
+  founded: 1899
+  website: https://www.mryc.us/
+  coordinates: [41.61367, -83.58370]
+  address: "2735 Broadway Street, Toledo, OH 43609"
+  phone: "(419) 382-3625"
+  focus: [social]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Queen City Rowing Club
+  uuid: 70b20c7e-29ad-43c9-8447-0c6415bf8534
+  city: Cincinnati
+  state: Ohio
+  country: USA
+  founded: unknown
+  website: https://www.queencityrowing.com/
+  coordinates: [39.08134, -84.42032]
+  address: "5001 Kellogg Ave, Cincinnati, OH 45230"
+  focus: [instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Western Reserve Rowing Association
+  uuid: c3edb9e1-ca92-45f6-aa60-d8baee82de0a
+  city: Cleveland
+  state: Ohio
+  country: USA
+  founded: 1989
+  website: https://www.westernreserverowing.com/
+  coordinates: [41.49083, -81.70336]
+  address: "1003 British Street, Cleveland, OH 44113"
+  phone: "216-302-8399"
+  ownership: non-profit
+  focus: [instruction, racing]
+  boat-types: [rowing]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Priest Lake Yacht Club
+  uuid: f915508b-37f3-4f0d-9901-e566f2166277
+  city: Priest Lake
+  state: Idaho
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/priestlakeyachtclub/
+  coordinates: [48.61, -116.88]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
+- club:
+  name: Seagull Bay Yacht Club
+  uuid: 75294008-8861-4c3e-8b13-5b9c59e095f1
+  city: American Falls
+  state: Idaho
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/seagullbayyachtclub/
+  coordinates: [42.79, -112.85]
+  last-update: 2026-12-18
+  last-validated: 2026-12-18
