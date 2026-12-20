@@ -16581,8 +16581,10 @@
   address: "47 Harbour Road, Troon, Ayrshire, KA10 6DH"
   focus: [racing, cruising, instruction, social]
   boat-types: [sail, power]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: troon_cc.png
+  description: Pennant divided horizontally, navy over white, with a white T above two navy letter Cs.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
 - club:
   name: Tudor Sailing Club
   uuid: 0b2ca062-14f9-4b72-bbfe-603ceba42def
@@ -20384,8 +20386,10 @@
   focus: [racing, instruction]
   guest-moorings: "Free visitor moorings on the outer trot for up to three days; arrange in advance."
   boat-types: [sail, power]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: erith_yc.png
+  description: Red pennant with a white shield bearing a dark blue cross near the hoist.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
 - club:
   name: Fort Worth Boat Club
   uuid: ce979a1b-cbd8-4666-bb0c-38dfabb75349
@@ -20580,8 +20584,10 @@
   email: "enquiries@hicklingbroad.com"
   focus: [racing, instruction, youth]
   boat-types: [sail, power, windsurf, paddle]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: hickling_broad_sc.png
+  description: Blue pennant with a red border along the top and bottom edges and a white swan.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
 - club:
   name: Hoofer Sailing Club
   uuid: 27f8508a-82fe-468e-b003-fbdda699475a
@@ -21836,8 +21842,10 @@
   address: "Road Town, VG1110"
   phone: "+1 284-345-1973"
   email: "admin@royalbviyc.org"
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: royal_bvi_yc.png
+  description: Navy pennant with a white-edged red cross, a gold crown in the upper hoist and a white Virgo symbol in the lower hoist.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
 - club:
   name: Sint Maarten Yacht Club
   uuid: b4f33b9e-17aa-4ff8-b621-773d6c9175cc
@@ -24698,8 +24706,10 @@
   ownership: non-profit
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: castle_cove_sc.png
+  description: Navy pennant with a red cross and a yellow castle with two towers where the arms meet.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
 - club:
   name: Colne Yacht Club
   uuid: aed7185d-92ee-45a3-ba50-b5bb843d5181
@@ -26173,13 +26183,15 @@
   city: Carnarvon
   state: Western Australia
   country: Australia
-  founded: unknown
+  founded: 1954
   website: https://www.carnarvonyachtclub.com/
   coordinates: [-24.88, 113.66]
   email: "secretarycarnarvonyachtclub@gmail.com"
   boat-types: [sail]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: carnarvon_yc.png
+  description: Round gold and dark green club emblem with a large curved sail shape, the club name and Est. 1954.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
 - club:
   name: Arklow Sailing Club
   uuid: ba8efe0d-20c9-405f-aad1-e8d75e3d4bf0
@@ -30424,11 +30436,13 @@
   city: Dún Laoghaire
   state: County Dublin
   country: Ireland
-  founded: unknown
+  founded: 1884
   website: https://dbsc.ie/
   coordinates: [53.29, -6.13]
-  last-update: 2026-11-10
-  last-validated: 2026-11-10
+  burgee: dublin_bay_sc.png
+  description: White pennant with a red diagonal cross edged in black and a black anchor and rope where the arms meet.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
 - club:
   name: Sutton Dinghy Club
   uuid: d36c5139-76bb-4306-b4c6-40a93f86d199
@@ -30743,8 +30757,10 @@
   founded: unknown
   website: https://tmyc.ee/
   coordinates: [59.35, 24.0]
-  last-update: 2026-11-11
-  last-validated: 2026-11-11
+  burgee: tilgu_sadama_jk.png
+  description: Round white club emblem with a blue line drawing of a sailboat, the club name around the edge and TSJK below.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
 - club:
   name: Club de Yates Antofagasta
   uuid: a2761e50-d1a6-4921-ae25-2799f605d60c
@@ -31551,8 +31567,10 @@
   ownership: non-profit
   focus: [racing, cruising]
   boat-types: [sail, power]
-  last-update: 2026-11-15
-  last-validated: 2026-11-15
+  burgee: tokyo_yc.png
+  description: Yellow pennant with a navy band across the middle bearing the white slanted letters TYC, one arm of the Y in red.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
 - club:
   name: Ruhunu Sailing Association
   uuid: d6dc744b-73b6-47fa-ab69-49f6ff65d532
@@ -36609,8 +36627,10 @@
   focus: [instruction, youth, racing]
   type: [sailing-school]
   boat-types: [dinghy, windsurf]
-  last-update: 2026-12-05
-  last-validated: 2026-12-05
+  burgee: emerald_coast_sa.png
+  description: White pennant outlined in teal, with ECSA down the hoist and a sun, sailboat and waves in teal.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
 - club:
   name: Englewood Sailing Association
   uuid: 423135a1-3511-41cc-8e77-ccca3ff0cb45
@@ -42394,3 +42414,193 @@
   coordinates: [42.79, -112.85]
   last-update: 2026-12-18
   last-validated: 2026-12-18
+- club:
+  name: Kuivižu Jahtklubs
+  uuid: 36aa56a4-2e92-4d4e-9943-935933d8eecb
+  city: Salacgrīva
+  state: Vidzeme
+  country: Latvia
+  founded: unknown
+  website: https://www.kapteinuosta.lv/jahtklubs
+  coordinates: [57.78, 24.35]
+  address: "Pērnavas iela 49a, Salacgrīva, LV-4033"
+  phone: "+371 29390312"
+  email: "info@kapteinuosta.lv"
+  focus: [racing, instruction]
+  guest-moorings: "Guarded berths for visiting yachts in Kuiviži harbour by the day or longer; the club warns the entrance channel is only 1.5 m deep."
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Rīgas Jahtklubs
+  uuid: 9926a68c-32c5-4d89-baeb-38f64b0c746a
+  city: Riga
+  state: Riga
+  country: Latvia
+  founded: unknown
+  website: https://www.facebook.com/rigasjahtklubs/
+  coordinates: [56.95, 24.11]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Jahtklubs Engure
+  uuid: feab66b9-0791-4018-ac7e-b2dfce16e1c6
+  city: Engure
+  state: Kurzeme
+  country: Latvia
+  founded: unknown
+  website: https://www.facebook.com/JahtklubsEngure/
+  coordinates: [57.16, 23.23]
+  boat-types: [sail]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Ūdenssporta klubs Kambīze
+  uuid: af2f4f09-982c-4ff4-abc4-36401675c5da
+  city: Daugmale
+  state: Zemgale
+  country: Latvia
+  founded: 2011
+  website: https://www.kambize.lv/
+  coordinates: [56.79, 24.41]
+  email: "info@kambize.lv"
+  focus: [instruction, youth, racing]
+  boat-types: [windsurf]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Zvejniekciema Jauniešu ūdens sporta klubs
+  uuid: 530fbedb-3a8d-40f3-8883-d5c3e0398371
+  city: Saulkrasti
+  state: Vidzeme
+  country: Latvia
+  founded: unknown
+  website: https://www.facebook.com/zjusk/
+  coordinates: [57.30, 24.42]
+  focus: [youth]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Pendik Yelken Kulübü
+  uuid: f936714e-c1a8-4869-ab39-36dd9616709c
+  city: Pendik
+  state: Istanbul
+  country: Turkey
+  founded: unknown
+  website: https://www.pendikyelken.org/
+  coordinates: [40.87, 29.23]
+  address: "Batı Mah. Sahilyolu Cad., Marintürk Marina, Pendik, Istanbul"
+  phone: "+90 506 585 94 04"
+  email: "info@pendikyelken.org"
+  focus: [instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Bodrum Açıkdeniz Yelken Spor Kulübü
+  uuid: 7d1a2d54-3225-462c-9aa8-c53ea4396423
+  city: Bodrum
+  state: Muğla
+  country: Turkey
+  founded: 2001
+  website: https://bayk.org.tr/
+  coordinates: [37.03, 27.42]
+  address: "Neyzen Tevfik Cd. No: 5, Milta Bodrum Marina, 48400 Bodrum, Muğla"
+  phone: "+90 533 2641900"
+  email: "info@bayk.org"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Göztepe Yelken Kulübü
+  uuid: 4f9f3d1d-8a05-4acd-9f98-76be8eff07bc
+  city: Urla
+  state: İzmir
+  country: Turkey
+  founded: 1937
+  website: https://yelken.goztepe.org.tr/
+  coordinates: [38.32, 26.77]
+  address: "502. Sokak No: 66, Torasan, Urla, İzmir"
+  phone: "0541 925 19 25"
+  email: "yelkengoztepe@gmail.com"
+  focus: [instruction, youth, racing]
+  boat-types: [sail]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: İstanbul Açıkdeniz Yat Yarış Spor Kulübü
+  uuid: 281c1dbd-edb6-4203-b27b-216e13525ce3
+  city: Istanbul
+  state: Istanbul
+  country: Turkey
+  founded: unknown
+  website: https://sailturkiye.racing/
+  coordinates: [41.01, 28.98]
+  email: "info@iayk.org"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Cangrejos Yacht Club
+  uuid: 266867b1-4508-4cc9-8eca-5a60384c47d8
+  city: Carolina
+  state: Puerto Rico
+  country: USA
+  founded: 1952
+  website: https://cangrejosyachtclub.com/
+  coordinates: [18.45, -65.99]
+  address: "Road 187, Km. 3.8, Hm. 3.0, Boca de Cangrejos, Piñones, Carolina, PR"
+  phone: "(787) 791-1015"
+  email: "recepcion@cangrejosyachtclub.com"
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Clear Lake Yacht Club
+  uuid: dd923018-db29-4e6e-8ff5-b83116624ec5
+  city: Fremont
+  state: Indiana
+  country: USA
+  founded: 1935
+  website: https://clearlakeyc.org/
+  coordinates: [41.74, -84.84]
+  address: "188 West Clear Lake Drive, Fremont, IN 46737"
+  phone: "260-495-1964"
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail, dinghy]
+  burgee: clear_lake_yc_in.png
+  description: White swallowtail burgee with a black border and inner black line, and a red disc at the hoist divided by a white Y with the letters C, L and C.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Lafayette Sailing Club
+  uuid: 9cfcc7a2-d6bf-4433-8d2f-db322a0d754e
+  city: Lafayette
+  state: Indiana
+  country: USA
+  founded: 1969
+  website: https://lafayettesailing.com/
+  coordinates: [40.42, -86.88]
+  email: "lafayettesailingclub20@gmail.com"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-20
+  last-validated: 2026-12-20
+- club:
+  name: Lake Forest Yacht Club
+  uuid: e3ea94fa-eeaa-4398-a51a-dcca2bf59404
+  city: Daphne
+  state: Alabama
+  country: USA
+  founded: unknown
+  website: https://lfycinc.org/
+  coordinates: [30.63, -87.90]
+  address: "P.O. Box 844, Daphne, AL 36526"
+  email: "lfycinc@gmail.com"
+  burgee: lake_forest_yc_al.png
+  description: White pennant with a black border, the letters LFYC down the hoist in green and blue, and a green fir tree above its blue reflection.
+  last-update: 2026-12-20
+  last-validated: 2026-12-20

@@ -15,6 +15,7 @@ Algoa Bay Yacht Club	site unreachable	home.yebo.co.za
 Alice Springs Yacht Club	site unreachable	aliceyacht.asn.au
 All Ports Yacht Club	site unreachable	apyc.org
 Allen’s Little Marina (Niceville Yacht Club)	site unreachable	nicevilleyc.org
+Almaty Yacht Club	searched, no website found	
 Almádi Yacht Klub (Balatonalmádi, Hungary)	site is the harbour restaurant's, with nothing on the club	ayc.hu
 Alpena Yacht Club	site parked, hijacked or broken	alpenayachtclub.com
 Alton Lake Sailing Association	site unreachable	home.postnet.com
@@ -63,6 +64,7 @@ Barrie Yacht Club	site unreachable	byc.on.ca
 Barrington Boat Club (IL)	not a club (school, charter or business)	barringtonboatclub.com
 Base Nautique de l'Ouest	searched, no website found	
 Base Nautique des Mascareignes	searched, no website found	
+Bass Lake Indiana Yacht Club	searched, no website found	
 Batemans Bay Sailing Club	site unreachable	bbsc.org.au
 Bath Cruising Club	no website listed	
 Batumi Yacht Club	not a club (school, charter or business)	
@@ -93,7 +95,6 @@ Blue Marsh Sailing Association	site parked, hijacked or broken	bluemarshsailing.
 Blue Pacific Yachting	not a club (school, charter or business)	www.bluepacificboating.com
 Blue Water Sailing School	not a club (school, charter or business)	www.bwss.com
 Bocas Yacht Club & Marina	not a club (school, charter or business)	
-Bodrum Açıkdeniz Yelken Kulübü	site unreachable	bayk.org.tr
 Bohicket Yacht Club	not a club (school, charter or business)	bohicket.com
 Bonaire Sailing Club	site parked, hijacked or broken	bonairesailingclub.org
 Bonneville School of Sailing	not a club (school, charter or business)	www.bonnevillesailing.com
@@ -112,6 +113,7 @@ Brown's Creek Sailing Association	site parked, hijacked or broken	bcsa.ws
 Buccaneer Yacht Club International, Florida	no website listed	
 Bucuti Yacht Club (Aruba)	searched, no website found	
 Buffalo River Yacht Club	site unreachable	bryc.co.za
+Burabay Marine Club	searched, no website found	
 California Sailing Cooperative	site unreachable	sailingla.com
 Calvi Nautique Club	site unreachable	calvinc.org
 Cam Sailing Club	site unreachable	cam.net.uk
@@ -203,6 +205,7 @@ Club Náutico de Arecibo	searched, no website found
 Club Náutico de Boquerón	searched, no website found	
 Club Náutico de Carrasco y Punta Gorda	only a LinkedIn page	
 Club Náutico de Ibiza	site unreachable	www.clubnauticoibiza.com
+Club Náutico de La Parguera	searched, no website found	
 Club Náutico Mejillones	searched, no website found	
 Club Náutico Oceánico	site parked, hijacked or broken	cno.cl
 Club Náutico Poseidón	searched, no website found	
@@ -404,7 +407,7 @@ Iate Clube Petrolina	site unreachable	iateclubepetrolina.com.br
 Iate Tênis Clube (Belo Horizonte)	site unreachable	iatetenisclube.com.br
 Ilfracombe Yacht Club	site unreachable	ilfracombeyc.org.uk&
 Ilhéus Iate Clube	site unreachable	ilheusiateclube.com
-Illiana Yacht Club	site unreachable	www.illianayachtclub.com
+Illiana Yacht Club	site unreachable	illianayachtclub.com
 Inner Harbor Yacht Club	site unreachable	innerharboryc.com
 International Cesme Yacht Club (ICYC)	site unreachable	icyachtclub.com
 International Yacht Club Ittre	site unreachable	interyacht.be
@@ -425,7 +428,6 @@ Jachtklub Morski Neptun	site parked, hijacked or broken	odkrywcaparkownarodowych
 Jadralni klub Ravbar Domžale	site unreachable	jkravbar.si
 Jadralni klub Skipper Maribor	site unreachable	yacht-club-skipper.si
 Jahtklubi Baltsail	site unreachable	baltsail.ee
-Jahtklubs Engure	site unreachable	sailingengure.lv
 Jahtni klub Portorož	site unreachable	ycp-klub.si
 Jeddah Yacht Club and Marina	site parked, hijacked or broken	jeddahyachtclubandmarina.com
 Jedrilicarski klub Delfin	no website listed	
@@ -448,6 +450,7 @@ Kangaroo Island Yacht Club	site unreachable	nexus.edu.au
 Kansas City Sailing, LLC	not a club (school, charter or business)	www.kansascitysailing.com
 Kansas Sailing Association	searched, no website found	
 Kaohsiung Sailing Club	not a club (school, charter or business)	
+Kapchagay Yacht Club	searched, no website found	
 Karsailing Vitorlás Sport Egyesület (Hungary)	site behind a bot check, not verified	karsailing.hu
 Kastrup Sejlklub	site unreachable	kastrupsejlklub.dk
 Kauai Sailing Association	not a club (school, charter or business)	kauaisailing.org
@@ -472,14 +475,12 @@ Koh Chang Yacht Club	not a club (school, charter or business)	facebook.com/Kohch
 Kona Kai International Yacht Club	no website listed	
 Koninklijke Yachtclub Nieuwpoort	site parked, hijacked or broken	www.kycn.be/en
 Kuala Belait Boat Club	site unreachable	panagaclub.com/pages/kuala-belait-boat-club
-Kuivižu Jahtklubs	not a club (school, charter or business)	kapteinuosta.lv
 Kuusalu Jahtklubi	searched, no website found	
 Kuwait Sea Sport Club	national sports body, not a club	
 L'Union Nationale pour la Course au Large (closed)	not a club (school, charter or business)	
 Lac Deschênes Sailing Club	site unreachable	clal.ca
 Lac La Belle Yacht Club	searched, no website found	
 Lae Yacht Club	site parked, hijacked or broken	laeyachtclub.com.pg
-Lafayette Sailing Club	site unreachable	lafayettesailingclub.org
 Laguna Yacht Club	no website listed	
 LaHave River Yacht Club	site unreachable	www.lryc.ca
 Lahore Marina Boat Club	not a club (school, charter or business)	lahoremarina.com
@@ -493,6 +494,7 @@ Lake Forest Yacht Club (Daphne, AL)	site parked, hijacked or broken	lakeforestpo
 Lake George Corinthian Yacht Club	site parked, hijacked or broken	sail.lake-george.com
 Lake Glendale Sailing Club	site unreachable	lakeglendalesailingclub.org
 Lake Harare Boat Club	site unreachable	harareboatclub.com
+Lake James Yacht Club	site does not say which state it is in (Indiana or North Carolina)	lakejamesyachtclub.com
 Lake Jindabyne Sailing Club	site unreachable	blamac.com.au
 Lake Juliette Trailer Sailors Club	site unreachable	lakejuliettesailingclub.org
 Lake Macbride Sailing Club	site unreachable	lakemacbridesailingclub.org
@@ -513,6 +515,7 @@ Lanier Sailing Academy	not a club (school, charter or business)	laniersail.com
 Larnaca Nautical Club	site unreachable	larnacanauticalclub.org
 Lattakia Marina (Syrian Yacht Club)	site unreachable	syrianyachtclub.com
 Latvijas Jahtklubs	site parked, hijacked or broken	latvijasjahtklubs.lv
+Latvijas Olimpiskā burāšanas skola	not a club (school, charter or business)	buruskola.lv
 Laucala Bay Sailing Club	searched, no website found	
 Learn to Sail San Diego	not a club (school, charter or business)	www.learntosailsandiego.com
 Learn to Sail Texas	not a club (school, charter or business)	www.sailing88.com
@@ -677,6 +680,7 @@ Pacific Sail	not a club (school, charter or business)	www.pacificsail.com
 PAF Yacht Club	searched, no website found	
 Pago Pago Yacht Club	site unreachable	sportingpulse.com
 Palacios Yacht Club	site unreachable	palaciosyachtclub.org
+Palmas del Mar Yacht Club	site parked, hijacked or broken	palmasdelmaryachtclub.com
 Pamlico Sailing Club	searched, no website found	
 Panama Canal Yacht Club	club closed (clubhouse demolished 2015)	
 Papercourt Sailing Club	site unreachable	papercourt.org.uk
@@ -715,6 +719,7 @@ Port Arthur Yacht Club	site unreachable	payc.us
 Port Denarau Yacht Club	searched, no website found	
 Port Elizabeth Beach Yacht Club	site unreachable	pebyc.co.za
 Port Hope Harbour, Marina and Yacht Club	site unreachable	town.porthope.on.ca
+Port of Refuge Yacht Club	searched, no website found	
 Port Sailing School	not a club (school, charter or business)	www.portsailing.com
 Portaferry Sailing Club	site parked, hijacked or broken	portaferrysailingclub.com
 Portage Lakes Yacht Club	site parked, hijacked or broken	www.sailingakron.org
@@ -774,6 +779,8 @@ Rock Harbor Yacht Club	site unreachable	rhyc.net
 Rockford Yacht Club	site unreachable	flask.com
 Rockley Cruising Club	site unreachable	www.rockleycruisingclub.co.uk
 Rojas Jahtklubs	site unreachable	rojasjahtklubs.lv
+Rojas jahtklubs	site unreachable	rojasjahtklubs.lv
+Rojas zēģelētāju skola	not a club (school, charter or business)	facebook.com/Rojasburusports
 Rose Valley Sailing Club	lycoming.org page not updated since 2006; no current site	www.lycoming.org/rosevalley
 Rosey Yacht Club	site parked, hijacked or broken	www.rosey-yacht-club.com
 Royal Akarana Yacht Club	site unreachable	rayc.org.nz
@@ -812,7 +819,7 @@ Royal Yacht Club de Tanger	searched, no website found
 Royal Yacht Club de Tangier	site unreachable	ryct.ma
 Rugby Sailing Club	site unreachable	sailing.mcmail.com
 Rye Harbour Sailability	not a club (school, charter or business)	www.ryeharboursailability.org
-Rīgas Jahtklubs	site unreachable	rigayachtclub.lv
+Rīgas Sporta burāšanas centrs	not a club (school, charter or business)	rigasailingcenter.com
 Sacramento Yacht Club	site unreachable	home.cwnet.com
 Sag Harbor Sailing	not a club (school, charter or business)	sailsagharbor.com
 Saigon Cruising Yacht Club	Facebook page inactive since 2022 and looks like one person's invitation	facebook.com/boredgentlemen
@@ -1046,6 +1053,7 @@ Westlake Yachting Club	site parked, hijacked or broken	westlakeyachtingclub.com
 Westville Power Boat Association (Westville, NJ)	searched, no website found	
 Weymouth & Portland National Sailing Academy	not a club (school, charter or business)	www.wpnsa.org.uk
 Whangarei Cruising Club	site unreachable	whangareicruisingclub.org.nz
+Wheeler Sailing Club	searched, no website found	
 Wheeling Yacht Club	site parked, hijacked or broken	wheelingyachtclub.com
 White Cliffs Motor & Yacht Club	site unreachable	wcmyc.co.uk&
 White Rocks Yacht Club	no website listed	
@@ -1077,6 +1085,7 @@ Yacht Club Alghero	site parked, hijacked or broken	yachtclubalghero.it
 Yacht Club Ancon	site unreachable	yca.org.pe
 Yacht Club Atitlan (Guatemala)	not a club (school, charter or business)	
 Yacht Club Baku	not a club (school, charter or business)	
+Yacht Club Briz, Aktau	searched, no website found	
 Yacht club Bystrc Brno	searched, no website found	
 Yacht Club Cala de Medici	site unreachable	ycmedici.it
 Yacht Club Capri	site parked, hijacked or broken	yachtclubcapri.it
@@ -1114,6 +1123,7 @@ Yacht Club Wilhelmshaven	site unreachable	yc-wilhelmshaven.de
 Yacht Club YUG	site unreachable	yachtclub.org.ua
 Yacht y Golf Club Paraguayo	not a club (school, charter or business)	marriott.com
 Yacht-Club de Québec	site unreachable	yachting.qc.ca
+Yachting Club de Dakar	searched, no website found	
 Yachting Club de Douala	searched, no website found	
 Yachting Club La Herradura	searched, no website found	
 Yachting Vacations	not a club (school, charter or business)	www.yachtingvacations.com
