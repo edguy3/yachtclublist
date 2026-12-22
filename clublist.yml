@@ -10401,7 +10401,9 @@
   focus: [racing, instruction, youth, social]
   guest-moorings: "No guest docking at the club; the Harbor may offer open slips to transients, first-come, first-served."
   boat-types: [sail, power, dinghy, keelboat, paddle]
-  last-update: 2026-11-08
+  burgee: half_moon_bay_yc.png
+  description: Navy blue pennant with an orange crescent moon and a white seabird.
+  last-update: 2026-12-22
   last-validated: 2026-11-07
 - club:
   name: Halifax River Yacht Club
@@ -12693,7 +12695,9 @@
   address: "Box 587, Westport, CT 06881"
   email: "info@minutemanyc.com"
   boat-types: [sail]
-  last-update: 2026-11-09
+  burgee: minuteman_yc.png
+  description: Navy blue pennant with a gold border, a white kneeling minuteman holding a musket and the club's name in white.
+  last-update: 2026-12-22
   last-validated: 2026-11-07
 - club:
   name: Mohican Sailing Club
@@ -12780,7 +12784,9 @@
   email: "mvycadmin@mvyc.net"
   focus: [social]
   boat-types: [sail, paddle]
-  last-update: 2026-11-09
+  burgee: mount_vernon_yc_va.png
+  description: Navy blue pennant with a red border and a white drawing of the Mount Vernon mansion.
+  last-update: 2026-12-22
   last-validated: 2026-11-07
 - club:
   name: Mount Dora Yacht Club
@@ -15885,7 +15891,9 @@
   phone: "(408) 263-0100"
   focus: [racing, cruising, social]
   boat-types: [sail]
-  last-update: 2026-11-08
+  burgee: south_bay_yc.png
+  description: White pennant with red upper and lower borders meeting at the tip, a blue chevron and a red star near the hoist.
+  last-update: 2026-12-22
   last-validated: 2026-11-07
 - club:
   name: South Carolina Yacht Club
@@ -28529,7 +28537,9 @@
   coordinates: [22.18, 113.55]
   phone: "(853) 2822 1476"
   ownership: non-profit
-  last-update: 2026-11-08
+  burgee: macau_yc.png
+  description: Club emblem of a green shield with a white lotus and a yellow and green pennant bearing an anchor and the letters CNM.
+  last-update: 2026-12-22
   last-validated: 2026-11-08
 - club:
   name: Hong Kong Hobie Club
@@ -31403,7 +31413,9 @@
   website: https://www.ycspiez.ch/
   coordinates: [46.69, 7.68]
   focus: [racing, youth, social]
-  last-update: 2026-11-13
+  burgee: yc_spiez.png
+  description: White pennant with a blue wedge narrowing from the hoist to the tip and a white six-pointed star near the hoist.
+  last-update: 2026-12-22
   last-validated: 2026-11-13
 - club:
   name: Cercle de la Voile de Moratel-Cully
@@ -32495,7 +32507,9 @@
   address: "PO Box 12496, Lahaina, HI 96761"
   phone: "(808) 661-0191"
   email: "office@lyc.us"
-  last-update: 2026-11-18
+  burgee: lahaina_yc.png
+  description: Red pennant with a sperm whale outlined in white.
+  last-update: 2026-12-22
   last-validated: 2026-11-18
 - club:
   name: Kona Sailing Club
@@ -40947,7 +40961,9 @@
   email: "info@sejlklubben-ev.dk"
   focus: [racing, cruising, instruction, youth]
   boat-types: [sail]
-  last-update: 2026-12-18
+  burgee: sejlklubben_ebeltoft_vig.png
+  description: Round blue emblem with two white sails inside a ring bearing the club's name.
+  last-update: 2026-12-22
   last-validated: 2026-12-18
 - club:
   name: Nappedam Bådelaug
@@ -43275,5 +43291,1220 @@
   boat-types: [power]
   burgee: clayton_yc.png
   description: Navy blue pennant with a red fish on a white disc near the hoist.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Österreichischer Heeres Yacht Club
+  uuid: 03138957-6e40-40bd-933f-0a061026c424
+  city: Jois
+  state: Burgenland
+  country: Austria
+  founded: 1964
+  website: https://www.oehyc.com/
+  coordinates: [47.96, 16.79]
+  address: "Yachthafen 4, 7093 Jois"
+  email: "office@oehyc.at"
+  focus: [instruction, social]
+  type: [military]
+  boat-types: [sail]
+  burgee: osterreichischer_heeres_yc.png
+  description: Red pennant with a white cross and a white disc bearing a black anchor behind a yellow and black Maltese cross.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Österreichischer Akademischer Segel-Verein
+  uuid: 58dc0f14-a206-428d-ab84-e3412569d458
+  city: Vienna
+  state: Vienna
+  country: Austria
+  founded: 1995
+  website: http://aasc.at/
+  coordinates: [48.21, 16.37]
+  email: "info@aasc.at"
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: ASKÖ Gmunden Segeln
+  uuid: bb21f392-7643-4620-bbbb-067a106a9fd8
+  city: Gmunden
+  state: Upper Austria
+  country: Austria
+  founded: 2007
+  website: https://www.ag-segeln.at/
+  coordinates: [47.92, 13.80]
+  address: "Traunsteinstraße 22, 4810 Gmunden"
+  email: "office@ag-segeln.at"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  burgee: asko_gmunden_segeln.png
+  description: White pennant with a red lower edge, the outline of a sailboat at the hoist and the red letters AGS.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: boats2sail Yacht Club
+  uuid: 9314a4ac-f062-4f1c-9eb5-f5fb46d116eb
+  city: Rust
+  state: Burgenland
+  country: Austria
+  founded: 2017
+  website: https://yc.boats2sail.com/
+  coordinates: [47.80, 16.67]
+  email: "yachtclub@boats2sail.com"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, windsurf]
+  burgee: boats2sail_yc.png
+  description: White pennant with an orange border, an orange sailboat and the club's name in orange and brown.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Bregenzer Segel-Club
+  uuid: f1dc5471-db00-4086-99bb-d41829e1aead
+  city: Bregenz
+  state: Vorarlberg
+  country: Austria
+  founded: 1895
+  website: https://www.bsc.or.at/
+  coordinates: [47.50, 9.75]
+  address: "Strandweg 47, 6900 Bregenz"
+  focus: [racing, social, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Carinthian Fleet Techelsberg – Wörthersee
+  uuid: 847c4184-9db1-4dc6-9fc8-c31ebee3c099
+  city: Techelsberg am Wörther See
+  state: Carinthia
+  country: Austria
+  founded: 1994
+  website: https://www.cftws.at/
+  coordinates: [46.66, 14.10]
+  focus: [racing]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Cascaruda Yacht Club
+  uuid: 85149d34-70b0-4c80-9597-c25705623332
+  city: Graz
+  state: Styria
+  country: Austria
+  founded: 1996
+  website: https://www.cascaruda.at/
+  coordinates: [47.07, 15.44]
+  email: "cyc@cascaruda.at"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Cruising Yachtclub Steiermark
+  uuid: 0bc960d0-c2af-4e8e-80af-0a20b1cc6614
+  city: Graz
+  state: Styria
+  country: Austria
+  founded: 2009
+  website: https://www.cystmk.at/
+  coordinates: [47.07, 15.44]
+  focus: [cruising, instruction]
+  boat-types: [sail]
+  burgee: cruising_yc_steiermark.png
+  description: Red pennant with a white band bearing the letters CYStmk in black and green, and part of a compass rose at the hoist.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Foil Sport Verein Mondsee
+  uuid: fa3e8757-20b8-4e36-85c8-8b832a87b494
+  city: Mondsee
+  state: Upper Austria
+  country: Austria
+  founded: 2024
+  website: https://www.fsvmondsee.at/
+  coordinates: [47.86, 13.35]
+  email: "vorstand@fsvmondsee.at"
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Interessengemeinschaft Segeln
+  uuid: dee87119-d351-47af-9343-6aad57813083
+  city: Maria Enzersdorf
+  state: Lower Austria
+  country: Austria
+  founded: 2001
+  website: https://www.ig-segeln.at/
+  coordinates: [48.10, 16.29]
+  email: "info@ig-segeln.at"
+  boat-types: [sail]
+  burgee: ig_segeln.png
+  description: White pennant with a blue border, two red stripes, a white sailboat on a blue disc and the name IG-SEGELN.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Klagenfurter Segelverein Loretto
+  uuid: 28bbdcef-f9da-4bce-bd45-202257a6639c
+  city: Klagenfurt
+  state: Carinthia
+  country: Austria
+  founded: 1978
+  website: https://ksvl.at/
+  coordinates: [46.62, 14.31]
+  address: "Postfach 42, 9020 Klagenfurt"
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: King Yachting Club
+  uuid: ad99dab1-79a7-4f35-a017-adeedb4e1ed9
+  city: Guntramsdorf
+  state: Lower Austria
+  country: Austria
+  founded: 1994
+  website: https://www.kyc.at/
+  coordinates: [48.05, 16.31]
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  burgee: king_yachting_club.png
+  description: Pennant with a black hoist reading KING Y.C. in white, and wavy yellow, red and blue bands in the fly.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Kärntner Yacht Club Klagenfurt
+  uuid: 7e28d758-61e3-481e-a24d-22bb19aa13b3
+  city: Krumpendorf am Wörthersee
+  state: Carinthia
+  country: Austria
+  founded: 1928
+  website: https://kyck.at/
+  coordinates: [46.63, 14.22]
+  address: "Strandweg 73, 9201 Krumpendorf"
+  email: "segeln@kyck.at"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  burgee: karntner_yc_klagenfurt.png
+  description: White pennant with a red cross edged and centered in yellow, and the Carinthian shield where its arms meet.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Kärntner Yachtclub Pörtschach
+  uuid: 888d99af-47b1-477f-bae2-9a81fa8997e6
+  city: Pörtschach am Wörthersee
+  state: Carinthia
+  country: Austria
+  founded: 1952
+  website: https://www.kycpoe.at/
+  coordinates: [46.64, 14.15]
+  address: "Hauptstraße 269, 9210 Pörtschach am Wörthersee"
+  focus: [racing, social, youth]
+  boat-types: [sail]
+  burgee: karntner_yc_portschach.png
+  description: White pennant with a black border, a red and yellow cross, and the Carinthian shield where its arms meet.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Kufsteiner Yachtklub
+  uuid: 37d30635-3ec2-4b5a-82b3-7781183e6fa1
+  city: Kufstein
+  state: Tyrol
+  country: Austria
+  founded: 1963
+  website: https://www.kyk.at/
+  coordinates: [47.58, 12.17]
+  focus: [social]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Lakeside Sailing Club
+  uuid: 19799472-f478-4310-b999-9b7945328fb4
+  city: Breitenbrunn am Neusiedler See
+  state: Burgenland
+  country: Austria
+  founded: 2019
+  website: https://lakeside-sailing.at/
+  coordinates: [47.95, 16.73]
+  address: "Seebad, 7091 Breitenbrunn"
+  focus: [social, youth]
+  boat-types: [sail, dinghy]
+  burgee: lakeside_sc.png
+  description: Navy blue pennant with a dark red stripe near the top, a white heron and the club's name in white.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Lochauer Yachtclub
+  uuid: dcc49910-de1a-45cd-bd1f-84480282d7b2
+  city: Lochau
+  state: Vorarlberg
+  country: Austria
+  founded: 1978
+  website: https://www.lochaueryachtclub.at/
+  coordinates: [47.53, 9.75]
+  address: "Alte Fähre, 6911 Lochau"
+  email: "vorstand@lochaueryachtclub.at"
+  focus: [racing, social]
+  boat-types: [sail]
+  burgee: lochauer_yc.png
+  description: Light blue pennant with a thin white inner border, a white swan and the white letters LYC along the hoist.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Motorboot-Segelsportverein Schwedenschanze
+  uuid: d995d3d2-f05c-4704-afec-5fa3b262ab80
+  city: Höchst
+  state: Vorarlberg
+  country: Austria
+  founded: 1960
+  website: https://www.mbsv.at/
+  coordinates: [47.46, 9.64]
+  focus: [youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Nautic Club Austria
+  uuid: 73452b7d-b912-40f5-b2cf-bdfcfa479218
+  city: Premstätten
+  state: Styria
+  country: Austria
+  founded: 1979
+  website: https://www.nca.at/
+  coordinates: [46.97, 15.40]
+  address: "Seestraße 1, 8141 Premstätten"
+  email: "segeln@nca.at"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  burgee: nautic_club_austria.png
+  description: White pennant with a dark blue border, a white rope knot on a red disc and the blue letters NCA.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Austrian Offshore Yacht Club
+  uuid: a7d6587d-e96e-4e5c-a3d5-25a6461d7754
+  city: Vienna
+  state: Vienna
+  country: Austria
+  founded: 1980
+  website: https://www.osyc.at/
+  coordinates: [48.21, 16.37]
+  address: "Wienerbergstraße 16-20/14/2, 1120 Wien"
+  email: "praesidium@osyc.at"
+  focus: [cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Podo Sailing Club
+  uuid: 51bf8e91-9720-4c21-bcfd-4b986247465e
+  city: Podersdorf am See
+  state: Burgenland
+  country: Austria
+  founded: 2019
+  website: https://sv-podersdorf.at/
+  coordinates: [47.85, 16.84]
+  address: "See Südhafen, 7141 Podersdorf"
+  focus: [social]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Polizeisportverein Burgenland, Sektion Segeln
+  uuid: 9d1650e4-208b-44e5-b538-c21b09368087
+  city: Rust
+  state: Burgenland
+  country: Austria
+  founded: unknown
+  website: https://www.psv-burgenland.at/sektionen/segeln-surfen-seehutte-rust/
+  coordinates: [47.80, 16.67]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Polizeisportvereinigung Wien, Sektion Segeln
+  uuid: 0bc807ff-45f6-4453-9fa3-59172e6c0536
+  city: Vienna
+  state: Vienna
+  country: Austria
+  founded: unknown
+  website: https://www.polizeisv-wien.at/sektionen/segeln/
+  coordinates: [48.21, 16.37]
+  address: "Dampfschiffhaufen 2, 1220 Wien"
+  email: "segeln@polizeisv-wien.at"
+  boat-types: [sail]
+  burgee: psv_wien_segeln.png
+  description: Red pennant with a white cross and a gold anchor bearing a shield with the black Austrian eagle.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelverein ASKÖ Floridsdorf
+  uuid: 517d9d83-4345-4472-a2c4-fb6c204029f9
+  city: Vienna
+  state: Vienna
+  country: Austria
+  founded: 1977
+  website: https://saf-wien.at/
+  coordinates: [48.21, 16.37]
+  address: "Am Hubertusdamm 141, 1210 Wien"
+  email: "office@saf-wien.at"
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Albertus Magnus Schule
+  uuid: 494791a6-45d8-4381-ab70-5866e542bcb7
+  city: Vienna
+  state: Vienna
+  country: Austria
+  founded: 1986
+  website: https://scams.at/
+  coordinates: [48.21, 16.37]
+  address: "Am Hubertusdamm 141, 1210 Wien"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  burgee: sc_albertus_magnus_schule.png
+  description: White pennant with a red and blue triangle bearing a white sailboat, and the red and blue letters SCAMS along the hoist.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Altmünster
+  uuid: 9bc69bf6-31ce-4451-8f61-09a27764234e
+  city: Altmünster
+  state: Upper Austria
+  country: Austria
+  founded: 1972
+  website: https://sc-altmuenster.com/
+  coordinates: [47.90, 13.76]
+  address: "Hauptstraße 5, 4813 Altmünster"
+  email: "office@sc-altmuenster.com"
+  focus: [racing, youth]
+  boat-types: [sail]
+  burgee: sc_altmunster.png
+  description: White pennant with a purple border and a purple Y-shaped cross, with the white letters SCA on a purple disc.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Attersee
+  uuid: c5a8ebd5-be85-43ce-b4d6-fec599eb36d8
+  city: Attersee am Attersee
+  state: Upper Austria
+  country: Austria
+  founded: 1975
+  website: http://www.scatt.at/
+  coordinates: [47.92, 13.54]
+  address: "Mühlbach 66, 4864 Attersee am Attersee"
+  email: "scatt@scatt.at"
+  focus: [racing, social, youth]
+  boat-types: [sail]
+  burgee: sc_attersee.png
+  description: White pennant with a thin blue border, a white sailboat on a blue disc and the blue letters SCATT.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Delphin Telfs
+  uuid: c9dee783-b560-4aaf-9b62-fb207d50326d
+  city: Telfs
+  state: Tyrol
+  country: Austria
+  founded: 1985
+  website: http://www.segelclub.tirol/
+  coordinates: [47.31, 11.07]
+  email: "info@segelclub.tirol"
+  focus: [social]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Ebensee
+  uuid: e429e75a-629e-459d-a228-a84215bb1f76
+  city: Ebensee am Traunsee
+  state: Upper Austria
+  country: Austria
+  founded: 1975
+  website: https://www.scebensee.at/
+  coordinates: [47.81, 13.78]
+  address: "Trauneck 9, 4802 Ebensee am Traunsee"
+  email: "office@scebensee.at"
+  focus: [racing, social]
+  boat-types: [sail]
+  burgee: sc_ebensee.png
+  description: Blue pennant with a white lifebuoy ring around a fir tree and crossed emblems, and the white letters SCE.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Freistadt Eisenstadt
+  uuid: 31c45eed-618c-4d35-9304-3f73cca43fd0
+  city: Eisenstadt
+  state: Burgenland
+  country: Austria
+  founded: 2019
+  website: https://www.segelclubeisenstadt.at/
+  coordinates: [47.85, 16.52]
+  email: "office@segelclubeisenstadt.at"
+  focus: [racing, social]
+  boat-types: [sail]
+  burgee: sc_eisenstadt.png
+  description: White pennant with a blue border, a small blue and red sailboat, the club's name and a red patch near the tip.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Kronstorf
+  uuid: 4a330337-f472-418c-82a2-a1564f6be362
+  city: Kronstorf
+  state: Upper Austria
+  country: Austria
+  founded: 1979
+  website: https://www.sckt.at/
+  coordinates: [48.14, 14.46]
+  email: "info@sckt.at"
+  focus: [racing, social]
+  boat-types: [sail]
+  burgee: sc_kronstorf.png
+  description: White pennant with a navy border and a light blue inner triangle bearing a white sailboat and the navy letters SCKT.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelbootclub Krems
+  uuid: 1abccafb-e8f1-414e-8689-4642d0760962
+  city: Krems an der Donau
+  state: Lower Austria
+  country: Austria
+  founded: 1972
+  website: https://www.segelbootclub-krems.at/
+  coordinates: [48.41, 15.61]
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Mattsee
+  uuid: 47db3eaf-ccae-4f0d-97e3-8b1cf7ab04b8
+  city: Mattsee
+  state: Salzburg
+  country: Austria
+  founded: 1950
+  website: https://www.segelclub-mattsee.at/
+  coordinates: [47.97, 13.11]
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  burgee: sc_mattsee.png
+  description: Dark blue pennant with a white border and a white band bearing a red and white shield and the letters SCM.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Neusiedl West
+  uuid: e6a9b7eb-2f35-4fd0-9177-0ffde744a9d5
+  city: Neusiedl am See
+  state: Burgenland
+  country: Austria
+  founded: 1983
+  website: https://scnw.at/
+  coordinates: [47.95, 16.84]
+  address: "Seegelände 7, 7100 Neusiedl am See"
+  email: "office@scnw.at"
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Rust
+  uuid: d2dfe028-34fa-4d58-a89a-919348a533c9
+  city: Rust
+  state: Burgenland
+  country: Austria
+  founded: 1994
+  website: https://www.segelclub-rust.at/
+  coordinates: [47.80, 16.67]
+  address: "Ruster Bucht 7, 7071 Rust"
+  email: "info@segelclub-rust.at"
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  burgee: sc_rust.png
+  description: White pennant with yellow, green and blue rays from the lower hoist, a shield showing bulrushes above water and the blue letters SCR.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Schwarzindien
+  uuid: 10ca13d4-efa2-4a83-9e02-67def3a4b5c5
+  city: Mondsee
+  state: Upper Austria
+  country: Austria
+  founded: 1962
+  website: https://www.scsmondsee.at/
+  coordinates: [47.86, 13.35]
+  address: "Mondseestraße 49, 5310 Mondsee"
+  email: "info@scsmondsee.at"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  burgee: sc_schwarzindien.png
+  description: Blue pennant with a yellow cross, a blue shield with a yellow anchor and the name SCS-Mondsee in blue.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Seekirchen am Wallersee
+  uuid: bb40280e-7555-437d-bb87-d553bc6c2739
+  city: Seekirchen am Wallersee
+  state: Salzburg
+  country: Austria
+  founded: 1964
+  website: https://segelclub-seekirchen.at/
+  coordinates: [47.90, 13.13]
+  address: "Seebadstraße 4, 5201 Seekirchen am Wallersee"
+  email: "office@segelclub-seekirchen.at"
+  focus: [racing, youth]
+  boat-types: [sail, multihull, windsurf]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Traunkirchen
+  uuid: 40f0c705-419b-4550-a08f-5ecde9b2f500
+  city: Traunkirchen
+  state: Upper Austria
+  country: Austria
+  founded: 1967
+  website: https://www.sc-traunkirchen.at/
+  coordinates: [47.84, 13.79]
+  address: "Uferstraße 24, 4801 Traunkirchen"
+  email: "office@sc-traunkirchen.at"
+  focus: [racing, youth]
+  boat-types: [sail]
+  burgee: sc_traunkirchen.png
+  description: White pennant with a navy border and a yellow inner border, a yellow anchor on a navy disc and the navy letters SCT.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub TWV Achensee
+  uuid: be0ae28e-c25f-480b-af01-a730d854974c
+  city: Maurach am Achensee
+  state: Tyrol
+  country: Austria
+  founded: 1961
+  website: https://www.sctwv.at/
+  coordinates: [47.42, 11.75]
+  address: "Seeuferstraße 19, 6212 Maurach"
+  email: "office@sctwv.at"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  burgee: sc_twv_achensee.png
+  description: Pennant divided white over red, with SC in red above the letters TWV, which change from red to white across the middle.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub Weiden
+  uuid: 7542e2c6-3ecd-44de-9e53-7bfc3eb30378
+  city: Weiden am See
+  state: Burgenland
+  country: Austria
+  founded: 1983
+  website: https://www.segelclub-weiden.at/
+  coordinates: [47.93, 16.87]
+  address: "Seestraße, 7121 Weiden am See"
+  email: "office@segelclub-weiden.at"
+  boat-types: [sail]
+  burgee: sc_weiden.png
+  description: White pennant with a navy border, a red cross with a white center line and a white sailboat on a navy disc.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: SKH Yachtclub
+  uuid: e60a93ee-dad6-4d80-8d33-f4045b4f1023
+  city: Vienna
+  state: Vienna
+  country: Austria
+  founded: unknown
+  website: https://www.skh.at/
+  coordinates: [48.21, 16.37]
+  address: "Florian-Berndl-Gasse 36, 1220 Wien"
+  email: "yachtclub@skh-yc.at"
+  boat-types: [sail]
+  burgee: skh_yc.png
+  description: Blue pennant with a white Y-shaped cross, a red triangle bearing a white winged staff and the light blue letters SKH-YC.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segel- und Surfclub Seewalchen
+  uuid: 5185471a-b418-4986-91f4-b5a02e8c98b1
+  city: Seewalchen am Attersee
+  state: Upper Austria
+  country: Austria
+  founded: 1977
+  website: https://www.sscs.at/
+  coordinates: [47.95, 13.58]
+  address: "Litzlbergerstraße 100, 4863 Seewalchen am Attersee"
+  focus: [racing]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Seven Oceans Sailing Club
+  uuid: 3e4e9e66-5ce2-4a04-ab80-4673d1a4d585
+  city: Schwaz
+  state: Tyrol
+  country: Austria
+  founded: 2013
+  website: https://www.facebook.com/sevenoceans.sailingclub
+  coordinates: [47.34, 11.71]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Steinbacher Sportverein, Sektion Segeln
+  uuid: 7026ea7c-7077-4061-8d16-48aa0096f867
+  city: Steinbach am Attersee
+  state: Upper Austria
+  country: Austria
+  founded: 1974
+  website: https://www.ssvs.at/
+  coordinates: [47.83, 13.55]
+  address: "Seefeld 14, 4853 Steinbach am Attersee"
+  email: "office@ssvs.at"
+  focus: [racing, social, youth]
+  boat-types: [sail]
+  burgee: steinbacher_sv_segeln.png
+  description: Yellow pennant with a blue border and cross, a white shield with a yellow eagle and blue anchor, and the blue letters SSVS.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: SU Yachtclub Seewind
+  uuid: 62abb897-4984-4ffe-8f0b-4e186d60e2ad
+  city: Vienna
+  state: Vienna
+  country: Austria
+  founded: 1971
+  website: https://www.yachtclub-seewind.at/
+  coordinates: [48.21, 16.37]
+  address: "An der Oberen Alten Donau 98, 1210 Wien"
+  email: "vorstand@yachtclub-seewind.at"
+  focus: [social]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: SU Yachtclub Seewind Jois
+  uuid: 3de23d34-496a-4f46-aa0f-5b6ba66bcf9f
+  city: Jois
+  state: Burgenland
+  country: Austria
+  founded: 1993
+  website: https://www.ycsj.at/
+  coordinates: [47.96, 16.79]
+  address: "Marina Jois, Haus 1 Top 2, 7093 Jois"
+  email: "club@ycsj.at"
+  focus: [social]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelverein Galeb
+  uuid: 694389b4-3e3d-49d5-be90-8d097bdfb001
+  city: Floing
+  state: Styria
+  country: Austria
+  founded: 2024
+  website: https://www.segelverein-galeb.at/
+  coordinates: [47.26, 15.75]
+  address: "Unterfeistritz 19, 8183 Floing"
+  email: "info@segelverein-galeb.at"
+  focus: [cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Sportverein Reutte, Segeln
+  uuid: 273ff999-e6a9-453a-b9d7-c393c17d7813
+  city: Reutte
+  state: Tyrol
+  country: Austria
+  founded: 1970
+  website: https://www.svr-segeln.com/
+  coordinates: [47.49, 10.72]
+  email: "vorstand@svr-segeln.com"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Sportverein Weyregg, Sektion Yachtsport
+  uuid: 2224c4a2-e8a3-4c73-9330-c06ba68c06b9
+  city: Weyregg am Attersee
+  state: Upper Austria
+  country: Austria
+  founded: 1962
+  website: https://www.sv-weyregg.at/
+  coordinates: [47.90, 13.57]
+  address: "Seeleiten Straße 1, 4852 Weyregg am Attersee"
+  email: "segeln@sv-weyregg.at"
+  focus: [racing, youth]
+  boat-types: [sail]
+  burgee: sv_weyregg_yachtsport.png
+  description: Blue pennant with a wide white band, a white sail bearing a blue anchor and the blue letters SVW-YS.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Salzburger Yachtclub
+  uuid: 85c4018c-b8e5-4196-bfc9-32d2216bc039
+  city: Neumarkt am Wallersee
+  state: Salzburg
+  country: Austria
+  founded: 1946
+  website: https://www.syc.or.at/
+  coordinates: [47.95, 13.23]
+  address: "Hafenpromenade 1, 5202 Neumarkt am Wallersee"
+  email: "club@syc.or.at"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segel- und Yachtclub Steiermark
+  uuid: 41518cc6-497b-42c4-ab0d-b308499d8612
+  city: Graz
+  state: Styria
+  country: Austria
+  founded: 1996
+  website: https://sycs.org/
+  coordinates: [47.07, 15.44]
+  email: "club@sycs.org"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  burgee: segel_yc_steiermark.png
+  description: Swallowtail flag divided white over green, with a black dolphin and anchor in a white square and the black letters SYCS.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Steirischer Yachtclub Grundlsee
+  uuid: c960ed1b-366e-4ac2-82fd-d20a75583ba9
+  city: Grundlsee
+  state: Styria
+  country: Austria
+  founded: 1956
+  website: https://styc.at/
+  coordinates: [47.63, 13.83]
+  address: "Bräuhof 61, 8993 Grundlsee"
+  email: "info@styc.at"
+  focus: [racing, youth]
+  boat-types: [sail]
+  burgee: steirischer_yc_grundlsee.png
+  description: White pennant with a green cross and a white panther on a green disc ringed in red and white.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Union Yacht Club Mattsee
+  uuid: 14c86d9e-7af2-4f3d-ae3c-0ab25a58b8ec
+  city: Mattsee
+  state: Salzburg
+  country: Austria
+  founded: 1925
+  website: https://www.uyc-mattsee.at/
+  coordinates: [47.97, 13.11]
+  email: "info@uyc-mattsee.at"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  burgee: union_yc_mattsee.png
+  description: White pennant with a gold border, a blue cross and a crowned shield in the red and white of Austria.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Union Yacht Club Neufeldersee
+  uuid: 5c34fa86-4d52-444b-a283-bdce919b3916
+  city: Neufeld an der Leitha
+  state: Burgenland
+  country: Austria
+  founded: 1950
+  website: https://www.uycnf.at/
+  coordinates: [47.87, 16.38]
+  address: "Ufer 15, 2491 Neufeld an der Leitha"
+  email: "office@uycnf.at"
+  focus: [racing]
+  boat-types: [sail]
+  burgee: union_yc_neufeldersee.png
+  description: White pennant with a thin dark blue border, a dark blue cross and a crowned shield in the red and white of Austria.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Union Yacht Club Stammverein
+  uuid: f13bd504-1f83-40a3-acd7-b0aca93cf9a1
+  city: Vienna
+  state: Vienna
+  country: Austria
+  founded: 1886
+  website: https://www.uyc-stammverein.at/
+  coordinates: [48.21, 16.37]
+  boat-types: [sail]
+  burgee: union_yc_stammverein.png
+  description: White rectangular flag with a blue cross and a crowned shield in the red and white of Austria.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yacht Club Austria
+  uuid: 35245bae-f2fb-49d7-99ac-fdd84ef73822
+  city: Linz
+  state: Upper Austria
+  country: Austria
+  founded: 1972
+  website: https://www.yca.at/
+  coordinates: [48.31, 14.29]
+  address: "Estermannstraße 6, 4020 Linz"
+  focus: [cruising, instruction]
+  boat-types: [sail, power]
+  burgee: yc_austria.png
+  description: White pennant with a blue border and a red inner pennant bearing the white letters YCA and a white chevron.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yachtclub Braunau-Simbach
+  uuid: 6b569470-02c0-4825-ad70-dae4ba381735
+  city: Braunau am Inn
+  state: Upper Austria
+  country: Austria
+  founded: 1993
+  website: https://ycbs.at/
+  coordinates: [48.26, 13.03]
+  address: "Rothböckstraße 9, 5282 Ranshofen"
+  email: "info@ycbs.at"
+  focus: [cruising]
+  boat-types: [sail]
+  burgee: yc_braunau_simbach.png
+  description: Red and white striped pennant with a dark blue border, blue and white lozenges in the hoist corners, a blue sailboat and the letters YCBS.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yacht Club Breitenbrunn
+  uuid: 852815f9-96ea-481d-918f-c6b908f0e99e
+  city: Mörbisch am See
+  state: Burgenland
+  country: Austria
+  founded: 1969
+  website: https://www.ycbb.at/
+  coordinates: [47.75, 16.67]
+  address: "Nordhafen 1, 7072 Mörbisch am See"
+  email: "office@ycbb.at"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yachtclub Illmitz
+  uuid: 732419ee-3ecf-4f68-9acc-b5a5ffe4da15
+  city: Illmitz
+  state: Burgenland
+  country: Austria
+  founded: 1972
+  website: http://yci.at/
+  coordinates: [47.76, 16.80]
+  address: "Seebad, 7142 Illmitz"
+  email: "office@yci.at"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yacht-Club Mörbisch
+  uuid: 93300d0c-5765-4be1-97e3-8839278c074a
+  city: Mörbisch am See
+  state: Burgenland
+  country: Austria
+  founded: 1963
+  website: https://www.yc-moerbisch.at/
+  coordinates: [47.75, 16.67]
+  address: "Badeanlage 6064/240, 7072 Mörbisch am See"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  burgee: yc_morbisch.png
+  description: Yellow pennant with a black border, a red cross flanked by thin red lines, and the black letters YCM in a white square.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yachtclub Odysseus Steiermark
+  uuid: 57713ed4-9dbe-4a0d-b283-d0d46df3847a
+  city: Premstätten
+  state: Styria
+  country: Austria
+  founded: 1984
+  website: https://www.yco.at/
+  coordinates: [46.97, 15.40]
+  address: "Seering 13-14, 8141 Premstätten"
+  email: "office@yco.at"
+  focus: [instruction, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yachtclub Podersdorf
+  uuid: 9e32b58e-8fa4-478c-ba96-d647fba5e5b5
+  city: Podersdorf am See
+  state: Burgenland
+  country: Austria
+  founded: 1962
+  website: https://www.ycpodersdorf.at/
+  coordinates: [47.85, 16.84]
+  address: "St. Christophorus Nr. 9, 7141 Podersdorf am See"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  burgee: yc_podersdorf.png
+  description: Navy blue pennant with a white cross and a gold anchor in a gold frame on a navy and white checkered square.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yachtclub Ried Schärding
+  uuid: 51f9b8ba-fcce-4a33-9bde-a2849e06501d
+  city: Ried im Innkreis
+  state: Upper Austria
+  country: Austria
+  founded: 2009
+  website: https://www.ycrs.at/
+  coordinates: [48.21, 13.49]
+  email: "verein@ycrs.at"
+  focus: [cruising, social]
+  boat-types: [sail, power]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yacht-Club Rheindelta
+  uuid: 86643ba5-3d31-4791-ba4a-abc86dcfbb1c
+  city: Fußach
+  state: Vorarlberg
+  country: Austria
+  founded: 1953
+  website: https://ycrhd.at/
+  coordinates: [47.48, 9.66]
+  address: "Hafenstraße 22, 6972 Fußach"
+  email: "verein@ycrhd.at"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yachtclub Theresianische Militärakademie
+  uuid: 088d8503-dc1e-4da0-9649-c51e00322ff0
+  city: Wiener Neustadt
+  state: Lower Austria
+  country: Austria
+  founded: 1999
+  website: https://www.yctm.at/
+  coordinates: [47.81, 16.24]
+  focus: [instruction]
+  type: [military]
+  boat-types: [sail, power]
+  burgee: yc_theresianische_militarakademie.png
+  description: Red pennant with a white cross and a white disc bearing an anchor and cross emblem and the club's name.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yacht Club Velden
+  uuid: a61d34be-5ff3-4eb9-930b-540145852039
+  city: Velden am Wörther See
+  state: Carinthia
+  country: Austria
+  founded: 1973
+  website: https://yachtclubvelden.jimdofree.com/
+  coordinates: [46.61, 14.04]
+  address: "Seecorso 19, 9220 Velden"
+  email: "yachtclubvelden@gmx.at"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yacht Club Velden Inclusion
+  uuid: 3c04a435-d339-4915-934d-2f9e201a185d
+  city: Velden am Wörther See
+  state: Carinthia
+  country: Austria
+  founded: 2007
+  website: https://ycvintegrativ.jimdofree.com/
+  coordinates: [46.61, 14.04]
+  focus: [racing]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yachtclub Wetterwinkel
+  uuid: 352e8793-0854-49c3-9cf0-663db9081e0c
+  city: Gaißau
+  state: Vorarlberg
+  country: Austria
+  founded: 1971
+  website: https://www.ycww.at/
+  coordinates: [47.47, 9.60]
+  address: "Rheinstraße 99, 6974 Gaißau"
+  focus: [social]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Segelclub YES-Kammer
+  uuid: 0d34d836-86f5-49e1-ae51-5381ca096207
+  city: Schörfling am Attersee
+  state: Upper Austria
+  country: Austria
+  founded: 1964
+  website: https://www.yes-kammer.at/
+  coordinates: [47.94, 13.60]
+  address: "Seeweg 12, 4861 Schörfling"
+  email: "office@yes-kammer.at"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yachtclub des Eisenbahnersportes
+  uuid: 9a1a9008-c55c-4c16-967d-547aef5177f2
+  city: Weiden am See
+  state: Burgenland
+  country: Austria
+  founded: 1963
+  website: https://www.yes.or.at/
+  coordinates: [47.93, 16.87]
+  address: "Seebad 5, 7121 Weiden am See"
+  email: "vorstand@yes.or.at"
+  focus: [racing, youth]
+  boat-types: [sail]
+  burgee: yc_eisenbahnersport_weiden.png
+  description: Blue pennant with a white sail and hull forming the end of the white letters YES.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: YES St. Pölten Segelbootclub
+  uuid: 92569e4a-9246-44dd-9caf-834b21b970d5
+  city: Hollenburg
+  state: Lower Austria
+  country: Austria
+  founded: 1965
+  website: https://www.yesstpoelten.at/
+  coordinates: [48.38, 15.69]
+  address: "Sportplatzweg 1, 3506 Hollenburg"
+  email: "yesstpoelten@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Yachtklub Achenkirch
+  uuid: 4f1771ae-d094-49eb-8308-e2e5a253d50c
+  city: Achenkirch
+  state: Tyrol
+  country: Austria
+  founded: 1974
+  website: https://yka.at/
+  coordinates: [47.53, 11.71]
+  address: "Seestraße 10, 6215 Achenkirch"
+  email: "kontakt@yka.at"
+  focus: [racing, youth]
+  boat-types: [sail, keelboat]
+  burgee: yk_achenkirch.png
+  description: Red pennant with large white letters YKA and a small white anchor in the upper hoist.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: sail4one-racing
+  uuid: 80c59351-35bf-4a30-b705-cfff686739d9
+  city: Vienna
+  state: Vienna
+  country: Austria
+  founded: 2011
+  website: https://www.sail4one.com/
+  coordinates: [48.21, 16.37]
+  email: "office@sail4one.com"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Entebbe Sailing Club
+  uuid: 79a10084-218a-41dc-acb1-23c94545a272
+  city: Entebbe
+  state: Central Region
+  country: Uganda
+  founded: 1964
+  website: https://entebbesailingclub.org/
+  coordinates: [0.06, 32.46]
+  address: "Mirza Lane, Manyago, Entebbe"
+  phone: "+256 772 425783"
+  email: "ebbsailing@yahoo.co.uk"
+  focus: [racing, social]
+  boat-types: [sail, power, dinghy, multihull]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Victoria Nyanza Sailing Club
+  uuid: 3ea9c1c4-62d2-4207-9568-3d62ccc9aedb
+  city: Kaazi
+  state: Central Region
+  country: Uganda
+  founded: 1935
+  website: https://www.facebook.com/VictoriaNyanzaSailingClub/
+  coordinates: [0.21, 32.62]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Caney Creek Yacht Club
+  uuid: 7265cbf6-89d5-425d-b108-6dda648d2c32
+  city: Kingston
+  state: Oklahoma
+  country: USA
+  founded: 1976
+  website: https://ccyclub.org/
+  coordinates: [34.00, -96.72]
+  address: "9263 Asbury Ave, Kingston, OK 73439"
+  email: "membership@ccyclub.org"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Cherokee Arrowhead Yacht Club
+  uuid: f66d0bc6-82b4-4955-9552-48e3b0ffbc0b
+  city: Afton
+  state: Oklahoma
+  country: USA
+  founded: unknown
+  website: https://ayccyc.com/
+  coordinates: [36.69, -94.96]
+  address: "32894 S 4507 Road, Afton, OK 74331"
+  phone: "918-782-2628"
+  focus: [social]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Miamogue Yacht Club
+  uuid: e6f69ea9-5f8a-4acd-a5cd-8b115117351d
+  city: Bridgeport
+  state: Connecticut
+  country: USA
+  founded: 1907
+  website: https://www.miamogueyachtclub.com/
+  coordinates: [41.16832, -73.16501]
+  phone: "203-334-9882"
+  email: "Miamogue@gmail.com"
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Clinton Sailing Club
+  uuid: 544e3e66-c879-4eee-876b-bf2c1d9fa612
+  city: Clinton
+  state: Connecticut
+  country: USA
+  founded: 2016
+  website: https://clintonsail.org/
+  coordinates: [41.28, -72.53]
+  address: "PO Box 22, Clinton, CT 06413"
+  email: "info@clintonsail.org"
+  ownership: non-profit
+  focus: [instruction, youth]
+  type: [sailing-school]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Wheeling Yacht Club
+  uuid: c65ed238-1409-414b-840a-5194cb1ed2ed
+  city: Wheeling
+  state: West Virginia
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/people/Wheeling-Yacht-Club/100057831391773/
+  coordinates: [40.06, -80.72]
   last-update: 2026-12-22
   last-validated: 2026-12-22
