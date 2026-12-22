@@ -75,6 +75,7 @@ Beachland Boat Club (Lagos)	site parked, hijacked or broken	beachlandboatclub.co
 Beaumont Yacht Club	now Beaumont RV & Marina, a private business	beaumontrvmarina.com
 Beaver Park Yacht Club	site unreachable	beaverparkyachtclub.com
 Bedford Basin Yacht Club	site unreachable	bbyc.ns.ca
+Begafigo Famagusta District Sailing Club	site unreachable	begafigo.com
 Belize City Sailing Club	searched, no website found	
 Belize Yacht Club (San Pedro)	not a club (school, charter or business)	
 Belmont 16ft Sailing Club	site unreachable	belmont16footers.com.au
@@ -485,6 +486,7 @@ Kuala Belait Boat Club	site unreachable	panagaclub.com/pages/kuala-belait-boat-c
 Kuusalu Jahtklubi	searched, no website found	
 Kuwait Sea Sport Club	national sports body, not a club	
 Kyoto Yacht Club	searched, no website found	
+Kyrenia Nautical Club	searched, no website found	
 L'Union Nationale pour la Course au Large (closed)	not a club (school, charter or business)	
 Lac Deschênes Sailing Club	site unreachable	clal.ca
 Lac La Belle Yacht Club	searched, no website found	
@@ -992,6 +994,7 @@ The Multihull Yacht Club of Victoria	site unreachable	mycv.asn.au
 The Navigator Club	site unreachable	thenavigatorclub.com
 The Royal Cruising Club Pilotage Foundation	site parked, hijacked or broken	rccpf.org.uk
 The Royal Swedish Yacht Club (KSSS)	site unreachable	ksss.se﻿
+The Yacht Club Indonesia	not a club (school, charter or business)	theyachtclub-indonesia.com
 Thorpe Bay Yacht Club.	site unreachable	tbyc.org.uk
 Thurrock Yacht Club	site unreachable	thurrockyachtclub.org.uk
 Tihanyi Yacht Club (Hungary)	tyc.hu is a hotel; no club site found	tyc.hu

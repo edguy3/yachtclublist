@@ -15265,7 +15265,9 @@
   email: "manager@salcombeyc.org.uk"
   focus: [racing, cruising, instruction, social]
   boat-types: [sail, dinghy, paddle]
-  last-update: 2026-11-09
+  burgee: salcombe_yc.png
+  description: Navy blue pennant with a yellow cross with flared arms near the hoist.
+  last-update: 2026-12-22
   last-validated: 2026-11-07
 - club:
   name: Saltaire Yacht Club
@@ -18577,7 +18579,9 @@
   email: "info@monomoyyachtclub.org"
   focus: [social]
   boat-types: [power]
-  last-update: 2026-11-09
+  burgee: monomoy_yc.png
+  description: Yellow pennant with a black cross and a small white star where its arms meet.
+  last-update: 2026-12-22
   last-validated: 2026-11-07
 - club:
   name: Pacific Mariners Yacht Club
@@ -26914,7 +26918,9 @@
   phone: "031 466 1386"
   email: "info@bluffyachtclub.org.za"
   boat-types: [power, multihull]
-  last-update: 2026-11-09
+  burgee: bluff_yc.png
+  description: Green pennant with a yellow cross and a yellow spouting whale in the upper hoist.
+  last-update: 2026-12-22
   last-validated: 2026-11-07
 - club:
   name: Gqeberha Yacht Club
@@ -29985,7 +29991,9 @@
   founded: unknown
   website: https://www.royalcorinthian.co.uk/
   coordinates: [51.63, 0.81]
-  last-update: 2026-11-09
+  burgee: royal_corinthian_yc.png
+  description: Dark blue pennant with a gold crown inside a gold laurel wreath.
+  last-update: 2026-12-22
   last-validated: 2026-11-09
 - club:
   name: Royal Welsh Yacht Club
@@ -37199,7 +37207,9 @@
   email: "gerencia@realclubnauticomotril.es"
   focus: [cruising, instruction, youth]
   boat-types: [sail, dinghy, windsurf, paddle]
-  last-update: 2026-12-08
+  burgee: real_club_nautico_motril.png
+  description: Green pennant with a white shield bearing a red tower.
+  last-update: 2026-12-22
   last-validated: 2026-12-08
 - club:
   name: Malta Young Sailors Club
@@ -38262,13 +38272,15 @@
   city: Færder
   state: Vestfold
   country: Norway
-  founded: unknown
+  founded: 1897
   website: https://farderseil.no/
   coordinates: [59.11, 10.40]
   email: "post@farderseil.no"
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-12-15
+  burgee: farder_seilforening.png
+  description: Blue rectangular flag with a white inner border and a white lighthouse with rays between the letters F and S.
+  last-update: 2026-12-22
   last-validated: 2026-12-15
 - club:
   name: Fjordbyen Seilforening
@@ -41383,14 +41395,16 @@
   city: Copenhagen
   state: Capital Region
   country: Denmark
-  founded: unknown
+  founded: 1887
   website: https://enighed.dk/
   coordinates: [55.64158, 12.54073]
   address: "Bådehavnsgade 41, 2450 København SV"
   email: "bestyrelsen@enighed.dk"
   focus: [racing, cruising, instruction]
   boat-types: [sail]
-  last-update: 2026-12-18
+  burgee: sejlforeningen_enighed.png
+  description: Pennant with a red hoist bearing a white E and ending in a point, and a white fly.
+  last-update: 2026-12-22
   last-validated: 2026-12-18
 - club:
   name: Sejlklubben Fjorden Odense
@@ -43079,3 +43093,187 @@
   boat-types: [sail]
   last-update: 2026-12-21
   last-validated: 2026-12-21
+- club:
+  name: Omilos Filon Thalassis
+  uuid: d24e1637-eefc-455a-9c2c-572b1de5bb0d
+  city: Thessaloniki
+  state: Central Macedonia
+  country: Greece
+  founded: 1946
+  website: https://www.ofth.gr/
+  coordinates: [40.61, 22.95]
+  phone: "+30 2310 831333"
+  email: "info@ofth.gr"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, rowing]
+  burgee: omilos_filon_thalassis.png
+  description: Pennant with a navy triangle at the hoist, white above and light blue below in the fly, and the gold Greek letters ΟΦΘ across the center.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Naftikos Omilos Volou kai Argonaftes
+  uuid: dc7d95c4-3f8e-476b-82ab-8c8655cd2558
+  city: Volos
+  state: Thessaly
+  country: Greece
+  founded: 1932
+  website: https://novargonaftes.gr/
+  coordinates: [39.35, 22.97]
+  phone: "+30 2421 020376"
+  email: "secretary@novargonaftes.gr"
+  boat-types: [sail, paddle]
+  burgee: no_volou_argonaftes.png
+  description: White pennant with a blue inner border, a blue cross behind a blue ancient sailing ship, and the club's name in blue Greek letters along the lower edge.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Naftathlitikos Omilos Alexandroupolis
+  uuid: 6dfb4fb9-9363-433a-b463-93c81c50f538
+  city: Alexandroupoli
+  state: Eastern Macedonia and Thrace
+  country: Greece
+  founded: 1964
+  website: https://noalex.gr/
+  coordinates: [40.85, 25.87]
+  phone: "+30 25510 24774"
+  email: "secretary@noalex.gr"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Panellinios Omilos Istioploias Anoiktis Thalassis
+  uuid: 4272f6e7-a7b2-43f9-a614-2ff8b9d1805d
+  city: Piraeus
+  state: Attica
+  country: Greece
+  founded: 1961
+  website: https://horc.gr/
+  coordinates: [37.94, 23.66]
+  address: "Athinas Dilaveri 3, Mikrolimano, Piraeus"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Omilos Thalassion Athlimaton Thessalonikis
+  uuid: 40f19353-069a-424a-8fb5-825d5d64eaf3
+  city: Thessaloniki
+  state: Central Macedonia
+  country: Greece
+  founded: 1960
+  website: https://www.otha.gr/
+  coordinates: [40.60, 22.95]
+  phone: "+30 2310 423801"
+  email: "info@otha.gr"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Athlitikos Naftikos Omilos Glyfadas
+  uuid: 40a732ed-c07f-4dda-bb26-e5f2481310fb
+  city: Glyfada
+  state: Attica
+  country: Greece
+  founded: 1946
+  website: https://www.anog.gr/
+  coordinates: [37.87, 23.75]
+  email: "info@anog.gr"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Nicosia Sailing Club
+  uuid: c2330870-f496-4bb6-aec3-412fb69b47c3
+  city: Larnaca
+  state: Larnaca
+  country: Cyprus
+  founded: 1988
+  website: https://www.nicosiasailingclub.com/
+  coordinates: [34.92, 33.62]
+  email: "info@nicosiasailingclub.com"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, windsurf, paddle]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Cyprus International Sailing Club
+  uuid: 1e4b2706-8bca-4744-be03-0609547c90ed
+  city: Limassol
+  state: Limassol
+  country: Cyprus
+  founded: unknown
+  website: https://cisc.cy/
+  coordinates: [34.67, 33.04]
+  address: "Limassol Marina (E101), Limassol"
+  phone: "+357 96655136"
+  email: "hello@cisc.com.cy"
+  focus: [racing, instruction, social]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Dhekelia Services Sailing Club
+  uuid: 405defe0-00a6-4507-9492-373caebb10d4
+  city: Dhekelia
+  country: Cyprus
+  founded: unknown
+  website: https://www.dhekeliasailing.com/
+  coordinates: [34.98, 33.73]
+  focus: [instruction]
+  type: [military]
+  boat-types: [sail]
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Saratoga Lake Sailing Club
+  uuid: 3420218a-32a2-42a7-99b6-39124e0e2fbe
+  city: Ballston Spa
+  state: New York
+  country: USA
+  founded: 1957
+  website: https://saratogalakesailingclub.theclubspot.com/
+  coordinates: [43.03, -73.75]
+  address: "163 Manning Road, Ballston Spa, NY 12020"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy, keelboat, multihull]
+  burgee: saratoga_lake_sc.png
+  description: Golden yellow pennant with a navy blue seahorse near the hoist.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Lake George Club
+  uuid: 3bd9f941-f0f9-4270-b9bf-9eaddeebc548
+  city: Diamond Point
+  state: New York
+  country: USA
+  founded: 1908
+  website: https://www.thelakegeorgeclub.com/
+  coordinates: [43.48, -73.69]
+  address: "4000 Lake Shore Drive, Diamond Point, NY 12824"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail]
+  burgee: lake_george_club.png
+  description: White pennant with a blue border along the upper and lower edges that fills the tip, and a red triangle at the hoist.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
+- club:
+  name: Clayton Yacht Club
+  uuid: 7e02b2cc-8a81-402f-bea4-41240dbe9381
+  city: Clayton
+  state: New York
+  country: USA
+  founded: 1937
+  website: https://www.claytonyachtclub.com/
+  coordinates: [44.239, -76.107]
+  address: "115 Bartlett Point Rd, Clayton, NY 13624"
+  phone: "+1 315-686-3742"
+  focus: [social]
+  boat-types: [power]
+  burgee: clayton_yc.png
+  description: Navy blue pennant with a red fish on a white disc near the hoist.
+  last-update: 2026-12-22
+  last-validated: 2026-12-22
