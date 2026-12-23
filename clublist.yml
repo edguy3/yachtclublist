@@ -28145,8 +28145,10 @@
   coordinates: [38.79, -76.22]
   email: "secretary@cruisingsailors.org"
   boat-types: [sail]
-  last-update: 2026-11-09
-  last-validated: 2026-11-08
+  burgee: cruising_sailors_st_michaels.png
+  description: Triangular burgee, yellow over red, with the navy letters CSSM down the hoist and a navy sailboat
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
 - club:
   name: Downtown Sailing Center
   uuid: 304be524-71cc-4a07-b4c5-b4c668ef3a15
@@ -31743,8 +31745,10 @@
   coordinates: [52.77, 5.11]
   focus: [racing, instruction]
   boat-types: [sail, rowing]
-  last-update: 2026-11-16
-  last-validated: 2026-11-16
+  burgee: kzrv_hollandia.png
+  description: Blue triangular burgee with a yellow crown at the upper hoist and a red diamond bearing a yellow lion
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
 - club:
   name: Watersportvereniging Hoorn
   uuid: 67f604b4-e8dc-4c44-a000-4fee29e92d9d
@@ -38151,8 +38155,10 @@
   phone: "+81 46-874-7344"
   email: "office@syc.or.jp"
   boat-types: [sail, power]
-  last-update: 2026-12-14
-  last-validated: 2026-12-14
+  burgee: seabornia_yc.png
+  description: Triangular burgee with red and white horizontal stripes and a blue curling wave at the hoist
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
 - club:
   name: Fidalgo Yacht Club
   uuid: 87b98847-a9e5-4caa-9a3e-9220a661da77
@@ -40735,8 +40741,10 @@
   website: http://www.troense-baadelaug.dk/
   coordinates: [55.03, 10.65]
   focus: [cruising, youth]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: troense_baadelaug.png
+  description: Triangular burgee, red over blue, with a white sailboat
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
 - club:
   name: Fjellebroen Sejlklub
   uuid: c47a176d-850c-4894-a23a-9dcf05d8694c
@@ -44508,3 +44516,179 @@
   coordinates: [40.06, -80.72]
   last-update: 2026-12-22
   last-validated: 2026-12-22
+- club:
+  name: Yacht Club Sĺňava Piešťany
+  uuid: 7b82d49a-ff4a-4577-b9e2-d56176eb1e0e
+  city: Piešťany
+  state: Trnava Region
+  country: Slovakia
+  founded: 1959
+  website: https://www.ycslnava.sk/
+  coordinates: [48.58, 17.83]
+  address: "Rekreačná 5, 921 01 Piešťany"
+  email: "info@ycslnava.sk"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Yacht Club Dynamo Energia Bratislava
+  uuid: 73ee251f-3718-44e6-9879-0771ef9a9160
+  city: Hamuliakovo
+  state: Bratislava Region
+  country: Slovakia
+  founded: 1951
+  website: https://www.yachtcentrum.sk/
+  coordinates: [48.04, 17.25]
+  address: "Pri píle 562/32, 900 43 Hamuliakovo"
+  phone: "+421 907 887 224"
+  email: "info@ycdynamo.sk"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: TJ Motor-Yacht Námestovo
+  uuid: 16d410bc-9b04-4f8e-a5d8-ee219e42563a
+  city: Námestovo
+  state: Žilina Region
+  country: Slovakia
+  founded: unknown
+  website: https://www.facebook.com/tjmotoryacht/
+  coordinates: [49.41, 19.48]
+  email: "tjmotoryacht@gmail.com"
+  focus: [racing, youth]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Yacht Club Limar
+  uuid: 123e13fe-dca9-4cee-bf17-a7bf76cf0b0f
+  city: Liptovský Mikuláš
+  state: Žilina Region
+  country: Slovakia
+  founded: unknown
+  website: https://www.yclimar.sk/
+  coordinates: [49.101122, 19.568569]
+  address: "Bobrovec 402, 032 21 Bobrovec"
+  email: "yclimarlm@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Yacht Club Pucusana
+  uuid: 1fb69dd1-b89c-4ffd-911d-aa532306cb61
+  city: Pucusana
+  state: Lima
+  country: Peru
+  founded: unknown
+  website: https://www.facebook.com/YachtClubPucusana/
+  coordinates: [-12.48, -76.80]
+  address: "Malecón San Martín S/N, Pucusana"
+  phone: "+51 1 4309004"
+  email: "oficina@yachtclubpucusana.com.pe"
+  ownership: non-profit
+  focus: [social]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Snarfari – félag sportbátaeigenda
+  uuid: ac764c07-4014-4ad0-9355-33a6aade01be
+  city: Reykjavík
+  state: Capital Region
+  country: Iceland
+  founded: 1975
+  website: https://www.snarfari.is/
+  coordinates: [64.13, -21.84]
+  address: "Naustavogur 15, 104 Reykjavík"
+  email: "snarfari@snarfari.is"
+  focus: [cruising, social]
+  boat-types: [power]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Siglingaklúbburinn Drangey
+  uuid: 0064be7d-62dd-463d-b198-c0cc2fc63a6f
+  city: Sauðárkrókur
+  state: Northwestern Region
+  country: Iceland
+  founded: 2009
+  website: https://www.facebook.com/siglingaklubburinndrangey/
+  coordinates: [65.75, -19.64]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Lake Arthur Yacht Club
+  uuid: 5f9e8461-da61-48ab-a426-443b5a6533c0
+  city: Lake Arthur
+  state: Louisiana
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/p/Lake-Arthur-Yacht-Club-100064968810857/
+  coordinates: [30.08, -92.67]
+  address: "6251 Morgan Shores Rd, Lake Arthur, LA"
+  phone: "(337) 523-1126"
+  focus: [social]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: La Belle Yacht Club
+  uuid: 062bf68a-af06-4f68-9626-a82e93abfedf
+  city: Oconomowoc
+  state: Wisconsin
+  country: USA
+  founded: 1878
+  website: https://www.labelleyachtclub.org/
+  coordinates: [43.11, -88.50]
+  address: "PO Box 552, Oconomowoc, WI 53066"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  burgee: la_belle_yc.png
+  description: White triangular burgee with a thin blue border, a red chevron near the hoist and a blue star
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Pine Lake Yacht Club
+  uuid: 86c1c307-dbb8-4b7a-8ae3-e4a680611c11
+  city: Hartland
+  state: Wisconsin
+  country: USA
+  founded: about 1890
+  website: https://www.plyc.net/
+  coordinates: [43.12, -88.39]
+  address: "PO Box 345, Hartland, WI 53029"
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  burgee: pine_lake_yc_wi.png
+  description: Red swallowtail burgee with a white border and the white letters PLYC
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: North Lake Yacht Club
+  uuid: 8fedbce1-7876-4137-a7bd-d71212728759
+  city: North Lake
+  state: Wisconsin
+  country: USA
+  founded: 1953
+  website: https://www.northlakeyc.us/
+  coordinates: [43.16, -88.37]
+  email: "northlakeyc@gmail.com"
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  burgee: north_lake_yc_wi.png
+  description: Navy triangular burgee with a tan border, a white triangle divided by navy bars at the hoist and the white letters NLYC
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Beaver Lake Yacht Club
+  uuid: eaaa5e7e-174d-49a9-a93f-f2e9f62bb9ea
+  city: Hartland
+  state: Wisconsin
+  country: USA
+  founded: unknown
+  website: https://beaverlakeyachtclub.org/
+  coordinates: [43.13, -88.36]
+  address: "PO Box 213, Hartland, WI 53029"
+  focus: [social]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
