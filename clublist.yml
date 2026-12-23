@@ -10038,8 +10038,10 @@
   email: "geecheesailingclub@hotmail.com"
   focus: [racing, cruising, social]
   boat-types: [sail, power]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: geechee_sc.png
+  description: Bright blue swallowtail with a white triangle at the hoist bearing a blue G.
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
 - club:
   name: Genesee Yacht Club
   uuid: 63c99210-1137-4f99-91d3-95f1256aed81
@@ -12358,16 +12360,19 @@
 - club:
   name: Marquette Yacht Club
   uuid: b76bdeb7-81c3-4d87-af0f-82232ebf9ff3
-  city: Portage
-  state: Indiana
+  city: Marquette
+  state: Michigan
   country: USA
   founded: unknown
   website: https://marquetteyachtclub.org/
-  coordinates: [41.59645, -87.1722]
+  coordinates: [46.54, -87.39]
+  address: "PO Box 296, Marquette, MI 49855"
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: marquette_yc_mi.png
+  description: White pennant with a blue band that zigzags near the hoist and runs straight to the tip.
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
 - club:
   name: Marsh Creek Sailing Club
   uuid: 0af4186e-537e-468a-a95f-10edcfffc6c6
@@ -13202,8 +13207,10 @@
   ownership: non-profit
   focus: [racing, instruction, social]
   boat-types: [sail, power, dinghy, paddle]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: north_shore_yc_il.png
+  description: White pennant with a blue border, a blue triangle at the hoist and a blue kite shape in the fly, meeting near the center.
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
 - club:
   name: North Star Sailing Club
   uuid: 3e09baa7-5b06-4225-9f03-88ce8ebcb52b
@@ -36528,7 +36535,9 @@
   ownership: non-profit
   focus: [racing, social]
   boat-types: [sail]
-  last-update: 2026-12-05
+  burgee: augusta_sc.png
+  description: Dark blue pennant with a white saltire edged in red and a red A at its center.
+  last-update: 2026-12-23
   last-validated: 2026-12-05
 - club:
   name: Oconee Sailing and Yacht Club
@@ -39399,7 +39408,9 @@
   founded: 1967
   website: https://www.facebook.com/SAFYachtClub/
   coordinates: [1.46, 103.82]
-  last-update: 2026-12-17
+  burgee: saf_yc.png
+  description: White pennant with a round emblem of blue stripes, a red sail with a red lion head, the white letters SAF, and the words Yacht Club.
+  last-update: 2026-12-23
   last-validated: 2026-12-17
 - club:
   name: Royal Channel Islands Yacht Club (Guernsey)
@@ -44690,5 +44701,433 @@
   coordinates: [43.13, -88.36]
   address: "PO Box 213, Hartland, WI 53029"
   focus: [social]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Havnar Róðrarfelag
+  uuid: a2df6fed-a1d5-423d-bbbf-db88ede84ca7
+  city: Tórshavn
+  country: Faroe Islands
+  founded: unknown
+  website: https://www.drekin.fo/
+  coordinates: [62.01, -6.77]
+  focus: [racing, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Argja Róðrarfelag
+  uuid: 253d4834-9669-4e81-9540-b772703bae85
+  city: Argir
+  country: Faroe Islands
+  founded: unknown
+  website: https://www.facebook.com/Argja.Rodrarfelag/
+  coordinates: [61.99, -6.77]
+  boat-types: [rowing]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Klaksvíkar Róðrarfelag
+  uuid: d2c0229b-8a0e-4e19-a8a2-5828d07397fb
+  city: Klaksvík
+  country: Faroe Islands
+  founded: unknown
+  website: https://www.facebook.com/klaksvikarrodrarfelag/
+  coordinates: [62.23, -6.59]
+  boat-types: [rowing]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Kappróðrarfelagið NSÍ
+  uuid: 0158b209-6c8d-4a50-8c64-9272108da648
+  city: Glyvrar
+  country: Faroe Islands
+  founded: unknown
+  website: https://www.facebook.com/kapprodrarfelagidnsi/
+  coordinates: [62.13, -6.72]
+  boat-types: [rowing]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Sørvágs Róðrarfelag
+  uuid: 0a13c92f-bf19-41cc-b09e-25553fd42017
+  city: Sørvágur
+  country: Faroe Islands
+  founded: unknown
+  website: https://www.facebook.com/sorvagsrodrarfelag/
+  coordinates: [62.07, -7.31]
+  boat-types: [rowing]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Sunda Róðrarfelag
+  uuid: da2c7a30-582e-4e4a-840c-9f0647d3a1db
+  country: Faroe Islands
+  founded: unknown
+  website: https://www.facebook.com/SundaRodrarfelag/
+  boat-types: [rowing]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Hvalvíkar Streymnesar Róðrarfelag
+  uuid: a0c8ddcf-f443-4a66-82b3-dfc3b18e1150
+  city: Streymnes
+  country: Faroe Islands
+  founded: unknown
+  website: https://www.facebook.com/Hvalvikarstreymnesarrodrarfelag/
+  coordinates: [62.19, -7.03]
+  boat-types: [rowing]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Busan Yacht Club
+  uuid: cd8beceb-83a9-469e-b128-a065f3c8cac5
+  city: Busan
+  state: Busan
+  country: South Korea
+  founded: unknown
+  website: https://www.facebook.com/busanyachtclub/
+  coordinates: [35.18, 129.08]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Wyandotte Boat Club
+  uuid: b1e80ec0-e834-495e-bb07-8e6584a12e0a
+  city: Wyandotte
+  state: Michigan
+  country: USA
+  founded: 1875
+  website: https://wyandotteboatclub.com/
+  coordinates: [42.20, -83.15]
+  address: "1 Pine Street, Wyandotte, Michigan"
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Barton Boat Club
+  uuid: 69e91a45-46e8-4933-8462-feeb6736c959
+  city: Ann Arbor
+  state: Michigan
+  country: USA
+  founded: 1937
+  website: https://www.bartonboatclub.com/
+  coordinates: [42.31, -83.76]
+  address: "401 Barton Shore Drive, Ann Arbor, MI 48106"
+  email: "aabartonboatclub@gmail.com"
+  focus: [racing]
+  boat-types: [sail, dinghy, paddle]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Escanaba Yacht Club
+  uuid: d4105b60-5a12-4724-b136-75b564b4ff67
+  city: Escanaba
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/EscanabaYachtClub/
+  coordinates: [45.75, -87.06]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Lake Shore Sail Club
+  uuid: 304a99c2-1feb-4223-a742-3d2cbd9fb5f9
+  city: St. Clair Shores
+  state: Michigan
+  country: USA
+  founded: 1969
+  website: https://www.lakeshoresailclub.org/
+  coordinates: [42.49, -82.89]
+  address: "P.O. Box 806219, St. Clair Shores, MI 48080"
+  focus: [racing, cruising, social]
+  boat-types: [sail, power]
+  burgee: lake_shore_sc.png
+  description: Red, white and blue vertical swallowtail with the blue letters LS over SC on the white center.
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Michigan Sailing Club
+  uuid: a6a78738-2418-4a6d-85d7-abcff86fb5df
+  city: Dexter
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://michigansailingclub.org/
+  coordinates: [42.34, -83.89]
+  address: "8010 Strawberry Lake Road, Dexter, Michigan 48130"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: University of Michigan Sailing Team
+  uuid: 594e4d9d-df72-4fd3-b662-45b858d2c565
+  city: Ann Arbor
+  state: Michigan
+  country: USA
+  founded: 1938
+  website: https://umichsailing.org/
+  coordinates: [42.28, -83.74]
+  focus: [racing]
+  type: [collegiate]
+  boat-types: [sail, dinghy, keelboat]
+  burgee: university_of_michigan_sailing.png
+  description: Navy blue pennant with a yellow border and yellow cross, and a navy block M where its arms meet.
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Walloon Yacht Club
+  uuid: ce57173b-7f29-451c-8614-a762c6b8aa72
+  city: Walloon Lake
+  state: Michigan
+  country: USA
+  founded: 1907
+  website: https://walloonyachtclub.org/
+  coordinates: [45.26, -84.93]
+  focus: [racing, social]
+  boat-types: [sail]
+  burgee: walloon_yc.png
+  description: White pennant with a red border, the blue letters WYC and two small blue stars at the hoist.
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Torch Lake Yacht and Country Club
+  uuid: f22bccb5-8c01-4879-b91f-0f79ac6ab3b1
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://www.tlycc.com/
+  phone: "231-377-7366"
+  email: "tlycc6@gmail.com"
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Sailing Club at Michigan Tech
+  uuid: 58829616-c92b-470d-9566-6993040cd4bd
+  city: Houghton
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://sailing.students.mtu.edu/
+  coordinates: [47.12, -88.57]
+  email: "mtu.sailing.eboard@gmail.com"
+  focus: [racing, cruising]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: NMU Sailing Club
+  uuid: 97878012-fa89-4c20-8b3d-5495efe77ca3
+  city: Marquette
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://nmu.edu/recsports/sailing
+  coordinates: [46.54, -87.40]
+  focus: [racing]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Hillsdale College Sailing Club
+  uuid: f1024c73-5056-4a46-b7cd-09f149941418
+  city: Hillsdale
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://studentlife.hillsdale.edu/club-sailing
+  coordinates: [41.92, -84.63]
+  focus: [racing]
+  type: [collegiate]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Detroit Boat Club Crew
+  uuid: fe4f5ac0-6095-4590-becd-0b54471736a3
+  city: Detroit
+  state: Michigan
+  country: USA
+  founded: 1839
+  website: https://detroitboatclubcrew.org/
+  coordinates: [42.34, -82.98]
+  address: "P.O. Box 36134, Detroit, MI 48236"
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Seaway Boat Club of Wyandotte
+  uuid: f2bd5c4a-fefa-4a14-b145-8183f31b35b7
+  city: Wyandotte
+  state: Michigan
+  country: USA
+  founded: 1945
+  website: https://seawayboat.weebly.com/
+  coordinates: [42.20, -83.15]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Oakland County Boat Club
+  uuid: 4fd20437-7956-4d39-ab6e-9279b4621c97
+  city: Sylvan Lake
+  state: Michigan
+  country: USA
+  founded: 1912
+  website: https://oaklandcountyboatclub.org/
+  coordinates: [42.61, -83.33]
+  address: "2330 Ferndale Ave, Sylvan Lake, MI 48320"
+  phone: "(248) 682-9870"
+  email: "communications@oaklandcountyboatclub.org"
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: West River Yacht & Cruising Club
+  uuid: 7705da7c-3282-4e38-835f-376021b0496c
+  city: Grosse Ile
+  state: Michigan
+  country: USA
+  founded: unknown
+  website: https://www.wrycc.com/
+  coordinates: [42.13, -83.15]
+  address: "PO Box 334, Grosse Ile, MI 48138"
+  focus: [social]
+  boat-types: [power]
+  burgee: west_river_ycc.png
+  description: White swallowtail outlined in blue with four linked blue rings holding the red letters W, R, Y and CC.
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Great Lakes Cruising Club
+  uuid: a0f6f148-24b7-402c-ae39-0596c3e9eca6
+  city: New Baltimore
+  state: Michigan
+  country: USA
+  founded: 1934
+  website: https://www.glcclub.com/
+  coordinates: [42.68, -82.74]
+  address: "P.O. Box 0159, New Baltimore, MI 48047"
+  phone: "810-984-4500"
+  email: "glcclub@att.net"
+  focus: [cruising, instruction]
+  boat-types: [sail, power]
+  burgee: great_lakes_cruising_club.png
+  description: Blue pennant with five white interlocked chain links forming a ring near the hoist.
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Galveston Boat Club
+  uuid: 3ef310e7-f388-4891-a81e-fabf493e5cb1
+  city: Galveston
+  state: Texas
+  country: USA
+  founded: 1927
+  website: https://www.galvestonboatclub.com/
+  coordinates: [29.28, -94.84]
+  address: "7002 Ave. O, Galveston, Texas 77551"
+  phone: "(409) 497-9525"
+  ownership: non-profit
+  focus: [social, instruction]
+  boat-types: [sail, power]
+  burgee: galveston_boat_club.png
+  description: Pennant of red, white and navy blue vertical bands with the letters G, B and C, one on each.
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Texas Association of Social Sailors
+  uuid: 8565d1d3-7848-42df-b323-e190a33cdbea
+  city: Houston
+  state: Texas
+  country: USA
+  founded: 1984
+  website: https://ttaos.wildapricot.org/
+  coordinates: [29.76, -95.37]
+  email: "info@sailtass.com"
+  ownership: non-profit
+  focus: [social, racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Conroe Yacht Club
+  uuid: f0db1b59-78d5-4a54-b3ad-4df406a5bc0a
+  city: Montgomery
+  state: Texas
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/conroeyachtclub/
+  coordinates: [30.39, -95.70]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Palacios Yacht Club
+  uuid: 70fe52ae-c52e-40e5-b0ab-289d08c98879
+  city: Palacios
+  state: Texas
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/palaciosyachtclub/
+  coordinates: [28.71, -96.22]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Port Arthur Yacht Club
+  uuid: 193020f9-170d-42c5-b0dd-794f07566bd5
+  city: Port Arthur
+  state: Texas
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/portarthuryachtclub/
+  coordinates: [29.88, -93.94]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Austin Rowing Club
+  uuid: d3ec40a9-32da-4f07-8ea3-998fe6b34a74
+  city: Austin
+  state: Texas
+  country: USA
+  founded: 1981
+  website: https://austinrowing.org/
+  coordinates: [30.26, -97.74]
+  address: "74 Trinity Street, Austin, TX 78701"
+  phone: "(512) 472-0726"
+  email: "info@austinrowing.org"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [rowing, paddle]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Dallas Rowing Club
+  uuid: 1ec079bc-cde6-4a57-841e-84fdee29e8ea
+  city: Dallas
+  state: Texas
+  country: USA
+  founded: 1983
+  website: https://www.dallasrowingclub.org/
+  coordinates: [32.85, -96.87]
+  address: "2827 Shorecrest Dr, Dallas, TX 75235"
+  email: "info@dallasrowingclub.org"
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-23
+  last-validated: 2026-12-23
+- club:
+  name: Fort Worth Rowing Club
+  uuid: 959206e8-18da-4b72-a6ae-47d99d71b34d
+  city: Fort Worth
+  state: Texas
+  country: USA
+  founded: unknown
+  website: https://www.fortworthrowing.org/
+  coordinates: [32.76, -97.29]
+  address: "775 Beach Street, Fort Worth, TX 76103"
+  ownership: non-profit
+  focus: [racing, instruction]
+  boat-types: [rowing]
   last-update: 2026-12-23
   last-validated: 2026-12-23
