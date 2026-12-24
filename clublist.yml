@@ -30463,12 +30463,14 @@
   city: Foynes
   state: County Limerick
   country: Ireland
-  founded: unknown
+  founded: 1962
   website: https://www.foynesyachtclub.com/
   coordinates: [52.61, -9.11]
   email: "info@foynesyc.ie"
-  last-update: 2026-11-10
-  last-validated: 2026-11-10
+  burgee: foynes_yc.png
+  description: Yellow pennant with a red border along the fly edges and a black lighthouse on a white disc.
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
 - club:
   name: Dublin Bay Sailing Club
   uuid: 2c0b3bae-fd13-4936-ba18-637e69c0ec62
@@ -35812,8 +35814,10 @@
   coordinates: [-20.01, 57.58]
   address: "Route Côtière, Grand Baie"
   phone: "+230 263 8568"
-  last-update: 2026-12-03
-  last-validated: 2026-12-03
+  burgee: grand_baie_yc.png
+  description: Rectangular blue flag with a broad yellow center panel bearing a blue sailboat, and two yellow stripes on each side.
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
 - club:
   name: Great Salt Lake Yacht Club
   uuid: 0ab55e64-0db4-4949-bf11-1c311a3834e4
@@ -35833,12 +35837,12 @@
   state: Utah
   country: USA
   founded: unknown
-  website: http://ulyc.org/
+  website: https://www.facebook.com/UtahLakeYachtClub
   coordinates: [40.23, -111.66]
   focus: [instruction, social]
   boat-types: [sail]
-  last-update: 2026-12-03
-  last-validated: 2026-12-03
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
 - club:
   name: Ninnescah Sailing Association
   uuid: b1f3370b-0374-44b1-b1e5-6e5f7516866e
@@ -40271,8 +40275,10 @@
   email: "info@sesinfo.dk"
   focus: [racing, instruction, youth]
   boat-types: [sail]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: sk_esrum_so.png
+  description: White pennant with a blue outline of a ship in the style of a Bronze Age rock carving.
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
 - club:
   name: Farum Sejlklub
   uuid: 61eed191-839f-4c2d-b3a8-baaf1468a2f9
@@ -45131,3 +45137,1685 @@
   boat-types: [rowing]
   last-update: 2026-12-23
   last-validated: 2026-12-23
+- club:
+  name: Amicale de Voile du Coulet
+  uuid: 12dbfd09-02c8-4264-8847-e40a76bd4ed7
+  city: St-Prex
+  state: Vaud
+  country: Switzerland
+  founded: 2008
+  website: http://www.ami-coulet.ch/
+  coordinates: [46.48, 6.46]
+  address: "Case postale 20, 1162 St-Prex"
+  email: "comite@ami-coulet.ch"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Association des Navigateurs de la Baie du Creux-de-Genthod
+  uuid: 29b1cf3b-9c48-4c6c-8598-c594db559bfa
+  city: Genthod
+  state: Geneva
+  country: Switzerland
+  founded: 1990
+  website: https://www.anbcg.ch/
+  coordinates: [46.26, 6.16]
+  address: "27 Route du Creux-de-Genthod, 1294 Genthod"
+  email: "comite@anbcg.ch"
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Buchillon Yacht Club
+  uuid: 4562868c-4097-4c93-b7d5-a87a2471fe51
+  city: Buchillon
+  state: Vaud
+  country: Switzerland
+  founded: 2016
+  website: https://www.facebook.com/BuchillonYachtClub/
+  coordinates: [46.47, 6.42]
+  email: "buchillonyachtclub@gmail.com"
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique de la Baie de Corsier
+  uuid: 5ab636f0-68f7-43ce-af0d-5fc864ffa5ee
+  city: Corsier
+  state: Geneva
+  country: Switzerland
+  founded: 1976
+  website: https://www.cnbc.ch/
+  coordinates: [46.26, 6.23]
+  address: "Chemin du Port 29, 1246 Corsier"
+  email: "contact@cnbc.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique de Crans
+  uuid: 11d9e81f-33d8-445a-888c-196d99f46cdc
+  city: Crans
+  state: Vaud
+  country: Switzerland
+  founded: 1967
+  website: https://www.cncrans.ch/
+  coordinates: [46.36, 6.18]
+  address: "Route Suisse 16, 1299 Crans"
+  phone: "+41 22 565 23 20"
+  email: "info@cncrans.ch"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique de Founex
+  uuid: c1f40414-37f6-4d6a-b53b-96356d6fec9c
+  city: Founex
+  state: Vaud
+  country: Switzerland
+  founded: 1983
+  website: https://cnfounex.ch/
+  coordinates: [46.33, 6.19]
+  address: "Case postale 29, 1297 Founex"
+  email: "info@cnfounex.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique d'Hermance
+  uuid: a3bcfc9d-0b44-482e-8c41-efbe05afbd9c
+  city: Hermance
+  state: Geneva
+  country: Switzerland
+  founded: 1983
+  website: https://cnhermance.ch/
+  coordinates: [46.30, 6.24]
+  email: "contact@cnhermance.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique de Lutry
+  uuid: 9059c29a-a69f-43ea-a511-dbe7ae0d6e1a
+  city: Lutry
+  state: Vaud
+  country: Switzerland
+  founded: 1976
+  website: https://www.cnlutry.ch/
+  coordinates: [46.50, 6.69]
+  address: "Case postale 236, 1095 Lutry"
+  email: "ecoledevoile@cnlutry.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique de Pully
+  uuid: ff096eb1-564d-427d-bf61-5cb3834bb98e
+  city: Pully
+  state: Vaud
+  country: Switzerland
+  founded: 1973
+  website: https://www.cnpully.ch/
+  coordinates: [46.51, 6.66]
+  address: "Chemin des Bains 2, 1009 Pully"
+  phone: "+41 21 729 88 03"
+  email: "infoclub@cnpully.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique de Prangins
+  uuid: e79afbce-c96a-4f6d-a727-7095e09c351e
+  city: Prangins
+  state: Vaud
+  country: Switzerland
+  founded: 1975
+  website: http://www.cnpr.ch/
+  coordinates: [46.40, 6.25]
+  email: "contact@cnpr.ch"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Cercle Nautique de Taillecou
+  uuid: e1e4925b-0359-4aad-864d-d0f0bdb91465
+  city: St-Prex
+  state: Vaud
+  country: Switzerland
+  founded: 1974
+  website: https://taillecou.ch/
+  coordinates: [46.48, 6.46]
+  address: "Case postale 25, 1162 St-Prex"
+  email: "taillecou@bluewin.ch"
+  focus: [racing]
+  boat-types: [sail, power]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique Vallée de Joux
+  uuid: c4ba6a5a-5cc0-4954-b402-4864f96118cb
+  city: Le Sentier
+  state: Vaud
+  country: Switzerland
+  founded: 1966
+  website: http://cnvj.ch/
+  coordinates: [46.61, 6.23]
+  email: "info@cnvj.ch"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club de Voile Lausanne
+  uuid: 63f7c846-fc1c-4183-8afc-e6044c7521a6
+  city: Lausanne
+  state: Vaud
+  country: Switzerland
+  founded: 1919
+  website: http://cvl.ch/
+  coordinates: [46.52, 6.63]
+  address: "Chemin des Pêcheurs 7, 1007 Lausanne"
+  email: "contact@cvl.ch"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Cercle de Voile du Vieux-Chablais
+  uuid: 9e74c1a5-b18c-43b7-9474-b6b350f3e256
+  city: Le Bouveret
+  state: Valais
+  country: Switzerland
+  founded: 1968
+  website: https://www.cvvc.ch/
+  coordinates: [46.39, 6.86]
+  email: "info@cvvc.ch"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Cercle de la Voile de Villeneuve
+  uuid: 31591651-6196-4a65-a014-0812907ba859
+  city: Villeneuve
+  state: Vaud
+  country: Switzerland
+  founded: 1970
+  website: https://cvvi.ch/
+  coordinates: [46.40, 6.93]
+  address: "Case postale 65, 1844 Villeneuve"
+  email: "info@cvvi.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Cercle de la Voile de Vevey-La Tour
+  uuid: 6d5edf2b-9299-455b-a102-1b5a3db2dc13
+  city: La Tour-de-Peilz
+  state: Vaud
+  country: Switzerland
+  founded: 1918
+  website: https://www.cvvt.ch/
+  coordinates: [46.45, 6.86]
+  address: "Ancien Stand 7B, 1814 La Tour-de-Peilz"
+  phone: "+41 21 944 50 41"
+  email: "admin@cvvt.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: SailingObjectives
+  uuid: 4342c6dc-2f05-4845-bc85-de17b9a9c975
+  city: Geneva
+  state: Geneva
+  country: Switzerland
+  founded: 2024
+  website: https://sailingobjectives.ch/
+  coordinates: [46.20, 6.15]
+  email: "contact@sailingobjectives.ch"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Société Nautique Montreux-Clarens
+  uuid: 56782fca-a8a9-4850-bf45-6e1f2a131668
+  city: Clarens
+  state: Vaud
+  country: Switzerland
+  founded: 2002
+  website: https://snmc.ch/
+  coordinates: [46.44, 6.89]
+  address: "Rue du Lac 143A, 1815 Clarens"
+  email: "info@snmc.ch"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Société Nautique de Nyon
+  uuid: 2801b093-3adb-49d6-9889-ca1dd05f8cca
+  city: Nyon
+  state: Vaud
+  country: Switzerland
+  founded: 1953
+  website: https://www.snny.ch/
+  coordinates: [46.38, 6.24]
+  address: "Quai Louis-Bonnard 11, 1260 Nyon"
+  email: "snny@snny.ch"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Société Nautique Rolloise
+  uuid: 4c69780f-9031-4aaa-b956-294ee0a7ff3b
+  city: Rolle
+  state: Vaud
+  country: Switzerland
+  founded: 1880
+  website: https://www.snrolloise.ch/
+  coordinates: [46.46, 6.34]
+  email: "snrolloise@snrolloise.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Voile Libre Morges
+  uuid: f7c10980-3fb8-44eb-b436-0a112918843c
+  city: Morges
+  state: Vaud
+  country: Switzerland
+  founded: 1980
+  website: https://voilelibremorges.ch/
+  coordinates: [46.51, 6.50]
+  email: "info@voilelibremorges.ch"
+  focus: [racing, instruction]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yachting Club CERN
+  uuid: ee77d075-ff6b-40bd-a172-fcfb1622040f
+  city: Meyrin
+  state: Geneva
+  country: Switzerland
+  founded: 1968
+  website: https://yachting.web.cern.ch/
+  coordinates: [46.23, 6.08]
+  email: "yachting.club@cern.ch"
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club de Genève
+  uuid: 3c1f7a6d-9f23-43f7-bc6d-da070e7bad50
+  city: Cologny
+  state: Geneva
+  country: Switzerland
+  founded: 1886
+  website: https://ycg.ch/
+  coordinates: [46.22, 6.18]
+  address: "Quai de Cologny 61, 1223 Cologny"
+  phone: "+41 22 735 44 38"
+  email: "secretariat@ycg.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Amicale de Voile Portalban
+  uuid: 19320576-aac0-4ecd-b736-18f9df98776c
+  city: Portalban
+  state: Fribourg
+  country: Switzerland
+  founded: 1988
+  website: https://avp-portalban.ch/
+  coordinates: [46.92, 6.95]
+  address: "Case postale 258, 1568 Portalban"
+  email: "avp-secretariat@mail.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: La Bordée de Tribord
+  uuid: 6dde1e89-c2dd-4e79-87a8-e138de0bd4ac
+  city: La Neuveville
+  state: Bern
+  country: Switzerland
+  founded: 1953
+  website: http://www.bordee-de-tribord.ch/
+  coordinates: [47.06, 7.10]
+  address: "Promenade Jean-Jacques Rousseau 3, 2520 La Neuveville"
+  email: "info@bordee-de-tribord.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique de Bevaix
+  uuid: 86b111dc-ff3b-4cca-8f4c-8bd830b34798
+  city: Bevaix
+  state: Neuchâtel
+  country: Switzerland
+  founded: 1972
+  website: https://www.cnb.ch/
+  coordinates: [46.93, 6.81]
+  address: "Case postale 9, 2022 Bevaix"
+  email: "president@cnb.ch"
+  focus: [racing, cruising, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique Cheyres
+  uuid: 6c79d9aa-6fc3-480e-96fc-ae055d201dab
+  city: Cheyres
+  state: Fribourg
+  country: Switzerland
+  founded: 2008
+  website: https://club-nautique-cheyres.ch/
+  coordinates: [46.81, 6.79]
+  email: "info@c-n-c.ch"
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique Ichtus
+  uuid: ee5655a8-fd93-4560-b1aa-157de0cc131c
+  city: St-Blaise
+  state: Neuchâtel
+  country: Switzerland
+  founded: 1981
+  website: https://ichtus.ch/
+  coordinates: [47.01, 6.99]
+  address: "Case postale 3, 2072 St-Blaise"
+  email: "contact@ichtus.ch"
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Cercle Nautique des Tapa-Sabllias
+  uuid: b78185a8-4f3f-449b-920d-1a5f2e5341e1
+  city: Yvonand
+  state: Vaud
+  country: Switzerland
+  founded: 1971
+  website: https://www.cnty.ch/
+  coordinates: [46.80, 6.74]
+  address: "Case postale 128, 1462 Yvonand"
+  email: "info@cnty.ch"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Cercle de la Voile de la Béroche
+  uuid: 847de564-2a71-4f18-840a-247b4cffd18d
+  city: St-Aubin
+  state: Neuchâtel
+  country: Switzerland
+  founded: 1939
+  website: https://www.cvb-beroche.ch/
+  coordinates: [46.89, 6.77]
+  address: "Case postale 151, 2024 St-Aubin"
+  email: "presidence@cvb-beroche.ch"
+  focus: [youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Cercle de la Voile de Chevroux Les Flibustiers
+  uuid: 74bbdcbc-586c-4f51-9279-8ad3d4bc4839
+  city: Chevroux
+  state: Vaud
+  country: Switzerland
+  founded: 1968
+  website: https://cvc-flibustier.ch/
+  coordinates: [46.89, 6.90]
+  email: "info@cvc-flibustier.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Cercle de la Voile d'Estavayer
+  uuid: eb6d76ad-0f21-476d-85df-fdc4b7b3c8e0
+  city: Estavayer-le-Lac
+  state: Fribourg
+  country: Switzerland
+  founded: 1943
+  website: http://cvestavayer.ch/
+  coordinates: [46.85, 6.85]
+  address: "Case postale 657, 1470 Estavayer-le-Lac"
+  email: "president@cvestavayer.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Cercle de la Voile de Grandson
+  uuid: b0dc6bfa-edb6-4412-9f3a-6cc3af41ce57
+  city: Grandson
+  state: Vaud
+  country: Switzerland
+  founded: 1898
+  website: https://cvgrandson.ch/
+  coordinates: [46.81, 6.65]
+  address: "Case postale 43, 1422 Grandson"
+  email: "info@cvgrandson.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Galère Club Nautique Auvernier
+  uuid: eae74f17-dbed-4636-b052-83197c8a42a5
+  city: Auvernier
+  state: Neuchâtel
+  country: Switzerland
+  founded: 1976
+  website: https://gcna.ch/
+  coordinates: [46.98, 6.88]
+  email: "president.gcna@gcna.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: La Matelote
+  uuid: a5da8a31-ed58-4a4b-907c-55f08b01386c
+  city: Yverdon-les-Bains
+  state: Vaud
+  country: Switzerland
+  founded: 1936
+  website: https://www.lamatelote.ch/
+  coordinates: [46.78, 6.64]
+  address: "Rue du Parc 70, 1400 Yverdon-les-Bains"
+  email: "info@lamatelote.ch"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Open Sailing Vingelz/Vigneules
+  uuid: cf65c1e5-44b4-40ed-b0f5-35d3d772b358
+  city: Biel/Bienne
+  state: Bern
+  country: Switzerland
+  founded: 2020
+  website: https://www.opensailing.ch/
+  coordinates: [47.13, 7.22]
+  email: "info@opensailing.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Murten
+  uuid: dd23f7dc-f175-4013-aacd-68fcf5f595f3
+  city: Murten
+  state: Fribourg
+  country: Switzerland
+  founded: 1945
+  website: https://www.segelclub-murten.ch/
+  coordinates: [46.93, 7.12]
+  address: "Postfach 303, 3280 Murten"
+  phone: "+41 26 670 15 20"
+  email: "info@segelclub-murten.ch"
+  focus: [racing, cruising, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Société Nautique de Cudrefin
+  uuid: 4a6235f3-dd1d-4487-a857-b81d3b010ce9
+  city: Cudrefin
+  state: Vaud
+  country: Switzerland
+  founded: 1976
+  website: https://www.snc-cudrefin.ch/
+  coordinates: [46.96, 7.02]
+  email: "president@snc-cudrefin.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Regattaclub Oberhofen
+  uuid: 66f32eb9-b166-4d14-915b-baf839a706a8
+  city: Oberhofen
+  state: Bern
+  country: Switzerland
+  founded: 1971
+  website: https://regattaclub-oberhofen.ch/
+  coordinates: [46.73, 7.67]
+  email: "praesident@regattaclub-oberhofen.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Neuhaus-Interlaken
+  uuid: 8e334059-4e79-4d85-a483-21932d5234a8
+  city: Unterseen
+  state: Bern
+  country: Switzerland
+  founded: 1972
+  website: https://www.scni.ch/
+  coordinates: [46.69, 7.85]
+  address: "Seestrasse 121, 3800 Unterseen"
+  email: "praesi@scni.clubdesk.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Wendelsee
+  uuid: 77ce4f13-7189-4101-a719-47cc15fc968a
+  city: Thun
+  state: Bern
+  country: Switzerland
+  founded: 1975
+  website: https://scwe.ch/
+  coordinates: [46.76, 7.63]
+  email: "praesidium@scwe.ch"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: DRCS Sailing
+  uuid: aafde36c-7057-42a0-9e35-b86770f764b8
+  city: Oberägeri
+  state: Zug
+  country: Switzerland
+  founded: 2018
+  website: https://www.drcs-sailing.com/
+  coordinates: [47.14, 8.61]
+  focus: [racing, youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Obersee Segelclub Arth
+  uuid: 98d1831e-e63b-42f3-b5ec-cf6075a117ec
+  city: Arth
+  state: Schwyz
+  country: Switzerland
+  founded: 1974
+  website: https://www.osca.ch/
+  coordinates: [47.06, 8.52]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Regatta Club Zentralschweiz
+  uuid: 287bb0ff-e9a9-4480-9543-e636bf859005
+  city: Lucerne
+  state: Lucerne
+  country: Switzerland
+  founded: 2015
+  website: https://regattaclub.ch/
+  coordinates: [47.05, 8.31]
+  email: "info@regattaclub.ch"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Regattaverein Brunnen
+  uuid: 9bb790fc-990a-4a8d-908b-dca89ba76672
+  city: Brunnen
+  state: Schwyz
+  country: Switzerland
+  founded: 1963
+  website: https://www.rv-brunnen.ch/
+  coordinates: [46.99, 8.60]
+  email: "info@rv-brunnen.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segel Club Aegeri
+  uuid: e6e86084-da03-443e-8711-194f0e50be13
+  city: Oberägeri
+  state: Zug
+  country: Switzerland
+  founded: 1973
+  website: https://scae.ch/
+  coordinates: [47.14, 8.61]
+  address: "Postfach, 6315 Oberägeri"
+  email: "info@scae.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segel Club Cham
+  uuid: 3bc66a8f-22d8-427f-a9e1-7479c875f321
+  city: Cham
+  state: Zug
+  country: Switzerland
+  founded: 1947
+  website: https://www.scc.ch/
+  coordinates: [47.18, 8.46]
+  address: "Postfach, 6330 Cham"
+  email: "praesident@scc.ch"
+  focus: [racing, cruising, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Hallwil
+  uuid: b058cdd0-5676-4a4f-b031-7dd27150f1aa
+  state: Aargau
+  country: Switzerland
+  founded: 1960
+  website: https://sc-hallwil.ch/
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Möve Tennwil
+  uuid: 436c3ab6-5949-4c1f-9e71-45a3f55caa52
+  city: Meisterschwanden
+  state: Aargau
+  country: Switzerland
+  founded: 1953
+  website: https://www.scmt.ch/
+  coordinates: [47.30, 8.23]
+  email: "praesident@scmt.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelklub Ennetbürgen
+  uuid: a50920ae-4a62-4d51-b108-19ffdd3059da
+  city: Ennetbürgen
+  state: Nidwalden
+  country: Switzerland
+  founded: 2000
+  website: https://www.segelklub-ennetbuergen.ch/
+  coordinates: [46.98, 8.41]
+  email: "praesident@segelklub-ennetbuergen.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelklub Meggen
+  uuid: 169a8f51-a21e-430b-87a9-2fed5eb9b895
+  city: Meggen
+  state: Lucerne
+  country: Switzerland
+  founded: 1974
+  website: https://www.skm.ch/
+  coordinates: [47.05, 8.37]
+  address: "Postfach 406, 6045 Meggen"
+  email: "aktuar@skm.ch"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Windsurfclub Eich
+  uuid: 36ccff80-27a7-4824-b3a3-e079c6f96561
+  city: Eich
+  state: Lucerne
+  country: Switzerland
+  founded: 1983
+  website: https://www.windsurfclubeich.ch/
+  coordinates: [47.15, 8.17]
+  email: "info@windsurfclubeich.ch"
+  boat-types: [windsurf]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Immensee
+  uuid: 58464d6d-2013-4fed-8fe1-3b41dac73626
+  city: Immensee
+  state: Schwyz
+  country: Switzerland
+  founded: 1975
+  website: http://www.yci.ch/
+  coordinates: [47.10, 8.46]
+  email: "praesident@yci.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Rigi
+  uuid: c7427ad3-1373-4326-98c9-76d97a8b7d7d
+  city: Weggis
+  state: Lucerne
+  country: Switzerland
+  founded: 1972
+  website: https://www.ycri.ch/
+  coordinates: [47.03, 8.43]
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht-Club Sempachersee
+  uuid: 88209f3d-eee2-4583-b1dd-29c47193e594
+  city: Nottwil
+  state: Lucerne
+  country: Switzerland
+  founded: 1944
+  website: https://www.ycse.ch/
+  coordinates: [47.13, 8.14]
+  address: "Eggerswil 16a, 6207 Nottwil"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Zug
+  uuid: cc749c78-d081-4e5e-bb7a-34f540afaf0b
+  city: Zug
+  state: Zug
+  country: Switzerland
+  founded: 1947
+  website: https://www.yczug.ch/
+  coordinates: [47.17, 8.52]
+  address: "Hafenplatz 1, 6300 Zug"
+  email: "info@yczug.ch"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yachtclub Tivoli Luzern
+  uuid: 1453c5fb-f8fa-42f7-b801-c65da92f0245
+  city: Lucerne
+  state: Lucerne
+  country: Switzerland
+  founded: 1966
+  website: https://www.ytl.ch/
+  coordinates: [47.05, 8.31]
+  email: "info@ytl.ch"
+  boat-types: [sail, power]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub am Pfäffikersee
+  uuid: c180a44a-e183-4193-8fad-2e2cf4eeb3ab
+  city: Pfäffikon
+  state: Zurich
+  country: Switzerland
+  founded: 1952
+  website: https://www.scap.ch/
+  coordinates: [47.37, 8.78]
+  email: "praesident@scap.ch"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segel-Club Enge
+  uuid: 2bfed9e8-6567-42b3-9a18-714de16bb229
+  city: Zurich
+  state: Zurich
+  country: Switzerland
+  founded: 1937
+  website: https://www.segelclubenge.ch/
+  coordinates: [47.37, 8.54]
+  address: "Mythenquai 317, 8038 Zürich"
+  email: "praesident@segelclubenge.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Fällanden
+  uuid: 0ad9416c-598e-466a-b139-33442fbe727d
+  city: Fällanden
+  state: Zurich
+  country: Switzerland
+  founded: 1969
+  website: https://www.segelclub-faellanden.ch/
+  coordinates: [47.37, 8.64]
+  email: "info@segelclub-faellanden.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Männedorf
+  uuid: 5b6cc896-0208-4ce1-bad2-1c4f02ce7c2f
+  city: Männedorf
+  state: Zurich
+  country: Switzerland
+  founded: 1973
+  website: https://www.segelclub.ch/
+  coordinates: [47.26, 8.69]
+  email: "praesident@segelclub.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Oberer Zürichsee
+  uuid: 43b98464-56de-4333-a480-913efc866488
+  city: Nuolen
+  state: Schwyz
+  country: Switzerland
+  founded: 1975
+  website: https://www.scoz.ch/
+  coordinates: [47.20, 8.90]
+  email: "info@scoz.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Pfäffikon SZ
+  uuid: 1f2236e6-61ba-4026-8b19-61690c8cbe1e
+  city: Pfäffikon
+  state: Schwyz
+  country: Switzerland
+  founded: 1963
+  website: https://www.scpf.ch/
+  coordinates: [47.20, 8.78]
+  address: "Rathausweg 16, 8808 Pfäffikon"
+  email: "info@scpf.ch"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Schloss Greifensee
+  uuid: a6435be9-f86b-4cac-a952-c261e7287317
+  city: Greifensee
+  state: Zurich
+  country: Switzerland
+  founded: 1949
+  website: https://segelclub-scsg.ch/
+  coordinates: [47.37, 8.68]
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Stäfa
+  uuid: b7fdfe83-66e7-4201-870a-0fb8b646caa1
+  city: Stäfa
+  state: Zurich
+  country: Switzerland
+  founded: 1967
+  website: https://www.scstaefa.ch/
+  coordinates: [47.24, 8.72]
+  email: "praesident@scstaefa.ch"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Surfclub UBS
+  uuid: 51535303-8dc3-4eee-8ad5-29392bb395f5
+  state: Zurich
+  country: Switzerland
+  founded: 1982
+  website: https://www.surfclub.ch/
+  boat-types: [windsurf]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub vom Greifensee
+  uuid: 32cd1dd5-9789-457b-b000-0543cd1b2b7e
+  city: Uster
+  state: Zurich
+  country: Switzerland
+  founded: 1943
+  website: https://www.scvg.ch/
+  coordinates: [47.35, 8.72]
+  email: "praesidium@scvg.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Zürcher Seen
+  uuid: 9812bf91-da7d-4739-af52-a26154581c93
+  state: Zurich
+  country: Switzerland
+  founded: 2005
+  website: https://sczs.ch/
+  email: "info@sczs.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segeln im Meilener Pool
+  uuid: fd472969-1f1a-49e3-8915-4a214f49280f
+  city: Meilen
+  state: Zurich
+  country: Switzerland
+  founded: 2000
+  website: https://www.simpl.ch/
+  coordinates: [47.27, 8.64]
+  email: "info@simpl.ch"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Seglervereinigung Erlenbach
+  uuid: 85875f38-d4b3-4d87-913d-e87c91f69459
+  city: Erlenbach
+  state: Zurich
+  country: Switzerland
+  founded: 1970
+  website: https://sve-erlenbach.ch/
+  coordinates: [47.30, 8.60]
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Seglervereinigung Kilchberg
+  uuid: bbbc0575-2c68-4fd6-9549-af1268608b19
+  city: Kilchberg
+  state: Zurich
+  country: Switzerland
+  founded: 1960
+  website: https://www.svkilchberg.ch/
+  coordinates: [47.32, 8.55]
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segler-Vereinigung Oberrieden
+  uuid: 4e08f9fb-f1ad-43c3-9a82-9ee70893b5af
+  city: Oberrieden
+  state: Zurich
+  country: Switzerland
+  founded: 1978
+  website: https://www.svo.ch/
+  coordinates: [47.27, 8.58]
+  address: "Seestrasse 53a, 8942 Oberrieden"
+  email: "clubhaus_svo@gmx.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segler-Vereinigung Thalwil
+  uuid: 06c8e82f-576d-4b47-9159-c2ba711f189a
+  city: Thalwil
+  state: Zurich
+  country: Switzerland
+  founded: 1936
+  website: https://www.svt.ch/
+  coordinates: [47.29, 8.56]
+  address: "Seestrasse 144, 8800 Thalwil"
+  email: "kontakt@svt.ch"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segel- und Yachtclub Herrliberg
+  uuid: 6427f44c-58ce-4b59-88da-808175a66ca0
+  city: Herrliberg
+  state: Zurich
+  country: Switzerland
+  founded: 1973
+  website: https://syh.ch/
+  coordinates: [47.29, 8.61]
+  address: "Seestrasse 110, 8704 Herrliberg"
+  email: "info@syh.ch"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Wassersport-Verein Richterswil
+  uuid: 4526c4eb-1245-4606-a5b5-21ccd88482fa
+  city: Richterswil
+  state: Zurich
+  country: Switzerland
+  founded: 1975
+  website: https://www.wvr.ch/
+  coordinates: [47.21, 8.70]
+  email: "info@wvr.ch"
+  focus: [racing, youth]
+  boat-types: [sail, power, paddle]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Au
+  uuid: 3a7fdff6-b3b5-4dd0-9401-ec820765b584
+  city: Au
+  state: Zurich
+  country: Switzerland
+  founded: 1970
+  website: https://www.yachtclubau.ch/
+  coordinates: [47.24, 8.64]
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Horgen
+  uuid: 505d47ab-a4dd-4f31-ba2d-3ff8e1dbbc62
+  city: Horgen
+  state: Zurich
+  country: Switzerland
+  founded: 1968
+  website: https://ych.ch/
+  coordinates: [47.26, 8.60]
+  address: "Postfach 4, 8810 Horgen"
+  email: "info@ych.ch"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Rapperswil
+  uuid: 77806619-d607-4c48-8aa1-f4279365b5af
+  city: Rapperswil
+  state: St. Gallen
+  country: Switzerland
+  founded: 1922
+  website: https://www.ycr.ch/
+  coordinates: [47.23, 8.82]
+  email: "vorstand@ycr.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Zürcher Segel Club
+  uuid: 4bb49c26-f3d9-4cfe-8f97-54fabfdcf792
+  city: Zurich
+  state: Zurich
+  country: Switzerland
+  founded: 1917
+  website: https://www.z-s-c.ch/
+  coordinates: [47.37, 8.54]
+  address: "Bellerivestrasse 146, 8008 Zürich"
+  email: "info@z-s-c.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Altnauer Segel- und Motorbootclub
+  uuid: b0bbe282-5b5d-4316-803f-32b17bdc7d53
+  city: Altnau
+  state: Thurgau
+  country: Switzerland
+  founded: 1967
+  website: https://www.altnauersc.ch/
+  coordinates: [47.61, 9.26]
+  email: "info@altnauersc.ch"
+  focus: [racing, cruising, youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Basler Segel-Club
+  uuid: 45a5fbda-d2a1-4009-ae64-0bc96d18ba8b
+  city: Kaiseraugst
+  state: Aargau
+  country: Switzerland
+  founded: 1943
+  website: https://www.basler-segelclub.ch/
+  coordinates: [47.54, 7.72]
+  email: "info@basler-segelclub.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Ermatinger Segelclub
+  uuid: 030dfb23-fe8a-463c-b8e7-d2eed3d0ca2b
+  city: Ermatingen
+  state: Thurgau
+  country: Switzerland
+  founded: 1976
+  website: https://www.esc-ermatingen.ch/
+  coordinates: [47.67, 9.08]
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Jugendsegeln Steckborn
+  uuid: 395a9203-c4f9-4e0c-8721-4dd45bc934cd
+  city: Steckborn
+  state: Thurgau
+  country: Switzerland
+  founded: 2007
+  website: https://jugendsegeln.ch/
+  coordinates: [47.67, 8.98]
+  address: "Hafenareal, 8266 Steckborn"
+  email: "info@jugendsegeln.ch"
+  focus: [racing, instruction, youth]
+  type: [junior]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Kesswiler Segler-Vereinigung
+  uuid: 13d7919f-87be-4bef-8ea9-747d56f757b9
+  city: Kesswil
+  state: Thurgau
+  country: Switzerland
+  founded: 1971
+  website: https://www.k-s-v.ch/
+  coordinates: [47.60, 9.32]
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Pratteln
+  uuid: 07ed6184-43d6-4b20-a5c5-d275152f3ea3
+  city: Pratteln
+  state: Basel-Landschaft
+  country: Switzerland
+  founded: 1944
+  website: https://www.segelclub-pratteln.ch/
+  coordinates: [47.52, 7.69]
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Rietli Goldach
+  uuid: bceb48ff-dc87-4304-9c1a-f30605f92a68
+  city: Goldach
+  state: St. Gallen
+  country: Switzerland
+  founded: 1944
+  website: https://www.scrietli.ch/
+  coordinates: [47.47, 9.47]
+  focus: [racing, cruising, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: St. Gallischer Yachtclub
+  uuid: 694020b6-f554-4924-abd8-779db0d767f3
+  city: Rorschach
+  state: St. Gallen
+  country: Switzerland
+  founded: 1942
+  website: https://www.sgyc.ch/
+  coordinates: [47.48, 9.49]
+  address: "Churerstrasse 22, 9400 Rorschach"
+  email: "info@sgyc.ch"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Swiss Ocean Racing Club
+  uuid: b3421a17-c065-4b26-b55e-3ad203da250e
+  country: Switzerland
+  founded: 2017
+  website: https://www.sorc.ch/
+  email: "office@sorc.ch"
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segel-Sport-Club Romanshorn
+  uuid: b33280ff-684c-4b2c-b511-b1f7ac7a036b
+  city: Romanshorn
+  state: Thurgau
+  country: Switzerland
+  founded: 1985
+  website: https://www.sscro.com/
+  coordinates: [47.57, 9.38]
+  email: "info@sscro.com"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segler-Vereinigung Bottighofen
+  uuid: 3bdfa66b-18f3-44ec-941e-5a843766f11e
+  city: Bottighofen
+  state: Thurgau
+  country: Switzerland
+  founded: 1957
+  website: https://www.svb-bottighofen.ch/
+  coordinates: [47.64, 9.21]
+  email: "info@svb-bottighofen.ch"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Seglervereinigung Eschenz
+  uuid: 2335d9e6-9620-4faa-8498-dd170d90b3bd
+  city: Eschenz
+  state: Thurgau
+  country: Switzerland
+  founded: 1966
+  website: https://www.segelvereinigung-eschenz.ch/
+  coordinates: [47.65, 8.87]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Seglervereinigung Horn
+  uuid: 8c61fa0d-51fa-4c27-818b-a98b0f7cf341
+  city: Horn
+  state: Thurgau
+  country: Switzerland
+  founded: 1974
+  website: https://www.svh-horn.ch/
+  coordinates: [47.49, 9.46]
+  email: "info@svh-horn.ch"
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Seglervereinigung Kreuzlingen
+  uuid: 18b9749f-508d-4b0c-8ee3-97076b26490f
+  city: Kreuzlingen
+  state: Thurgau
+  country: Switzerland
+  founded: 1984
+  website: https://svk-kreuzlingen.ch/
+  coordinates: [47.65, 9.18]
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Seglervereinigung Mammern
+  uuid: 3deb3e1a-7cec-443a-812c-ff67f0fee7c2
+  city: Mammern
+  state: Thurgau
+  country: Switzerland
+  founded: 1950
+  website: https://www.svm-mammern.ch/
+  coordinates: [47.65, 8.92]
+  focus: [racing, cruising, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Wassersportclub Mannenbach
+  uuid: 97215724-6d85-49b4-b6ab-e00e6b6278fb
+  city: Mannenbach-Salenstein
+  state: Thurgau
+  country: Switzerland
+  founded: 1968
+  website: https://www.wsc68.ch/
+  coordinates: [47.67, 9.05]
+  address: "Seestrasse 14, 8268 Mannenbach-Salenstein"
+  email: "info@wsc68.ch"
+  focus: [racing, youth]
+  boat-types: [sail, windsurf, paddle]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Windsurfing-Club Steckborn
+  uuid: 956fabc8-e56f-4f7c-8ab6-dc0f3569f3b2
+  city: Steckborn
+  state: Thurgau
+  country: Switzerland
+  founded: 1981
+  website: https://www.wscs.ch/
+  coordinates: [47.67, 8.98]
+  focus: [racing, youth]
+  boat-types: [windsurf]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Kreuzlingen
+  uuid: 10f0926c-7ad9-4f01-9dae-93e777c44582
+  city: Kreuzlingen
+  state: Thurgau
+  country: Switzerland
+  founded: 1920
+  website: https://www.yck.ch/
+  coordinates: [47.65, 9.18]
+  address: "Promenadenstrasse 39, 8280 Kreuzlingen"
+  email: "praesident@yck.ch"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yachtclub Romanshorn
+  uuid: e795f994-1e51-47c0-96ab-63a6da03ddea
+  city: Romanshorn
+  state: Thurgau
+  country: Switzerland
+  founded: 1928
+  website: https://www.ycro.ch/
+  coordinates: [47.57, 9.38]
+  email: "info@ycro.ch"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht-Club Schaffhausen
+  uuid: bedbd4f5-47ec-49bf-805f-6c561d4588d4
+  city: Steckborn
+  state: Thurgau
+  country: Switzerland
+  founded: 1934
+  website: https://www.ycs.ch/
+  coordinates: [47.67, 8.98]
+  address: "Hafen Feldbach, 8266 Steckborn"
+  email: "vorstand@ycs.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Davoser Segel- und Surfclub
+  uuid: b3a02d97-7115-4aca-b3d4-5d5ccfc392fc
+  city: Davos
+  state: Graubünden
+  country: Switzerland
+  founded: 1967
+  website: https://www.dssc.ch/
+  coordinates: [46.80, 9.84]
+  address: "Postfach 175, 7260 Davos Dorf"
+  email: "dssc.davos@gmail.com"
+  focus: [racing, instruction]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Swiss Alpine Sailing Team
+  uuid: 0ad3f415-474e-4db2-b1dd-3bfcb6ca8a2e
+  country: Switzerland
+  founded: 2004
+  website: https://alpine-sailing.ch/
+  focus: [racing]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segelclub Oberer Walensee
+  uuid: 08dcc8e9-f7d3-4572-9d85-9cbb769c51d1
+  state: St. Gallen
+  country: Switzerland
+  founded: 1973
+  website: https://scow.ch/
+  email: "info@scow.ch"
+  focus: [racing, cruising, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Wind & Kite Surfclub Silvaplana
+  uuid: 62a37d04-d838-4144-abda-0929f49028a0
+  city: Silvaplana
+  state: Graubünden
+  country: Switzerland
+  founded: 1979
+  website: http://surfclub-silvaplana.ch/
+  coordinates: [46.46, 9.80]
+  email: "info@surfclub-silvaplana.ch"
+  boat-types: [windsurf]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segel-Club St. Moritz
+  uuid: 1a3d6f98-1c6d-4d4a-9f66-f313634c8560
+  city: St. Moritz
+  state: Graubünden
+  country: Switzerland
+  founded: 1941
+  website: https://scstm.ch/
+  coordinates: [46.50, 9.84]
+  address: "Via Grevas 34, 7500 St. Moritz"
+  email: "info@scstm.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Segel- und Motorbootclub Glarnerland und Walensee
+  uuid: ab627390-2984-4796-ad55-d3876fa70b9a
+  city: Niederurnen
+  state: Glarus
+  country: Switzerland
+  founded: 1954
+  website: https://www.smcgw.ch/
+  coordinates: [47.13, 9.05]
+  boat-types: [sail, power]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Associazione Vela Ceresio
+  uuid: 8f874acc-371a-4c26-840f-ed008ed5a414
+  state: Ticino
+  country: Switzerland
+  founded: 1989
+  website: https://velaceresio.ch/
+  address: "Casella postale 113, 6916 Grancia"
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Circolo Velico Agno
+  uuid: 37ee8ab9-94b9-4633-b396-da6b6a167a8c
+  city: Agno
+  state: Ticino
+  country: Switzerland
+  founded: 2016
+  website: https://circolovelicoagno.ch/
+  coordinates: [45.99, 8.90]
+  address: "Via Rivera 4, 6982 Agno"
+  email: "info@circolovelicoagno.ch"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Circolo Velico Lago di Lugano
+  uuid: 70c90dcd-8d3a-4815-a600-486bca622751
+  city: Lugano
+  state: Ticino
+  country: Switzerland
+  founded: 1967
+  website: https://cvll.ch/
+  coordinates: [46.00, 8.95]
+  address: "Via Foce 11, 6901 Lugano"
+  phone: "+41 91 971 09 75"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Regata Club Lago Maggiore
+  uuid: 752c528f-0233-47ec-9610-98b6ecc1bf10
+  state: Ticino
+  country: Switzerland
+  founded: 2020
+  website: https://rclm.clubdesk.com/
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Vela Giovane Minusio
+  uuid: ebe6e5ff-cd95-4036-8aeb-326fa33fbfdd
+  city: Minusio
+  state: Ticino
+  country: Switzerland
+  founded: 2001
+  website: https://www.velagiovane.ch/
+  coordinates: [46.18, 8.81]
+  address: "Casella postale 111, 6648 Minusio"
+  email: "info@velagiovane.ch"
+  focus: [instruction, youth]
+  type: [junior]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Ascona
+  uuid: a4ad3bbc-429c-4a7b-a733-35f096a0579d
+  city: Ascona
+  state: Ticino
+  country: Switzerland
+  founded: 1954
+  website: https://www.ycas.ch/
+  coordinates: [46.16, 8.77]
+  address: "Via Fenaro, 6612 Ascona"
+  phone: "+41 91 791 83 95"
+  email: "info@ycas.ch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Locarno
+  uuid: 8e0a8935-3930-45f2-964f-201dd396878b
+  city: Locarno
+  state: Ticino
+  country: Switzerland
+  founded: 1994
+  website: https://yclo.clubdesk.com/
+  coordinates: [46.17, 8.80]
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Cruising Club der Schweiz
+  uuid: ec3f1f22-1bdb-4b65-abc3-3c6b61e371af
+  city: Bern
+  state: Bern
+  country: Switzerland
+  founded: unknown
+  website: https://www.cruisingclub.ch/
+  coordinates: [46.95, 7.45]
+  address: "Marktgasse 9, 3011 Bern"
+  phone: "+41 31 310 11 00"
+  email: "info@cruisingclub.ch"
+  focus: [cruising, instruction]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Club Nautique de Khereddine
+  uuid: e5422a45-9dd9-4613-ba1a-9c1712981f99
+  city: Le Kram
+  state: Tunis
+  country: Tunisia
+  founded: 1987
+  website: https://cnkh.org/
+  coordinates: [36.83, 10.32]
+  address: "55 Rue Général Khereddine, Khereddine, Le Kram"
+  email: "contact@cnkh.org"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Sport Nautique Bizertin
+  uuid: a48a9ceb-b5b2-4bef-ae33-e3368f80a878
+  city: Bizerte
+  state: Bizerte
+  country: Tunisia
+  founded: unknown
+  website: https://www.facebook.com/sportnautiquebizertin/
+  coordinates: [37.28, 9.87]
+  address: "Boulevard Habib Bougatfa, Bizerte"
+  email: "club.snbizertin@gmail.com"
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Pomorie
+  uuid: 78b7773f-b557-4244-b48d-114862546cae
+  city: Pomorie
+  country: Bulgaria
+  founded: 2021
+  website: https://www.facebook.com/YachtClubPomorie/
+  coordinates: [42.56, 27.64]
+  focus: [racing]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Yacht Club Ruse
+  uuid: c38b6c54-3cfd-440d-96c1-6ba144ad8710
+  city: Ruse
+  country: Bulgaria
+  founded: unknown
+  website: https://www.facebook.com/yachtclubruse
+  coordinates: [43.85, 25.95]
+  address: "Pristanishtna 17, Ruse"
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Missouri Yacht Club
+  uuid: de744dc3-e053-4fee-aba3-55bd98fa6ac9
+  city: Lake Lotawana
+  state: Missouri
+  country: USA
+  founded: 1933
+  website: https://missouriyachtclub.com/
+  coordinates: [38.92, -94.25]
+  address: "71 M Street, Lake Lotawana, MO 64086"
+  phone: "+1 816 774 3322"
+  email: "membership@missouriyachtclub.com"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, power, dinghy]
+  burgee: missouri_yc.png
+  description: Yellow swallowtail burgee with a thin dark border and the black and white monogram MYC.
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Duck Club Yacht Club
+  uuid: 694bf19e-7362-44c8-bc36-68eb6a1a40a3
+  city: St. Charles
+  state: Missouri
+  country: USA
+  founded: unknown
+  website: https://duckclubyachtclub.com/
+  coordinates: [38.937, -90.474]
+  address: "6257 Hwy V, St. Charles, MO 63301"
+  phone: "+1 636 250 4333"
+  focus: [social]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Regatta Point Community Sailing
+  uuid: d06b978e-c293-47d5-b0ce-a286794f4e40
+  city: Worcester
+  state: Massachusetts
+  country: USA
+  founded: 1960
+  website: https://www.regattapoint.org/
+  coordinates: [42.27, -71.76]
+  ownership: non-profit
+  focus: [instruction, youth]
+  type: [sailing-school]
+  boat-types: [sail, rowing, paddle]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
