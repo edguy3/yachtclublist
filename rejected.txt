@@ -95,7 +95,6 @@ Bitter End Yacht Club (BVI)	not a club (school, charter or business)	beyc.com
 Black Hills Sailing Association	searched, no website found	
 Black Hills Sailing Association (BHSA)	site unreachable	blackhillssailing.com
 Black Rock Sailing School	not a club (school, charter or business)	www.BlackRockSailingSchool.com
-Blackwater Yacht Racing Association	searched, no website found	
 Blown Away Sailing	not a club (school, charter or business)	www.sailingblownaway.com
 Blue Marsh Sailing Association	site parked, hijacked or broken	bluemarshsailing.org
 Blue Pacific Yachting	not a club (school, charter or business)	www.bluepacificboating.com
@@ -180,10 +179,12 @@ Club de Mar Mallorca	site unreachable	clubdemar-mallorca.com
 Club de Mar-Mallorca	site unreachable	www.clubdemar-mallorca.com
 Club de Regatas Unión	searched, no website found	
 Club de Régate de la Gruyère	no website in the Swiss Sailing register	
+Club de Vela La Peña	searched, no website found	
 Club de Yates Algarrobo	site unreachable	clubdeyatesalgarrobo.cl
 Club de Yates Caldera	searched, no website found	
 Club de Yates de Acapulco	site unreachable	clubdeyatesdeacapulco.com
 Club de Yates de Ensenada	site unreachable	clubdeyatesensenada.com
+Club de Yates de Isla Mujeres	not a club (school, charter or business)	islaregattahotels.com
 Club de Yates El Venado	site unreachable	fundoelvenado.cl
 Club de Yates Valdivia	site unreachable	clubdeyatesvaldivia.cl
 Club de Yates y Pesca de Panama	site unreachable	clubdeyates.com.pa
@@ -496,7 +497,6 @@ Koh Chang Yacht Club	not a club (school, charter or business)	facebook.com/Kohch
 Kona Kai International Yacht Club	no website listed	
 Koninklijke Yachtclub Nieuwpoort	site parked, hijacked or broken	www.kycn.be/en
 Kuala Belait Boat Club	site unreachable	panagaclub.com/pages/kuala-belait-boat-club
-Kuusalu Jahtklubi	searched, no website found	
 Kuwait Sea Sport Club	national sports body, not a club	
 Kyoto Yacht Club	searched, no website found	
 Kyrenia Nautical Club	searched, no website found	
@@ -522,7 +522,7 @@ Lake Macbride Sailing Club	site unreachable	lakemacbridesailingclub.org
 Lake Monona Sailing Club	site unreachable	lakemononasailing.org
 Lake Norman Sailing Club	searched, no website found	
 Lake Pend Oreille Yacht Club	site parked, hijacked or broken	lpoyc.org
-Lake Pueblo Sailing Club	site unreachable	lakepueblosailingclub.org
+Lake Pueblo Sailing Club	only a Facebook group; lakesailclub.org looks like placeholder content	lakesailclub.org
 Lake Pueblo Sailing Club (Pueblo, CO)	site parked, hijacked or broken	lakepueblosailingclub.org
 Lake Region Sailing Club	searched, no website found	
 Lake Sammamish Yacht Club	site parked, hijacked or broken	sammamishyacht.com
@@ -681,7 +681,7 @@ NorthWest Sailing Association	site unreachable	nwsail.org
 Nottingham Sailing Club	site unreachable	homepages.rya-online.net
 Nur Shrine Yacht Club	no website listed	
 Nysted Sejlklub	site parked, hijacked or broken	hjem.wanadoo.dk
-Occoquan Yacht Club	site unreachable	occoquanyachtclub.com
+Occoquan Yacht Club	site parked, hijacked or broken	occoquanyachtclub.org
 Ocean Marina Yacht Club	not a club (school, charter or business)	oceanmarinayachtclub.com
 Oceans 101 Sailing School	not a club (school, charter or business)	www.oceans101.com
 Odessa Racing Yacht Club	site unreachable	oryc.club
@@ -933,7 +933,7 @@ Slovakia Yacht Klub Trenčín	searched, no website found
 Small Point Yacht Club	site unreachable	www.smallpointyachtclub.com
 SmarterSail	not a club (school, charter or business)	www.smartersail.com
 Smiltynės Jachtklubas	not a club (school, charter or business)	smiltynesjachtklubas.lt
-Smith Mountain Yacht Club	site unreachable	smithmountainyachtclub.com
+Smith Mountain Yacht Club	site parked, hijacked or broken	smithmountainyachtclub.com
 Snug Harbor Yacht Club (Amityville, NY)	searched, no website found	
 Societe des Regates de Marseille	site unreachable	srmarseille.com
 Sodus Bay Jr. Sailing	site unreachable	sbjsa.org
@@ -974,6 +974,7 @@ Staten Island Yacht Club	no website listed
 Staten Island Yacht Club (Staten Island, NY)	searched, no website found	
 Stem to Stern Sailing	not a club (school, charter or business)	stemtosternsailing.com
 Stillhouse Sailing Club	searched, no website found	
+Stingray Harbour Yacht Club	searched, no website found	
 Stockton State Park Marina	not a club (school, charter or business)	www.stocktonstateparkmarina.com
 Stoney Lake Yacht Club	site unreachable	globalserve.net
 Stowe Yacht Club	model yacht (radio control) club	stoweyachtclub.com

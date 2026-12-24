@@ -9349,12 +9349,14 @@
   uuid: bc9dd7de-edb1-4413-8d73-ec742477c878
   state: South Carolina
   country: USA
-  founded: unknown
+  founded: 1992
   website: https://www.datawyachtclub.com/
   coordinates: [32.44832, -80.57694]
   address: "43 Marina Dr, St Helena Island, SC 29920"
-  last-update: 2026-11-07
-  last-validated: 2026-11-07
+  burgee: dataw_island_yc.png
+  description: White pennant with blue borders meeting at the point, a gold script letter D and a light red tip to the white field
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
 - club:
   name: Deauville Yacht Club
   uuid: 6aea032c-56b9-4c95-821e-03238b065ca5
@@ -15647,8 +15649,10 @@
   type: [paper]
   guest-moorings: "Harbormaster may have a mooring or dock space, first-come, first-served; transient dock in the east basin for hourly or sometimes overnight use."
   boat-types: [sail]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: sheldrake_yc.png
+  description: Navy blue pennant with a red letter S on a white disc
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
 - club:
   name: Shelton Yacht Club
   uuid: 237ed6aa-2588-4d63-b2c2-68d08abf0dd3
@@ -20192,8 +20196,10 @@
   email: "clintonlakesailing@gmail.com"
   focus: [racing, youth, social]
   boat-types: [sail]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: clinton_lake_sa.png
+  description: Blue pennant with two white outlined sails above a white atom symbol, and the white letters CLSA
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
 - club:
   name: "Clontarf Yacht & Boat Club"
   uuid: 90cc06b9-0197-4b65-ad84-9f7e4ef71d06
@@ -30365,13 +30371,15 @@
   city: Kinsale
   state: County Cork
   country: Ireland
-  founded: unknown
+  founded: 1953
   website: https://www.kyc.ie/
   coordinates: [51.71, -8.52]
   phone: "+353 21 477 3433"
   email: "info@kyc.ie"
-  last-update: 2026-11-10
-  last-validated: 2026-11-10
+  burgee: kinsale_yc.png
+  description: Navy blue pennant with a gold portcullis
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
 - club:
   name: Royal Cork Yacht Club
   uuid: 826de049-b1fa-426d-8d2f-4a7b12363e3f
@@ -32183,8 +32191,10 @@
   ownership: non-profit
   focus: [racing, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-17
-  last-validated: 2026-11-17
+  burgee: wiener_yc.png
+  description: White pennant with a teal cross edged by narrow teal stripes, and a black eagle bearing a red and white shield on a white disc
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
 - club:
   name: Kärntner Yachtclub Ossiacher See
   uuid: f4eb55ef-e22d-4eb4-be0d-013db1e883db
@@ -46817,5 +46827,115 @@
   focus: [instruction, youth]
   type: [sailing-school]
   boat-types: [sail, rowing, paddle]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Jadralni klub Bled
+  uuid: c15127f5-92fa-4fd8-9bf4-05b3ae25f4a5
+  city: Bled
+  state: Bled
+  country: Slovenia
+  founded: 1999
+  website: http://www.jk-bled.si/
+  coordinates: [46.37, 14.11]
+  focus: [racing]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Hiiu Purjelaeva Selts
+  uuid: a7f25d43-7a07-4208-bf42-db400658b347
+  city: Kärdla
+  state: Hiiu County
+  country: Estonia
+  founded: 1993
+  website: https://hps.ee/
+  coordinates: [59.00, 22.75]
+  address: "Allika 40, 92412 Kärdla, Hiiumaa"
+  email: "hps@hps.ee"
+  focus: [cruising, social]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Kuusalu Jahtklubi
+  uuid: 7c793861-c54d-470d-a13c-dbe311ee8594
+  city: Valkla
+  state: Harju
+  country: Estonia
+  founded: unknown
+  website: https://www.facebook.com/p/Kuusalu-Jahtklubi-100091795863692/
+  coordinates: [59.47, 25.35]
+  address: "Kukemäe talu, Valkla küla, 74630 Kuusalu vald, Harjumaa"
+  email: "kuusalujahtklubi@gmail.com"
+  focus: [instruction, youth]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Casa de Campo Yacht Club
+  uuid: 1af461cd-1ffc-496a-ac7c-0ec13338ebb4
+  city: La Romana
+  state: La Romana
+  country: Dominican Republic
+  founded: unknown
+  website: https://www.casadecampo.com.do/marina/yacht-club/
+  coordinates: [18.40, -68.91]
+  address: "Marina Casa de Campo, La Romana"
+  phone: "+1 809 523 2247"
+  email: "adm@marinacasadecampo.com.do"
+  focus: [social]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Blackwater Yacht Racing Association
+  uuid: 95da3347-6cc6-4114-a91d-d51fe11797f2
+  city: Union Hall
+  state: Virginia
+  country: USA
+  founded: 1985
+  website: https://www.byrasailing.org/
+  coordinates: [37.02, -79.69]
+  focus: [racing, social]
+  boat-types: [sail]
+  burgee: blackwater_yra.png
+  description: Blue pennant with a red triangle at the hoist bearing the white letters BYRA
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Lake of the Woods Sailing Club
+  uuid: be7ca427-b8d9-48bb-b66f-b337859f66fd
+  city: Locust Grove
+  state: Virginia
+  country: USA
+  founded: 1979
+  website: https://www.lakeofwoodsailors.com/
+  coordinates: [38.34, -77.75]
+  focus: [racing, instruction, youth, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Holly Acres Yacht Club
+  uuid: ec4665f1-93f7-462a-98b9-67895011a8e8
+  city: Woodbridge
+  state: Virginia
+  country: USA
+  founded: unknown
+  website: https://haycva.org/
+  coordinates: [38.65, -77.24]
+  address: "1214 Swan Point Rd, Woodbridge, VA 22192"
+  email: "HAYC@gmail.com"
+  focus: [cruising, social]
+  last-update: 2026-12-24
+  last-validated: 2026-12-24
+- club:
+  name: Brethren of the Harbour Yacht Club
+  uuid: c28d07f2-0666-4de2-88b4-ff2c48758232
+  city: Woodbridge
+  state: Virginia
+  country: USA
+  founded: unknown
+  website: https://brethrenoftheharbour.org/
+  coordinates: [38.67, -77.25]
+  address: "Occoquan Harbour Marina"
+  focus: [cruising, social]
   last-update: 2026-12-24
   last-validated: 2026-12-24
