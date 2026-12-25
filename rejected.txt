@@ -219,6 +219,7 @@ Club Náutico de Boquerón	searched, no website found
 Club Náutico de Carrasco y Punta Gorda	only a LinkedIn page	
 Club Náutico de Ibiza	site unreachable	www.clubnauticoibiza.com
 Club Náutico de La Parguera	searched, no website found	
+Club Náutico del Salado (Guayaquil)	searched, no website found	
 Club Náutico Mejillones	searched, no website found	
 Club Náutico Oceánico	site parked, hijacked or broken	cno.cl
 Club Náutico Poseidón	searched, no website found	
@@ -287,6 +288,7 @@ Dobson Yacht Club	site unreachable	dobsonyachtclub.ca
 Dog Town Yacht Club	site unreachable	dtyc.org
 Doha Marine Sports Club	Instagram only	
 Doha Sailing Club	searched, no website found	
+Dolphin Cruising Club of Tampa Bay	site unreachable	dolphincruising.com
 Dominica Yacht Club	site parked, hijacked or broken	dominicayachtclub.com
 Down Cruising Club	site unreachable	www.downcruisingclub.co.uk
 Duluth Community Sailing Association	site unreachable	computerpro.com
@@ -369,6 +371,7 @@ Great Slave Cruising Club	site unreachable	www.GSCCracing.com
 Great Slave Sailing Club	site parked, hijacked or broken	www.greatslavesailingclub.com
 Green Wyvern Yachting Club	site unreachable	gwyc.org.uk
 Greenhaven Sailing Club	site unreachable	www.greenhavensailing.com
+Greenville Yacht Club (Greenville, MS)	searched, no website found	
 Greenwich Water Club (Cos Cob, CT)	not a club (school, charter or business)	greenwichwaterclub.com
 GT Sailing School	not a club (school, charter or business)	www.gtsailing.com
 Gulf Atlantic Yacht Club	site unreachable	adventureclub.info
@@ -424,6 +427,7 @@ Iate Tênis Clube (Belo Horizonte)	site unreachable	iatetenisclube.com.br
 Ilfracombe Yacht Club	site unreachable	ilfracombeyc.org.uk&
 Ilhéus Iate Clube	site unreachable	ilheusiateclube.com
 Illiana Yacht Club	site unreachable	illianayachtclub.com
+Indian River Yacht Club (Merritt Island, FL)	site parked, hijacked or broken	iryc.org
 Inner Harbor Yacht Club	site unreachable	innerharboryc.com
 International Cesme Yacht Club (ICYC)	site unreachable	icyachtclub.com
 International Yacht Club Ittre	site unreachable	interyacht.be
@@ -478,7 +482,6 @@ Kauai Sailing Association	not a club (school, charter or business)	kauaisailing.
 Keauhou Kona Yacht Club	site unreachable	www.keauhoukonayachtclub.org
 Kelleys Island Yacht Club	not a club (school, charter or business)	kelleysislandyachtclub.com
 Kennersley Yacht Club	no website listed	
-Keokuk Yacht Club (Keokuk, IA)	searched, no website found	
 Kep Sailing Club	searched, no website found	
 Keszthelyi Yacht Club	site behind a bot check, not verified	kyc1879.hu
 Kettering Yacht Club	site unreachable	kyc.yachting.org.au
@@ -598,6 +601,7 @@ Mayreau Junior Sailing Club	searched, no website found
 McCrae Yacht Club	site unreachable	surf.net.au
 Medicine Lake Sailing Club	site unreachable	medicinelakesailingclub.org
 Memphis Yacht Club	site parked, hijacked or broken	
+Miami Outboard Club	site parked, hijacked or broken	miamioutboardclub.com
 Miami Yacht Club	site unreachable	miamiyachtclub.net
 Mid Atlantic Boat and Sports Club (Bermuda)	searched, no website found	
 Middletown Yacht Club (Chester, CT)	renamed Middlesex Yacht Club, already listed	
@@ -606,7 +610,7 @@ Minnesota City Boat Club	site parked, hijacked or broken	mcboatclub.com
 Minocqua Yacht Club (WI)	not a club (school, charter or business)	
 MIR Racing Yacht Club	site unreachable	mir-sailing.com
 Miramar Yacht Club	closed club, memorial site only	miramaryachtclub.com
-Missouri River Boat Club (Sioux City, IA)	searched, no website found	
+Missouri River Boat Club (Sioux City, IA)	site unreachable	themrbc.com
 Modern Sailing School & Club	no website listed	www.modernsailing.com
 Moldavian Sailing Club	searched, no website found	
 Monomoy Yacht Club	duplicate or parked	www.monomoyyc.org
@@ -739,6 +743,7 @@ Pinedale Boat Club (Pinedale, WY)	club inactive since 2018; regatta now run by P
 Pineview Yacht Club	searched, no website found	
 Placencia Yacht Club (Belize)	not a club (school, charter or business)	placencia-yacht-club.com
 Planet Hope (PHLAS Sailing)	not a club (school, charter or business)	www.planet-hope.org
+Playa Grande Yachting Club	searched, no website found	
 Pleasant Harbour Yacht Club	site unreachable	pleasantharboryc.net
 Point Lookout Yacht Club	no website listed	
 Point Saint George Yacht Club	no website listed	
@@ -946,11 +951,13 @@ South Bay Sailing	not a club (school, charter or business)	www.southbaysailing.c
 South Bay Yacht Racing Club	no website listed	
 South Boston Yacht Club (South Boston, MA)	site southbostonyc.com unreachable	
 South Coast Sailing Adventures	not a club (school, charter or business)	www.southcoastsailing.com
+South Gulf Cove Yacht Club	site parked, hijacked or broken	givesignup.org/w/SouthGulfCoveYachtClub
 South Minneford Yacht Club	site parked, hijacked or broken	www.southminneford.com
 South Port Sailing Club	site unreachable	southportsailingclub.on.ca
 South Portland Sailing Center	not a club (school, charter or business)	southportlandsailingcenter.com
 South Shore Cruising Club	site parked, hijacked or broken	southshorecruisingclub.homestead.com
 South Shore Yacht Club	Facebook page only, could not be verified	
+Southeast Florida Yacht Club	site unreachable	sefyc.com
 Southern Most Sailing School	not a club (school, charter or business)	southernmostsailingschool.com
 Southern Sailing Club	site unreachable	www.southernsailing.org
 Southern Shore Yacht Club	searched, no website found	

@@ -7503,8 +7503,10 @@
   phone: "(770) 565-2212"
   focus: [social]
   boat-types: [sail]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: allatoona_yc.png
+  description: Red triangular burgee with a white hoist strip and white center band, bearing a navy anchor laid horizontally with the letter A across its shank.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Alum Creek Sailing Association
   uuid: e9a913bb-66c8-4b87-ac18-25e54bd9a48c
@@ -7815,8 +7817,10 @@
   email: "secretary@bbyc.org"
   focus: [cruising, social]
   boat-types: [sail, power]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: ballena_bay_yc.png
+  description: Blue swallowtail burgee with a spouting gold whale facing the hoist.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Bar Harbor Yacht Club
   uuid: 1821e385-9adf-4642-807e-0cdcfbb14123
@@ -12850,15 +12854,17 @@
   city: Everett
   state: Washington
   country: USA
-  founded: unknown
+  founded: 1998
   website: https://www.mukilteoyachtclub.com/
   coordinates: [47.99969, -122.22252]
   phone: "(425) 426-2199"
   email: "myc@mukilteoyachtclub.com"
   focus: [cruising]
   guest-moorings: "Members of reciprocating clubs may use the docks for a small fee."
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: mukilteo_yc.png
+  description: Navy blue triangular burgee with a ship's wheel framing a lighthouse at the hoist and a yellow diamond bearing a red MYC monogram.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Muncie Sailing Club
   uuid: e2434d07-15ce-405b-b227-4568fde3f28f
@@ -42356,8 +42362,10 @@
   coordinates: [41.54028, -82.79111]
   address: "8565 Gravel Bar Blvd., P.O. Box 151, Marblehead, OH 43440"
   focus: [social, cruising]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: gravel_bar_yc.png
+  description: Red triangular burgee with a large white G, followed by a white Y over C separated by a bar.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Greater Columbus Rowing Association
   uuid: 8fb9d6a0-e3c6-40ac-b8b5-6e40cbad4bf7
@@ -43116,8 +43124,10 @@
   founded: 1937
   website: https://www.facebook.com/p/The-Dalles-Yacht-Club-100069816344022/
   coordinates: [45.60, -121.18]
-  last-update: 2026-12-21
-  last-validated: 2026-12-21
+  burgee: the_dalles_yc.png
+  description: Navy blue triangular burgee with a white triangle at the hoist bearing a red arrowhead.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Kampeska Yacht Club
   uuid: bf9a6ea7-9732-4543-8f07-ad39cbeeb186
@@ -46939,3 +46949,121 @@
   focus: [cruising, social]
   last-update: 2026-12-24
   last-validated: 2026-12-24
+- club:
+  name: Keokuk Yacht Club
+  uuid: 3417b571-dd32-42a7-83e3-554cac965461
+  city: Keokuk
+  state: Iowa
+  country: USA
+  founded: unknown
+  website: https://www.keokukyachtclub.com/
+  coordinates: [40.41, -91.37]
+  address: "2029 River Road, P.O. Box 14, Keokuk, IA 52632"
+  phone: "319-524-9469"
+  email: "email@keokukyachtclub.com"
+  focus: [social]
+  guest-moorings: "Temporary or overnight docking for guests and transient boaters; $2 per foot per night for non-members."
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Caloosahatchee Marching and Chowder Society
+  uuid: 8e370379-8563-4b5e-9ff8-96ad8cac45f7
+  city: Cape Coral
+  state: Florida
+  country: USA
+  founded: about 1970
+  website: https://www.cmcs-sail.org/
+  coordinates: [26.56, -81.95]
+  ownership: non-profit
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  burgee: caloosahatchee_mcs.png
+  description: Swallowtail burgee quartered in blue and white, with the letters CMCS, two blue footprints and a white chowder bowl.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: East Coast Sailing Association
+  uuid: ed0058f4-c3bc-4c7d-9fd8-d4ed5bd42e20
+  city: Satellite Beach
+  state: Florida
+  country: USA
+  founded: 1966
+  website: https://ecsasail.tidyhq.com/
+  coordinates: [28.18, -80.60]
+  address: "P.O. Box 372124, Satellite Beach, FL 32937-0124"
+  email: "Membership@ECSASail.com"
+  ownership: non-profit
+  focus: [cruising, racing, social]
+  boat-types: [sail]
+  burgee: east_coast_sa.png
+  description: Navy blue swallowtail burgee with six white stars, three large and three small.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Isla Del Sol Yacht & Country Club
+  uuid: 1875fd5a-e976-49ce-a94a-de917f450d72
+  city: St. Petersburg
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://isladelsol.clubhouseonline-e3.com/
+  coordinates: [27.71389, -82.71528]
+  address: "6000 Sun Blvd, St. Petersburg, FL 33715"
+  phone: "727-906-4752"
+  email: "frontdesk@idsycc.com"
+  focus: [social]
+  guest-moorings: "Transient members of Yachting Club of America clubs are welcome in the 76-slip harbor when slips are available; boats up to 65 feet."
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Punta Gorda Boat Club
+  uuid: f6d5384b-2671-4d54-98fc-b49de062ef8b
+  city: Punta Gorda
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://www.pgboatclub.org/
+  coordinates: [26.93, -82.05]
+  address: "802 W. Retta Esplanade, P.O. Box 511055, Punta Gorda, FL 33951"
+  phone: "941-639-3828"
+  focus: [cruising, social]
+  boat-types: [power, sail, paddle]
+  burgee: punta_gorda_bc.png
+  description: Triangular burgee in vertical bands of red, white and blue, with a blue anchor on the white band.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: St. Lucie Sailing Club
+  uuid: 62fe0944-6f9e-40f1-9544-07a7d19439d8
+  city: Palm City
+  state: Florida
+  country: USA
+  founded: 1975
+  website: https://stluciesailingclub2.wildapricot.org/
+  coordinates: [27.17, -80.27]
+  focus: [racing, cruising, social]
+  boat-types: [sail, multihull]
+  burgee: st_lucie_sc.png
+  description: Navy blue swallowtail burgee with a white three-armed curling emblem, one arm at the top and two at the bottom.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Stuart Corinthian Yacht Club
+  uuid: 8d125ad2-b06c-42eb-a5da-41858ee4b6e0
+  city: Stuart
+  state: Florida
+  country: USA
+  founded: 1988
+  website: https://myscyc.com/
+  coordinates: [27.15, -80.19]
+  address: "4725 SE Capstan Ave, Stuart, FL 34997"
+  phone: "(772) 221-1900"
+  email: "StuartCYC@gmail.com"
+  ownership: member-owned
+  focus: [cruising, social]
+  type: [corinthian]
+  guest-moorings: "Transient slips are open to the public and booked through Dockwa; the 24-slip marina takes boats up to 60 feet."
+  burgee: stuart_corinthian_yc.png
+  description: Blue swallowtail burgee with a row of three white disks.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
