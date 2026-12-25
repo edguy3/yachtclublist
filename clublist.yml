@@ -15447,8 +15447,10 @@
   coordinates: [45.161, -72.2994]
   focus: [instruction, youth, social]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: sargents_bay_yc.png
+  description: White and navy pennant of a stylized sail with a navy letter S at the hoist and curved navy and white bands toward the fly.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Saskatchewan Sailing Clubs Association
   uuid: 957d949e-147f-4ba8-b19b-e3b555d9f1f0
@@ -22695,8 +22697,10 @@
   phone: "04 91 73 06 75"
   focus: [racing]
   boat-types: [dinghy, windsurf]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: yc_pointe_rouge.png
+  description: Blue at the hoist and red at the fly, with a white diamond carrying the black letters YCPR.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Real Club Náutico de Vigo
   uuid: fbe3e5bb-8fe2-43cd-8d82-29dfd7822fce
@@ -24362,8 +24366,10 @@
   phone: "+3258 23 36 41"
   email: "info@wsklum.be"
   vhf: "72"
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: wsklum.png
+  description: Dark blue pennant with a white winged seahorse.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Royal North Sea Yacht Club
   uuid: ad346c50-6664-45de-a0b8-3f8439fdf5b9
@@ -25607,8 +25613,10 @@
   phone: "(08) 89 811700"
   focus: [racing, cruising, youth, social]
   boat-types: [sail, dinghy, multihull]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: darwin_sc.png
+  description: White over blue with a blue border, and a blue palm tree in the upper hoist.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Penzance Sailing Club
   uuid: 2a2b841b-b24c-41ca-bde1-2cdae42553aa
@@ -29615,8 +29623,10 @@
   focus: [cruising, social]
   boat-types: [sail, power]
   description: Puget Sound LGBTQ+ boating club.
-  last-update: 2026-11-09
-  last-validated: 2026-11-09
+  burgee: olympic_yc.png
+  description: Navy pennant with a red Greek letter lambda edged in white.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: WSV Pinxeel
   uuid: edf66732-31c8-4a53-9e25-6f648eabe827
@@ -32631,8 +32641,10 @@
   email: "societenautique@monaco.mc"
   focus: [racing, instruction]
   boat-types: [rowing]
-  last-update: 2026-11-19
-  last-validated: 2026-11-19
+  burgee: societe_nautique_monaco.png
+  description: Red and white horizontal stripes, with a white star on the wider red center stripe.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Jedriličarski klub Val Šibenik
   uuid: 37b38bc3-a9b3-4742-a7f7-4cff40cc19de
@@ -36620,14 +36632,16 @@
   city: Eustis
   state: Florida
   country: USA
-  founded: unknown
+  founded: 1952
   website: https://lescfl.org/
   coordinates: [28.87, -81.69]
   address: "1310 County Road 452, Eustis, FL 32726"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-05
-  last-validated: 2026-12-05
+  burgee: lake_eustis_sc.png
+  description: Red at the hoist and navy at the fly, with a white sailboat across the two and a light blue letter E on its jib.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Lake Monroe Sailing Association
   uuid: 860c6f14-e4e0-4037-a089-9a95fe5b07e4
@@ -41264,8 +41278,10 @@
   founded: unknown
   website: https://furbaadelaug.dk/
   coordinates: [56.80, 9.06]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: fur_baadelaug.png
+  description: Red pennant with a white disc holding a green map of the island of Fur.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
 - club:
   name: Lundeborg Sejlklub
   uuid: be4e5cdd-3cf1-476a-963c-e30aa6080477
@@ -47065,5 +47081,2902 @@
   guest-moorings: "Transient slips are open to the public and booked through Dockwa; the 24-slip marina takes boats up to 60 feet."
   burgee: stuart_corinthian_yc.png
   description: Blue swallowtail burgee with a row of three white disks.
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Mariehamns Seglarförening
+  uuid: 2ebeda52-2994-4124-a84f-83f84f14b822
+  city: Mariehamn
+  state: Åland
+  country: Finland
+  founded: unknown
+  website: https://msf.ax/
+  coordinates: [60.10, 19.94]
+  address: "Östra hamnen, PB 155, AX-22100 Mariehamn"
+  focus: [racing, youth]
+  guest-moorings: "The club runs a guest harbour in Mariehamn's eastern harbour."
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Esbo Segelförening
+  uuid: f7c07d6c-e113-4da2-a2ef-782eb672de97
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1906
+  website: https://esbosegelforening.fi/
+  coordinates: [60.20, 24.66]
+  address: "PB 150, 02321 Esbo"
+  email: "kansli@esbosegelforening.fi"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Espoon Merenkulkijat
+  uuid: 09ee7631-5088-4f8f-ad6b-c6f43b5bc136
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1973
+  website: https://espoonmerenkulkijat.net/
+  coordinates: [60.20, 24.66]
+  address: "Nokkalanniemi 2, 02230 Espoo"
+  email: "posti@espoonmerenkulkijat.net"
+  focus: [racing, cruising, social]
+  guest-moorings: "The club says it has no guest berths in its harbour."
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Espoon Merenkävijät
+  uuid: 6b59b77d-8343-43f0-b347-444a7010aaf6
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1963
+  website: https://emk.fi/
+  coordinates: [60.20, 24.66]
+  address: "Mellstenintie 12, 02170 Espoo"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Gallträsk Segelsällskap
+  uuid: 55cef891-0055-4431-bf91-cf7547a1146a
+  city: Kauniainen
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://gss.fi/
+  coordinates: [60.21, 24.73]
+  focus: [youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Haukilahden Venekerho
+  uuid: 660e616f-e9e1-486e-9021-81381e827224
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1933
+  website: https://hlvk.fi/
+  coordinates: [60.20, 24.66]
+  address: "Haukilahdenranta 12, 02170 Espoo"
+  email: "info@hlvk.fi"
+  focus: [instruction, youth]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Keilalahden Venekerho
+  uuid: 5c6157e8-ebfd-4d6e-a0d1-064c67c1afc4
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1975
+  website: https://kevk.fi/
+  coordinates: [60.20, 24.66]
+  focus: [cruising, instruction, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kivenlahden Venekerho
+  uuid: a5589993-f382-438f-91ce-723e080ec760
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1972
+  website: https://www.kivenlahdenvenekerho.fi/
+  coordinates: [60.20, 24.66]
+  address: "Marinsatamantie 3, 02320 Espoo"
+  email: "toimisto@kivenlahdenvenekerho.fi"
+  focus: [racing, cruising, instruction]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Laurinlahden Venekerho
+  uuid: 8c125063-efdc-4406-9cea-26f52ce5e487
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1982
+  website: https://laurinlahdenvenekerho.fi/
+  coordinates: [60.20, 24.66]
+  address: "Ristiniementie 1, 02320 Espoo"
+  focus: [racing, cruising, instruction, social]
+  guest-moorings: "The club has guest berths; contact the harbour master."
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Matinkylän Venekerho
+  uuid: 80e0fbe9-568b-4b35-aed3-4c9a24ff38f2
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1980
+  website: https://www.matvk.fi/
+  coordinates: [60.20, 24.66]
+  address: "Haukilahdenranta 14, 02170 Espoo"
+  email: "yhteydenotot@matvk.fi"
+  focus: [racing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Meritie
+  uuid: 4a088055-8b7c-48a3-84b0-dfa59193f7f8
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1972
+  website: https://www.meritie.org/
+  coordinates: [60.20, 24.66]
+  address: "Hylkeenpyytäjäntie 9, 02270 Espoo"
+  email: "toimisto@meritie.org"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: New Port Yacht Club Keilalahti
+  uuid: ae147cc6-42b1-44b5-9e7c-38fc80e9cae8
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 2017
+  website: http://www.newportkeilalahti.fi/
+  coordinates: [60.20, 24.66]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Otaniemen Venekerho
+  uuid: eae5f169-1519-437b-915b-b37f537cc88f
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1962
+  website: https://otavene.net/
+  coordinates: [60.20, 24.66]
+  address: "Otamaja, Otaranta 9, 02150 Espoo"
+  email: "sihteeri@otavene.net"
+  focus: [racing, social, youth]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Sepetlahden Venekerho
+  uuid: adf0cc85-e435-48a9-a7c8-79157ff7226c
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1982
+  website: https://www.sepetlahdenvenekerho.fi/
+  coordinates: [60.20, 24.66]
+  email: "sihteeri@sepetlahdenvenekerho.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Soukan Venekerho
+  uuid: c08851bd-4bf5-4824-a0ea-7809cbf11564
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1970
+  website: https://www.soukanvenekerho.fi/
+  coordinates: [60.20, 24.66]
+  address: "Soukanlahdentie 15, 02360 Espoo"
+  email: "svk@soukanvenekerho.fi"
+  focus: [instruction, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Suvisaariston Navigaatioseura
+  uuid: 39190299-4c1b-4a50-8f92-ac3d4a5d67d5
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1985
+  website: https://www.suns.fi/suns/
+  coordinates: [60.20, 24.66]
+  address: "Skatantie 36, 02380 Espoo"
+  email: "info@suns.fi"
+  focus: [instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Tapiolan Venekerho
+  uuid: 69e121e4-455e-44ad-86fc-1f9db53cffb2
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.tapiolanvenekerho.fi/
+  coordinates: [60.20, 24.66]
+  focus: [instruction, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Teekkaripurjehtijat
+  uuid: 8ba63b1a-7544-4cc6-9a08-211a32cea302
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: 1951
+  website: https://teekkaripurjehtijat.fi/wordpress/
+  coordinates: [60.20, 24.66]
+  address: "PL 69, 02151 Espoo"
+  focus: [racing, instruction, social]
+  type: [collegiate]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Westend Sailors
+  uuid: aa901326-5f6d-4121-a4f9-851591f110da
+  city: Espoo
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.westendsailors.fi/
+  coordinates: [60.20, 24.66]
+  email: "sihteeri@westendsailors.fi"
+  focus: [social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Hämeenlinnan Navigaatioseura
+  uuid: a28aaef7-0d8c-46d5-a6e2-f379492fc052
+  city: Hämeenlinna
+  state: Kanta-Häme
+  country: Finland
+  founded: 1974
+  website: https://hmlnavigaatioseura.fi/
+  coordinates: [61.00, 24.47]
+  focus: [instruction]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Lempäälän-Vesilahden Pursiseura
+  uuid: e673c00c-c280-46b4-9840-bbc652a8f3b2
+  city: Lempäälä
+  state: Pirkanmaa
+  country: Finland
+  founded: 1979
+  website: https://www.lvps.fi/
+  coordinates: [61.31, 23.75]
+  address: "PL 22, 37501 Lempäälä"
+  email: "lvps@lvps.fi"
+  focus: [instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Nokian Veneilijät
+  uuid: 21e4d98e-1b7f-4775-b32c-af03b626535b
+  city: Nokia
+  state: Pirkanmaa
+  country: Finland
+  founded: 1978
+  website: https://www.nokianveneilijat.fi/
+  coordinates: [61.48, 23.51]
+  address: "Viholanranta 9 B, 37120 Nokia"
+  email: "info@nokianveneilijat.fi"
+  focus: [instruction, social]
+  guest-moorings: "The club has marked berths and buoys set aside for visiting boats."
+  boat-types: [rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Pirkkalan Pursiseura
+  uuid: 7a311165-42eb-465d-8be5-9b4d2052eccd
+  city: Pirkkala
+  state: Pirkanmaa
+  country: Finland
+  founded: unknown
+  website: http://www.pirkkalanpursiseura.fi/
+  coordinates: [61.47, 23.65]
+  email: "sihteeri@pirkkalanpursiseura.fi"
+  focus: [instruction, youth]
+  boat-types: [sail, windsurf, rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Tampereen Navigaatioseura
+  uuid: b049d974-32cb-4240-9efb-dfc1aeb93881
+  city: Tampere
+  state: Pirkanmaa
+  country: Finland
+  founded: 1966
+  website: https://tans.fi/
+  coordinates: [61.50, 23.76]
+  address: "Kuninkaankatu 4, 33210 Tampere"
+  focus: [cruising, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Tampereen Pursiseura
+  uuid: 5707b4e8-3c56-4f40-9c94-7b8138139186
+  city: Tampere
+  state: Pirkanmaa
+  country: Finland
+  founded: 1945
+  website: https://taps.fi/
+  coordinates: [61.50, 23.76]
+  email: "toimisto@taps.fi"
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Toijalan Moottorivenekerho
+  uuid: 9cbf2879-4a40-4f3e-a72c-5cb4414b9cee
+  city: Akaa
+  state: Pirkanmaa
+  country: Finland
+  founded: unknown
+  website: https://www.toijalanmvk.fi/
+  coordinates: [61.20, 23.83]
+  address: "Satamatie 340, 37800 Akaa"
+  boat-types: [power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Valkeakosken Navigaatioseura
+  uuid: 09a1f43e-2d33-4580-a9f8-5620f4797e2a
+  city: Valkeakoski
+  state: Pirkanmaa
+  country: Finland
+  founded: 1969
+  website: https://www.valkeakoskennavigaatioseura.fi/
+  coordinates: [61.27, 24.03]
+  focus: [instruction, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Valkeakosken Purjehtijat
+  uuid: c0065174-479f-42b5-ac60-1a7f275c3431
+  city: Valkeakoski
+  state: Pirkanmaa
+  country: Finland
+  founded: 1970
+  website: https://www.valkeakoskenpurjehtijat.com/
+  coordinates: [61.27, 24.03]
+  email: "sihteeri@valkeakoskenpurjehtijat.com"
+  focus: [racing, cruising, social, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vammalan Venekerho
+  uuid: 51601d4e-d7d0-4dcd-8d5f-d62e2a272a1a
+  city: Sastamala
+  state: Pirkanmaa
+  country: Finland
+  founded: 1966
+  website: https://vammalanvenekerho.fi/
+  coordinates: [61.34, 22.91]
+  focus: [cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vene-71
+  uuid: 6d63ff27-ba6e-47ec-a02f-0d355c39faa3
+  city: Tampere
+  state: Pirkanmaa
+  country: Finland
+  founded: 1971
+  website: https://vene71.fi/
+  coordinates: [61.50, 23.76]
+  address: "Rauhaniemenreitti 15, 33180 Tampere"
+  email: "info@vene71.fi"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Viialan Hopea-Ankkuri
+  uuid: 2afa4857-090e-4970-8883-68a61323e946
+  city: Akaa
+  state: Pirkanmaa
+  country: Finland
+  founded: 1985
+  website: https://www.hopea-ankkuri.fi/
+  coordinates: [61.20, 23.83]
+  address: "Kalatie 1, 37830 Akaa"
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Virtain Pursiseura
+  uuid: c2ac1a56-0740-4e08-abe3-4aa46f498de4
+  city: Virrat
+  state: Pirkanmaa
+  country: Finland
+  founded: 1980
+  website: https://virtainpursiseura.fi/
+  coordinates: [62.24, 23.77]
+  email: "info@virtainpursiseura.fi"
+  focus: [cruising, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Heinolan Pursiseura
+  uuid: f7e51096-e0da-4d36-8ec0-750b70c17f6f
+  city: Heinola
+  state: Päijät-Häme
+  country: Finland
+  founded: 1959
+  website: https://heinolanpursiseura.fi/
+  coordinates: [61.20, 26.03]
+  focus: [racing, cruising, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Jämsän Pursiseura
+  uuid: 3ad8f71e-c7e0-431d-af76-6912af1ff0b7
+  city: Jämsä
+  state: Central Finland
+  country: Finland
+  founded: 1976
+  website: http://www.jamsanpursiseura.fi/
+  coordinates: [61.86, 25.19]
+  focus: [racing, cruising, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Lahden Purjehdusseura
+  uuid: e0bdf15d-b5bc-460c-ae2e-28e5de690c94
+  city: Lahti
+  state: Päijät-Häme
+  country: Finland
+  founded: 1907
+  website: https://lahtisail.fi/
+  coordinates: [60.98, 25.66]
+  address: "Lahden Urheilukeskus, Salpausselänkatu 8, 15110 Lahti"
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Lahden Venekerho
+  uuid: 765f6796-bc1a-41a0-b8d8-088b641a1dc5
+  city: Lahti
+  state: Päijät-Häme
+  country: Finland
+  founded: 1983
+  website: https://www.lahdenvenekerho.fi/
+  coordinates: [60.98, 25.66]
+  address: "PL 49, 15141 Lahti"
+  email: "info@lahdenvenekerho.fi"
+  focus: [cruising, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Laukaan Veneseura
+  uuid: ca588284-9c3a-414d-baef-226fac5b7167
+  city: Laukaa
+  state: Central Finland
+  country: Finland
+  founded: 1980
+  website: http://laukaanveneseura.fi/
+  coordinates: [62.42, 25.95]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Pohjois-Päijänteen Pursiseura
+  uuid: fed996da-d0b7-4944-bb60-a8ff3fc193f3
+  city: Muurame
+  state: Central Finland
+  country: Finland
+  founded: 1989
+  website: https://www.pppursiseura.fi/
+  coordinates: [62.13, 25.67]
+  focus: [cruising, social, youth]
+  boat-types: [dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Suonenjoen Pursiseura
+  uuid: 6205c275-ecdd-4e2b-8857-45c4c8643b2f
+  city: Suonenjoki
+  state: North Savo
+  country: Finland
+  founded: unknown
+  website: https://suonenjoenpursiseura.fi/
+  coordinates: [62.62, 27.12]
+  email: "suonenjoenpursiseura@gmail.com"
+  focus: [social]
+  guest-moorings: "The club's harbour has a guest dock."
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Tehin Pursiseura
+  uuid: 2052adae-f3b4-41f5-aea7-ddb326b37ede
+  city: Sysmä
+  state: Päijät-Häme
+  country: Finland
+  founded: 1981
+  website: https://teps.fi/
+  coordinates: [61.51, 25.67]
+  address: "Uotintie 1, 19700 Sysmä"
+  focus: [racing, social, youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Wiitasaaren Purjehdusseura
+  uuid: ea27ec18-4607-4e9a-ae3d-e981f2472f93
+  city: Viitasaari
+  state: Central Finland
+  country: Finland
+  founded: 1973
+  website: http://wips.fi/
+  coordinates: [63.08, 25.85]
+  address: "Haapasaarentie 5, 44500 Viitasaari"
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Gamlakarleby Segelförening
+  uuid: dd989946-d2f2-4552-b593-a25be260921b
+  city: Kokkola
+  state: Central Ostrobothnia
+  country: Finland
+  founded: 1872
+  website: https://www.mustakari.fi/
+  coordinates: [63.84, 23.13]
+  address: "Mustakarivägen 20, 67300 Karleby"
+  focus: [racing, cruising, instruction, youth]
+  guest-moorings: "The club has a guest harbour at Mustakari."
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kokkolan Venekerho
+  uuid: d51cbc60-5e28-49d4-a7f2-3acbbccf9464
+  city: Kokkola
+  state: Central Ostrobothnia
+  country: Finland
+  founded: 1987
+  website: https://www.kokkolanvenekerho.fi/
+  coordinates: [63.84, 23.13]
+  address: "Sahakatu 16, 67900 Kokkola"
+  focus: [cruising, social]
+  guest-moorings: "The club says its harbour has no guest berths."
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Segelsällskapet i Jakobstad
+  uuid: 7d55a77d-7f53-45ba-892b-658f5ca4a484
+  city: Pietarsaari
+  state: Ostrobothnia
+  country: Finland
+  founded: 1890
+  website: https://www.ssj.nu/en
+  coordinates: [63.67, 22.71]
+  guest-moorings: "The club's guest harbour has docks with electricity."
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Segelsällskapet Ägir
+  uuid: b778c776-cb09-46d5-ac23-98bbe8b2706c
+  city: Uusikaarlepyy
+  state: Ostrobothnia
+  country: Finland
+  founded: 1884
+  website: http://www.ssagir.fi/
+  coordinates: [63.52, 22.53]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Iin Meriseura
+  uuid: b15f6b7c-63f9-4329-ab50-68c65e717c78
+  city: Ii
+  state: North Ostrobothnia
+  country: Finland
+  founded: 1972
+  website: https://iinmeriseura.com/
+  coordinates: [65.32, 25.37]
+  focus: [social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Haukiputaan Veneilijät
+  uuid: 83a62eea-46d9-4d59-8a26-b7f084bf9140
+  city: Haukipudas
+  state: North Ostrobothnia
+  country: Finland
+  founded: 1981
+  website: https://www.haukiputaanveneilijat.fi/
+  coordinates: [65.18, 25.35]
+  email: "haukiputaanveneilijat@gmail.com"
+  focus: [social]
+  guest-moorings: "Visiting boats are charged 5 euros a day for electricity."
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kajaanin Purjehtijat
+  uuid: 8438079c-95aa-41fa-89fc-442034c1ce97
+  city: Kajaani
+  state: Kainuu
+  country: Finland
+  founded: 1978
+  website: http://www.kajaaninpurjehtijat.net/
+  coordinates: [64.22, 27.73]
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kallan Purjehtijat
+  uuid: f6fcc0a7-7856-4d36-9956-6d5675d80eb1
+  city: Kalajoki
+  state: North Ostrobothnia
+  country: Finland
+  founded: unknown
+  website: https://www.kapu.fi/
+  coordinates: [64.26, 23.95]
+  email: "kapu@kapu.fi"
+  focus: [racing, instruction, social]
+  boat-types: [sail, power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kemin Purjehdusseura
+  uuid: 5d27ecba-77c1-47f8-a942-2b86f8b54ec8
+  city: Kemi
+  state: Lapland
+  country: Finland
+  founded: 1905
+  website: https://www.keminpurjehdusseura.fi/
+  coordinates: [65.73, 24.57]
+  email: "info@keminpurjehdusseura.fi"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kemin Työväen Pursiseura
+  uuid: f1bee3ea-7527-45c3-9938-4f6acb03ad1c
+  city: Kemi
+  state: Lapland
+  country: Finland
+  founded: 1964
+  website: https://www.ktps.fi/
+  coordinates: [65.73, 24.57]
+  email: "ktps.kemi@gmail.com"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Oulun Merenkävijät
+  uuid: 56651c7e-118f-4aeb-82c5-ed6d08a16eed
+  city: Oulu
+  state: North Ostrobothnia
+  country: Finland
+  founded: 1927
+  website: https://www.oulunmerenkavijat.fi/
+  coordinates: [65.01, 25.47]
+  email: "hallitus@oulunmerenkavijat.fi"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, paddle]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Oulun Purjehdusseura
+  uuid: 010e9d5a-7ba8-4c7e-a1d5-872954e0c649
+  city: Oulu
+  state: North Ostrobothnia
+  country: Finland
+  founded: 1881
+  website: https://oulunpurjehdusseura.fi/
+  coordinates: [65.01, 25.47]
+  address: "Kansankentäntie 11, 90500 Oulu"
+  focus: [racing, social, youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Oulun Työväen Pursiseura
+  uuid: d358a77b-3a52-4e98-aa6b-19688a8e8120
+  city: Oulu
+  state: North Ostrobothnia
+  country: Finland
+  founded: 1912
+  website: https://otps.fi/
+  coordinates: [65.01, 25.47]
+  address: "Puomitie 12, 90510 Oulu"
+  email: "toimisto@otps.fi"
+  focus: [racing, youth]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Oulunsalon Merenkulkijat
+  uuid: 7f3e09f4-9e42-4f98-97d3-ec79480bc561
+  city: Oulunsalo
+  state: North Ostrobothnia
+  country: Finland
+  founded: 2005
+  website: https://www.oulunsalonmerenkulkijat.fi/
+  coordinates: [64.93, 25.42]
+  email: "oulunsalonmerenkulkijat@gmail.com"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Raahen Purjehdusseura
+  uuid: 56478f3f-0f53-47d5-b502-4aab5b82c3c7
+  city: Raahe
+  state: North Ostrobothnia
+  country: Finland
+  founded: unknown
+  website: https://www.raahenpurjehdusseura.com/
+  coordinates: [64.68, 24.48]
+  address: "Ulkofantintie 122, 92100 Raahe"
+  email: "toimisto@raahenpurjehdusseura.com"
+  focus: [racing, cruising, social, youth]
+  boat-types: [sail, rowing, paddle]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Tornion Veneseura
+  uuid: d6694b20-1660-4da1-bd27-3237c6c45e3b
+  city: Tornio
+  state: Lapland
+  country: Finland
+  founded: 1975
+  website: http://www.tornionveneseura.fi/
+  coordinates: [65.85, 24.15]
+  address: "Koivuletontie 347, 95470 Tornio"
+  email: "tornionveneseura@gmail.com"
+  focus: [cruising, instruction, social]
+  guest-moorings: "The club runs the Letto guest harbour."
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kristinestads Segelförening
+  uuid: ef25914a-eabc-4b72-8bdd-32daebcb8f5a
+  city: Kristiinankaupunki
+  state: Ostrobothnia
+  country: Finland
+  founded: 1882
+  website: https://sites.google.com/krssf.fi/ksf
+  coordinates: [62.27, 21.38]
+  focus: [cruising, instruction, social]
+  boat-types: [sail, paddle]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Sundom Båt och Farledsklubb
+  uuid: dbd2f572-5420-4008-98fc-3531177cdfab
+  city: Sundom
+  state: Ostrobothnia
+  country: Finland
+  founded: unknown
+  website: https://www.sbfk.fi/
+  coordinates: [63.03, 21.55]
+  email: "info@sbfk.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vaasan Merenkyntäjät
+  uuid: b76d77d7-bb2f-469d-8e0d-e5c64755cf12
+  city: Vaasa
+  state: Ostrobothnia
+  country: Finland
+  founded: 1926
+  website: https://www.vaasanmerenkyntajat.fi/
+  coordinates: [63.10, 21.62]
+  address: "Niemeläntie 32, 65170 Vaasa"
+  email: "sihteeri@vaasanmerenkyntajat.fi"
+  focus: [racing, cruising, instruction, social, youth]
+  guest-moorings: "Guest berths are marked, directly opposite the harbour entrance."
+  boat-types: [sail, power, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vaasan Moottorivenekerho
+  uuid: 50cf4d67-9701-4304-9ced-b438510972c9
+  city: Vaasa
+  state: Ostrobothnia
+  country: Finland
+  founded: 1947
+  website: https://www.vmk.fi/
+  coordinates: [63.10, 21.62]
+  email: "vmk.info@vmk.fi"
+  focus: [instruction, youth]
+  guest-moorings: "The harbour has 4 guest berths."
+  boat-types: [power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Wasa Segelförening
+  uuid: cc71a7b9-0e8f-4b3c-b2ce-552c7b7115c4
+  city: Vaasa
+  state: Ostrobothnia
+  country: Finland
+  founded: unknown
+  website: https://wasasegelforening.fi/
+  coordinates: [63.10, 21.62]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Iisalmen Pursiseura
+  uuid: 28b98a56-ead8-4ff4-a9cb-ab9dd1215f35
+  city: Iisalmi
+  state: North Savo
+  country: Finland
+  founded: 1974
+  website: https://iisalmenpursiseura.fi/
+  coordinates: [63.56, 27.19]
+  email: "iisalmenpursiseura@gmail.com"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Imatran Purjehdusseura
+  uuid: 48b13340-b4b9-458c-94d7-119b89a6a296
+  city: Imatra
+  state: South Karelia
+  country: Finland
+  founded: 1989
+  website: https://imps.fi/
+  coordinates: [61.20, 28.78]
+  address: "Lammassaarentie 11, 55400 Imatra"
+  email: "info@imps.fi"
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Imatran Venekerho
+  uuid: 00a78046-183f-4a13-a753-47f99665d33e
+  city: Imatra
+  state: South Karelia
+  country: Finland
+  founded: 1953
+  website: https://www.imatranvenekerho.fi/
+  coordinates: [61.20, 28.78]
+  focus: [racing, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Joensuun Pursiseura
+  uuid: 44254708-2037-477d-9edb-58f7e93236ff
+  city: Joensuu
+  state: North Karelia
+  country: Finland
+  founded: 1966
+  website: https://www.joensuunpursiseura.fi/
+  coordinates: [62.60, 29.76]
+  email: "joensuunpursiseura@gmail.com"
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Joutsenon Veneseura
+  uuid: 9d2961fa-32cb-40c6-9015-962aa067be2c
+  city: Joutseno
+  state: South Karelia
+  country: Finland
+  founded: unknown
+  website: https://joutsenonveneseura.fi/
+  coordinates: [61.12, 28.50]
+  address: "Poijutie 4, 54100 Joutseno"
+  email: "posti@joutsenonveneseura.fi"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Lappeenrannan Moottoriveneseura
+  uuid: df4718bc-9ce1-4e42-b847-7f0ce77361c4
+  city: Lappeenranta
+  state: South Karelia
+  country: Finland
+  founded: 1965
+  website: https://lmssaimaa.fi/
+  coordinates: [61.06, 28.19]
+  address: "PL 50, 53101 Lappeenranta"
+  email: "sihteeri@lmssaimaa.fi"
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Lappeenrannan Pursiseura
+  uuid: 7d81c6d9-a723-4443-ab97-819db1072e5f
+  city: Lappeenranta
+  state: South Karelia
+  country: Finland
+  founded: 1952
+  website: https://www.lrps.fi/
+  coordinates: [61.06, 28.19]
+  address: "Satamatie 23, 53900 Lappeenranta"
+  email: "info@lrps.fi"
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail, power, dinghy, keelboat, windsurf]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Leppävirran Pursiseura
+  uuid: 730a002c-3704-49a4-a1c9-da06962405c0
+  city: Leppävirta
+  state: North Savo
+  country: Finland
+  founded: 1985
+  website: https://www.leps.fi/
+  coordinates: [62.49, 27.79]
+  focus: [racing, social, youth]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Luonterin Kipparit
+  uuid: 5f37c990-193f-4b0e-b6df-432155f1b1ce
+  city: Mikkeli
+  state: South Savo
+  country: Finland
+  founded: unknown
+  website: https://luonterinkipparit.fi/
+  coordinates: [61.69, 27.27]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Mikkelin Pursiseura
+  uuid: a6515ff2-c743-4599-89af-1a17a4aeec8b
+  city: Mikkeli
+  state: South Savo
+  country: Finland
+  founded: 1905
+  website: https://mikkelinpursiseura.fi/
+  coordinates: [61.69, 27.27]
+  address: "Tullikatu 2, 50100 Mikkeli"
+  email: "toimisto@mikkelinpursiseura.fi"
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Outokummun Pursiseura
+  uuid: ef2256cb-60f4-4e36-b435-2d1bab56fc3b
+  city: Outokumpu
+  state: North Karelia
+  country: Finland
+  founded: 1974
+  website: https://outokummunpursiseura.fi/
+  coordinates: [62.73, 29.02]
+  focus: [racing, cruising, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Puruveden Pursiseura
+  uuid: 61241b41-988b-451d-94b4-da8f476fbec6
+  city: Punkaharju
+  state: South Savo
+  country: Finland
+  founded: 1986
+  website: https://www.pups.fi/
+  coordinates: [61.76, 29.39]
+  email: "sihteeri@pups.fi"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Sulkavan Pursiseura
+  uuid: 6109ceb7-3d35-4c31-8c3d-dc803382efba
+  city: Sulkava
+  state: South Savo
+  country: Finland
+  founded: 1984
+  website: http://sulkavanpursiseura.blogspot.com/
+  coordinates: [61.79, 28.37]
+  focus: [racing, cruising, social]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vuoksen Veneseura
+  uuid: 89262c25-1999-48b6-a117-6f75a90adb46
+  city: Imatra
+  state: South Karelia
+  country: Finland
+  founded: unknown
+  website: https://www.vuoksenveneseura.fi/
+  coordinates: [61.20, 28.78]
+  email: "veneseura@vuoksenveneseura.fi"
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Hakkenpään Merenkävijät
+  uuid: 3abee24a-4471-453d-baec-fdc4b04878bb
+  city: Taivassalo
+  state: Southwest Finland
+  country: Finland
+  founded: 1996
+  website: http://www.hakkenpaanmk.fi/
+  coordinates: [60.56, 21.61]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kustavin Kipparit
+  uuid: 4e10e45b-9aec-485f-8850-9fc0e8db1d8e
+  city: Kustavi
+  state: Southwest Finland
+  country: Finland
+  founded: 1970
+  website: https://kustavinkipparit.fi/
+  coordinates: [60.55, 21.36]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Rauman Moottorivenekerho
+  uuid: f44ffadc-3d28-41b2-ab03-8711fddeda25
+  city: Rauma
+  state: Satakunta
+  country: Finland
+  founded: 1950
+  website: https://www.rmvk.fi/
+  coordinates: [61.13, 21.50]
+  boat-types: [power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Segelföreningen i Björneborg
+  uuid: 9c371f37-fc8c-4bcf-98ae-114128f12ed8
+  city: Pori
+  state: Satakunta
+  country: Finland
+  founded: 1856
+  website: https://bsf.fi/
+  coordinates: [61.49, 21.80]
+  email: "sihteeri@bsf.fi"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, power, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Säpin Seudun Purjehtijat
+  uuid: 4734c526-cf9d-4bf3-b523-bc2f7a52d572
+  country: Finland
+  founded: unknown
+  website: https://sapinseudunpurjehtijat.fi/
+  focus: [racing, social, youth]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Borgå Navigationsklubb
+  uuid: 6409d300-3747-4778-b8eb-37acffb7d438
+  city: Porvoo
+  state: Uusimaa
+  country: Finland
+  founded: 1958
+  website: https://bnk.fi/
+  coordinates: [60.39, 25.66]
+  email: "info@bnk.fi"
+  focus: [instruction, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Borgå Segelsällskap
+  uuid: 3636d355-2f8c-4b1c-b151-e6034c167d1a
+  city: Porvoo
+  state: Uusimaa
+  country: Finland
+  founded: 1906
+  website: https://bss.fi/
+  coordinates: [60.39, 25.66]
+  email: "sekreterare@bss.fi"
+  focus: [racing, social, youth]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Hamarin Purjehtijat
+  uuid: 587d27e8-4717-4e34-ab64-7977881ea784
+  city: Porvoo
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.hamarinpurjehtijat.fi/
+  coordinates: [60.39, 25.66]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Haminan Pursiseura
+  uuid: c84183e8-37e1-4211-a01f-b9680888ed99
+  city: Hamina
+  state: Kymenlaakso
+  country: Finland
+  founded: 1882
+  website: http://haminanpursiseura.fi/
+  coordinates: [60.57, 27.19]
+  email: "haminanpursiseura@gmail.com"
+  focus: [racing, social, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Keravan Venekerho
+  uuid: e5310e6e-ed85-48ba-8b08-66c7f43a0d66
+  city: Kerava
+  state: Uusimaa
+  country: Finland
+  founded: 1983
+  website: https://sites.google.com/site/keravanvenekerho
+  coordinates: [60.40, 25.10]
+  focus: [cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kymen Navigaattorit
+  uuid: 27134f68-ea4c-4ef8-bb80-b582270a88f9
+  city: Kotka
+  state: Kymenlaakso
+  country: Finland
+  founded: 1970
+  website: https://www.kymennavigaattorit.fi/
+  coordinates: [60.47, 26.95]
+  email: "kymen.navigaattorit@gmail.com"
+  focus: [cruising, instruction]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Pyhtään Meriveneilijät
+  uuid: cfa25dca-b937-49b5-8414-298df543a773
+  city: Pyhtää
+  state: Kymenlaakso
+  country: Finland
+  founded: unknown
+  website: https://www.pyhtaanmeriveneilijat.com/
+  coordinates: [60.49, 26.74]
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vehkalahden Veneseura
+  uuid: 08d4cf4c-5d67-44dd-bd79-85f8b2c841e5
+  city: Hamina
+  state: Kymenlaakso
+  country: Finland
+  founded: 1987
+  website: http://www.vehkalahden-veneseura.fi/
+  coordinates: [60.57, 27.19]
+  focus: [racing, instruction, social]
+  boat-types: [dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Virolahden Pursiseura
+  uuid: 64c75825-03e2-4469-af27-b1b6122fb8ca
+  city: Virolahti
+  state: Kymenlaakso
+  country: Finland
+  founded: unknown
+  website: https://sites.google.com/site/virolahdenpursiseura
+  coordinates: [60.51, 27.59]
+  email: "virolahdenpursiseura@gmail.com"
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Aalto Veneily
+  uuid: f01fd51a-8f15-43bd-89f8-7498c4b5aa9a
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://aaltoveneily.fi/
+  coordinates: [60.17, 24.94]
+  focus: [instruction]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Aurinkolahden Venekerho
+  uuid: 20ddf86c-9a41-406e-ae02-f049059918b6
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 2003
+  website: https://www.aurinkolahdenvenekerho.fi/
+  coordinates: [60.17, 24.94]
+  address: "Aurinkoranta 8 A, 00990 Helsinki"
+  email: "info@aurinkolahdenvenekerho.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Brändö Seglare
+  uuid: 1a3950b8-7110-43eb-9692-0044dddbfaaf
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1930
+  website: https://www.brandoseglare.fi/
+  coordinates: [60.17, 24.94]
+  address: "Granfeltsvägen 11, 00570 Helsingfors"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, power, keelboat, windsurf]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Helsingfors Segelklubb
+  uuid: 4635f3ee-e2f6-4f54-b6a3-16d4bc9f8c43
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1899
+  website: https://hoski.fi/
+  coordinates: [60.17, 24.94]
+  address: "Vattuniemen puistotie 1, 00210 Helsinki"
+  email: "toimisto@hoski.fi"
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail, dinghy, keelboat, multihull, windsurf]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Helsingfors Segelsällskap
+  uuid: 71d9d69e-1c26-498a-9601-6f7dad175714
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1893
+  website: https://helsinkisailing.com/
+  coordinates: [60.17, 24.94]
+  address: "Liuskasaari 1, 00140 Helsinki"
+  email: "hss@helsinkisailing.com"
+  focus: [racing, instruction, youth]
+  guest-moorings: "The club has a guest harbour on Liuskasaari."
+  boat-types: [sail, power, dinghy, keelboat, windsurf]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Helsingin Meriveneilijät
+  uuid: 40286e64-5450-4a33-9a9e-790514e4d1ab
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1961
+  website: http://www.helsinginmeriveneilijat.fi/
+  coordinates: [60.17, 24.94]
+  address: "Soutajankuja 2, 00570 Helsinki"
+  email: "info@helsinginmeriveneilijat.fi"
+  guest-moorings: "The club says guest berths are available in its harbour."
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Helsingin Moottorivenekerho
+  uuid: 49a05ca2-e5f0-4d31-98ba-ddbda8f3dafd
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1948
+  website: https://www.hmvk.fi/
+  coordinates: [60.17, 24.94]
+  boat-types: [power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Helsingin Navigaatioseura
+  uuid: e6fa850d-7d2f-490f-8dd0-0f25632666de
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1957
+  website: https://hns.fi/
+  coordinates: [60.17, 24.94]
+  address: "Meripellontie 11 C, 00910 Helsinki"
+  email: "info@hns.fi"
+  focus: [instruction]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Helsingin Navigaattorit
+  uuid: 17a8adc3-093e-4d55-8ab3-724c31fb3d9d
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1979
+  website: https://www.navis.fi/
+  coordinates: [60.17, 24.94]
+  email: "info@navis.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Helsingin Rakennusmestariveneilijät
+  uuid: 9dd7e7ae-46b5-4644-a6c3-9a1e1fd4b3dc
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1976
+  website: https://hrmy-hrv.info/
+  coordinates: [60.17, 24.94]
+  focus: [cruising, instruction, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Helsingin Työväen Pursiseura
+  uuid: 45747ecc-240f-49d7-ac59-ea179205ded0
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1925
+  website: https://htps.fi/
+  coordinates: [60.17, 24.94]
+  address: "PL 65, 00811 Helsinki"
+  email: "htps@htps.fi"
+  focus: [racing, cruising, instruction, social, youth]
+  guest-moorings: "The club has guest berths at Pyysaari."
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Humallahden Venekerho
+  uuid: 4b53a419-15e2-4b02-aab7-4c250f29e447
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1953
+  website: https://hooveekoo.fi/
+  coordinates: [60.17, 24.94]
+  address: "Rajasaarenpenger 6, 00250 Helsinki"
+  email: "toimisto@hooveekoo.fi"
+  focus: [cruising, instruction, social]
+  boat-types: [power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Humalniemen Venekerho
+  uuid: c2ecf8f8-7a54-49f3-ade2-a9fb83645773
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1976
+  website: https://www.hnvk.fi/
+  coordinates: [60.17, 24.94]
+  address: "Marunakuja, 00840 Helsinki"
+  email: "hnvk@hnvk.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Itä-Helsingin Pursiseura
+  uuid: ef3b6bb2-0254-4cd2-8a31-d7fbc926c6ed
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1981
+  website: https://ihps.webnode.fi/
+  coordinates: [60.17, 24.94]
+  email: "ihpsry@gmail.com"
+  focus: [cruising]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Karinkiertäjät
+  uuid: 05fd61e8-a02a-4134-8bf1-b65a4947567f
+  city: Sipoo
+  state: Uusimaa
+  country: Finland
+  founded: 1977
+  website: https://karinkiertajat.fi/
+  coordinates: [60.38, 25.27]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Katajanokan Venekerho
+  uuid: 8c149506-c770-4896-a009-da9100496359
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://knvry.fi/
+  coordinates: [60.17, 24.94]
+  email: "katajanokanvenekerho@gmail.com"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kipparlahden Venekerho
+  uuid: dcf892c4-ba16-43f5-932e-308ffbe52797
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://kipparila.fi/cms
+  coordinates: [60.17, 24.94]
+  address: "Kipparlahdenkuja 3, 00810 Helsinki"
+  email: "kvkvene@kipparila.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Koivusaaren Pursiseura
+  uuid: c7adc88e-3eb8-4066-b43f-3cbb25ceb409
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1972
+  website: https://kopu.fi/
+  coordinates: [60.17, 24.94]
+  address: "Vaskisalmenkuja 10, 00200 Helsinki"
+  email: "sihteeri@kopu.fi"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Lauttasaaren Pursiseura
+  uuid: 2b6021d0-39ec-4cd3-8da4-a1012e9852f0
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1979
+  website: https://lauttasaarenpursiseura.fi/
+  coordinates: [60.17, 24.94]
+  email: "lauttasaaren.pursiseura@gmail.com"
+  focus: [racing, instruction, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Lauttasaaren Veneilijät
+  uuid: ee114b00-03cf-4bb3-adc7-552c488922f1
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.lvry.fi/
+  coordinates: [60.17, 24.94]
+  address: "Lahnalahdentie 3, 00200 Helsinki"
+  email: "info@lvry.fi"
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Mahogany Yachting Society
+  uuid: 89f39da5-e55c-4b45-b00e-16e6d0c64890
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1992
+  website: https://mys.fi/
+  coordinates: [60.17, 24.94]
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Merenkävijät
+  uuid: c2763d5e-6f49-4f1e-8644-7fe7bf76dfc3
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1922
+  website: https://www.merenkavijat.fi/
+  coordinates: [60.17, 24.94]
+  address: "Puistokatu 3 C, 00140 Helsinki"
+  focus: [racing, cruising, instruction, social, youth]
+  guest-moorings: "The club has guest berths on its island, Särkkä."
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Merihaan Veneseura
+  uuid: 24cc0768-5b5f-4fb0-9c44-0ccaadba8289
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1973
+  website: http://merihaanveneseura.fi/
+  coordinates: [60.17, 24.94]
+  address: "Haapaniemenkatu 14, 00530 Helsinki"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail, power, dinghy, multihull, rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Merisataman Venekerho
+  uuid: 29781eca-2bed-4d3b-91a3-ca96e0a206f5
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1970
+  website: https://msvk.fi/
+  coordinates: [60.17, 24.94]
+  focus: [cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Munkan Venekerho
+  uuid: 832d45c8-c0ed-4084-9df4-552034440448
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1965
+  website: https://munkanvenekerho.fi/
+  coordinates: [60.17, 24.94]
+  address: "Ramsaynranta 2, 00330 Helsinki"
+  email: "sihteeri@munkanvenekerho.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Naispurjehtijat
+  uuid: c7bb25a8-bb01-421b-974e-522be4a0a45d
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 2007
+  website: https://www.naispurjehtijat.fi/
+  coordinates: [60.17, 24.94]
+  email: "info@naispurjehtijat.fi"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Ocean Ladies
+  uuid: 09f6a6b0-e3a7-40e3-81eb-feb6baf360ec
+  country: Finland
+  founded: unknown
+  website: https://oceanladies.fi/
+  focus: [cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Porslahden Venekerho
+  uuid: 8f05113b-a2e0-4967-9d01-c5b3c78d0f1c
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 2003
+  website: https://www.plvk.fi/
+  coordinates: [60.17, 24.94]
+  address: "Laiturikuja 2, 00980 Helsinki"
+  email: "toimisto@plvk.fi"
+  boat-types: [dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Reposalmen Venekerho
+  uuid: 80e0b693-2860-4bf7-9c2d-64ce2ef369bc
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.reposalmenvenekerho.fi/
+  coordinates: [60.17, 24.94]
+  address: "Ilomäenpolku 6, 00840 Helsinki"
+  email: "hallitus@reposalmenvenekerho.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Roihuvuoren ja Tammisalon Meriulkoilijat
+  uuid: 822f9bcf-8ddf-4100-840d-03dc162871e9
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.rtm.fi/
+  coordinates: [60.17, 24.94]
+  address: "Abraham Wetterin tie 26, 00810 Helsinki"
+  email: "info@rtm.fi"
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Roihuvuoren Venekerho
+  uuid: 22875d79-b528-4927-8a30-675b7cf039c6
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.roihuvuorenvenekerho.fi/
+  coordinates: [60.17, 24.94]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Sarvaston Venekerho
+  uuid: 54a97a5a-6d61-48df-aa57-4940266085d3
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1968
+  website: https://sarvastonvenekerho.fi/
+  coordinates: [60.17, 24.94]
+  address: "Isonsarvastontie 1, 00840 Helsinki"
+  email: "toimisto@sarvastonvenekerho.fi"
+  focus: [cruising]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Suomalainen Pursiseura
+  uuid: d2c0109c-84ed-4e77-83e6-b5a8414f634e
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1913
+  website: https://sps.fi/
+  coordinates: [60.17, 24.94]
+  address: "Sirpalesaari 2, 00150 Helsinki"
+  email: "toimisto@sps.fi"
+  focus: [racing, cruising, instruction, youth]
+  guest-moorings: "The club has a guest harbour on Sirpalesaari."
+  boat-types: [sail, power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Suomen Moottoriveneklubi
+  uuid: b7600b64-c943-4f1c-a60b-5f907ea1e8fb
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1930
+  website: https://www.smkfmk.fi/
+  coordinates: [60.17, 24.94]
+  address: "Meripuistotie 1 a, 00200 Helsinki"
+  email: "toimisto@smkfmk.fi"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Suomenlahden Meripurjehtijat
+  uuid: 2c6fafe0-7595-4902-b073-f1dda1589d5a
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1981
+  website: http://www.smer.fi/
+  coordinates: [60.17, 24.94]
+  focus: [racing, cruising, instruction, social, youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Suomenlinnan Pursiseura
+  uuid: 6ca9aa60-efc3-46b3-8097-167a5cf9d56c
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1978
+  website: https://suomenlinnanpursiseura.fi/
+  coordinates: [60.17, 24.94]
+  focus: [racing, cruising, social, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Suomenlinnan Venekerho
+  uuid: 7a316a3d-c968-455e-8a4a-9b5a023591d3
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1972
+  website: https://suomenlinnanvenekerho.fi/
+  coordinates: [60.17, 24.94]
+  focus: [social]
+  guest-moorings: "The club has no guest berths and directs visitors to the Suomenlinna guest harbour."
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Tahvonlahden Venekerho
+  uuid: 4631ecba-94c7-46d1-a3d8-3331c71aef69
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: http://tlvk.blogspot.com/
+  coordinates: [60.17, 24.94]
+  email: "tlvkry@gmail.com"
+  focus: [social]
+  boat-types: [dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Tuusulanjärven Purjehtijat
+  uuid: 45b3808d-7bb7-43d2-bdec-e85106f5ff5a
+  city: Tuusula
+  state: Uusimaa
+  country: Finland
+  founded: 1971
+  website: https://www.tpsail.net/tp/index.php
+  coordinates: [60.40, 25.03]
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vartiokylän Ranta- ja Venekerho
+  uuid: 7de6ff08-bf5a-4d84-858a-50e06fad4f5c
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1966
+  website: https://www.vrvk.fi/
+  coordinates: [60.17, 24.94]
+  email: "hallitus@vrvk.fi"
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vaskilahden Venekerho
+  uuid: 98927fc4-53e5-43f6-b265-d9654723b5ff
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1969
+  website: https://www.vavk.fi/
+  coordinates: [60.17, 24.94]
+  address: "PL 153, 00201 Helsinki"
+  email: "info@vavk.fi"
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vuosaaren Purjehtijat
+  uuid: 90b37e38-e315-4b36-ab03-a8f76b4cf203
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 2002
+  website: https://vuosaarenpurjehtijat.fi/
+  coordinates: [60.17, 24.94]
+  address: "Merenkulkijanlaituri 17, 00980 Helsinki"
+  email: "info@vuosaarenpurjehtijat.fi"
+  focus: [cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vuosaaren Venekerho
+  uuid: affa9dcf-2c12-442f-8543-51118f1731ec
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1968
+  website: https://vuosaarenvenekerho.fi/
+  coordinates: [60.17, 24.94]
+  focus: [racing, social, youth]
+  boat-types: [dinghy, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Yliskylän Venekerho
+  uuid: d20a04d9-29ed-407f-a84a-5abd81b9b19f
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1968
+  website: https://www.yliskylanvenekerho.fi/
+  coordinates: [60.17, 24.94]
+  address: "Tuurholmanpolku 3, 00840 Helsinki"
+  email: "yvk@yliskylanvenekerho.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Lohjan Laivurit
+  uuid: 23973466-d70b-47ac-9d73-c0e1a815bc17
+  city: Lohja
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.lohjanlaivurit.net/
+  coordinates: [60.25, 24.07]
+  focus: [instruction, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Barösunds Segelklubb
+  uuid: f4728aa0-071a-460f-af48-c0d83de2c3f7
+  city: Inkoo
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: http://www.bsk.fi/
+  coordinates: [60.05, 24.00]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Hyvinkään Pursiseura
+  uuid: 176f3bfb-b742-41a9-bff5-349999a0b3e4
+  city: Hyvinkää
+  state: Uusimaa
+  country: Finland
+  founded: 1982
+  website: https://www.hyppi.fi/
+  coordinates: [60.63, 24.86]
+  focus: [cruising, social, youth]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Ingå Båtklubb
+  uuid: 4353efb3-2fd3-4ce7-b3ea-59c8f62f34df
+  city: Inkoo
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.ibk-ivk.fi/
+  coordinates: [60.05, 24.00]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Karjalohjan Veneilijät
+  uuid: af55bb96-e8c2-48d7-a590-35a4e0430dc5
+  city: Karjalohja
+  state: Uusimaa
+  country: Finland
+  founded: 1996
+  website: http://karjalohjanveneilijat.kapsi.fi/
+  coordinates: [60.24, 23.72]
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kirkkonummen Pursiseura
+  uuid: 0dbf56c8-7ff5-4276-9fa2-83ef58d26af3
+  city: Kirkkonummi
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://kirkkonummenpursiseura.fi/
+  coordinates: [60.12, 24.44]
+  focus: [cruising]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Långvikin Venekerho
+  uuid: 5804a30c-f768-4f1c-baa6-8567c9001fe4
+  city: Kirkkonummi
+  state: Uusimaa
+  country: Finland
+  founded: 1980
+  website: http://www.lvk-lbk.fi/
+  coordinates: [60.12, 24.44]
+  email: "toimisto@lvk-lbk.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Porkkalan Merenkävijät
+  uuid: ed1fca64-3a75-44b3-b443-e93acb24ef96
+  city: Kirkkonummi
+  state: Uusimaa
+  country: Finland
+  founded: 1977
+  website: https://pokk.fi/
+  coordinates: [60.12, 24.44]
+  email: "toimisto@pokk.fi"
+  focus: [racing, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Porkkalan Venekerho
+  uuid: bc93efde-2380-4621-a9c3-15e70e07bfce
+  city: Kirkkonummi
+  state: Uusimaa
+  country: Finland
+  founded: unknown
+  website: https://www.porkkalanvenekerho.fi/
+  coordinates: [60.12, 24.44]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Siuntion Venekerho
+  uuid: ea9fbd90-2e2e-4359-b3aa-87aaa3fc45d8
+  city: Siuntio
+  state: Uusimaa
+  country: Finland
+  founded: 1975
+  website: https://siuntionvenekerho.fi/
+  coordinates: [60.14, 24.23]
+  address: "Kotilahden satama 1, 02580 Siuntio"
+  email: "toimisto@siuntionvenekerho.fi"
+  focus: [cruising]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Ekenäs Segelsällskap
+  uuid: ad3977e3-d719-4a68-a6ef-1e5904129d20
+  city: Tammisaari
+  state: Uusimaa
+  country: Finland
+  founded: 1897
+  website: https://www.ekenassegelsallskap.fi/
+  coordinates: [59.97, 23.44]
+  address: "Norra Strandgatan 8, 10600 Ekenäs"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Hangö Udds Segelsällskap
+  uuid: d56420a7-b515-428e-be28-b9bc7c34b558
+  city: Hanko
+  state: Uusimaa
+  country: Finland
+  founded: 1931
+  website: http://www.husrf.fi/sv
+  coordinates: [59.82, 22.97]
+  address: "Västfjärdsvägen 1, 10900 Hangö"
+  focus: [racing, social, youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Linlon Veneilijät
+  uuid: 14832619-ddfd-4e5d-ad4e-f4dee594c59f
+  country: Finland
+  founded: 1988
+  website: https://linve.net/
+  email: "sihteeri@linve.net"
+  focus: [cruising]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Raseborgs Segelklubb
+  uuid: 17accaa9-736d-4d31-a47d-b7f215f9c427
+  city: Tammisaari
+  state: Uusimaa
+  country: Finland
+  founded: 2004
+  website: https://segelklubb.fi/
+  coordinates: [59.97, 23.44]
+  address: "Solviksvägen 10, 10600 Ekenäs"
+  email: "info@segelklubb.fi"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Åminnefors Motorbåtsklubb
+  uuid: 29507ca0-b988-4ed6-bc67-338ace6725ab
+  country: Finland
+  founded: unknown
+  website: http://amvk.fi/
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Airisto Segelsällskap
+  uuid: 67098c7c-7183-4cde-ae78-b5840db468a2
+  city: Turku
+  state: Southwest Finland
+  country: Finland
+  founded: 1865
+  website: https://www.airistosegelsallskap.fi/
+  coordinates: [60.45, 22.27]
+  address: "Valfångaregatan 10-12, 20900 Åbo"
+  email: "kansliet@airistosegelsallskap.fi"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Kaarinan Veneilijät
+  uuid: b661fa6b-71f5-4956-8241-a854463d13d0
+  city: Kaarina
+  state: Southwest Finland
+  country: Finland
+  founded: 1980
+  website: https://www.kaave.fi/
+  coordinates: [60.41, 22.37]
+  email: "hallitus@kaave.fi"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Mietoisten Veneseura
+  uuid: cde3683f-9e5f-48c0-8325-ec7cf3470999
+  city: Mynämäki
+  state: Southwest Finland
+  country: Finland
+  founded: 1981
+  website: https://mietoistenveneseura.kotisivukone.com/
+  coordinates: [60.68, 21.99]
+  email: "mietoistenveneseura@gmail.com"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Naantali Marina Yacht Club
+  uuid: 02e96e94-baf5-4286-b826-87cebfc72da5
+  city: Naantali
+  state: Southwest Finland
+  country: Finland
+  founded: 2022
+  website: https://www.nmyc.fi/
+  coordinates: [60.47, 22.03]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Naantalin Nesteen Veneseura
+  uuid: 93482b57-6305-4236-8e55-c858ce9336f6
+  city: Naantali
+  state: Southwest Finland
+  country: Finland
+  founded: unknown
+  website: http://www.nnvry.org/
+  coordinates: [60.47, 22.03]
+  email: "nnvnli.ry@gmail.com"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Paimion Veneilijät
+  uuid: 4527a786-4141-448d-a560-9883e1149f0e
+  city: Paimio
+  state: Southwest Finland
+  country: Finland
+  founded: 1972
+  website: https://www.paimionveneilijat.com/
+  coordinates: [60.46, 22.69]
+  email: "paimion.veneilijat@gmail.com"
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Partiopurjehtijat
+  uuid: cebeb5f9-273f-405f-98c6-e9575bf42b39
+  city: Turku
+  state: Southwest Finland
+  country: Finland
+  founded: 1967
+  website: https://www.partiopurjehtijat.fi/
+  coordinates: [60.45, 22.27]
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Piikkiön Veneseura
+  uuid: 903e3e44-4043-46a2-80c8-c355b88e8816
+  city: Piikkiö
+  state: Southwest Finland
+  country: Finland
+  founded: 1980
+  website: https://www.piikkionveneseura.net/
+  coordinates: [60.43, 22.51]
+  email: "sihteeri@piikkionveneseura.net"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Raision Veneseura
+  uuid: d2f49776-f20c-4d66-927c-1c33ecd4f35f
+  city: Raisio
+  state: Southwest Finland
+  country: Finland
+  founded: 1970
+  website: https://raisionveneseura.fi/
+  coordinates: [60.49, 22.17]
+  focus: [racing, social, youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Saaristomeren Veneilijät
+  uuid: 1e308b56-6057-427a-a96d-e39ddbcfd65f
+  city: Turku
+  state: Southwest Finland
+  country: Finland
+  founded: 1989
+  website: http://www.saave.fi/
+  coordinates: [60.45, 22.27]
+  email: "johtokunta@saave.fi"
+  focus: [social, youth]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Salon Navigaatioseura
+  uuid: 5e9808f9-5fe7-4d8e-9dd4-580a8beb420f
+  city: Salo
+  state: Southwest Finland
+  country: Finland
+  founded: 1979
+  website: http://www.salonnavigaatioseura.fi/
+  coordinates: [60.29, 23.27]
+  email: "info@salonnavigaatioseura.fi"
+  focus: [cruising, instruction]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Salon Pursiseura
+  uuid: 3d6e5277-e0e8-4836-a77a-93ca3eca7347
+  city: Salo
+  state: Southwest Finland
+  country: Finland
+  founded: 1938
+  website: https://www.salonpursiseura.fi/
+  coordinates: [60.29, 23.27]
+  address: "Satamakatu 22, 24100 Salo"
+  email: "info@salonpursiseura.fi"
+  focus: [racing, social, youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Teijon Venekerho
+  uuid: e994cb25-a541-424a-b278-9731c0dfd1ab
+  city: Teijo
+  state: Southwest Finland
+  country: Finland
+  founded: unknown
+  website: https://www.teijonvenekerho.fi/
+  coordinates: [60.26, 22.95]
+  email: "hallitus@teijonvenekerho.fi"
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Turun Moottorivenekerho
+  uuid: d319cd9f-ba8f-4190-8b68-4726f66ddf47
+  city: Turku
+  state: Southwest Finland
+  country: Finland
+  founded: 1947
+  website: https://tmvk.com/
+  coordinates: [60.45, 22.27]
+  address: "Hietalantie 7, Ruissalo, 20100 Turku"
+  email: "sihteeri@tmvk.com"
+  focus: [racing, instruction, social]
+  boat-types: [power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Turun Työväen Pursiseura
+  uuid: c5f3a4ce-83da-45f2-a381-de5019cc5778
+  city: Turku
+  state: Southwest Finland
+  country: Finland
+  founded: 1896
+  website: https://www.ttps.fi/
+  coordinates: [60.45, 22.27]
+  address: "Pitkäkarintie 59, 20900 Turku"
+  email: "johtokunta@ttps.fi"
+  focus: [racing, social, youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Uittamon Veneilyseura
+  uuid: d28f5e5e-bcd0-41e6-9e4b-1bf63c62a450
+  city: Turku
+  state: Southwest Finland
+  country: Finland
+  founded: unknown
+  website: https://uvs.fi/
+  coordinates: [60.45, 22.27]
+  focus: [cruising]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Dalsbruks Motor- och Segelklubb
+  uuid: 15f1fd75-bd82-4d45-8371-b1413daf3ef7
+  city: Taalintehdas
+  state: Southwest Finland
+  country: Finland
+  founded: 1952
+  website: https://dmsk.fi/
+  coordinates: [60.02, 22.51]
+  email: "info@dmsk.fi"
+  focus: [racing, cruising]
+  boat-types: [sail, power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Gullkrona Kryssarklubb
+  uuid: c04e7dee-6fbe-4a2d-b285-a9808053b354
+  city: Parainen
+  state: Southwest Finland
+  country: Finland
+  founded: 1954
+  website: https://gk.fi/
+  coordinates: [60.30, 22.30]
+  address: "PB 17, 21601 Pargas"
+  email: "sekreterare@gk.fi"
+  focus: [racing, cruising, social, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Houtskärs Båtklubb
+  uuid: f8500137-53e7-4d1c-8bb4-95ab9b4e0d09
+  city: Houtskari
+  state: Southwest Finland
+  country: Finland
+  founded: unknown
+  website: https://houtskarsbatklubb.com/
+  coordinates: [60.22, 21.37]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Paraisten Venekerho
+  uuid: 0038763b-3878-470a-a4f1-ebdd68633bc4
+  city: Parainen
+  state: Southwest Finland
+  country: Finland
+  founded: 1963
+  website: http://pbk-pvk.fi/
+  coordinates: [60.30, 22.30]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Turun Sekstantti
+  uuid: 91cbe92a-f2f3-4ae2-ba70-daf4842d4fe4
+  city: Turku
+  state: Southwest Finland
+  country: Finland
+  founded: unknown
+  website: https://www.turunsekstantti.fi/
+  coordinates: [60.45, 22.27]
+  email: "info@turunsekstantti.fi"
+  focus: [cruising]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Rantasalmen Pursiseura
+  uuid: ce4ff9e8-b1d5-4d5d-b26b-a7950d9a3558
+  city: Rantasalmi
+  state: South Savo
+  country: Finland
+  founded: unknown
+  website: https://rantasalmenpursiseura.fi/wp/
+  coordinates: [62.06, 28.30]
+  email: "info@rantasalmenpursiseura.fi"
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Porin Navigaatioseura
+  uuid: 26799d3f-c3e4-4a6e-8aa8-0b41bc1030a6
+  city: Pori
+  state: Satakunta
+  country: Finland
+  founded: unknown
+  website: https://www.porinnavigaatioseura.fi/
+  coordinates: [61.49, 21.80]
+  focus: [cruising, instruction]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Pikku Huopalahden Venekerho
+  uuid: 43408518-20c8-4bf1-b449-1a029da6c129
+  city: Helsinki
+  state: Uusimaa
+  country: Finland
+  founded: 1992
+  website: https://phvk.fi/
+  coordinates: [60.17, 24.94]
+  email: "phvk@phvk.fi"
+  focus: [instruction]
+  guest-moorings: "Guest berths can't be freely booked by the public; ask the harbour master."
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Korpo Sjöfarare
+  uuid: 61882746-585c-4286-8514-abd83483a5af
+  city: Korpo
+  state: Southwest Finland
+  country: Finland
+  founded: unknown
+  website: https://korposjofarare.fi/
+  coordinates: [60.16, 21.55]
+  focus: [racing, cruising, youth, social]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Vanajaveden Purjehtijat
+  uuid: 9fda22b9-90e1-438d-b72d-e5c1a0887fae
+  city: Hämeenlinna
+  state: Kanta-Häme
+  country: Finland
+  founded: 1969
+  website: https://vanajavedenpurjehtijat.nettisivu.org/
+  coordinates: [61.00, 24.47]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Rarotonga Sailing Club
+  uuid: ca04a6fb-a07e-4389-b427-dcaaec2aa521
+  city: Muri
+  state: Rarotonga
+  country: Cook Islands
+  founded: 1940
+  website: https://www.rarotongasailingclub.org/
+  coordinates: [-21.26, -159.73]
+  phone: "+682 27 349"
+  email: "sail@rarotongasailingclub.org"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Calpe Rowing Club
+  uuid: db8ed39f-7b8b-4860-bf06-c4cf9fbdf67e
+  city: Gibraltar
+  country: Gibraltar
+  founded: 1876
+  website: http://calperowingclub.com/
+  coordinates: [36.14, -5.35]
+  address: "6 Europort Road, Gibraltar"
+  focus: [racing, youth, social]
+  boat-types: [rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Mediterranean Rowing Club
+  uuid: bd23cf36-6e20-40a9-bbbe-5effae7fee1d
+  city: Gibraltar
+  country: Gibraltar
+  founded: 1899
+  website: https://mrc1899.com/
+  coordinates: [36.14, -5.35]
+  phone: "+350 200 73157"
+  focus: [racing]
+  boat-types: [rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Boating Club San Isidro
+  uuid: c8ecc28c-9210-4780-ad20-6f3c6a10a91c
+  city: Beccar
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://boatingclub.org.ar/
+  coordinates: [-34.46, -58.52]
+  address: "Uriburu 1001, 1643 Beccar"
+  email: "comunicacion@boatingclub.org.ar"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Centro de Graduados del Liceo Naval Militar
+  uuid: 5d7a1ab0-edb5-498b-9360-d6b7bc6688c5
+  city: Buenos Aires
+  state: Buenos Aires
+  country: Argentina
+  founded: 1953
+  website: https://cglnm.com.ar/
+  coordinates: [-34.54, -58.44]
+  address: "Av. Intendente Cantilo 3200 y Udaondo, C1429ABQ Buenos Aires"
+  phone: "+54 11 4701-4903"
+  email: "nautica@cglnm.com.ar"
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club de Pesca y Náutica Las Barrancas
+  uuid: 60cd142a-6722-4dc6-a23e-494ec0fbc234
+  city: Acassuso
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: http://www.cpnlb.org.ar/
+  coordinates: [-34.48, -58.49]
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, paddle]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club de Regatas Chascomús
+  uuid: 55e10741-183d-46aa-86d4-4eda15df746e
+  city: Chascomús
+  state: Buenos Aires
+  country: Argentina
+  founded: 1905
+  website: http://www.crch.com.ar/
+  coordinates: [-35.58, -58.01]
+  address: "Av. Costanera España y Moreno, Chascomús"
+  phone: "+54 2241 518962"
+  email: "info@crch.com.ar"
+  focus: [racing, instruction, social]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club de Regatas Rosario
+  uuid: 7a78be17-5949-401a-beb1-9984cc52899c
+  city: Rosario
+  state: Santa Fe
+  country: Argentina
+  founded: 1917
+  website: https://www.clubderegatasrosario.com.ar/
+  coordinates: [-32.95, -60.64]
+  phone: "+54 341 3581530"
+  email: "info@clubderegatasrosario.com.ar"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy, rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club de Regatas San Nicolás
+  uuid: 407d6dcf-eab4-43fa-9398-82c398c0eb51
+  city: San Nicolás de los Arroyos
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://crsn.com.ar/
+  coordinates: [-33.33, -60.21]
+  address: "Av. Juan Manuel de Rosas 100, San Nicolás de los Arroyos"
+  email: "secretaria@crsn.com.ar"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club de Regatas La Plata
+  uuid: 2e8684fa-cb31-4c3c-b280-db7c2f3d1b86
+  city: Ensenada
+  state: Buenos Aires
+  country: Argentina
+  founded: 1902
+  website: https://www.crlp.com.ar/
+  coordinates: [-34.86, -57.91]
+  email: "secretaria@crlp.com.ar"
+  focus: [racing, instruction]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Mendoza de Regatas
+  uuid: c5f33cae-8e5a-4234-99ff-395a323e3925
+  city: Mendoza
+  state: Mendoza
+  country: Argentina
+  founded: unknown
+  website: https://regatasmendoza.com.ar/
+  coordinates: [-32.89, -68.87]
+  address: "Av. Las Palmeras S/N, Parque Gral. San Martín, Mendoza"
+  phone: "0261 373-0007"
+  email: "socios@regatasmendoza.com.ar"
+  focus: [racing, youth, social]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Azopardo
+  uuid: 13ac06c3-db75-4915-a8db-67bb11ed2d37
+  city: San Isidro
+  state: Buenos Aires
+  country: Argentina
+  founded: 1925
+  website: https://nauticoazopardo.org.ar/
+  coordinates: [-34.47, -58.51]
+  address: "Gaetán Gutiérrez 1149, San Isidro"
+  phone: "+54 11 4747 2377"
+  email: "administracion@nauticoazopardo.org.ar"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Córdoba
+  uuid: b1be1b87-9746-437c-bc89-7be2ce76cb3b
+  city: Villa Carlos Paz
+  state: Córdoba
+  country: Argentina
+  founded: 1932
+  website: https://clubnauticocordoba.com.ar/
+  coordinates: [-31.42, -64.50]
+  email: "secretaria@clubnauticocordoba.com.ar"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat, windsurf]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico General San Martín
+  uuid: 2c6a2c51-c040-404e-b149-a47d6b8dbbba
+  city: San Fernando
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://www.cnsm.org.ar/
+  coordinates: [-34.44, -58.56]
+  email: "cnsm@cnsm.org.ar"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico San Pedro
+  uuid: 026809d2-cabc-45bc-ab22-bdf31cdac1d7
+  city: San Pedro
+  state: Buenos Aires
+  country: Argentina
+  founded: 1907
+  website: https://nauticosanpedro.com.ar/
+  coordinates: [-33.68, -59.67]
+  address: "Av. J. de Garay y Rivadavia, San Pedro"
+  email: "secretaria@nauticosanpedro.com.ar"
+  focus: [youth, social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Sportivo Avellaneda
+  uuid: 1c3d7b1c-d4b3-4df2-a4ba-abb2bfd1dc64
+  city: Rosario
+  state: Santa Fe
+  country: Argentina
+  founded: unknown
+  website: https://cnsa.com.ar/
+  coordinates: [-32.92, -60.67]
+  focus: [instruction, youth, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Villa Constitución
+  uuid: 4b79dc12-f019-4689-b286-de275957cfb5
+  city: Villa Constitución
+  state: Santa Fe
+  country: Argentina
+  founded: 1934
+  website: https://cnvc.com.ar/
+  coordinates: [-33.23, -60.33]
+  address: "Bv. Segui y San Luis, Villa Constitución"
+  email: "secretaria@cnvc.com.ar"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy, windsurf, rowing, paddle]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club San Fernando
+  uuid: 9d5a9bc0-d126-4fdf-91a1-3bd1a05f3d8e
+  city: San Fernando
+  state: Buenos Aires
+  country: Argentina
+  founded: 1923
+  website: https://clubsanfernando.org.ar/
+  coordinates: [-34.44, -58.56]
+  email: "nautica@clubsanfernando.org.ar"
+  focus: [racing, social]
+  boat-types: [rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Universitario de Buenos Aires
+  uuid: aa17a11b-6e1f-49e0-a3d0-29e9ebd0e4b9
+  city: Buenos Aires
+  state: Buenos Aires
+  country: Argentina
+  founded: 1918
+  website: https://www.cuba.org.ar/
+  coordinates: [-34.60, -58.38]
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Yacht Club Santa Fe
+  uuid: efdabe49-a0d3-4a5a-9397-bf83a87b7823
+  city: Santa Fe
+  state: Santa Fe
+  country: Argentina
+  founded: unknown
+  website: http://ycsf.org.ar/web/
+  coordinates: [-31.63, -60.68]
+  address: "Punta Este Puente Oroño, C.C. 112, 3000 Santa Fe"
+  phone: "+54 342 455-4644"
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Andino Villa La Angostura
+  uuid: 691518e5-89c5-460b-8491-ede8207381fd
+  city: Villa La Angostura
+  state: Neuquén
+  country: Argentina
+  founded: 1974
+  website: https://cavla.com.ar/
+  coordinates: [-40.76, -71.65]
+  email: "cavla@cavla.com.ar"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Yacht Club Entrerriano
+  uuid: 66cabe9b-c6a9-4ea5-9bfe-3bc5807f4d53
+  city: Concepción del Uruguay
+  state: Entre Ríos
+  country: Argentina
+  founded: unknown
+  website: https://www.yce.org.ar/
+  coordinates: [-32.48, -58.23]
+  phone: "+54 (03442) 422073"
+  email: "yce@yce.org.ar"
+  focus: [racing, instruction, youth]
+  guest-moorings: "The club offers courtesy berths to visiting boats."
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Necochea
+  uuid: f4ce3a2f-4fb9-48b4-a959-61cd82083047
+  city: Necochea
+  state: Buenos Aires
+  country: Argentina
+  founded: 1935
+  website: https://clubnauticonecochea.com.ar/
+  coordinates: [-38.56, -58.71]
+  address: "Av. Jesuita Cardiel y 42, Necochea"
+  phone: "02262 57-6986"
+  focus: [youth, social]
+  boat-types: [paddle]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Buenos Aires Rowing Club
+  uuid: 0cbb840a-ed2d-482a-b32d-bd434ed420a9
+  city: Tigre
+  state: Buenos Aires
+  country: Argentina
+  founded: 1873
+  website: https://barc.com.ar/
+  coordinates: [-34.42, -58.58]
+  email: "secretaria@barc.com.ar"
+  focus: [racing, instruction, social]
+  boat-types: [rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club de Regatas La Marina
+  uuid: 076c5392-e934-4ac7-9e44-e1462a28cc12
+  city: Tigre
+  state: Buenos Aires
+  country: Argentina
+  founded: 1876
+  website: https://www.crlm.org.ar/
+  coordinates: [-34.42, -58.58]
+  email: "secretaria@clubregataslamarina.org.ar"
+  focus: [racing, instruction, social]
+  boat-types: [rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Yacht Club Olivos
+  uuid: efc31648-e96d-4224-a05f-2ae0b76d33f8
+  city: Olivos
+  state: Buenos Aires
+  country: Argentina
+  founded: 1927
+  website: https://www.facebook.com/yco.olivos
+  coordinates: [-34.51, -58.48]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Ensenada
+  uuid: 4583e443-611e-4dc1-a629-a19c7ce831e0
+  city: Ensenada
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://www.facebook.com/clubnauticoensenada
+  coordinates: [-34.86, -57.91]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Bariloche
+  uuid: 630ab681-02cd-4f4f-b2d5-9dde326d7cf6
+  city: San Carlos de Bariloche
+  state: Río Negro
+  country: Argentina
+  founded: unknown
+  website: https://www.facebook.com/clubnauticobari
+  coordinates: [-41.13, -71.31]
+  boat-types: [sail, power]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Paraná
+  uuid: 565517f1-10a2-43a8-863a-300a6310f095
+  city: Paraná
+  state: Entre Ríos
+  country: Argentina
+  founded: unknown
+  website: https://www.facebook.com/clubnauticoparana
+  coordinates: [-31.73, -60.53]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Zárate
+  uuid: c6d75137-9af5-41ff-a975-38260ba31f5d
+  city: Zárate
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://www.facebook.com/clubnauticozarate
+  coordinates: [-34.10, -59.02]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Buchardo
+  uuid: 2f761d65-fc60-444c-b981-3a75256cecd3
+  city: San Isidro
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://www.facebook.com/ClubNauticoBuchardo/
+  coordinates: [-34.47, -58.51]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Atlántico Sud
+  uuid: 46e6b683-9681-4b53-b159-656987a0e225
+  city: Puerto Madryn
+  state: Chubut
+  country: Argentina
+  founded: unknown
+  website: https://www.facebook.com/clubnauticoatlanticosud
+  coordinates: [-42.77, -65.04]
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Junín
+  uuid: 8f264963-fc54-47fa-b050-ddaa42d86800
+  city: Junín
+  state: Buenos Aires
+  country: Argentina
+  founded: unknown
+  website: https://www.facebook.com/Clubnauticojunin/
+  coordinates: [-34.59, -60.95]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Club Náutico Santiago del Estero
+  uuid: 35ada994-f31d-458e-b7d3-431044eb0b43
+  city: Santiago del Estero
+  state: Santiago del Estero
+  country: Argentina
+  founded: unknown
+  website: https://www.facebook.com/clubnauticosantiago.delestero
+  coordinates: [-27.79, -64.26]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Ogden Pineview Yacht Club
+  uuid: 03ad7a77-3dfd-40b2-a5cb-66141a1e02f9
+  city: Eden
+  state: Utah
+  country: USA
+  founded: 1936
+  website: https://ogdenpineviewyachtclub.com/
+  coordinates: [41.30, -111.83]
+  address: "990 N. Hwy 158, Eden, UT 84310"
+  email: "info@ogdenpineviewyachtclub.com"
+  focus: [social]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Timpanogos Yacht Club
+  uuid: d6631f20-9893-4c74-9754-f55b360af2ca
+  city: Vineyard
+  state: Utah
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/people/Timpanogos-Yacht-Club/100063778650864/
+  coordinates: [40.30, -111.75]
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Sand Hollow Yacht Club
+  uuid: 2b2ff7ad-e721-4c55-b273-8b8ce6b8a485
+  city: Hurricane
+  state: Utah
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/hobiefleet941
+  coordinates: [37.18, -113.29]
+  focus: [racing]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Great Salt Lake Rowing
+  uuid: 058f00e4-ba3d-4639-bf99-63bc630ce1f2
+  city: Magna
+  state: Utah
+  country: USA
+  founded: unknown
+  website: http://www.gslr.org/
+  coordinates: [40.71, -112.10]
+  email: "gslrorg@gmail.com"
+  focus: [instruction, social]
+  boat-types: [rowing]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Punta Gorda Sailing Club
+  uuid: cce2450b-5e0e-4241-b21c-919cffeaccbc
+  city: Punta Gorda
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://www.pgscweb.com/
+  coordinates: [26.93, -82.05]
+  email: "pgsailingclub@gmail.com"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Sailing Singles of South Florida
+  uuid: 5df365b6-3281-48fa-a59d-7586042b05e0
+  city: Fort Lauderdale
+  state: Florida
+  country: USA
+  founded: 1988
+  website: https://sailingsinglesofsouthflorida.wildapricot.org/
+  coordinates: [26.12, -80.14]
+  address: "P.O. Box 4532, Fort Lauderdale, FL 33338"
+  focus: [cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Luffing Lassies
+  uuid: 0806af58-cc9e-44d3-9deb-27889dcb2d4c
+  city: Sarasota
+  state: Florida
+  country: USA
+  founded: 1972
+  website: https://www.luffinglassies.org/
+  coordinates: [27.34, -82.57]
+  address: "1717 Ken Thompson Pkwy, Sarasota, FL 34236"
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-25
+  last-validated: 2026-12-25
+- club:
+  name: Halifax Rowing Association
+  uuid: ceccb2a3-be6d-4bb4-b0a8-bd0bf3f706d5
+  city: Daytona Beach
+  state: Florida
+  country: USA
+  founded: unknown
+  website: https://halifaxrowing.org/
+  coordinates: [29.21, -81.02]
+  address: "201 Jackie Robinson Parkway, Daytona Beach, FL 32115"
+  email: "info@halifaxrowing.org"
+  ownership: non-profit
+  focus: [instruction, youth]
+  boat-types: [rowing]
   last-update: 2026-12-25
   last-validated: 2026-12-25
