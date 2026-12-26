@@ -16144,8 +16144,10 @@
   phone: "(209) 946-9259"
   ownership: non-profit
   focus: [cruising, social]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: stockton_yc.png
+  description: White pennant with a blue border and a red ship's wheel.
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Stoke Gabriel Boating Association
   uuid: c629ff7e-f763-4fff-8565-151131dce47b
