@@ -9232,8 +9232,10 @@
   ownership: non-profit
   focus: [racing, instruction, social]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: crooked_lake_yc.png
+  description: Blue diamond across the full length, with a blue letter C on white above and a blue letter L on yellow below.
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Cruising Club of America
   uuid: 4796e814-121c-4181-953d-27f7689f97e9
@@ -11269,8 +11271,10 @@
   focus: [cruising]
   guest-moorings: "Vacant slips used for transient moorage; daily visitor moorage at Float 2."
   boat-types: [power]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: ketchikan_yc.png
+  description: White at the hoist with a green bird holding an umbrella in the rain, and a red letter K and red fly on navy.
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Ketewomoke Yacht Club
   uuid: 393e4a38-da4c-4ee5-b859-438d20151f14
@@ -27909,8 +27913,10 @@
   website: https://clubenaval.co.mz/
   coordinates: [-25.97, 32.57]
   phone: "+258 84 303 4887"
-  last-update: 2026-11-07
-  last-validated: 2026-11-07
+  burgee: clube_naval_maputo.png
+  description: White pennant with a red cross, and red crossed anchors in the upper hoist.
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Lagos Yacht Club
   uuid: 2e987f60-8787-4ebb-93bf-62b6ff2de018
@@ -28643,8 +28649,10 @@
   coordinates: [30.67, -81.46]
   phone: "(904) 261-4773"
   email: "admin@oysterbayyachtclub.com"
-  last-update: 2026-11-09
-  last-validated: 2026-11-08
+  burgee: oyster_bay_yc_fernandina.png
+  description: Blue at the hoist and green at the fly, with a white oval and blue and green waves.
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Tarpon Springs Yacht Club
   uuid: b19653c0-1f06-4f29-807b-73c485a385f4
@@ -34633,13 +34641,13 @@
   state: Alaska
   country: USA
   founded: 1967
-  website: http://www.alaskasailingclub.com/
+  website: https://aksailingclub.org/
   coordinates: [61.52, -149.96]
   address: "PO Box 92554, Anchorage, AK 99509"
   focus: [racing, instruction]
   boat-types: [sail, dinghy, keelboat]
-  last-update: 2026-11-25
-  last-validated: 2026-11-25
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Malmö Segelsällskap
   uuid: c605b6d2-b87c-4c8a-a090-588e3c7bf8f3
@@ -43033,8 +43041,10 @@
   phone: "+81.138.22.4895"
   focus: [racing, instruction]
   boat-types: [sail]
-  last-update: 2026-12-21
-  last-validated: 2026-12-21
+  burgee: south_hokkaido_orc.png
+  description: Blue pennant with a white cross, and the blue letters S.H.O.R.C on the horizontal arm.
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Apapa Boat Club
   uuid: b030a9c6-a4a7-43b1-be74-728ff504e263
@@ -48110,12 +48120,12 @@
   state: South Savo
   country: Finland
   founded: 1984
-  website: http://sulkavanpursiseura.blogspot.com/
+  website: https://www.sulkavanpursiseura.fi/
   coordinates: [61.79, 28.37]
   focus: [racing, cruising, social]
   boat-types: [sail, rowing]
-  last-update: 2026-12-25
-  last-validated: 2026-12-25
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Vuoksen Veneseura
   uuid: 89262c25-1999-48b6-a117-6f75a90adb46
@@ -50096,5 +50106,589 @@
   coordinates: [44.48, -73.21]
   focus: [racing, instruction]
   boat-types: [paddle]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Alameda Yacht Club
+  uuid: 303d155c-417e-4b1d-8e8b-5203c643cc2f
+  city: Alameda
+  state: California
+  country: USA
+  founded: 1985
+  website: https://www.alameda-yacht-club.org/
+  coordinates: [37.77, -122.25]
+  address: "1535 Clement Avenue, Alameda, CA 94501"
+  email: "alamedayachtclub@comcast.net"
+  focus: [racing, cruising, social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Balboa Island Yacht Club
+  uuid: f71b5bf2-5721-4acd-9058-5867170c1f8e
+  city: Newport Beach
+  state: California
+  country: USA
+  founded: 1922
+  website: https://www.biyc100thanniversary.com/
+  coordinates: [33.61, -117.89]
+  focus: [youth, racing]
+  type: [junior]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Bay Area Association of Disabled Sailors
+  uuid: 4ac6c071-9a94-4201-9d94-6748aa0de208
+  city: San Francisco
+  state: California
+  country: USA
+  founded: 1991
+  website: https://www.baads.org/
+  coordinates: [37.78, -122.39]
+  address: "Pier 40, The Embarcadero, San Francisco, CA 94107"
+  phone: "(415) 281-0212"
+  ownership: non-profit
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Bel Marin Keys Yacht Club
+  uuid: 80dafb2d-8878-4227-9be5-c5bfe8afe051
+  city: Novato
+  state: California
+  country: USA
+  founded: 1966
+  website: https://www.bmkyc.org/
+  coordinates: [38.08, -122.52]
+  focus: [social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Benicia Yacht Club
+  uuid: 1caa0174-6ba4-4061-9fb4-1ad15a48e9a1
+  city: Benicia
+  state: California
+  country: USA
+  founded: 1977
+  website: https://beniciayachtclub.org/
+  coordinates: [38.05, -122.16]
+  address: "400 East 2nd Street, Benicia, CA 94510"
+  phone: "(707) 746-0739"
+  focus: [racing, social, youth]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Bridge Marina Yacht Club
+  uuid: 0ac81b13-c824-4b7c-a0a3-fedacec39568
+  city: Antioch
+  state: California
+  country: USA
+  founded: 1953
+  website: http://www.bridgemarinayachtclub.com/
+  coordinates: [38.02, -121.75]
+  address: "20 Fleming Lane, Antioch, CA 94509"
+  phone: "(925) 706-1187"
+  focus: [cruising, social]
+  guest-moorings: "Guests may use the 76-foot guest dock, which has 30-amp power."
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Buccaneer Yacht Club
+  uuid: ffd24ef2-2398-42bf-8e19-5a590fc2e2a6
+  city: San Pedro
+  state: California
+  country: USA
+  founded: 1952
+  website: https://www.buccaneeryachtclub.com/
+  coordinates: [33.74, -118.28]
+  address: "PO Box 76, San Pedro, CA 90733"
+  email: "thebucyc@gmail.com"
+  focus: [racing, cruising, social]
+  boat-types: [sail, power]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Caliente Isle Yacht Club
+  uuid: 9d823fa3-6b5c-436b-98a3-bb018928fa45
+  state: California
+  country: USA
+  founded: 1967
+  website: https://ciyc1.weebly.com/
+  focus: [cruising, social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: California Carver Club
+  uuid: a3f0a79f-4eac-417b-bb1b-cef89b5daed5
+  state: California
+  country: USA
+  founded: 1987
+  website: https://californiacarverclub.org/home-page
+  focus: [cruising, social]
+  type: [paper]
+  boat-types: [power]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Canyon Lake Yacht Club
+  uuid: 23843250-9396-4958-9dee-1df9238f3f63
+  city: Canyon Lake
+  state: California
+  country: USA
+  founded: 1990
+  website: https://www.canyonlakeyachtclub.org/
+  coordinates: [33.69, -117.27]
+  email: "info@canyonlakeyachtclub.org"
+  focus: [social]
+  boat-types: [power, pontoon]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Delta Marina Yacht Club
+  uuid: 85639148-6bf5-4f5a-b7be-c7846fa1d652
+  city: Rio Vista
+  state: California
+  country: USA
+  founded: unknown
+  website: https://deltamarinayachtclub.blogspot.com/
+  coordinates: [38.16, -121.69]
+  address: "PO Box 75, Rio Vista, CA 94571"
+  focus: [cruising, social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Delta Sport Boats Yacht Club
+  uuid: 8c4c97f7-d96d-49b6-805e-61b0080a6681
+  city: Discovery Bay
+  state: California
+  country: USA
+  founded: unknown
+  website: https://dsbyc.net/html/index.php
+  coordinates: [37.91, -121.60]
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Delta Yacht Club
+  uuid: c9db6284-9380-4da1-a977-6869db44fe0c
+  city: Stockton
+  state: California
+  country: USA
+  founded: unknown
+  website: https://deltayachtclub.org/
+  coordinates: [37.96, -121.29]
+  address: "1029 N. Country Club Blvd, Stockton, CA 95204"
+  phone: "(209) 463-6063"
+  email: "secretary@deltayachtclub.org"
+  focus: [cruising, social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Diablo Yacht Club
+  uuid: 22e7164d-5759-4b7a-a987-ef73361dcb9e
+  state: California
+  country: USA
+  founded: 1961
+  website: https://diabloyc.clubexpress.com/
+  focus: [cruising, social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Discovery Bay Yacht Club
+  uuid: eaccd2cd-a115-4328-8ad6-7d8060981fa3
+  city: Discovery Bay
+  state: California
+  country: USA
+  founded: unknown
+  website: https://dbyc.com/
+  coordinates: [37.91, -121.60]
+  address: "5871 Marina Blvd, Discovery Bay, CA 94505"
+  phone: "(925) 634-1210"
+  email: "membership@dbyc.com"
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Dixon Boat Club
+  uuid: 7554531e-13ab-46f8-93c2-e082ce0368a7
+  city: Dixon
+  state: California
+  country: USA
+  founded: 1949
+  website: https://dixonboatclub.org/
+  coordinates: [38.45, -121.82]
+  focus: [social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Dos Rios Yacht Club
+  uuid: 048c8eb6-9cab-4358-a6fc-7bfdda69cbd5
+  state: California
+  country: USA
+  founded: 1961
+  website: https://www.dosriosyc.com/
+  ownership: non-profit
+  focus: [cruising, social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Ebony Boat Club
+  uuid: aaccfe6b-61f7-4c5c-a6e5-feff40bfaa47
+  city: Stockton
+  state: California
+  country: USA
+  founded: 1987
+  website: https://ebonyboatclub1987.com/
+  coordinates: [37.96, -121.29]
+  address: "705 W Weber, Stockton, CA 95201"
+  email: "ebc@ebonyboatclub1987.com"
+  focus: [social, youth]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Fremont Sailing Club
+  uuid: 96b8025d-f492-4537-8517-bb22500b130a
+  city: Fremont
+  state: California
+  country: USA
+  founded: 1968
+  website: https://www.fremontsailingclub.org/
+  coordinates: [37.55, -121.99]
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Gold Country Yacht Club
+  uuid: 5fb9bf9f-479b-4da4-ad33-1072502da4c7
+  city: Nevada City
+  state: California
+  country: USA
+  founded: 1983
+  website: https://www.gcyc.net/
+  coordinates: [39.26, -121.02]
+  address: "PO Box 813, Grass Valley, CA 95945"
+  email: "membership@gcyc.net"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Lake Washington Sailing Club
+  uuid: 7209ae5e-e46c-4119-a78e-a7ac7d8e93ac
+  city: West Sacramento
+  state: California
+  country: USA
+  founded: 1934
+  website: https://www.lwsailing.org/
+  coordinates: [38.56, -121.55]
+  focus: [racing]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Marina West Yacht Club
+  uuid: 8b50ccca-ff76-4ebb-bd33-cf76dd6d1ab1
+  city: Isleton
+  state: California
+  country: USA
+  founded: 1979
+  website: https://www.marinawestyachtclub.com/
+  coordinates: [38.16, -121.61]
+  address: "100 Oxbow Marina Drive #C, Isleton, CA 95641"
+  email: "marinawestyachtclub@icloud.com"
+  focus: [social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Master Mariners Benevolent Association
+  uuid: b088e75d-d8ab-4ec5-9359-4429aba4609d
+  city: Richmond
+  state: California
+  country: USA
+  founded: 1867
+  website: https://www.sfmastermariners.org/
+  coordinates: [37.94, -122.35]
+  address: "PO Box 70640, Richmond, CA 94807"
+  email: "info@sfmastermariners.org"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Napa Valley Yacht Club
+  uuid: 62d60a0a-37c7-45fa-b60d-a802f9cc9699
+  city: Napa
+  state: California
+  country: USA
+  founded: unknown
+  website: https://www.nvyc.org/
+  coordinates: [38.30, -122.29]
+  address: "100 Riverside Drive, Napa, CA 94559"
+  phone: "(707) 252-3342"
+  email: "info@nvyc.org"
+  vhf: "72"
+  focus: [cruising, social]
+  guest-moorings: "Visiting boats can reserve guest docking in downtown Napa through Dockwa."
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Oyster Point Yacht Club
+  uuid: 1c2d71ce-a05a-4ff8-9a1d-f68af3dba16f
+  city: South San Francisco
+  state: California
+  country: USA
+  founded: 1965
+  website: https://opyc.com/
+  coordinates: [37.66, -122.38]
+  address: "911 Marina Blvd, South San Francisco, CA 94080"
+  phone: "(650) 873-5166"
+  email: "OPYCinfo@opyc.com"
+  ownership: non-profit
+  focus: [cruising, social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Pacific Singlehanded Sailing Association
+  uuid: 1ae8ba5a-bf02-4fbb-a5c2-e903d82f2ef5
+  city: Marina del Rey
+  state: California
+  country: USA
+  founded: 1980
+  website: https://www.pssala.com/
+  coordinates: [33.98, -118.45]
+  email: "pssaofficers@gmail.com"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Pittsburg Yacht Club
+  uuid: ccb89352-42e9-4274-ba97-e5d044a25ff8
+  city: Pittsburg
+  state: California
+  country: USA
+  founded: unknown
+  website: https://www.pittsburgyc.com/
+  coordinates: [38.039, -121.886]
+  focus: [social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Potter Yachters
+  uuid: c66470f8-99b9-42b3-9c2b-90913dc3ce9d
+  state: California
+  country: USA
+  founded: 1978
+  website: https://www.potter-yachters.org/
+  email: "website@potter-yachters.org"
+  focus: [cruising]
+  boat-types: [sail]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Sacramento Bayliner Club
+  uuid: 7cfbe35b-2a92-4c87-9641-5907dc179a20
+  city: Sacramento
+  state: California
+  country: USA
+  founded: about 1978
+  website: https://www.sacramentobaylinerclub.org/
+  coordinates: [38.58, -121.49]
+  focus: [cruising, social]
+  boat-types: [power]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Sacramento Yacht Club
+  uuid: 1cba130e-5c7f-4e47-92e7-67a384fa8435
+  city: West Sacramento
+  state: California
+  country: USA
+  founded: 1929
+  website: https://www.sacyc.com/
+  coordinates: [38.56, -121.52]
+  address: "3365 Chicory Loop, West Sacramento, CA 95691"
+  phone: "(916) 371-5058"
+  email: "sacyachtclub@gmail.com"
+  focus: [cruising, social]
+  boat-types: [power, sail]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: San Francisco Bay Area Multihull Association
+  uuid: b086a8c9-cd37-45ff-b5df-727264b64906
+  state: California
+  country: USA
+  founded: unknown
+  website: https://sfbama.org/
+  email: "info@sfbama.org"
+  focus: [racing, cruising]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: San Joaquin Yacht Club
+  uuid: 080133a6-fe76-41dd-a127-d522b87bbba4
+  city: Bethel Island
+  state: California
+  country: USA
+  founded: 1948
+  website: https://sjyc.org/
+  coordinates: [38.02, -121.64]
+  address: "550 Riverview Place, Bethel Island, CA 94511"
+  phone: "(925) 684-9985"
+  focus: [social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: San Jose Sailing Club
+  uuid: 37179ae6-07b0-4195-a13e-2cd6088564be
+  city: San Jose
+  state: California
+  country: USA
+  founded: 1958
+  website: https://sanjosesailingclub.com/
+  coordinates: [37.34, -121.89]
+  address: "PO Box 5631, San Jose, CA 95150"
+  email: "sanjosesailingclub@gmail.com"
+  focus: [cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Sausalito Cruising Club
+  uuid: b75f0dd6-6329-4dfc-8dcc-a764e14c8538
+  city: Sausalito
+  state: California
+  country: USA
+  founded: unknown
+  website: https://www.sausalitocruisingclub.org/
+  coordinates: [37.86, -122.49]
+  address: "1610 Bridgeway, Sausalito, CA 94965"
+  email: "info@sausalitocruisingclub.org"
+  focus: [social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Sea Ray Boat Club of Northern California
+  uuid: 7b63240a-9561-4544-a323-7b4c95e5b6e3
+  state: California
+  country: USA
+  founded: unknown
+  website: https://www.srbcnc.org/
+  focus: [cruising, social]
+  boat-types: [power]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Solano Yacht Club
+  uuid: df84b1c3-41c3-4a89-82cb-59835f066f54
+  city: Suisun City
+  state: California
+  country: USA
+  founded: 1954
+  website: https://www.solanoyacht.club/
+  coordinates: [38.24, -122.04]
+  address: "703 Civic Center Drive, Suisun City, CA 94585"
+  phone: "(707) 429-0284"
+  focus: [cruising, social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Sportsmen Yacht Club
+  uuid: 56bd3471-f6c5-47e0-8f64-8ddf5bb2bb49
+  city: Antioch
+  state: California
+  country: USA
+  founded: 1931
+  website: https://sportsmenyc.org/
+  coordinates: [38.01, -121.76]
+  address: "3301 Wilbur Avenue, Antioch, CA 94509"
+  phone: "(925) 753-1444"
+  email: "webmaster@sportsmenyc.org"
+  focus: [social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Village West Yacht Club
+  uuid: 4592ade2-0a62-4747-aa35-f42fd0f755e2
+  city: Stockton
+  state: California
+  country: USA
+  founded: 1987
+  website: https://www.vwyc.com/
+  coordinates: [38.01, -121.37]
+  address: "6633 Embarcadero Drive, Stockton, CA 95219"
+  phone: "(209) 478-8992"
+  email: "villagewyc@gmail.com"
+  focus: [cruising, social]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Women's Sailing Association of Orange County
+  uuid: d81ae3f6-a4f3-495f-ba81-0ae0bd47f796
+  city: Costa Mesa
+  state: California
+  country: USA
+  founded: unknown
+  website: https://wsaoc.org/
+  coordinates: [33.64, -117.92]
+  address: "PO Box 11041, Costa Mesa, CA 92627"
+  email: "info@wsaoc.org"
+  focus: [instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Women's Sailing Association of Santa Monica Bay
+  uuid: 30a08021-5c30-4b53-9979-8b2729559773
+  state: California
+  country: USA
+  founded: unknown
+  website: https://wsasmb.org/
+  ownership: non-profit
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Kansas Sailing Association
+  uuid: 479456c5-d045-4dcc-a8f5-85c9524daaa9
+  city: Lawrence
+  state: Kansas
+  country: USA
+  founded: unknown
+  website: https://kansassailing.weebly.com/
+  coordinates: [38.92, -95.35]
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Susui Village Yacht Club
+  uuid: 60a7d835-3c0b-4d6f-a4c5-f48bbc29c4d4
+  city: Susui
+  state: Eastern
+  country: Fiji
+  founded: unknown
+  website: https://www.facebook.com/p/Susui-Village-Yacht-Club-Vanua-Balavu-Fiji-61561232398014/
+  coordinates: [-17.36, -178.95]
+  focus: [cruising]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Godthåb Bådeforening
+  uuid: 07bc8884-901a-4baf-9eea-d84f1062a282
+  city: Nuuk
+  state: Sermersooq
+  country: Greenland
+  founded: unknown
+  website: https://ghb.gl/
+  coordinates: [64.18, -51.72]
+  address: "Iggiaanut 4, 3900 Nuuk"
+  phone: "+299 32 68 80"
+  email: "ghb@ghb.gl"
+  guest-moorings: "Guest berths for visiting leisure boats when space allows, by arrangement with the harbor master, at 250 DKK a day."
   last-update: 2026-12-26
   last-validated: 2026-12-26
