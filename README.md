@@ -23,7 +23,7 @@ The clublist.yml file contains a list of yachting and boating clubs, with the 
 * Email (the club's published general or office contact address, omitted if not found or if it looks like an individual's)
 * VHF (the marine radio channel the club publishes for reaching its office, launch, dock or marina, as a quoted string such as "68"; omitted if not found)
 * Guest-moorings (a short summary of what the club's website says about guest or transient moorings, slips or docks for members of other clubs or the public, including when it says there are none; omitted if the site doesn't say. Check with the club before relying on it, since fees and availability change)
-* Ownership (`member-owned`, `non-equity`, `for-profit`, `non-profit` or `institutional`, only when the club's name or website says so)
+* Ownership (`member-owned`, `non-equity`, `for-profit`, `non-profit` or `institutional`, only when the club's name or website says so, or, for `non-profit` US clubs, when IRS records on [ProPublica's Nonprofit Explorer](https://projects.propublica.org/nonprofits/) confirm it)
 * Focus (any of `racing`, `cruising`, `instruction`, `social`, `youth`, inferred from how often the club's website mentions each, so treat it as approximate)
 * Type (any of `corinthian`, `paper`, `sailing-school`, `junior`, `collegiate`, `military`, only when the club's name or website says so)
 * Boat-types (any of `sail`, `power`, `pontoon`, `dinghy`, `keelboat`, `multihull`, `windsurf`, `rowing`, `paddle`, inferred from what the club's website mentions, so treat it as approximate; `pontoon` means pontoon boats, not docks)
