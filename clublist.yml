@@ -30673,8 +30673,10 @@
   website: https://www.moss-seilforening.no/
   coordinates: [59.43, 10.66]
   email: "post@moss-seilforening.no"
-  last-update: 2026-11-11
-  last-validated: 2026-11-11
+  burgee: moss_seilforening.png
+  description: Pennant divided horizontally, navy with a white zigzag mountain line over white with a navy wave.
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Sandefjord Seilforening
   uuid: 513c4a21-262f-42df-a38b-a57346c04da7
@@ -41186,8 +41188,10 @@
   address: "Havnen 9, 9300 Sæby"
   focus: [racing, cruising]
   boat-types: [sail]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: saeby_sejlklub.png
+  description: White pennant outlined in red, with a red shield at the hoist.
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Hals Bådelaug
   uuid: 7d268d0f-c6e5-446b-bcd5-f16f0c41d497
@@ -41445,8 +41449,10 @@
   coordinates: [57.49, 10.50]
   focus: [racing, cruising, instruction, youth]
   boat-types: [sail]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: strandby_sejlklub.png
+  description: White pennant with a blue star at the hoist.
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Bogense Sejlklub
   uuid: 8fdb8be0-d8be-4837-b1e3-ddb095cc8876
@@ -46074,8 +46080,10 @@
   email: "info@scpf.ch"
   focus: [racing, youth]
   boat-types: [sail]
-  last-update: 2026-12-24
-  last-validated: 2026-12-24
+  burgee: sc_pfaeffikon_sz.png
+  description: Blue pennant with a yellow cross edged in red.
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
 - club:
   name: Segelclub Schloss Greifensee
   uuid: a6435be9-f86b-4cac-a952-c261e7287317
@@ -49980,3 +49988,113 @@
   boat-types: [rowing]
   last-update: 2026-12-25
   last-validated: 2026-12-25
+- club:
+  name: Watauga Lake Sailing Club
+  uuid: 807472d6-88ab-401e-be69-ee8c849f8ebe
+  city: Hampton
+  state: Tennessee
+  country: USA
+  founded: unknown
+  website: https://wataugalakesailingclub.com/
+  coordinates: [36.28, -82.17]
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Pickwick Sailing and Cruising Association
+  uuid: e2dcd6a8-7a16-429c-bd04-a2faa57ad543
+  state: Tennessee
+  country: USA
+  founded: unknown
+  website: http://pickwicksailing.com/
+  focus: [racing, cruising, social]
+  boat-types: [sail, power]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Lookout Rowing Club
+  uuid: f5af1574-7ba2-49ed-8d91-1c6a0998a155
+  city: Chattanooga
+  state: Tennessee
+  country: USA
+  founded: 1974
+  website: https://lookoutrowingclub.sportngin.com/
+  coordinates: [35.05, -85.31]
+  address: "1001 Riverside Drive, Chattanooga, TN"
+  ownership: non-profit
+  focus: [instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Oak Ridge Rowing Association
+  uuid: 4b34fa8a-0562-434f-a275-8ebd048c21f5
+  city: Oak Ridge
+  state: Tennessee
+  country: USA
+  founded: 1978
+  website: https://orra.org/
+  coordinates: [36.01, -84.27]
+  address: "697 Melton Lake Drive, Oak Ridge, TN 37830"
+  phone: "865-482-6538"
+  email: "info@orra.org"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Nashville Rowing Club
+  uuid: 16b8de58-c3c7-4476-bde0-7afc6c7d679c
+  city: Nashville
+  state: Tennessee
+  country: USA
+  founded: 1985
+  website: https://nashvillerowing.squarespace.com/
+  coordinates: [36.16, -86.78]
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Palmetto Rowing Club
+  uuid: 43afd0e9-acf3-4a27-8d1b-6bd47ec3d3b7
+  city: Hilton Head Island
+  state: South Carolina
+  country: USA
+  founded: 1987
+  website: https://www.palmettorowingclub.com/
+  coordinates: [32.22, -80.75]
+  address: "101 Marshland Road, Hilton Head Island, SC 29926"
+  email: "palmettorowing88@gmail.com"
+  focus: [instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Green Mountain Rowing
+  uuid: 3a719e7d-0339-4f62-9e66-023d1a027aa8
+  city: Milton
+  state: Vermont
+  country: USA
+  founded: 2001
+  website: https://sites.google.com/site/greenmountainrowing
+  coordinates: [44.64, -73.11]
+  address: "PO Box 39, Grand Isle, VT 05458"
+  boat-types: [rowing]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26
+- club:
+  name: Malia Racing
+  uuid: bb41e267-f3be-4eb8-8f0c-dc1577066c33
+  city: Burlington
+  state: Vermont
+  country: USA
+  founded: unknown
+  website: https://www.maliaracing.com/
+  coordinates: [44.48, -73.21]
+  focus: [racing, instruction]
+  boat-types: [paddle]
+  last-update: 2026-12-26
+  last-validated: 2026-12-26

@@ -90,6 +90,7 @@ Bequia Sailing Club	club's Facebook page unavailable; only the Bequia Easter Reg
 Bequia Youth Sailors	site unreachable	bequiayouthsailors.org
 Bewl Valley Sailing Club	site unreachable	bewl-valley-sc.org.uk
 Bewley Sailing	not a club (school, charter or business)	www.seabc.com
+Big Mama Yacht Club	not a club (school, charter or business)	
 Big Water Sailing Club	site unreachable	bigwatersailingclub.org
 Birch Bay Village Yacht Club	site unreachable	bbvyc.org
 Biscayne Bay Sailing Academy	not a club (school, charter or business)	www.sailventuresinc.com
@@ -99,6 +100,7 @@ Black Hills Sailing Association (BHSA)	site unreachable	blackhillssailing.com
 Black Rock Sailing School	not a club (school, charter or business)	www.BlackRockSailingSchool.com
 Blown Away Sailing	not a club (school, charter or business)	www.sailingblownaway.com
 Blue Marsh Sailing Association	site parked, hijacked or broken	bluemarshsailing.org
+Blue Nile Sailing Club	searched, no website found	
 Blue Pacific Yachting	not a club (school, charter or business)	www.bluepacificboating.com
 Blue Water Sailing School	not a club (school, charter or business)	www.bwss.com
 Bocas Yacht Club & Marina	not a club (school, charter or business)	
@@ -173,6 +175,7 @@ City Yacht Club – Riga	site unreachable	andrejsala.lv
 Clear Lake Sailing Club	site unreachable	clearlakesailingclub.org
 Cleveland Sailing Association	site unreachable	clevsail.com
 Club AFASyN	site unreachable	afasyn.com.ar
+Club Camurí Grande	beach club; site does not mention boats	camurigrande.com
 Club Cienfuegos	no official site found	
 Club Crabtowne	site unreachable	clubcrabtowne.org
 Club de Deportes Náuticos de Arica	searched, no website found	
@@ -547,6 +550,7 @@ Lake Washington Club (Madison Lake, MN)	not a boating club (lakeside social club
 Lake West Yacht Club (Lake Biwa, Japan)	not a club (school, charter or business)	lakewest.jp
 Lake Wissota Yacht Club	searched, no website found	
 Lakr Champlain Community Center	not a club (school, charter or business)	communitysailingcenter.org
+Lamen Bay Yacht Club	searched, no website found	
 Land's End Sailing School	not a club (school, charter or business)	www.landsend.bc.ca
 Landmark Yacht Club	site unreachable	landmarkyc.com
 Lanier Sailing Academy	not a club (school, charter or business)	laniersail.com
@@ -698,6 +702,7 @@ Northern Neck Sailing Association	site parked, hijacked or broken	nnsa-sailing.c
 Northern Virginia Sailing School	not a club (school, charter or business)	www.sailwoodbridge.com
 NorthWest Sailing Association	site unreachable	nwsail.org
 Nottingham Sailing Club	site unreachable	homepages.rya-online.net
+Nuku'alofa Outrigger Canoe Club	searched, no website found	
 Nur Shrine Yacht Club	no website listed	
 Nysted Sejlklub	site parked, hijacked or broken	hjem.wanadoo.dk
 Nådendal Segelklubb	site parked, hijacked or broken	nskry.com
@@ -753,14 +758,13 @@ Peterhead Sailing Club	site unreachable	peterheadsailingclub.org
 Philadelphia Sailing Club	site unreachable	webcom.com
 Philippine Home Boatbuilders Yacht Club	site parked, hijacked or broken	www.pinoyboats.org
 Piarista Vitorlázó Egyesület (Balatonberény, Hungary)	not a club (school, charter or business)	vitorlazas.piarista.hu
-Pickwick Sailing and Cruising Association	site parked, hijacked or broken	pickwicksailing.com
 Pictou Yacht Club	site unreachable	pictouyachtclub.ca
 Pinda Nautica Yacht Club	site unreachable	pindaiateclube.org.br
 Pinedale Boat Club (Pinedale, WY)	club inactive since 2018; regatta now run by Pinedale Lions Club	pinedaleonline.com
 Pineview Yacht Club	searched, no website found	
 Placencia Yacht Club (Belize)	not a club (school, charter or business)	placencia-yacht-club.com
 Planet Hope (PHLAS Sailing)	not a club (school, charter or business)	www.planet-hope.org
-Playa Grande Yachting Club	searched, no website found	
+Playa Grande Yachting Club	site parked, hijacked or broken	playagrande.com.ve
 Pleasant Harbour Yacht Club	site unreachable	pleasantharboryc.net
 Point Lookout Yacht Club	no website listed	
 Point Saint George Yacht Club	no website listed	
@@ -866,6 +870,7 @@ Royal Melbourne Yacht Squadron	site unreachable	rmys.com.au
 Royal Naval Club and Royal Albert Yacht Club	site unreachable	rnc-rayc.co.uk
 Royal New Zealand Yacht Squadron	site unreachable	rnzys.org
 Royal Romanian Yacht Club	site parked, hijacked or broken	ycrr.ro
+Royal Savage Yacht Club	already listed as Diamond Island Yacht Club	
 Royal Suva Yacht Club	Facebook page age-gated, no own website (only a page on fijimarinas.com)	facebook.com
 Royal Thai Navy Sailing Club	site unreachable	rtnsc.com
 Royal Varuna Yacht Club	site parked, hijacked or broken	royal-varuna-yacht-club.com
@@ -918,6 +923,7 @@ Sara Bay Sailing School & Charters	not a club (school, charter or business)	www.
 Savusavu Yacht Club	searched, no website found	
 Schooner Radio Control Group	not a club (school, charter or business)	www.spanglefish.com/schoonerrcgroup
 Sea Country Yacht Club	site unreachable	www.seacountryyc.org
+Sea Island Yacht Club	searched, no website found	
 Sea Safaris Sailing School	not a club (school, charter or business)	www.seasafarissailingschool.com
 Seaford Harbor Yacht Club	no website listed	
 Seaford Harbor Yacht Club (Seaford Harbor, NY)	searched, no website found	
@@ -1089,6 +1095,7 @@ Upsala Segelsällskap	searched, no website found
 US Sailing	site unreachable	ussailing.org
 Valcour Sailing Club	site unreachable	www.valcoursailingclub.org
 Valley Sailing Association	searched, no website found	
+Vanderbilt Sailing Club	site unreachable	studentorg.vanderbilt.edu
 Veleiros do Sul	bot check on every page	vds.com.br
 Veleiros Saldanha da Gama	site unreachable	saldanhadagama.com.br
 Venture/MacGregor Yacht Club	site parked, hijacked or broken	myplanet.net
@@ -1113,7 +1120,6 @@ Warwood Boat Club (Wheeling, WV)	Facebook page is for Warwood Marina	facebook.co
 Wasa Segelförening -Yacht Club	site unreachable	wasasegelforening.com
 Wasser-Sport-Club Wiesinger (Austria)	site unreachable	wscw.at
 Wassersportclub Obwalden	site unreachable	wsco.ch
-Watauga Lake Sailing Club	searched, no website found	
 Watersportvereniging Jan Sofat	searched, no website found	
 Waverly Yacht Club (Portland, OR)	site unreachable	waverlyyachtclub.com
 West Channel Yacht Club	site parked, hijacked or broken	west-channel.com
