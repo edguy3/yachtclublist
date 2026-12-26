@@ -393,10 +393,11 @@
       function showLoadError(target, error) {
         const box = document.createElement("div");
         box.className = "notice";
-        box.append("The club list could not be loaded. These pages need a local web server: run ");
-        const code = document.createElement("code");
-        code.textContent = "make serve";
-        box.append(code, " from the repository, then open http://localhost:8000/. (" + error.message + ")");
+        const link = document.createElement("a");
+        link.href = "mailto:edguy@eguy.org";
+        link.textContent = "edguy@eguy.org";
+        box.append("The club list could not be loaded. Notify the admin at ", link);
+        console.error(error);
         target.replaceChildren(box);
       }
 
