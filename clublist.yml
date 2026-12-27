@@ -7895,8 +7895,10 @@
   coordinates: [46.80802, -90.81895]
   ownership: member-owned
   boat-types: [sail]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: apostle_islands_yc.png
+  description: Blue over white, with a white letter A on the blue and a red letter I on the white.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
 - club:
   name: Arno Bay Yacht Club
   uuid: 76010ddc-cf49-49bc-bfd3-b7eba9313907
@@ -35870,8 +35872,10 @@
   ownership: non-profit
   focus: [social, cruising]
   boat-types: [power, sail]
-  last-update: 2026-12-26
-  last-validated: 2026-11-30
+  burgee: bremerton_yc.png
+  description: Red at the hoist with a blue diamond running to the fly, and a white star on the blue.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
 - club:
   name: South Sound Sailing Society
   uuid: 694a457a-6c88-46b6-a021-556233722160
@@ -46300,8 +46304,10 @@
   email: "info@segelclub-murten.ch"
   focus: [racing, cruising, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-24
-  last-validated: 2026-12-24
+  burgee: segelclub_murten.png
+  description: Yellow pennant with two black chevrons pointing to the hoist, separated by a thin yellow line.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
 - club:
   name: Société Nautique de Cudrefin
   uuid: 4a6235f3-dd1d-4487-a857-b81d3b010ce9
@@ -46692,8 +46698,10 @@
   email: "praesident@scstaefa.ch"
   focus: [racing, cruising, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-24
-  last-validated: 2026-12-24
+  burgee: segelclub_stafa.png
+  description: Navy band at the hoist, then a white half-sun with red rays spreading across white to the fly.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
 - club:
   name: Surfclub UBS
   uuid: 51535303-8dc3-4eee-8ad5-29392bb395f5
@@ -47276,8 +47284,10 @@
   phone: "+41 91 971 09 75"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-24
-  last-validated: 2026-12-24
+  burgee: circolo_velico_lago_di_lugano.png
+  description: Red pennant with a white cross and a black ship's wheel where the arms meet.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
 - club:
   name: Regata Club Lago Maggiore
   uuid: 752c528f-0233-47ec-9610-98b6ecc1bf10
@@ -50380,8 +50390,10 @@
   founded: unknown
   website: https://www.facebook.com/clubnauticoensenada
   coordinates: [-34.86, -57.91]
-  last-update: 2026-12-25
-  last-validated: 2026-12-25
+  burgee: club_nautico_ensenada.png
+  description: Rectangular flag divided diagonally into navy sides and red top and bottom, with white letters C, N and E.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
 - club:
   name: Club Náutico Bariloche
   uuid: 630ab681-02cd-4f4f-b2d5-9dde326d7cf6
@@ -51591,5 +51603,479 @@
   coordinates: [43.70, -72.29]
   focus: [racing, instruction, youth]
   boat-types: [rowing]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Antigonish Boat Club
+  uuid: c303ef9d-9416-4218-9e6a-bc60e35c13e3
+  city: Antigonish
+  state: Nova Scotia
+  country: Canada
+  founded: unknown
+  website: https://www.antigonishboatclub.ca/
+  coordinates: [45.62, -61.99]
+  focus: [instruction]
+  boat-types: [paddle]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Northern Yacht Club
+  uuid: 4586f3c5-e5ef-41d7-b4e2-712d8a707622
+  city: North Sydney
+  state: Nova Scotia
+  country: Canada
+  founded: 1924
+  website: https://northernyachtclub.ca/
+  coordinates: [46.1889, -60.2656]
+  address: "27 Seaview Drive, North Sydney, Nova Scotia B2A 3M1"
+  phone: "(902) 794-9121"
+  focus: [racing, instruction]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Petpeswick Yacht Club
+  uuid: 0e5def27-5d6c-47de-8af5-0d22599827e9
+  city: East Petpeswick
+  state: Nova Scotia
+  country: Canada
+  founded: 1966
+  website: https://petpeswickyachtclub.ca/
+  coordinates: [44.73, -63.16]
+  focus: [racing, instruction]
+  boat-types: [paddle]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Shelburne Harbour Yacht Club
+  uuid: adbae7e0-bc84-47f0-bb40-2b3b33e2df9f
+  city: Shelburne
+  state: Nova Scotia
+  country: Canada
+  founded: unknown
+  website: https://shyc.ca/
+  coordinates: [43.76, -65.32]
+  address: "107 Water St., P.O. Box 1437, Shelburne, Nova Scotia B0T 1W0"
+  phone: "902-875-4757"
+  email: "shelburneharbourmarina@gmail.com"
+  focus: [racing, instruction, social]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: St. Margaret Sailing Club
+  uuid: 89a4dde4-a290-430d-a9fa-0322cfd800e2
+  city: Glen Haven
+  state: Nova Scotia
+  country: Canada
+  founded: unknown
+  website: https://www.smsc.ca/
+  coordinates: [44.64, -63.92]
+  address: "5 Foxberry Hill, Glen Haven, NS B3Z 2W2"
+  phone: "902-823-1089"
+  email: "operations@smsc.ca"
+  focus: [racing, instruction]
+  guest-moorings: "Guest berths and clubhouse access for visiting sailors."
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Waegwoltic Club
+  uuid: a42f9fa3-b765-4b67-9a1c-bddb80454049
+  city: Halifax
+  state: Nova Scotia
+  country: Canada
+  founded: unknown
+  website: https://waegwoltic.ca/
+  coordinates: [44.64, -63.60]
+  focus: [social]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Bras d'Or Yacht Club
+  uuid: 7558990d-a684-4145-addc-4ab283426ded
+  city: Baddeck
+  state: Nova Scotia
+  country: Canada
+  founded: 1904
+  website: https://www.brasdoryachtclub.com/
+  coordinates: [46.10, -60.75]
+  address: "1 Jones Street, P.O. Box 101, Baddeck, NS B0E 1B0"
+  phone: "(902) 295-2107"
+  email: "brasdoryacht@gmail.com"
+  focus: [racing, instruction, youth]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Chester Yacht Club
+  uuid: c8211712-2bc2-4dce-8d0a-4916b7383a66
+  city: Chester
+  state: Nova Scotia
+  country: Canada
+  founded: unknown
+  website: https://chesteryachtclub.ca/
+  coordinates: [44.54, -64.24]
+  email: "cycmanager@chesteryachtclub.ca"
+  focus: [racing, instruction, social]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Dobson Yacht Club
+  uuid: 91e98844-b88b-4e5d-bfb3-69917d5a10b9
+  city: Sydney
+  state: Nova Scotia
+  country: Canada
+  founded: unknown
+  website: https://dobsonyachtclub.com/
+  coordinates: [46.14, -60.20]
+  address: "600 Westmount Rd, Sydney, NS B1R 1A6"
+  phone: "902-562-0062"
+  email: "info@dobsonyachtclub.com"
+  focus: [cruising, youth]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Hubbards Sailing Club
+  uuid: 451052d5-1445-4768-9165-1d495a981e25
+  city: Hubbards
+  state: Nova Scotia
+  country: Canada
+  founded: unknown
+  website: https://www.hubbardssailingclub.ca/
+  coordinates: [44.64, -64.06]
+  email: "sailing@hubbardssailingclub.ca"
+  focus: [instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Indian Point Yacht Club
+  uuid: c4f9fdc5-6d88-470f-bad2-1cf0a0023d56
+  city: Indian Point
+  state: Nova Scotia
+  country: Canada
+  founded: unknown
+  website: https://indianpointyachtclub.ca/
+  coordinates: [44.45, -64.31]
+  email: "ipyachtclub@gmail.com"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: LaHave River Yacht Club
+  uuid: fc14289a-052d-4791-9147-4456f2aa4451
+  city: Bridgewater
+  state: Nova Scotia
+  country: Canada
+  founded: unknown
+  website: https://www.lryc.ca/
+  coordinates: [44.38, -64.52]
+  address: "P.O. Box 22042, RPO Bridgewater, Nova Scotia B4V 3W6"
+  phone: "902-688-3177"
+  email: "secretary@lryc.ca"
+  focus: [racing, instruction, social, youth]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Alexandra Yacht Club
+  uuid: 749ba6d5-58da-4ff7-b6a9-3672c855bd12
+  city: Toronto
+  state: Ontario
+  country: Canada
+  founded: 1906
+  website: https://www.ayc.ca/
+  coordinates: [43.63, -79.40]
+  address: "2 Stadium Rd, Toronto, ON M5V 2R9"
+  phone: "(416) 260-8690"
+  email: "info@ayc.ca"
+  vhf: "68"
+  focus: [racing, cruising, social]
+  guest-moorings: "Members of reciprocal clubs can stay free for three nights."
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Aquatic Park Sailing Club
+  uuid: 02bfd029-d4c2-432a-812f-2e4b4326b144
+  city: Toronto
+  state: Ontario
+  country: Canada
+  founded: 1976
+  website: https://www.aquaticpark.com/
+  coordinates: [43.63, -79.33]
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Cathedral Bluffs Yacht Club
+  uuid: 1f30cb5f-ab6e-493d-8b29-644e176da811
+  city: Toronto
+  state: Ontario
+  country: Canada
+  founded: unknown
+  website: https://cbyc.ca/
+  coordinates: [43.70, -79.23]
+  address: "35 Bluffers Park Rd, Toronto, ON M1M 3W3"
+  phone: "416-261-0537"
+  focus: [racing, cruising, social]
+  boat-types: [sail, power]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Highland Yacht Club
+  uuid: 5491ac12-ecae-400b-b17f-adb4977e7e07
+  city: Toronto
+  state: Ontario
+  country: Canada
+  founded: unknown
+  website: https://www.highlandyachtclub.com/
+  coordinates: [43.70, -79.23]
+  address: "5 Bluffers Park, Scarborough, ON M1M 3W3"
+  phone: "(416) 267-0224"
+  focus: [racing, cruising]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Island Yacht Club
+  uuid: b0fb0168-0ea4-4f8d-9608-ecd35c7f98aa
+  city: Toronto
+  state: Ontario
+  country: Canada
+  founded: 1951
+  website: https://iyc.ca/
+  coordinates: [43.6244, -79.3869]
+  phone: "416-203-2582"
+  email: "membership@iyc.ca"
+  focus: [social]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Mooredale Sailing Club
+  uuid: 41041b24-c23a-488c-b2d2-9ad8b5041326
+  city: Toronto
+  state: Ontario
+  country: Canada
+  founded: unknown
+  website: https://www.mooredalesailing.com/
+  coordinates: [43.64, -79.34]
+  email: "info@mooredalesailing.com"
+  focus: [racing, instruction, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Outer Harbour Centreboard Club
+  uuid: 4cc820da-d2bb-4174-8dca-795fe3507bcb
+  city: Toronto
+  state: Ontario
+  country: Canada
+  founded: unknown
+  website: https://www.sailohcc.ca/
+  coordinates: [43.64, -79.34]
+  focus: [racing, social]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Queen City Yacht Club
+  uuid: 8c153fe0-6231-428f-a03b-720883ced926
+  city: Toronto
+  state: Ontario
+  country: Canada
+  founded: unknown
+  website: https://qcyc.ca/
+  coordinates: [43.63, -79.37]
+  phone: "416-203-0929"
+  email: "office@qcyc.ca"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Toronto Hydroplane and Sailing Club
+  uuid: 5632f66b-2f78-4849-8e96-dfcec3c607aa
+  city: Toronto
+  state: Ontario
+  country: Canada
+  founded: unknown
+  website: https://thsc.ca/
+  coordinates: [43.66, -79.31]
+  focus: [racing, cruising, social]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Toronto Windsurfing Club
+  uuid: 08a1aed7-753c-4146-92d6-97f3455b1fdb
+  city: Toronto
+  state: Ontario
+  country: Canada
+  founded: unknown
+  website: https://www.torontowindsurfingclub.com/
+  coordinates: [43.64, -79.34]
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [windsurf]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Whitby Yacht Club
+  uuid: c9cd4379-dd74-44df-9f2b-2b07c3251c37
+  city: Whitby
+  state: Ontario
+  country: Canada
+  founded: 1966
+  website: https://www.wyc.ca/
+  coordinates: [43.86, -78.93]
+  address: "701 Gordon Street, Whitby, ON L1N 5S4"
+  phone: "905-668-1391"
+  email: "wyc@wyc.ca"
+  ownership: member-owned
+  focus: [racing, cruising, instruction, social]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Sarnia Yacht Club
+  uuid: 1d53c5a8-9047-4219-88c9-f9b29010bd50
+  city: Point Edward
+  state: Ontario
+  country: Canada
+  founded: 1930
+  website: https://www.sarniayachtclub.ca/
+  coordinates: [42.99, -82.41]
+  address: "1220 Fort St., Point Edward, ON N7V 1M2"
+  phone: "519-332-6779"
+  ownership: member-owned
+  focus: [racing, instruction, social]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Hudson Yacht Club
+  uuid: aa942348-a511-404a-b7c0-a1187e328f19
+  city: Hudson
+  state: Quebec
+  country: Canada
+  founded: 1909
+  website: https://www.hudsonyachtclub.com/
+  coordinates: [45.46, -74.14]
+  address: "10 Yacht Club Road, Hudson, QC J0P 1H0"
+  phone: "(450) 458-5326"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Royal Kennebeccasis Yacht Club
+  uuid: b370b2e7-77da-421c-96f2-07df12804cf6
+  city: Saint John
+  state: New Brunswick
+  country: Canada
+  founded: 1894
+  website: https://rkyc.ca/
+  coordinates: [45.30, -66.10]
+  address: "1042 Millidge Ave, Saint John, NB E2K 2P6"
+  phone: "506-632-0186"
+  email: "office@rkyc.ca"
+  focus: [racing, instruction]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Wabamun Sailing Club
+  uuid: a5c308c1-29e1-4281-84a3-c3b806ff11b9
+  city: Wabamun
+  state: Alberta
+  country: Canada
+  founded: unknown
+  website: https://wabamunsailingclub.com/
+  coordinates: [53.56, -114.48]
+  address: "Box 1702, Main PO, Edmonton, AB T5J 2P1"
+  focus: [racing, instruction, social]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Edmonton Yacht Club
+  uuid: 0eb82a66-fde6-4925-b52c-cec950a4fb64
+  city: Seba Beach
+  state: Alberta
+  country: Canada
+  founded: unknown
+  website: https://www.edmontonyachtclub.ca/
+  coordinates: [53.55, -114.74]
+  ownership: non-profit
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Newell Sailing Club
+  uuid: 7d9f9e5b-16e3-4a14-aecc-fd8a541814e7
+  city: Brooks
+  state: Alberta
+  country: Canada
+  founded: 1981
+  website: https://www.newellsailingclub.com/
+  coordinates: [50.44, -111.91]
+  address: "PO Box 101, Brooks, AB T1R 1B2"
+  focus: [racing]
+  boat-types: [sail, paddle]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Burrard Yacht Club
+  uuid: 3b55406e-c62f-441a-ad04-2bc059c910de
+  city: North Vancouver
+  state: British Columbia
+  country: Canada
+  founded: unknown
+  website: https://www.burrardyachtclub.com/
+  coordinates: [49.32, -123.10]
+  address: "10 Gostick Place, North Vancouver, BC V7M 3G3"
+  phone: "(604) 988-0817"
+  focus: [racing, cruising, social]
+  boat-types: [sail, power]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Kitsilano Yacht Club
+  uuid: 391cdef1-cd87-4c9e-a6b7-99365eedc53f
+  city: Vancouver
+  state: British Columbia
+  country: Canada
+  founded: unknown
+  website: https://www.kitsilanoyachtclub.com/
+  coordinates: [49.27, -123.16]
+  address: "2401 Point Grey Rd, Vancouver, BC V6K 1A1"
+  phone: "(604) 730-1646"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat, paddle]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Nanaimo Yacht Club
+  uuid: c015daee-03de-44be-991c-c8bb4c2aaf52
+  city: Nanaimo
+  state: British Columbia
+  country: Canada
+  founded: 1931
+  website: https://www.nanaimoyc.ca/
+  coordinates: [49.17, -123.94]
+  address: "400 Newcastle Avenue, Nanaimo, BC V9S 4J1"
+  phone: "250-754-7011"
+  email: "NYC@NanaimoYC.ca"
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Notre Dame Sailing Team
+  uuid: c11da642-ca5a-419a-a942-0c75e6502f73
+  city: Notre Dame
+  state: Indiana
+  country: USA
+  founded: 1947
+  website: https://sailing.nd.edu/
+  coordinates: [41.70, -86.24]
+  address: "Notre Dame, IN 46556"
+  email: "ndsail@nd.edu"
+  focus: [racing]
+  type: [collegiate]
+  boat-types: [sail, dinghy]
   last-update: 2026-12-27
   last-validated: 2026-12-27
