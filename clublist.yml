@@ -29505,13 +29505,15 @@
   city: Catania
   state: Sicily
   country: Italy
-  founded: unknown
+  founded: 1972
   website: https://www.circolonauticonic.it/
   coordinates: [37.5, 15.09]
   address: "Pennello Molo di Levante, Porto, 95131 Catania"
   phone: "095 532119"
-  last-update: 2026-11-08
-  last-validated: 2026-11-08
+  burgee: circolo_nautico_nic.png
+  description: Red tapering burgee with a blunt fly and a blue cross.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
 - club:
   name: Centro Velico Caprera
   uuid: 91b346d9-e41a-4886-9d96-b9ec4e44866f
@@ -38012,8 +38014,10 @@
   email: "info@fyik.org.tr"
   focus: [instruction, youth]
   boat-types: [sail]
-  last-update: 2026-12-09
-  last-validated: 2026-12-09
+  burgee: foca_yelken.png
+  description: White burgee with a dark blue border, a blue seal on a red sun with blue rays, and FYIK in blue.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
 - club:
   name: Gökova Yelken Spor Kulübü
   uuid: 30bda250-3467-49e5-bc07-877b75770bc6
@@ -40561,14 +40565,16 @@
   city: Copenhagen
   state: Capital Region
   country: Denmark
-  founded: unknown
+  founded: 1975
   website: https://lynetten.dk/
   coordinates: [55.69, 12.62]
   email: "info@lynetten.dk"
   focus: [racing, cruising, instruction, youth]
   boat-types: [sail]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: sejlklubben_lynetten.png
+  description: Burgee divided light blue over darker blue, with a white L and a red lightning bolt.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
 - club:
   name: Sundby Sejlforening
   uuid: 1b583358-fb19-49c2-80e5-0763b1cf99ad
@@ -51284,3 +51290,306 @@
   guest-moorings: "Guest berths for visiting leisure boats when space allows, by arrangement with the harbor master, at 250 DKK a day."
   last-update: 2026-12-26
   last-validated: 2026-12-26
+- club:
+  name: Naivasha Yacht Club
+  uuid: d3851cd7-874b-4f0c-82b7-ded22a8931c7
+  city: Naivasha
+  state: Nakuru
+  country: Kenya
+  founded: 1932
+  website: https://www.nyc.co.ke/
+  coordinates: [-0.72, 36.43]
+  address: "Lotus Island, Lake Naivasha, Kijabe Farm, South Lake Road"
+  phone: "+254 742 269922"
+  email: "supervisor@nyc.co.ke"
+  focus: [racing, instruction, social, youth]
+  boat-types: [sail, dinghy]
+  burgee: naivasha_yc.png
+  description: Royal blue burgee with a red-ringed white disc bearing NYC in red.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Kisumu Yacht Club
+  uuid: 345fe5db-1fe6-45bc-beee-abc4b89c67a2
+  city: Kisumu
+  state: Kisumu
+  country: Kenya
+  founded: 1938
+  website: https://kisumuyachtclub.co.ke/
+  coordinates: [-0.09, 34.75]
+  address: "Harambee Road, PO Box 226-40100, Kisumu"
+  phone: "+254 780 021 450"
+  email: "ksmyacht@gmail.com"
+  focus: [social]
+  boat-types: [sail]
+  burgee: kisumu_yc.png
+  description: Red burgee with a black silhouette of Africa crossed by a thin white horizontal line for the equator.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Sailing Club Suriname
+  uuid: b0c8ffbc-71ed-4662-a698-3d4e196878f1
+  city: Paramaribo
+  country: Suriname
+  founded: unknown
+  website: https://www.facebook.com/p/Sailing-Club-Suriname-100064182241228/
+  coordinates: [5.85, -55.20]
+  boat-types: [sail]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Beaver Park Yacht Club
+  uuid: 26b009b1-f5a0-4f9d-ab1d-762f389e08b1
+  city: Lorain
+  state: Ohio
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/BeaverParkYachtClub
+  coordinates: [41.45, -82.18]
+  address: "5980 W. Erie Ave., Lorain, OH 44053"
+  ownership: non-profit
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: The Captain's Yacht Club
+  uuid: 9be434f9-7595-40e9-a96b-c6d661e97657
+  city: Mentor
+  state: Ohio
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/TheCaptainsYachtClub
+  coordinates: [41.67, -81.34]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Dock of the Bay Yacht Club
+  uuid: 5097c170-a565-4301-9437-5cfffe5af16f
+  city: Sandusky
+  state: Ohio
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/DOBYC44870/
+  coordinates: [41.4601, -82.7107]
+  address: "111 Shoreline Dr., Sandusky, OH 44870"
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: East Light Yacht Club
+  uuid: cf2c5441-a23e-424e-bdc6-ad6ef8b72d76
+  city: Cleveland
+  state: Ohio
+  country: USA
+  founded: 1989
+  website: https://eastlightyachtclub.com/
+  coordinates: [41.50, -81.69]
+  address: "East 55th Street Marina, 5555 N. Marginal Rd., Cleveland, OH 44114"
+  focus: [cruising, social]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Gallipolis Boat Club
+  uuid: 9ebfd981-cb1f-44b2-ba84-b2507b6747b7
+  city: Gallipolis
+  state: Ohio
+  country: USA
+  founded: 1950
+  website: https://gallipolisboatclub.net/
+  coordinates: [38.81, -82.20]
+  address: "111 Vine Street, Gallipolis, OH 45631"
+  phone: "740-446-3262"
+  email: "gallipolisboatclub@gmail.com"
+  ownership: non-profit
+  focus: [social]
+  boat-types: [power, sail]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Ottawa River Yacht Club
+  uuid: e354a68e-f4a7-46fb-a5cd-d80c9b1f47ba
+  city: Toledo
+  state: Ohio
+  country: USA
+  founded: 1910
+  website: https://www.facebook.com/OttawaRiverYachtClub/
+  coordinates: [41.65, -83.54]
+  address: "5844 Edgewater Dr., Toledo, OH 43611"
+  phone: "419-729-9421"
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Pymatuning Sailing Club
+  uuid: aea5aebd-118d-447f-9325-9176f65c6f9c
+  city: Andover
+  state: Ohio
+  country: USA
+  founded: 1971
+  website: https://www.pymatuningsailingclub.com/
+  coordinates: [41.61, -80.57]
+  address: "15514 Phelps Rd, Andover, OH 44003"
+  email: "info@pymatuningsailingclub.com"
+  focus: [racing, instruction, social]
+  boat-types: [sail]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Redbrook Boat Club
+  uuid: 276f4460-a341-4314-af2d-4fdc24d1af49
+  city: Ashtabula
+  state: Ohio
+  country: USA
+  founded: 1952
+  website: http://www.redbrookboatclub.com/
+  coordinates: [41.8853, -80.8558]
+  address: "4645 Lake Rd W, Ashtabula, OH 44004"
+  phone: "440-964-7933"
+  email: "redbrookboatclub@gmail.com"
+  ownership: member-owned
+  burgee: redbrook_boat_club.png
+  description: Red burgee with a broad white vertical band.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: River's Edge Yacht Club
+  uuid: 2360e4b8-25f8-418c-a1a7-25d1558718ba
+  city: Fairport Harbor
+  state: Ohio
+  country: USA
+  founded: 1997
+  website: https://www.reyc.net/
+  coordinates: [41.75, -81.27]
+  address: "River Bend Marina, 1313 High Street, Fairport Harbor, OH 44077"
+  email: "reyc1997@yahoo.com"
+  burgee: rivers_edge_yc.png
+  description: Teal burgee with a white brick lighthouse casting yellow beams and REYC in white.
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Apponaug Harbor Yacht Club
+  uuid: 3e18040e-0e28-4443-a89f-949ae78da498
+  city: Warwick
+  state: Rhode Island
+  country: USA
+  founded: 1968
+  website: https://www.apponaugharboryc.org/
+  coordinates: [41.70, -71.42]
+  address: "17 Arnold's Neck Drive, Warwick, RI 02886"
+  email: "AHYC1968@gmail.com"
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Community Boating Center (Providence)
+  uuid: 01bffbf7-b297-4c2e-ba89-519f82a5f708
+  city: Providence
+  state: Rhode Island
+  country: USA
+  founded: unknown
+  website: https://www.communityboating.com/
+  coordinates: [41.82, -71.41]
+  address: "109 India Street, Providence, RI 02903"
+  phone: "(401) 454-7245"
+  email: "info@communityboating.com"
+  ownership: non-profit
+  focus: [instruction, youth]
+  boat-types: [sail, paddle]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Amoskeag Rowing Club
+  uuid: 8e182b79-a817-4a65-b6fc-b9d66e1d36f4
+  city: Hooksett
+  state: New Hampshire
+  country: USA
+  founded: unknown
+  website: https://amoskeagrowing.org/
+  coordinates: [43.10, -71.46]
+  address: "101 Merrimack Street, Hooksett, NH 03106"
+  email: "membership@amoskeagrowing.org"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Concord Crew
+  uuid: 20d8a7de-1bd1-4dce-b988-6a8f45ffa911
+  city: Concord
+  state: New Hampshire
+  country: USA
+  founded: unknown
+  website: https://concordcrew.sportngin.com/
+  coordinates: [43.21, -71.54]
+  address: "PO Box 1781, Concord, NH 03302"
+  ownership: non-profit
+  focus: [instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Great Bay Rowing
+  uuid: 55f82133-470f-41f5-88e4-c6d441e6aec5
+  city: Durham
+  state: New Hampshire
+  country: USA
+  founded: 1996
+  website: https://greatbayrowing.org/
+  coordinates: [43.13, -70.93]
+  email: "greatbayrowingnh@gmail.com"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Lake Sunapee Cruising Fleet
+  uuid: 6f21b246-d41e-4aa9-8084-0e121de8e82b
+  city: Sunapee
+  state: New Hampshire
+  country: USA
+  founded: 1984
+  website: https://lscf.us/
+  coordinates: [43.39, -72.09]
+  ownership: non-profit
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Lake Sunapee Rowing Club
+  uuid: e6ad4da9-3f81-4d20-b19d-01220f7ce759
+  city: Sunapee
+  state: New Hampshire
+  country: USA
+  founded: 2007
+  website: https://lakesunapeerowing.com/
+  coordinates: [43.39, -72.09]
+  address: "PO Box 287, New London, NH 03257"
+  email: "info@lakesunapeerowing.org"
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Spinnaker Cove Yacht Club
+  uuid: 095b2c01-0234-4e62-8cac-a70b842541f6
+  city: Laconia
+  state: New Hampshire
+  country: USA
+  founded: unknown
+  website: https://spinnakercoveyachtclub.com/
+  coordinates: [43.53, -71.47]
+  address: "1198 Union Avenue, Laconia, NH 03246"
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
+- club:
+  name: Upper Valley Rowing Foundation
+  uuid: a1d292f9-81e4-42d7-9a9e-5bee660bc00a
+  city: Hanover
+  state: New Hampshire
+  country: USA
+  founded: unknown
+  website: https://www.uvrf.org/
+  coordinates: [43.70, -72.29]
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-27
+  last-validated: 2026-12-27
