@@ -29217,8 +29217,10 @@
   address: "1717 Ken Thompson Parkway, Sarasota, FL 34236"
   phone: "(941) 388-2355"
   email: "sss@sarasotasailingsquadron.org"
-  last-update: 2026-11-09
-  last-validated: 2026-11-08
+  burgee: sarasota_sailing_squadron.png
+  description: Tapered burgee in wavy vertical bands of red, white and blue with a blunt fly.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Clearwater Community Sailing Center
   uuid: d9ad7678-eedd-4a6b-ae6d-1f042f931dd7
@@ -31677,8 +31679,10 @@
   phone: "+39 091 6840002"
   email: "info@velaclubpalermo.it"
   focus: [racing, instruction]
-  last-update: 2026-11-11
-  last-validated: 2026-11-11
+  burgee: velaclub_palermo.png
+  description: Yellow tapered burgee edged in dark green with a black eagle, the Olympic rings and the green script Velaclub Palermo.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Diporto Velico Veneziano
   uuid: f64fd761-fa9a-4b9b-afe1-f3db84a0ea68
@@ -36960,8 +36964,10 @@
   address: "37 Lake Julian Road, Arden, NC 28704"
   focus: [racing, social, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-05
-  last-validated: 2026-12-05
+  burgee: asheville_sc.png
+  description: Navy triangular burgee with a white grommeted hoist and a white disc of sailboats under a cloud, lettered Asheville Sailing Club.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Neuse Yacht Racing Association
   uuid: 1a90adc9-a23e-4595-aef3-92d180ce3565
@@ -37868,7 +37874,9 @@
   coordinates: [14.10, 121.02]
   focus: [racing, instruction]
   boat-types: [sail, dinghy, multihull, paddle]
-  last-update: 2026-12-08
+  burgee: taal_lake_yc.png
+  description: White triangular burgee with two nested blue triangular borders and two red sails.
+  last-update: 2026-12-28
   last-validated: 2026-12-08
 - club:
   name: Nagawicka Lake Yacht Club
@@ -43557,8 +43565,10 @@
   coordinates: [35.45, 139.63]
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-12-21
-  last-validated: 2026-12-21
+  burgee: yokohama_bayside_yc.png
+  description: Triangular burgee with a blue hoist triangle, diagonal yellow and blue stripes on a white upper half, and a light blue lower half.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Chiba Sunrise Sailing Club
   uuid: bdc18037-7119-44b2-8578-a8314924d20c
@@ -50956,7 +50966,9 @@
   ownership: non-profit
   focus: [racing, instruction]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-26
+  burgee: fremont_sc_ca.png
+  description: Red triangular burgee with a white chevron and a blue hoist triangle bearing a white letter F.
+  last-update: 2026-12-28
   last-validated: 2026-12-26
 - club:
   name: Gold Country Yacht Club
@@ -52079,3 +52091,322 @@
   boat-types: [sail, dinghy]
   last-update: 2026-12-27
   last-validated: 2026-12-27
+- club:
+  name: Club de Voile Vent d'Ouest
+  uuid: cda53b0e-a8ee-43f1-9131-78a77c5378af
+  city: Saint-Laurent-du-Maroni
+  state: French Guiana
+  country: French Guiana
+  founded: 2002
+  website: https://www.facebook.com/ventdouestslm
+  coordinates: [5.50, -54.03]
+  address: "24 Boulevard Malouet, Saint-Laurent-du-Maroni"
+  phone: "+594 694 36 28 98"
+  email: "inscription.ventdouest@gmail.com"
+  ownership: non-profit
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Fo Kon Kite
+  uuid: 38774401-7c33-4d02-9d86-c7cfddadcab9
+  city: Rémire-Montjoly
+  state: French Guiana
+  country: French Guiana
+  founded: 2016
+  website: https://www.facebook.com/fokonkite
+  coordinates: [4.90, -52.27]
+  address: "Plage Stanis, Montjoly"
+  phone: "+594 694 20 84 80"
+  email: "fokonkite973@orange.fr"
+  ownership: non-profit
+  focus: [instruction, youth]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Bequia Youth Sailors
+  uuid: ca758d5d-0bec-4cf3-9f91-9f62f3ae46cf
+  city: Port Elizabeth
+  state: Grenadines
+  country: Saint Vincent and the Grenadines
+  founded: unknown
+  website: https://www.facebook.com/bequiayouthsailors/
+  coordinates: [13.01, -61.24]
+  address: "Main Street, Port Elizabeth, Bequia"
+  phone: "+1 784-533-0677"
+  email: "bequiayouthsailors@gmail.com"
+  ownership: non-profit
+  focus: [instruction, youth]
+  type: [junior]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Vincy Sailing
+  uuid: b2e08ab5-14b3-4e17-ada0-15c17a9aa35a
+  state: Saint Vincent
+  country: Saint Vincent and the Grenadines
+  founded: unknown
+  website: https://www.lovesailing.vc/clubs/vincysailing
+  address: "Coconut Grove Beach Club, Saint Vincent"
+  focus: [instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Kuala Belait Boat Club
+  uuid: 4328ea09-0b80-4649-846c-f52fbbfa0c20
+  city: Seria
+  state: Belait
+  country: Brunei
+  founded: unknown
+  website: https://panagaclub.com/pages/kbbc-section
+  coordinates: [4.61, 114.32]
+  focus: [racing, cruising]
+  boat-types: [sail, power, dinghy, paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Coral Bay Yacht Club
+  uuid: 1cad7f1a-bb1a-4823-b9c2-7fa056774777
+  city: St. John
+  state: U.S. Virgin Islands
+  country: USA
+  founded: 1976
+  website: https://www.cbycstj.org/
+  coordinates: [18.347143, -64.711862]
+  address: "9901 Estate Emmaus, St. John, VI 00830"
+  email: "coralbayyachtclubstj@gmail.com"
+  focus: [cruising, social]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: St. John Yacht Club
+  uuid: d2c535dd-6e4b-4a1b-9104-a3e4177a8c2f
+  city: St. John
+  state: U.S. Virgin Islands
+  country: USA
+  founded: 1972
+  website: https://www.stjohnyachtclub.org/
+  coordinates: [18.33, -64.79]
+  address: "P.O. Box 35, St. John, VI 00831"
+  email: "info@stjohnyachtclub.org"
+  ownership: non-profit
+  focus: [racing, social, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Washington Yacht Club (DC)
+  uuid: 3734754f-23ee-4769-b56b-97780fca1db7
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: 1910
+  website: https://www.washingtonyachtclubdc.org/
+  coordinates: [38.87, -76.98]
+  address: "1500 M Street SE, Washington, DC 20003"
+  phone: "(202) 543-2027"
+  email: "info@washingtonyachtclubdc.org"
+  ownership: non-profit
+  focus: [social]
+  boat-types: [power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Seafarers Yacht Club
+  uuid: 0f8672e0-1c89-47c0-b098-b77cf8786230
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: 1945
+  website: https://www.seafarersyachtclub.com/
+  coordinates: [38.87, -76.98]
+  address: "1950 M Street SE, Washington, DC 20003"
+  phone: "202-544-7333"
+  email: "info@seafarersyachtclub.com"
+  focus: [cruising, instruction, social]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: District Yacht Club
+  uuid: 9f1745d7-45ce-4f8f-bcde-bc496f03b90a
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: about 1950
+  website: https://districtyachtclub.org/
+  coordinates: [38.87, -76.99]
+  address: "1409 Water Street SE, Washington, DC 20003"
+  phone: "202-543-9788"
+  email: "districtyachtclub@gmail.com"
+  ownership: non-profit
+  focus: [social]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Eastern Power Boat Club
+  uuid: fc3a376f-b770-4071-8960-c013cc52dcae
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: 1905
+  website: https://easternpowerboatclub.com/
+  coordinates: [38.87, -76.99]
+  address: "1301 Water Street SE, Washington, DC 20003"
+  phone: "202-601-8686"
+  email: "hello@easternpowerboatclub.com"
+  ownership: non-profit
+  focus: [social]
+  boat-types: [sail, power, paddle]
+  burgee: eastern_power_boat_club.png
+  description: Triangular burgee in red with a tapering blue center stripe edged in white, and a red letter E on a white disc near the hoist.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Potomac Boat Club
+  uuid: c11317b4-fafc-49f5-9d6a-299b7d75fe3c
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: 1869
+  website: https://www.potomacboatclub.org/
+  coordinates: [38.90, -77.07]
+  ownership: non-profit
+  focus: [racing]
+  boat-types: [rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Washington Canoe Club
+  uuid: be34e129-5c81-4c73-af66-ce8c98f1ea25
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: 1904
+  website: https://www.washingtoncanoeclub.org/
+  coordinates: [38.90, -77.07]
+  email: "house@washingtoncanoeclub.org"
+  ownership: non-profit
+  focus: [racing, social]
+  boat-types: [paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Capital Rowing Club
+  uuid: 8d627f28-6e23-4bc2-86be-af2db29d3183
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: 1988
+  website: https://capitalrowing.org/
+  coordinates: [38.87, -76.98]
+  address: "1900 M Street SE, Washington, DC 20003"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: DC Strokes Rowing Club
+  uuid: 50863595-8fd1-49f0-8923-601011592f60
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: 1991
+  website: https://www.dcstrokes.org/
+  coordinates: [38.87, -76.98]
+  ownership: non-profit
+  focus: [racing, instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Rock Creek Rowing
+  uuid: 53b96c73-7463-4ed6-8245-83c5886fb2c9
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: unknown
+  website: https://www.rockcreekrowing.org/
+  coordinates: [38.90, -77.06]
+  email: "membership.RockCreekRowing@gmail.com"
+  focus: [racing, social]
+  boat-types: [rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Unity Boat Club
+  uuid: e02c881c-5d7b-4b23-95c1-044ff1b92ae4
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: unknown
+  website: https://unityboatclub.org/
+  coordinates: [38.91, -77.04]
+  phone: "202-709-8098"
+  email: "info@unityboatclub.org"
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: DC Dragon Boat Club
+  uuid: 0b6527c5-06ad-411b-9d52-ae59f239b398
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: 2008
+  website: https://dcdragonboat.org/
+  coordinates: [38.88, -77.02]
+  address: "975 Wharf Street SW, Washington, DC 20024"
+  ownership: non-profit
+  focus: [racing, instruction]
+  boat-types: [paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: National Capital Area Women's Paddling Association
+  uuid: dd15544a-b3f9-469b-821b-15d123e22c11
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: 1992
+  website: https://www.ncawpa.org/
+  coordinates: [38.87, -76.98]
+  ownership: non-profit
+  focus: [racing, instruction]
+  boat-types: [paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: GW Sailing Team
+  uuid: 72dde8c2-f64b-493b-8931-ff032a710e6d
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: unknown
+  website: https://gwsailing.com/
+  coordinates: [38.90, -77.05]
+  email: "gwsailing@email.gwu.edu"
+  focus: [racing, instruction]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Georgetown University Sailing Team
+  uuid: 71f29221-e93b-4f6a-9049-cfb373af8449
+  city: Washington
+  state: District of Columbia
+  country: USA
+  founded: unknown
+  website: https://guhoyas.com/sports/sailing
+  coordinates: [38.91, -77.07]
+  focus: [racing]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28

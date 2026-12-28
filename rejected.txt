@@ -32,6 +32,7 @@ Anguilla International Yacht Club	site unreachable	anguillayachtclub.com
 Annapolis Sailing School	not a club (school, charter or business)	www.annapolissailing.com
 Antigua & Barbuda Sport Fishing Club	searched, no website found	
 Ao Chalong Yacht Club	site unreachable	ac-yachtclub.org
+APCAT (Rémire-Montjoly)	searched, no website found	
 Aquarius Sail	not a club (school, charter or business)	www.aqsail.com
 Aransas Pass Yacht Club	site parked, hijacked or broken	aransaspassyachtclub.com
 Arendals Seilforening	site parked, hijacked or broken	asf.no
@@ -49,6 +50,7 @@ Asociația Club Sportiv Seanergya	not a club (school, charter or business)	seane
 Asociația Club Sportiv Wind Hunters	searched, no website found	
 Asociația Clubul Sportiv Black Sea Competition	searched, no website found	
 Asociația Yacht Club Eforie	searched, no website found	
+Association Nautique de Kourou	site unreachable	nautisme-kourou.com
 Atlanta Athletic Club Yacht Club	site unreachable	aacyc.com
 Atlanta Inland Sailing Club	site unreachable	aiscracing.com
 Atlantis Marina & Yacht Club	site unreachable	atlantismarinasi.com
@@ -84,7 +86,6 @@ Belize Yacht Club (San Pedro)	not a club (school, charter or business)
 Belmont 16ft Sailing Club	site unreachable	belmont16footers.com.au
 Bentota Windsurfing Club	searched, no website found	
 Bequia Sailing Club	club's Facebook page unavailable; only the Bequia Easter Regatta page; bequiaregatta.com hijacked	bequiasailingclub.com
-Bequia Youth Sailors	site unreachable	bequiayouthsailors.org
 Bewl Valley Sailing Club	site unreachable	bewl-valley-sc.org.uk
 Bewley Sailing	not a club (school, charter or business)	www.seabc.com
 Big Mama Yacht Club	not a club (school, charter or business)	
@@ -212,6 +213,7 @@ Club Nautique de Casablanca	booking app only, no club site	club-nautique-de-casa
 Club Nautique de Hammam Sousse	searched, no website found	
 Club Nautique de Pointe d'Esny	searched, no website found	
 Club Nautique Hellénique d'Alexandrie	searched, no website found	
+Club Nautique la Pirogue (Rémire-Montjoly)	only an empty Facebook profile; no website found	
 Club Nautique Plage de Rabat	not a club (school, charter or business)	cnprrabat.my.canva.site
 Club Naval de Yates Micalvi	searched, no website found	
 Club Náutico Albatros	site unreachable	cnalbatros.com
@@ -507,7 +509,6 @@ Koh Chang Yacht Club	not a club (school, charter or business)	facebook.com/Kohch
 Kona Kai International Yacht Club	no website listed	
 Koninklijke Yachtclub Nieuwpoort	site parked, hijacked or broken	www.kycn.be/en
 Korpilahden Veneseura	site parked, hijacked or broken	kvs.kotisivukone.com
-Kuala Belait Boat Club	site unreachable	panagaclub.com/pages/kuala-belait-boat-club
 Kuwait Sea Sport Club	national sports body, not a club	
 Kyoto Yacht Club	searched, no website found	
 Kyrenia Nautical Club	searched, no website found	
@@ -651,6 +652,7 @@ Narsarsuaq Bådklub	searched, no website found
 Nassau Bay Yacht Club	homeowners association marina, no club website	nassaubay.com
 National Sailing Academy (Antigua)	not a club (school, charter or business)	nationalsailingacademy.org
 National Yacht Club (Toronto)	site unreachable	thenyc.com
+Nauti Yacht Club (St. John)	searched, no website found	
 Nautic Sailing School	not a club (school, charter or business)	www.nauticed.org
 Nautical Club of Kavala	site unreachable	www.nokavalas.gr
 Nautical Mile Yacht Club	site parked, hijacked or broken	nauticalmileyc.org
@@ -1103,7 +1105,6 @@ Venture/MacGregor Yacht Club	site parked, hijacked or broken	myplanet.net
 Vereinigung österreichischer Wassersport-Schulen	not a club (school, charter or business)	vows.at
 Victoria Sailing School	not a club (school, charter or business)	www.victoriasailingschool.com
 Vigo: Real Club Náutico de Vigo	site unreachable	rcnauticovigo.com&
-Vincy Sailing	searched, no website found	
 Vincy Sailing Club	searched, no website found	
 Viridian Sailing Center	not a club (school, charter or business)	viridiansailing.com
 Vision Integration (Weiden am See, Austria)	an inclusion association, not a club	vision-integration.at
@@ -1122,6 +1123,7 @@ Wasser-Sport-Club Wiesinger (Austria)	site unreachable	wscw.at
 Wassersportclub Obwalden	site unreachable	wsco.ch
 Watersportvereniging Jan Sofat	searched, no website found	
 Waverly Yacht Club (Portland, OR)	site unreachable	waverlyyachtclub.com
+WeCanRow DC	rowing program for breast cancer survivors, not a club	wecanrowdc.com
 West Channel Yacht Club	site parked, hijacked or broken	west-channel.com
 West Coast Multihulls	not a club (school, charter or business)	www.charter-catamaran.com
 West End Sailboat Club (Bermuda)	searched, no website found	
