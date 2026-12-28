@@ -13936,8 +13936,10 @@
   focus: [racing, instruction, social]
   guest-moorings: "Guest moorings for visiting yachts at nominal prices."
   boat-types: [sail]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: orienta_yc.png
+  description: White triangular burgee with black borders joined by a black notched band near the white tip, and a black fouled anchor in a red ring.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Osprey Yacht Club
   uuid: 1dfabb67-7152-46a4-95b9-d2bdf68a1712
@@ -25847,14 +25849,17 @@
 - club:
   name: Club de Yates Palmira
   uuid: 4bd22a3a-80d1-47b4-b301-2512cd753a66
-  city: Nueva Palmira
-  state: Colonia
-  country: Uruguay
+  city: La Paz
+  state: Baja California Sur
+  country: Mexico
   founded: 1987
   website: https://marinapalmira.com/
-  coordinates: [-33.87, -58.41]
-  last-update: 2026-11-06
-  last-validated: 2026-11-07
+  coordinates: [24.18, -110.30]
+  address: "Carr. Pichilingue Km. 2.5, Lomas de Palmira, 23010 La Paz, BCS"
+  phone: "+52 (612) 121 6159"
+  email: "reservation@marinapalmira.com"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Opua Cruising Club
   uuid: f441365e-ebe3-4404-9b9d-a892133d44a0
@@ -28092,8 +28097,10 @@
   address: "Calle Ijentea 9, 20003 San Sebastián"
   focus: [racing, instruction, youth]
   boat-types: [dinghy]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: rcn_san_sebastian.png
+  description: White triangular burgee with a red cross, a blue upper hoist corner and a royal crown at the centre of the cross.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Club Náutico Santa Ponsa
   uuid: 9fc9362d-12dc-478a-a84a-b4b2c11ffa3c
@@ -37313,8 +37320,10 @@
   coordinates: [28.60, -81.34]
   focus: [racing, social, instruction]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-05
-  last-validated: 2026-12-05
+  burgee: the_sailing_club.png
+  description: Navy triangular burgee edged in white, with a red diagonal band bearing three white sails above yellow hulls.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Titusville Sailing Club
   uuid: a9b83815-1bfb-4a04-83a2-7a5bd6437b89
@@ -40682,8 +40691,10 @@
   email: "info@yachtklubben.dk"
   focus: [racing, cruising, instruction, youth]
   boat-types: [sail, windsurf]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: yachtklubben_furesoen.png
+  description: White triangular pennant with a red six-pointed star near the hoist.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Kvindelig Sejlklub
   uuid: 185dd8ea-971c-4d34-88c3-837742e1a0e9
@@ -45978,8 +45989,10 @@
   email: "info@cvvc.ch"
   focus: [racing, cruising, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-24
-  last-validated: 2026-12-24
+  burgee: cercle_de_voile_du_vieux_chablais.png
+  description: Red hoist with two white stars, a white band lettered CVVC, and a blue fly with white waves, all crossed by a horizontal white stripe.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Cercle de la Voile de Villeneuve
   uuid: 31591651-6196-4a65-a014-0812907ba859
@@ -50039,8 +50052,10 @@
   email: "sail@rarotongasailingclub.org"
   focus: [racing, instruction, youth]
   boat-types: [sail]
-  last-update: 2026-12-25
-  last-validated: 2026-12-25
+  burgee: rarotonga_sc.png
+  description: Triangular burgee in red, white and red horizontal stripes, with three dark blue stars in a row on the white.
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
 - club:
   name: Calpe Rowing Club
   uuid: db8ed39f-7b8b-4860-bf06-c4cf9fbdf67e
@@ -52408,5 +52423,2617 @@
   focus: [racing]
   type: [collegiate]
   boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Nieuwe Meer
+  uuid: 812a23a4-88de-4484-a3ff-f345f1962d5a
+  city: Aalsmeer
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wvnieuwemeer.nl/
+  coordinates: [52.26, 4.75]
+  address: "Stommeerweg 2, 1431 EW Aalsmeer"
+  phone: "0297-324589"
+  email: "secretariaat@wvnieuwemeer.nl"
+  focus: [racing, youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Rotterdamsche Zeilvereeniging
+  uuid: da735c7b-ffa1-4638-9681-16839e6e3030
+  city: Rotterdam
+  state: South Holland
+  country: Netherlands
+  founded: 1912
+  website: https://www.rzv.nl/
+  coordinates: [51.93, 4.51]
+  address: "Kralingse Plaslaan 113, 3062 CD Rotterdam"
+  email: "info@rzv.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Aegir
+  uuid: 53da486c-6ff3-4034-b83e-39b265a40695
+  city: Rotterdam
+  state: South Holland
+  country: Netherlands
+  founded: 1926
+  website: https://www.wv-aegir.nl/
+  coordinates: [51.95, 4.49]
+  address: "Prinsemolenpad 4, 3054 XM Rotterdam"
+  phone: "010-4221108"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, power, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Baarnse Watersportvereniging De Eem
+  uuid: d9f4cf57-a708-4a54-b243-ee5b503f3c65
+  city: Baarn
+  state: Utrecht
+  country: Netherlands
+  founded: 1923
+  website: https://www.bwvdeeem.nl/
+  coordinates: [52.21, 5.31]
+  address: "August Janssenweg 42, 3742 RX Baarn"
+  phone: "035-5413216"
+  email: "info@bwvdeeem.nl"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Schinkel
+  uuid: b3cac042-d0d1-477e-9e33-92c1314ce20d
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wvdeschinkel.nl/
+  coordinates: [52.33, 4.85]
+  address: "Jachthavenweg 140, 1081 KJ Amsterdam"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Kralingsche Zeilclub
+  uuid: 5f2c40e3-0b75-4eca-b71f-1710b086cc77
+  city: Rotterdam
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://kralingschezeilclub.nl/
+  coordinates: [51.93, 4.51]
+  address: "Langepad 25, 3062 CJ Rotterdam"
+  phone: "010-4522080"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Watergeuzen
+  uuid: 7ae66d10-601a-402b-8ed5-3914bcc1d717
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: 1928
+  website: https://wsvdewatergeuzen.nl/
+  coordinates: [52.36, 4.97]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Haarlemse Zeilvereniging
+  uuid: 6c67efd0-7310-4b96-af07-c9bcfc733b11
+  city: Spaarndam
+  state: North Holland
+  country: Netherlands
+  founded: 1922
+  website: https://www.haarlemsezeilvereniging.nl/
+  coordinates: [52.40, 4.68]
+  address: "Lagedijk 7-a, 2064 KT Spaarndam"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Koenen
+  uuid: 3f6714b5-39c7-47f8-a630-26994918c034
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: 1933
+  website: https://wvdekoenen.nl/
+  coordinates: [52.33, 4.85]
+  address: "Jollenpad 13, 1081 KC Amsterdam"
+  email: "secretaris@wvdekoenen.nl"
+  focus: [racing, cruising, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Alkmaarsche Roei- en Zeilvereeniging
+  uuid: ab2942d1-dff5-4e3f-8276-55b661515530
+  city: Akersloot
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://arzv.nl/
+  coordinates: [52.56, 4.74]
+  boat-types: [sail, power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Gooise Watersport Vereniging De Vrijbuiter
+  uuid: 131a50d5-9a67-403b-b13c-5c316f97c9ae
+  city: Loosdrecht
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.gwvdevrijbuiter.nl/
+  coordinates: [52.21, 5.09]
+  address: "Oud Loosdrechtsedijk 137, 1231 LT Loosdrecht"
+  phone: "035-5821922"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Roei- en Zeilvereniging Gouda
+  uuid: bb1925cc-f620-4690-8067-57ea6f25ed61
+  city: Reeuwijk
+  state: South Holland
+  country: Netherlands
+  founded: 1911
+  website: https://www.roeienzeil.nl/
+  coordinates: [52.04, 4.72]
+  address: "Not. d'Aumerielaan 35, 2811 HS Reeuwijk"
+  email: "info@roeienzeil.nl"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeilvereeniging De Onderlinge
+  uuid: a72927e4-ec38-4156-8270-7979b37c80b1
+  city: Zaandam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.zvdeonderlinge.nl/
+  coordinates: [52.47, 4.82]
+  address: "Diederik Sonoyweg 11, 1509 BR Zaandam"
+  email: "info@zvdeonderlinge.nl"
+  focus: [instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeil- en Watersportvereniging Uitgeest
+  uuid: f7baac63-1e31-4318-a5b0-89da0e492a71
+  city: Uitgeest
+  state: North Holland
+  country: Netherlands
+  founded: 1933
+  website: https://zwvu.nl/
+  coordinates: [52.53, 4.74]
+  email: "secretaris@zwvu.nl"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Rotterdam
+  uuid: 5f42a144-7f9f-40a5-8daa-a6696a55cb15
+  city: Rotterdam
+  state: South Holland
+  country: Netherlands
+  founded: 1932
+  website: https://www.wsvr.nl/
+  coordinates: [51.93, 4.51]
+  address: "Lange Pad 27, 3062 CJ Rotterdam"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Het Witte Huis Loosdrecht
+  uuid: 16846354-ac14-4133-9bfb-99bba0d3751b
+  city: Nieuw-Loosdrecht
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsv-hetwittehuis.nl/
+  coordinates: [52.19, 5.09]
+  address: "Nieuw Loosdrechtsedijk 242-A, 1231 LG Nieuw-Loosdrecht"
+  phone: "035-5821398"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Goudse Watersport Vereniging Elfhoeven
+  uuid: 8840f973-47d8-49a4-9912-5cbdc8ecb2fb
+  city: Reeuwijk
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.elfhoeven.nl/
+  coordinates: [52.03, 4.74]
+  address: "Platteweg 73, 2811 HR Reeuwijk"
+  phone: "0182-514080"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, power, dinghy, keelboat]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Vecht
+  uuid: f869e05b-2511-4b55-9a1e-e654fa54df9a
+  city: Weesp
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvdevecht.nl/
+  coordinates: [52.31, 5.05]
+  address: "Postbus 5010, 1380 GA Weesp"
+  phone: "0294-412700"
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Noord-Zuid Nieuwkoop
+  uuid: bd8c0102-60db-425c-8677-e29b1f4e1218
+  city: Nieuwkoop
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.noordzuidnieuwkoop.nl/
+  coordinates: [52.15, 4.78]
+  address: "Molenpad 5, 2421 BX Nieuwkoop"
+  phone: "0172-574875"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Bommeer
+  uuid: af2145dc-0aeb-4713-a334-129abfc8e1b0
+  city: Vlaardingen
+  state: South Holland
+  country: Netherlands
+  founded: 1936
+  website: https://www.bommeer.nl/
+  coordinates: [51.94, 4.33]
+  address: "Broekkade 5, 3138 HC Vlaardingen"
+  phone: "010-4740543"
+  focus: [youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Doordrijvers
+  uuid: 0004a475-5ba4-4fd2-adb9-1ff2dc989ada
+  city: Durgerdam
+  state: North Holland
+  country: Netherlands
+  founded: 1937
+  website: https://www.doordrijvers.nl/
+  coordinates: [52.39, 5.02]
+  address: "Uitdammerdijk 14, 1026 CP Amsterdam (Durgerdam)"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Aalsmeer
+  uuid: 79d0ced3-dcd8-4a5a-94c6-ef26a1ceb885
+  city: Aalsmeer
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wvaalsmeer.nl/
+  coordinates: [52.26, 4.74]
+  address: "Uiterweg 155, 1431 AD Aalsmeer"
+  phone: "0297-321133"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Vinkeveen-Abcoude
+  uuid: 75fcb4e1-e00f-4f76-a07a-c0811e8500a9
+  city: Vinkeveen
+  state: Utrecht
+  country: Netherlands
+  founded: unknown
+  website: https://www.wvavinkeveen.nl/
+  coordinates: [52.24, 4.96]
+  address: "Baambrugse Zuwe 143f, 3645 AE Vinkeveen"
+  phone: "0294-293339"
+  focus: [racing]
+  boat-types: [sail, power, dinghy, windsurf]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Breek
+  uuid: 4fb5b19e-b0cc-412c-a87d-5893a1683862
+  city: Landsmeer
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvdebreek.nl/
+  coordinates: [52.43, 4.90]
+  address: "Luijendijkje 2, 1121 LN Landsmeer"
+  email: "bestuur@wsvdebreek.nl"
+  focus: [instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Nederlandse Vereniging van Kustzeilers
+  uuid: ee8d5682-d34c-468d-a295-a1ced9a45100
+  city: IJsselstein
+  state: Utrecht
+  country: Netherlands
+  founded: 1946
+  website: https://www.kustzeilers.nl/
+  coordinates: [52.02, 5.03]
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging 't Neckerhop
+  uuid: a9d2ff0e-d97c-4e44-ac5f-ac556762fa5b
+  city: Purmerend
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://neckerhop.nl/
+  coordinates: [52.51, 4.93]
+  email: "secretarisneckerhop@gmail.com"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Oude IJssel
+  uuid: eea7d693-1106-4e85-8fa5-b2fc899acd24
+  city: Doesburg
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvdeoudeijssel.nl/
+  coordinates: [52.01, 6.13]
+  address: "Barend Ubbinkweg 6, 6981 EC Doesburg"
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Het Spui
+  uuid: 5cfb52f0-fa32-471b-8cb7-9080558d0ac6
+  city: Oud-Beijerland
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvhetspui.nl/
+  coordinates: [51.83, 4.41]
+  email: "info@wsvhetspui.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Vereniging Voor Watertoerisme Schelde
+  uuid: 15dad149-0fcf-4f78-9d53-0a4f82af5373
+  city: Vlissingen
+  state: Zeeland
+  country: Netherlands
+  founded: 1934
+  website: https://vvwschelde.nl/
+  coordinates: [51.45, 3.59]
+  address: "Prins Hendrikweg 4, 4382 NS Vlissingen"
+  focus: [cruising]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Roermondse Roei- en Zeilvereniging Maas en Roer
+  uuid: a771e55d-e273-4f2b-a767-74ada3211404
+  city: Roermond
+  state: Limburg
+  country: Netherlands
+  founded: 1909
+  website: https://www.maasenroer.nl/
+  coordinates: [51.19, 5.96]
+  address: "Hatenboer 48, 6041 TN Roermond"
+  phone: "0475-335544"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Flevo
+  uuid: 9794b803-38e7-47a6-a752-c57759adb025
+  city: Harderwijk
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://wvflevo.nl/
+  coordinates: [52.36, 5.62]
+  address: "Knarweg 2-4-6, 3846 AH Harderwijk"
+  email: "info@wvflevo.nl"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Enkhuizer Watersport Vereniging Almere
+  uuid: 9dd57724-69e5-4801-82f1-8fe70b0039d7
+  city: Enkhuizen
+  state: North Holland
+  country: Netherlands
+  founded: 1933
+  website: https://www.ewva.nl/
+  coordinates: [52.70, 5.30]
+  address: "Compagnieshaven 3-C, 1601 ZA Enkhuizen"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeil- en Motorbootvereniging De Zuidwal
+  uuid: 6ed0ab89-cb9b-4938-93ca-5ea629446e4f
+  city: Nijkerk
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://www.dezuidwal.nl/
+  coordinates: [52.26, 5.47]
+  address: "Postbus 220, 3860 AE Nijkerk"
+  phone: "033-2453033"
+  boat-types: [sail, power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Wijkse Zeilvereniging Trident
+  uuid: e661869a-72d1-47fe-ab38-099c1d629bcb
+  city: Wijk en Aalburg
+  state: North Brabant
+  country: Netherlands
+  founded: unknown
+  website: https://www.wzvtrident.nl/
+  coordinates: [51.76, 5.13]
+  address: "Wijkse Bol 4, 4261 AM Wijk en Aalburg"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Schelde
+  uuid: 43f9ec2c-a255-4559-ae97-febbcd1aab02
+  city: Bergen op Zoom
+  state: North Brabant
+  country: Netherlands
+  founded: 1934
+  website: https://www.wvdeschelde.nl/
+  coordinates: [51.50, 4.27]
+  address: "Vermuidenweg 6, 4612 PK Bergen op Zoom"
+  focus: [cruising]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Vada
+  uuid: 4b3ece9d-78ee-4906-9ec2-fe0334d72a91
+  city: Wageningen
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsv-vada.nl/
+  coordinates: [51.96, 5.65]
+  address: "Jachthaven 1, 6702 DV Wageningen"
+  focus: [instruction]
+  boat-types: [sail, rowing, paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Helling
+  uuid: b49af639-392d-48e4-a620-0e6b9b12c303
+  city: Culemborg
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wvdehelling.nl/
+  coordinates: [51.96, 5.22]
+  boat-types: [sail, power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Algemene Vereniging Groot Amsterdam
+  uuid: 6845405b-1c6c-45e0-b839-de6cf429f783
+  city: Loosdrecht
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.avga.nl/
+  coordinates: [52.20, 5.04]
+  address: "Trekpad 45, 1231 PA Loosdrecht"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Admiraal van Kinsbergen
+  uuid: 8ba50c18-f903-41d7-90be-9f22d3bd5c76
+  city: Elburg
+  state: Gelderland
+  country: Netherlands
+  founded: 1953
+  website: https://www.wsv-avk.nl/
+  coordinates: [52.46, 5.82]
+  address: "J.P. Broekhovenstraat 42, 8081 HC Elburg"
+  email: "secretaris@wsv-avk.nl"
+  focus: [racing, instruction]
+  boat-types: [sail, power, rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Zuiderzee (Schellingwoude)
+  uuid: 5ff06284-4993-45dc-ab9e-abffc7feb5f4
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wsv-dezuiderzee.nl/
+  coordinates: [52.38, 4.96]
+  email: "info@wsv-dezuiderzee.nl"
+  focus: [racing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Breskens
+  uuid: e6920f8a-b8bd-4130-88eb-85689a11414b
+  city: Breskens
+  state: Zeeland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wvbreskens.nl/
+  coordinates: [51.40, 3.57]
+  address: "Oosthavendam 1, 4511 AZ Breskens"
+  email: "info@jachthavenbreskens.nl"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Het Koggeschip
+  uuid: 30bb5c6c-a728-4daa-b3f6-141a7e7f9b7c
+  city: Kampen
+  state: Overijssel
+  country: Netherlands
+  founded: 1953
+  website: https://wsvhetkoggeschip.nl/
+  coordinates: [52.57, 5.92]
+  address: "Seveningseweg 1-a, 8267 BA Kampen"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Wolphaartsdijk
+  uuid: a0ecd2e1-6027-4886-b125-5ff2d40e73fe
+  city: Wolphaartsdijk
+  state: Zeeland
+  country: Netherlands
+  founded: 1961
+  website: https://www.wsvw.com/
+  coordinates: [51.55, 3.82]
+  address: "Zandkreekweg 4-A, 4471 NG Wolphaartsdijk"
+  phone: "0113-586089"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Veluwemeer
+  uuid: 00556a9c-5946-4436-93aa-2673336ba8a8
+  city: Nunspeet
+  state: Gelderland
+  country: Netherlands
+  founded: 1959
+  website: https://wvveluwemeer.nl/
+  coordinates: [52.40, 5.74]
+  email: "info@wvveluwemeer.nl"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy, paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Arne
+  uuid: ec23cccb-0f24-4ab7-b0c5-d7e9cf4f5bf5
+  city: Middelburg
+  state: Zeeland
+  country: Netherlands
+  founded: 1961
+  website: https://www.wvarne.nl/
+  coordinates: [51.50, 3.62]
+  address: "Balkengat 35, 4331 HH Middelburg"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Bestevaer
+  uuid: 2c85d678-f1f2-4fe8-a671-d67af664bbeb
+  city: Medemblik
+  state: North Holland
+  country: Netherlands
+  founded: 1961
+  website: https://www.wsvbestevaer.nl/
+  coordinates: [52.77, 5.12]
+  address: "Vooroever 9, 1671 SG Medemblik"
+  email: "info@wsvbestevaer.nl"
+  boat-types: [sail, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Haringvliet
+  uuid: dec433a4-d97d-42da-aab6-14b8352be6c6
+  city: Hellevoetsluis
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsv-haringvliet.nl/
+  coordinates: [51.82, 4.12]
+  address: "Postbus 26, 3220 AA Hellevoetsluis"
+  email: "secretaris@wsv-haringvliet.nl"
+  focus: [youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Maaskant
+  uuid: b60a2660-9d5e-492f-92f7-9dbb152a12d8
+  city: Lithoijen
+  state: North Brabant
+  country: Netherlands
+  founded: unknown
+  website: https://www.wvdemaaskant.nl/
+  coordinates: [51.80, 5.48]
+  address: "Lithoijense dijk 48a, 5396 NG Lithoijen"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Strijensas
+  uuid: 49cf884c-dd73-49c2-9ea2-3a631ce43629
+  city: Strijensas
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://sites.google.com/site/wsvstrijensas
+  coordinates: [51.71, 4.59]
+  address: "Nieuwe Haven 45, 3291 GA Strijen"
+  email: "info@wsvstrijensas.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Neusen
+  uuid: 07ed48ad-c732-4d84-9b84-0fd20d56678f
+  city: Terneuzen
+  state: Zeeland
+  country: Netherlands
+  founded: 1962
+  website: https://wvneusen.nl/
+  coordinates: [51.34, 3.83]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Oostvoorne
+  uuid: ffb7b55d-1752-4dbb-9099-c8d59fb5d377
+  city: Oostvoorne
+  state: South Holland
+  country: Netherlands
+  founded: 1963
+  website: https://wvoostvoorne.nl/
+  coordinates: [51.93, 4.10]
+  address: "Postbus 318, 3233 ZG Oostvoorne"
+  email: "secretaris@wvoostvoorne.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Zuiderzee
+  uuid: f4bc56b8-3546-4a93-96ab-61c2d45b22e9
+  city: Urk
+  state: Flevoland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvdz.nl/
+  coordinates: [52.66, 5.62]
+  address: "Postbus 128, 8320 AC Urk"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Zilvervloot
+  uuid: f591a925-a212-418e-bc87-21218d21beb1
+  city: Schoonhoven
+  state: South Holland
+  country: Netherlands
+  founded: 1945
+  website: https://wsvdezilvervloot.nl/
+  coordinates: [51.94, 4.85]
+  email: "wsv.de.zilvervloot@hotmail.com"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Monnickendam
+  uuid: 76f3f04d-aa6f-4563-92c8-ac430d4bca7f
+  city: Monnickendam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wvmonnickendam.nl/
+  coordinates: [52.46, 5.04]
+  email: "info@wvmonnickendam.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Hanssum
+  uuid: 71cf32ab-395c-4d49-936c-0c645bace718
+  city: Neer
+  state: Limburg
+  country: Netherlands
+  founded: 1963
+  website: https://www.wsvhanssum.nl/
+  coordinates: [51.26, 6.00]
+  address: "Hanssum 40-B, 6086 BV Neer"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Vremdijck
+  uuid: bd2037ad-cd5c-4d16-be01-a749adde42f5
+  city: Terneuzen
+  state: Zeeland
+  country: Netherlands
+  founded: unknown
+  website: https://vremdijck.nl/
+  coordinates: [51.32, 3.73]
+  email: "secretaris.vremdijck@gmail.com"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Rijn en Lek
+  uuid: 25665c1b-90d3-41e2-a4cf-29f332e9813d
+  city: Wijk bij Duurstede
+  state: Utrecht
+  country: Netherlands
+  founded: 1965
+  website: https://www.rijnenlek.nl/
+  coordinates: [51.97, 5.36]
+  address: "Aalswaard 50, 3962 MZ Wijk bij Duurstede"
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Spiegel
+  uuid: 44dfa7f4-1f73-4388-84ad-ec4e82735f03
+  city: Nederhorst den Berg
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvdespiegel.nl/
+  coordinates: [52.27, 5.05]
+  address: "Dammerweg 62 achter, 1394 GP Nederhorst den Berg"
+  boat-types: [dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Sint-Annaland
+  uuid: ab042393-3c3a-4d2a-a633-42f13d757895
+  city: Sint-Annaland
+  state: Zeeland
+  country: Netherlands
+  founded: 1963
+  website: https://www.wsv-sint-annaland.nl/
+  coordinates: [51.61, 4.11]
+  address: "Havenweg 12, 4697 RL Sint-Annaland"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Zierikzee
+  uuid: c8bf633d-e9cf-4b80-a158-f6bf0131e99c
+  city: Zierikzee
+  state: Zeeland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wvzierikzee.nl/
+  coordinates: [51.64, 3.91]
+  address: "Postbus 145, 4300 AC Zierikzee"
+  email: "info@wvzierikzee.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Wormer
+  uuid: 8d3712d3-3a7e-4a93-a19c-85b83e6886ec
+  city: Wormer
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://sites.google.com/view/wv-wormer/homepage
+  coordinates: [52.50, 4.83]
+  email: "secretaris@wvwormer.nl"
+  focus: [youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Ascloa
+  uuid: 6b8645d1-a00a-45e7-94f2-0c032b167e55
+  city: Asselt
+  state: Limburg
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvascloa.nl/
+  coordinates: [51.23, 6.01]
+  address: "Eindweg 6, 6071 NX Asselt"
+  email: "secretariaatascloa@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Brielle
+  uuid: 42e98357-2409-4bd3-94c7-13b1fb33be27
+  city: Brielle
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvbrielle.nl/
+  coordinates: [51.92, 4.17]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Zeevang
+  uuid: 22effd3b-1179-4242-bd1e-c7ec3cb717ad
+  city: Edam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvdezeevang.nl/
+  coordinates: [52.52, 5.07]
+  address: "Zeedijk 4, 1135 RC Edam"
+  email: "secretaris@wsvdezeevang.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Willemstad
+  uuid: de1a96eb-7e8c-46f0-ac66-f0a0a0f0e4e6
+  city: Willemstad
+  state: North Brabant
+  country: Netherlands
+  founded: 1967
+  website: https://wvwillemstad.nl/
+  coordinates: [51.70, 4.44]
+  address: "Lantaarndijk 4, 4797 SP Willemstad"
+  email: "info@jachthavenwillemstad.nl"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, power, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Eendracht
+  uuid: c3425e71-bbaf-4e2e-ab42-668470cd3a19
+  city: Bunschoten-Spakenburg
+  state: Utrecht
+  country: Netherlands
+  founded: 1966
+  website: https://www.wsvdeeendracht.nl/
+  coordinates: [52.26, 5.38]
+  email: "info@wsvdeeendracht.nl"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Biesbosch
+  uuid: dacd7e17-810d-4c79-a016-d80bc4c48aed
+  city: Drimmelen
+  state: North Brabant
+  country: Netherlands
+  founded: 1967
+  website: https://wsvbiesbosch.nl/
+  coordinates: [51.71, 4.81]
+  address: "Nieuwe Jachthaven 57, 4924 BA Drimmelen"
+  email: "secretaris@wsvbiesbosch.nl"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Flacquee
+  uuid: e21853ea-494b-4f73-bf58-e1d59fa31e25
+  city: Middelharnis
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wvflacquee.nl/
+  coordinates: [51.76, 4.17]
+  address: "Vingerling 15, 3241 EB Middelharnis"
+  focus: [racing, cruising]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Noord Beveland
+  uuid: aeebe9aa-c638-49c6-b1aa-07bda6787455
+  city: Colijnsplaat
+  state: Zeeland
+  country: Netherlands
+  founded: 1966
+  website: https://www.wsvnb.nl/
+  coordinates: [51.60, 3.84]
+  address: "Jachthavenweg 3, 4486 CZ Colijnsplaat"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Drienerlose Zeilvereniging Euros
+  uuid: 096ee3a6-1d90-4d35-9660-03fab582b7f4
+  city: Enschede
+  state: Overijssel
+  country: Netherlands
+  founded: unknown
+  website: https://euroszeilen.utwente.nl/
+  coordinates: [52.23, 6.84]
+  address: "Postbus 217, 7500 AE Enschede"
+  email: "bestuur@euros.nl"
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Giesbeek
+  uuid: a7c5629a-ff56-4395-a2df-90436e02d55c
+  city: Giesbeek
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvgiesbeek.nl/
+  coordinates: [52.00, 6.06]
+  address: "Havenweg 4, 6987 EP Giesbeek"
+  phone: "0313-631434"
+  email: "administratie@wsvgiesbeek.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, power, dinghy, keelboat, paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Sloterplas
+  uuid: f76b79da-f573-4572-84b0-6ed4171a988a
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: 1969
+  website: https://www.wvsloterplas.nl/
+  coordinates: [52.36, 4.82]
+  address: "Chr. Plantijngracht 2, 1065 DA Amsterdam"
+  phone: "020-6158663"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Numansdorp
+  uuid: 69ce2ec6-7d5a-4602-9086-6df57f07642f
+  city: Numansdorp
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvnumansdorp.nl/
+  coordinates: [51.72, 4.44]
+  address: "Dorpshaven 3, 3281 HB Numansdorp"
+  email: "secretaris@wsvnumansdorp.nl"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Amstelmeer
+  uuid: 6a01f384-ec90-4076-abac-781a51d62beb
+  city: Westerland
+  state: North Holland
+  country: Netherlands
+  founded: 1965
+  website: https://www.wvamstelmeer.nl/
+  coordinates: [52.89, 4.93]
+  address: "De Haukes 2, 1778 KD Westerland"
+  email: "secretariswva@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Het Bommelse Gors
+  uuid: c666de99-debd-469a-9508-f58aeeb3bdbe
+  city: Den Bommel
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.hetbommelsegors.nl/
+  coordinates: [51.72, 4.28]
+  address: "Kade 6, 3258 AL Den Bommel"
+  email: "secretariaat@hetbommelsegors.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Randmeer
+  uuid: 6e5e3f3b-8fd9-47ea-9aaf-1a79942ac849
+  city: Biddinghuizen
+  state: Flevoland
+  country: Netherlands
+  founded: unknown
+  website: https://wvrandmeer.com/
+  coordinates: [52.38, 5.63]
+  address: "Strandweg 1, 8256 RZ Biddinghuizen"
+  email: "secretarisrandmeer@gmail.com"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Albatros
+  uuid: 31323ec0-f42c-417a-9b85-64cd6bc4e436
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: 1957
+  website: https://wsvalbatros.nl/
+  coordinates: [52.37, 4.93]
+  address: "Fortuinstraat 12, 1018 ZZ Amsterdam"
+  phone: "020-6390184"
+  email: "info@wsvalbatros.nl"
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeilvereniging Oosterplas
+  uuid: 3d2e6fab-866b-4dc6-89b5-c6f991a4657b
+  city: "'s-Hertogenbosch"
+  state: North Brabant
+  country: Netherlands
+  founded: unknown
+  website: https://www.zv-oosterplas.nl/
+  coordinates: [51.69, 5.34]
+  address: "Rijnstraat 645, 5215 EJ Den Bosch"
+  email: "info@zv-oosterplas.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Pettelaer
+  uuid: c2c165c4-e5ec-46d6-a6b3-7beac63ee3f5
+  city: "'s-Hertogenbosch"
+  state: North Brabant
+  country: Netherlands
+  founded: 1972
+  website: https://www.wvdepettelaer.nl/
+  coordinates: [51.68, 5.32]
+  address: "Zuiderstrandweg 1, 5216 HH 's-Hertogenbosch"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Thorner Zeilclub
+  uuid: 624584e4-d8bd-4d59-9bfa-d897941faee6
+  city: Thorn
+  state: Limburg
+  country: Netherlands
+  founded: unknown
+  website: https://www.thornerzeilclub.nl/
+  coordinates: [51.15, 5.86]
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Broekerhaven
+  uuid: 8c803a51-8cae-44a1-bd65-fee7bd7964fa
+  city: Bovenkarspel
+  state: North Holland
+  country: Netherlands
+  founded: 1972
+  website: https://wsvdebroekerhaven.nl/
+  coordinates: [52.69, 5.25]
+  address: "Zuiderdijk 1A, 1611 MC Bovenkarspel"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Brouwershaven
+  uuid: 3fb4e54e-b4c6-44b2-94d9-aa78b0196453
+  city: Brouwershaven
+  state: Zeeland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wvbrouwershaven.nl/
+  coordinates: [51.73, 3.92]
+  address: "Haven Noordzijde 5, 4318 AB Brouwershaven"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Woudrichem
+  uuid: 9947defc-50e4-4221-bc11-0bbed6cc34b0
+  city: Woudrichem
+  state: North Brabant
+  country: Netherlands
+  founded: 1971
+  website: https://www.wsv-woudrichem.nl/
+  coordinates: [51.82, 5.01]
+  address: "Schapendam 5, 4285 XA Woudrichem"
+  email: "info@wsv-woudrichem.nl"
+  focus: [youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Spakenburg
+  uuid: 32754778-066d-458b-b94a-07a7f6698b53
+  city: Bunschoten-Spakenburg
+  state: Utrecht
+  country: Netherlands
+  founded: unknown
+  website: https://wsvspakenburg.nl/
+  coordinates: [52.26, 5.37]
+  email: "wsvs@live.nl"
+  focus: [cruising, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersport Vereniging Akersloot
+  uuid: b65f65b0-9dd3-4f2d-872f-b4af9fdcecf8
+  city: Akersloot
+  state: North Holland
+  country: Netherlands
+  founded: 1971
+  website: https://www.wsva.org/
+  coordinates: [52.57, 4.74]
+  email: "info@wsva.org"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Kreupel
+  uuid: 9d26d52e-2bef-43e0-8261-fdf3190f7b37
+  city: Andijk
+  state: North Holland
+  country: Netherlands
+  founded: 1973
+  website: https://dekreupel.nl/
+  coordinates: [52.74, 5.18]
+  address: "Koopmanspolder 1, 1619 JV Andijk"
+  phone: "0228-592350"
+  email: "info@dekreupel.nl"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Hellevoetsluis
+  uuid: b87fae62-17e1-4961-9f8a-41d5f5deace6
+  city: Hellevoetsluis
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wvhellevoetsluis.nl/
+  coordinates: [51.82, 4.12]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Scharendijke
+  uuid: 0d69874f-8056-4126-acdc-9730a228eac4
+  city: Scharendijke
+  state: Zeeland
+  country: Netherlands
+  founded: unknown
+  website: https://www.jachthavenscharendijke.com/
+  coordinates: [51.74, 3.85]
+  address: "Haven Kloosternol 2, 4322 AK Scharendijke"
+  email: "secretaris@wvscharendijke.nl"
+  focus: [youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Onklaar Anker
+  uuid: f8e1ffdb-ef2c-43b5-a181-f954fcd278f7
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.onklaaranker.nl/
+  coordinates: [52.34, 4.83]
+  address: "Riekerweg 36, 1066 BT Amsterdam"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Blinckvliet
+  uuid: 61ed14cf-a34f-4a2d-97ea-0416cbe29c96
+  city: Zuidland
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvblinckvliet-site.e-captain.nl/
+  coordinates: [51.81, 4.26]
+  address: "Krommedijk 15-b, 3214 LH Zuidland"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Roei- en Zeilvereniging Naarden
+  uuid: f736e404-faf0-4de7-9bce-ab5ebcc9919c
+  city: Naarden
+  state: North Holland
+  country: Netherlands
+  founded: 1952
+  website: https://www.rzvnaarden.nl/
+  coordinates: [52.31, 5.14]
+  focus: [cruising]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Lelystad
+  uuid: 168760d4-08e1-4a70-a5d2-324c88965aba
+  city: Lelystad
+  state: Flevoland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wvlelystad.nl/
+  coordinates: [52.53, 5.44]
+  address: "Houtribhaven 2, 8242 PC Lelystad"
+  phone: "0320-260424"
+  focus: [racing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging d'Oosterschelde
+  uuid: 25688fe4-cc09-4cd1-b237-b2c55841ca03
+  city: Wemeldinge
+  state: Zeeland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvo.nl/
+  coordinates: [51.52, 4.01]
+  address: "Sluisplateau 30-E, 4424 BK Wemeldinge"
+  focus: [racing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Gouden Ham
+  uuid: 8e4ed43e-1804-40b2-9343-cd7a9409a68b
+  city: Maasbommel
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvdegoudenham.nl/
+  coordinates: [51.82, 5.54]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Schardam
+  uuid: ad5a38fa-d5a6-4be3-9afe-ef2ff0c5a37d
+  city: Schardam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvschardam.nl/
+  coordinates: [52.60, 5.02]
+  address: "Schardam 26, 1476 NB Schardam"
+  email: "bestuur@wsvschardam.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Peter Hensen
+  uuid: a8746ae5-a9de-4562-b4e4-eb0e72e644e0
+  city: Oosterbeek
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://peterhensen.nl/
+  coordinates: [51.97, 5.85]
+  address: "Polderweg 1, 6862 VX Oosterbeek"
+  email: "info@peterhensen.nl"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Vereniging Watersport De Twee Provinciën
+  uuid: 72a4666d-422b-4b2e-b0ce-b33b92bff425
+  city: Haren
+  state: Groningen
+  country: Netherlands
+  founded: 1911
+  website: https://vwdtp.nl/
+  coordinates: [53.16, 6.57]
+  address: "Meerweg 227, 9752 XD Haren"
+  phone: "050-3091366"
+  email: "info@vwdtp.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, keelboat, windsurf]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Ermelo
+  uuid: 1dcc3cda-be71-48ca-bf5b-ef46f8fef376
+  city: Ermelo
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvermelo.nl/
+  coordinates: [52.32, 5.56]
+  address: "Palmbosweg 18, 3853 LB Ermelo"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Goeree
+  uuid: 39a8df2b-ab3b-4f35-9b34-f8707acfd37f
+  city: Ouddorp
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvgoeree.nl/
+  coordinates: [51.80, 3.94]
+  address: "Ouddorpse Haven 15, 3253 LM Ouddorp"
+  email: "info@wsvgoeree.nl"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Hitsert
+  uuid: ec6e1518-cc40-490c-bbd5-986b6c788f44
+  city: Zuid-Beijerland
+  state: South Holland
+  country: Netherlands
+  founded: 1972
+  website: https://www.wsvdehitsert.nl/
+  coordinates: [51.74, 4.36]
+  address: "Hitsertse Kade 8, 3284 KC Zuid-Beijerland"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Put
+  uuid: ef5f49fd-202b-4ade-b776-c1f5ae9970be
+  city: Goudswaard
+  state: South Holland
+  country: Netherlands
+  founded: 1978
+  website: https://www.wsvdeput.nl/
+  coordinates: [51.76, 4.30]
+  address: "Nieuwendijk 4, 3267 LZ Goudswaard"
+  email: "secretaris@wsvdeput.nl"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Helius
+  uuid: d8a69fa6-97fa-4f0e-bdd8-0508e87202d2
+  city: Hellevoetsluis
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvhelius.nl/
+  coordinates: [51.83, 4.12]
+  address: "Heliushaven 9, 3221 LT Hellevoetsluis"
+  phone: "0181-316549"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Engel
+  uuid: 4aa42f33-66e6-4b28-974d-2a5c75765b54
+  city: Rheden
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvdeengel.nl/
+  coordinates: [52.02, 6.05]
+  address: "Steegse Haven 1, 6991 GZ Rheden"
+  email: "secretaris@wsvdeengel.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Dok en Scheepsbouw
+  uuid: e9b4c2af-e63e-4443-a09e-e709218ce9f6
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.sixhaven.nl/
+  coordinates: [52.38, 4.91]
+  address: "Sixhavenweg 15, 1021 HG Amsterdam"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Poseidon
+  uuid: 05380a23-bb25-4226-adfe-ccbb0187a755
+  city: Kessel
+  state: Limburg
+  country: Netherlands
+  founded: unknown
+  website: https://wsvposeidon.nl/
+  coordinates: [51.30, 6.08]
+  email: "secretaris@wsvposeidon.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersport Vereniging Zeewolde
+  uuid: 440faeed-ad5e-4a89-af29-7ccc46b6d118
+  city: Zeewolde
+  state: Flevoland
+  country: Netherlands
+  founded: unknown
+  website: https://wvzeewolde.nl/
+  coordinates: [52.33, 5.55]
+  address: "Bolhaven 20, 3891 AC Zeewolde"
+  email: "info@wvzeewolde.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Kustzeilvereniging Westerslag
+  uuid: b624efac-4ee8-4c07-a02a-302749c55919
+  city: Texel
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://kzvwtexel.nl/
+  coordinates: [53.08, 4.74]
+  email: "secretariaat@kzvwtexel.nl"
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Motorboot en Watersportvereniging Reeuwijk
+  uuid: 74d73784-d743-4c3a-b3c4-b60fe9c2d846
+  city: Reeuwijk
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://mwr-reeuwijk.nl/
+  coordinates: [52.04, 4.72]
+  focus: [racing, instruction]
+  boat-types: [sail, power, paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Almere Haven
+  uuid: 312c634f-3a59-4b86-bb01-5543f8af581a
+  city: Almere
+  state: Flevoland
+  country: Netherlands
+  founded: 1977
+  website: https://www.wsvalmerehaven.nl/
+  coordinates: [52.33, 5.22]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Muyen
+  uuid: 7e0e6b7a-3e41-4966-8265-2e503434b9f1
+  city: Loenen aan de Vecht
+  state: Utrecht
+  country: Netherlands
+  founded: 1973
+  website: https://wsvdemuyen.nl/
+  coordinates: [52.20, 5.04]
+  address: "Postbus 14, 3632 ZR Loenen aan de Vecht"
+  email: "info@wsvdemuyen.nl"
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeilvereniging Belterwiede
+  uuid: 38e2abd2-4617-449d-9c66-fb88d7ea7769
+  city: Wanneperveen
+  state: Overijssel
+  country: Netherlands
+  founded: unknown
+  website: https://www.zvbelterwiede.nl/
+  coordinates: [52.69, 6.09]
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Ooltgensplaat
+  uuid: 749ace88-ce78-4f8d-841f-580b9ca59769
+  city: Ooltgensplaat
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wsv-ooltgensplaat.nl/
+  coordinates: [51.68, 4.35]
+  address: "Steigerdijk 2, 3257 LP Ooltgensplaat"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeilvereniging De Roerkoning
+  uuid: 00fb5709-3f79-4620-a074-e337af083b60
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.roerkoning.nl/
+  coordinates: [52.33, 4.85]
+  focus: [racing]
+  boat-types: [sail, keelboat, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Blocq van Kuffeler
+  uuid: 2e60398d-ae6f-4814-b02e-87d56e51d9e5
+  city: Almere
+  state: Flevoland
+  country: Netherlands
+  founded: 1987
+  website: https://www.blocq.nl/
+  coordinates: [52.42, 5.22]
+  address: "Oostvaardersdiep 20, 1332 CR Almere"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zwolsche Roei- en Zeilvereeniging
+  uuid: a813c1c5-2da8-42fc-9c92-959902ea58c3
+  city: Zwolle
+  state: Overijssel
+  country: Netherlands
+  founded: 1887
+  website: https://zrzv.nl/
+  coordinates: [52.54, 6.08]
+  address: "Holtenbroekerdijk 100, 8031 LJ Zwolle"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Het Bovenwater
+  uuid: 5186411d-f5fc-481f-8fa2-a98da07d1abb
+  city: Lelystad
+  state: Flevoland
+  country: Netherlands
+  founded: unknown
+  website: https://wvbovenwater.nl/
+  coordinates: [52.49, 5.42]
+  address: "Uilenweg 15, 8245 AB Lelystad"
+  phone: "0320-253397"
+  focus: [instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Cocksdorper Kust Zeilvereniging
+  uuid: bba42ee4-a9e7-4e50-88f5-d858ce27b639
+  city: De Cocksdorp
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.ckztexel.nl/
+  coordinates: [53.18, 4.87]
+  email: "secretaris@ckztexel.nl"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Numansgors
+  uuid: 544f3026-6c0d-4aa2-8c8e-c5fefd5b4e6a
+  city: Numansdorp
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvnumansgors.nl/
+  coordinates: [51.72, 4.45]
+  focus: [racing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Loowaard
+  uuid: 1c2d2c81-64f5-48a2-b386-3ba8fe936736
+  city: Duiven
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://sites.google.com/view/wsvloowaard
+  coordinates: [51.92, 5.98]
+  email: "wsv-loowaard@hotmail.com"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Huizer Watersportvereniging
+  uuid: e6f31ec7-3c7d-45b4-9fe8-13556371f129
+  city: Huizen
+  state: North Holland
+  country: Netherlands
+  founded: 1982
+  website: https://www.huizerwsv.nl/
+  coordinates: [52.31, 5.24]
+  address: "Energieweg 5, 1271 EC Huizen"
+  email: "info@huizerwsv.nl"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Enschedese Watersportvereniging
+  uuid: b9db9ef8-fd87-4223-b464-d51390b38369
+  city: Enschede
+  state: Overijssel
+  country: Netherlands
+  founded: 1935
+  website: https://www.e-w-v.nl/
+  coordinates: [52.22, 6.86]
+  address: "Hendrik ter Kuilestraat 138, 7547 BD Enschede"
+  boat-types: [sail, power, paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Bijland
+  uuid: f16205ff-d617-46c5-bb55-ed5eb88157d5
+  city: Tolkamer
+  state: Gelderland
+  country: Netherlands
+  founded: 1979
+  website: https://www.wsvdebijland.nl/
+  coordinates: [51.86, 6.10]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Flevomare
+  uuid: 64634b6a-a729-4377-b4b6-57648a7541c2
+  city: Almere
+  state: Flevoland
+  country: Netherlands
+  founded: 1992
+  website: https://www.flevomare.nl/
+  coordinates: [52.34, 5.13]
+  address: "Marinaweg 26, 1361 AA Almere"
+  email: "secretariaat@flevomare.nl"
+  focus: [racing, cruising, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De IJzeren Man
+  uuid: dbd4fcc7-37f6-4c13-810d-1918c4da58c0
+  city: Vught
+  state: North Brabant
+  country: Netherlands
+  founded: unknown
+  website: https://www.wijm.nl/
+  coordinates: [51.65, 5.26]
+  address: "Postbus 2013, 5260 CA Vught"
+  focus: [racing, youth]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Waterman Hellevoet
+  uuid: 275a21f7-acdb-4645-8faa-fa54ff670ccb
+  city: Hellevoetsluis
+  state: South Holland
+  country: Netherlands
+  founded: 1993
+  website: https://www.wsvwatermanhellevoet.nl/
+  coordinates: [51.83, 4.14]
+  address: "Kanaalweg Oostzijde 3, 3224 AE Hellevoetsluis"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Koninklijke Zeilvereeniging Oostergoo
+  uuid: 7ff6f5b1-5d01-4d1a-9880-403fdc0fc7d2
+  city: Grou
+  state: Friesland
+  country: Netherlands
+  founded: 1848
+  website: https://www.kzvoostergoo.nl/
+  coordinates: [53.06, 5.84]
+  email: "kzvoostergoo@kpnmail.nl"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Koninklijke Watersportvereniging Frisia
+  uuid: a08ba673-e2db-45d8-8f7a-056dac0a7287
+  city: Grou
+  state: Friesland
+  country: Netherlands
+  founded: unknown
+  website: https://kwvfrisia.nl/
+  coordinates: [53.09, 5.84]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Koninklijke Watersportvereniging Langweer
+  uuid: b7a72dfc-0cc1-4595-a14f-5b948cc36a18
+  city: Langweer
+  state: Friesland
+  country: Netherlands
+  founded: 1859
+  website: https://www.kwvlangweer.nl/
+  coordinates: [52.96, 5.72]
+  address: "Osingaleane 13, 8525 EL Langweer"
+  phone: "0513-499298"
+  focus: [racing, youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Bergumermeer
+  uuid: 62339165-8e4e-438b-b8a9-f15ed0c223f3
+  city: Burgum
+  state: Friesland
+  country: Netherlands
+  founded: 1921
+  website: https://wsvbergumermeer.nl/
+  coordinates: [53.19, 5.99]
+  address: "Bergumerdaam 51, 9251 GC Burgum"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Zevenwolden
+  uuid: 80919854-ffd6-4737-a46e-33271ed63541
+  city: Lemmer
+  state: Friesland
+  country: Netherlands
+  founded: 1865
+  website: https://www.zevenwolden.nl/
+  coordinates: [52.85, 5.70]
+  address: "Plattedijk 2, 8531 PB Lemmer"
+  phone: "0514-564176"
+  email: "info@zevenwolden.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, power, dinghy, rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Akkrumer Watersport Vereniging Eendracht
+  uuid: 0766ebd4-6893-48c1-ba85-8b3983c5303a
+  city: Akkrum
+  state: Friesland
+  country: Netherlands
+  founded: unknown
+  website: https://www.awseendracht.nl/
+  coordinates: [53.05, 5.83]
+  address: "Ljouwerterdyk 2a, 8491 CG Akkrum"
+  email: "info@awseendracht.nl"
+  focus: [cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Jouster Watersport
+  uuid: 5129262d-3270-46ce-a2ba-d7b2f63b4e66
+  city: Joure
+  state: Friesland
+  country: Netherlands
+  founded: 1932
+  website: https://www.jwsjoure.nl/
+  coordinates: [52.98, 5.79]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Sleattemermar
+  uuid: ef67906c-16ef-490c-a0fa-d144b9dcbc44
+  city: Balk
+  state: Friesland
+  country: Netherlands
+  founded: unknown
+  website: https://www.sleattemermar.nl/
+  coordinates: [52.90, 5.60]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Vereniging Grouwster Watersport
+  uuid: 372ddd5c-6761-4e6e-a2ba-44815e2db675
+  city: Grou
+  state: Friesland
+  country: Netherlands
+  founded: unknown
+  website: https://www.grouwsterwatersport.nl/
+  coordinates: [53.10, 5.84]
+  address: "Meersweg 2-a, 9001 BG Grou"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeilvereniging Zuidlaardermeer
+  uuid: a25688be-d394-4959-a052-a24430285910
+  city: Kropswolde
+  state: Groningen
+  country: Netherlands
+  founded: 1928
+  website: https://www.zvzuidlaardermeer.nl/
+  coordinates: [53.14, 6.71]
+  email: "info@zvzuidlaardermeer.nl"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeilvereniging Workum
+  uuid: fea970b1-707b-45a7-9d81-a912ea6eb9a8
+  city: Workum
+  state: Friesland
+  country: Netherlands
+  founded: unknown
+  website: https://www.zvworkum.nl/
+  coordinates: [52.96, 5.41]
+  address: "Súd 113, 8711 CT Workum"
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Harlinger Watersportvereniging
+  uuid: 343d9991-98ff-44f3-b62e-c944320cc8fa
+  city: Harlingen
+  state: Friesland
+  country: Netherlands
+  founded: 1932
+  website: https://www.hwsv.frl/
+  coordinates: [53.18, 5.42]
+  address: "Noordergrachtswal 34, 8861 SK Harlingen"
+  focus: [cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Twentse Watersport Vereniging
+  uuid: fad739c9-cee4-4a20-bd80-251f43053f0c
+  city: Hengelo
+  state: Overijssel
+  country: Netherlands
+  founded: 1935
+  website: https://www.twvhengelo.nl/
+  coordinates: [52.25, 6.76]
+  address: "Kanaaldijk 8, 7555 PN Hengelo"
+  email: "info@twvhengelo.nl"
+  focus: [racing]
+  boat-types: [sail, power, paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeil- en Motorbootvereniging Deventer
+  uuid: 07590003-3baa-4c2b-bf67-cb2b918fdfb3
+  city: Deventer
+  state: Overijssel
+  country: Netherlands
+  founded: unknown
+  website: https://havendeventer.nl/
+  coordinates: [52.27, 6.13]
+  address: "Rembrandtkade 195, 7412 HL Deventer"
+  focus: [instruction]
+  boat-types: [sail, power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Heeg
+  uuid: b8b325d4-7b4b-41c0-af5c-81b6347ab525
+  city: Heeg
+  state: Friesland
+  country: Netherlands
+  founded: unknown
+  website: https://wsheeg.nl/
+  coordinates: [52.96, 5.60]
+  address: "Pharshoeke 101, 8621 CW Heeg"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Wergeaster Wettersport Feriening
+  uuid: 9a77fa9a-371b-450a-b5f3-3e54f20a1ca4
+  city: Wergea
+  state: Friesland
+  country: Netherlands
+  founded: 1966
+  website: https://www.wwswergea.nl/
+  coordinates: [53.15, 5.85]
+  email: "secretaris@wwswergea.nl"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Makkum
+  uuid: 2ddaba3b-aa8a-434b-9db6-9b8f696c3aac
+  city: Makkum
+  state: Friesland
+  country: Netherlands
+  founded: unknown
+  website: https://wvmakkum.nl/
+  coordinates: [53.05, 5.38]
+  address: "Suderseewei 10, 8754 GK Makkum"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Lauwerszee
+  uuid: 2852af99-bb7d-4a7b-aaa1-7b1e37efd479
+  city: Lauwersoog
+  state: Groningen
+  country: Netherlands
+  founded: 1966
+  website: https://lauwerszee.nl/
+  coordinates: [53.41, 6.21]
+  address: "Noordergat 1, 9976 VR Lauwersoog"
+  email: "bestuur@lauwerszee.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Riette
+  uuid: 1128f79a-e1d7-48fa-a6af-d9d9ead36538
+  city: Kampen
+  state: Overijssel
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvderiette.nl/
+  coordinates: [52.57, 5.90]
+  address: "Steenovensdijk 27, 8262 PL Kampen"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Genemuiden
+  uuid: 8e4ad42a-8bd5-459d-8aec-129ede1fce40
+  city: Genemuiden
+  state: Overijssel
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvgenemuiden.nl/
+  coordinates: [52.63, 6.04]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging ZC'37
+  uuid: bc7808e4-4630-4429-94bc-984ad19478cc
+  city: Kampen
+  state: Overijssel
+  country: Netherlands
+  founded: unknown
+  website: https://www.zc37.nl/
+  coordinates: [52.57, 5.91]
+  address: "Frieseweg 6, 8267 AD Kampen"
+  email: "info@zc37.nl"
+  focus: [youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Rozenburg
+  uuid: 0c567c7f-20b5-4e52-af97-6ad7f63edb04
+  city: Brielle
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.watersportvereniging-rozenburg.nl/
+  coordinates: [51.90, 4.20]
+  address: "Staaldiepseweg 20, 3231 ND Brielle"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Kust Zeil Vereniging Scheveningen
+  uuid: 1a73f84b-af23-4880-a5a7-71b7936683fb
+  city: The Hague
+  state: South Holland
+  country: Netherlands
+  founded: 1966
+  website: https://www.kzvs.nl/
+  coordinates: [52.12, 4.29]
+  email: "secretaris@kzvs.nl"
+  focus: [racing, youth]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Haagse Kust Zeil Vereniging
+  uuid: 80cd63f4-1f09-4174-8063-21ad969b372d
+  city: The Hague
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://hkzv.nl/
+  coordinates: [52.09, 4.24]
+  email: "info@hkzv.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Katwijkse Watersport Vereniging Skuytevaert
+  uuid: 3b5db765-e854-4bd0-924f-95f253c3238f
+  city: Katwijk
+  state: South Holland
+  country: Netherlands
+  founded: 1963
+  website: https://www.skuytevaert.nl/
+  coordinates: [52.19, 4.38]
+  focus: [racing, youth]
+  boat-types: [sail, paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Zandvoort
+  uuid: 7afb9435-44be-407c-9250-d9f8cb150441
+  city: Zandvoort
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wvzandvoort.nl/
+  coordinates: [52.37, 4.52]
+  address: "Strandafgang Paulus Loot 1Z, 2042 AA Zandvoort"
+  email: "info@wvzandvoort.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeesport Vereniging Noordwijk
+  uuid: c5526491-1d34-4d7d-aa52-e0721a24b31e
+  city: Noordwijk
+  state: South Holland
+  country: Netherlands
+  founded: 1957
+  website: https://www.zvnoordwijk.nl/
+  coordinates: [52.24, 4.43]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Kust Zeil Vereniging 's Gravenzande
+  uuid: 03f98cd0-717d-4dce-a28e-b75b4b89f93b
+  city: "'s-Gravenzande"
+  state: South Holland
+  country: Netherlands
+  founded: 1975
+  website: https://kzvg.nl/
+  coordinates: [52.00, 4.13]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Jachtclub Veere
+  uuid: 1552b15f-d40d-4798-9af1-af45f378de54
+  city: Veere
+  state: Zeeland
+  country: Netherlands
+  founded: 1960
+  website: https://jachtclubveere.nl/
+  coordinates: [51.55, 3.67]
+  address: "Kaai 14, 4351 AA Veere"
+  email: "secretaris@jachtclubveere.nl"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Sail Center 107
+  uuid: c2e0d7ae-16d2-4ed7-b5b5-743e70bd6b23
+  city: The Hague
+  state: South Holland
+  country: Netherlands
+  founded: 1990
+  website: https://www.sailcenter107.nl/
+  coordinates: [52.06, 4.21]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Koninklijke Amsterdamsche Roei- en Zeilvereeniging De Hoop
+  uuid: ba42680e-3c7c-4cec-a30e-7b0067524e72
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://karzvdehoop.nl/
+  coordinates: [52.35, 4.91]
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, rowing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zaanlandsche Zeil Vereeniging
+  uuid: a290a56c-2287-4856-b86b-d31873c65138
+  city: Zaandijk
+  state: North Holland
+  country: Netherlands
+  founded: 1882
+  website: https://www.zzv-watersport.nl/
+  coordinates: [52.51, 4.79]
+  focus: [racing, cruising]
+  boat-types: [sail, power, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeilvereniging Het Y
+  uuid: 875942c2-1d7e-42f3-aa57-b7f353ab7707
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: 1885
+  website: https://www.zvhety.nl/
+  coordinates: [52.38, 4.99]
+  address: "Durgerdammerdijk 116-B, 1026 CG Amsterdam"
+  phone: "020-4904717"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Maastrichtse Studenten Zeilvereniging Lagakari
+  uuid: 29308e85-cdb0-4f02-8531-c29afc344670
+  city: Maastricht
+  state: Limburg
+  country: Netherlands
+  founded: 1987
+  website: https://www.lagakari.nl/
+  coordinates: [50.85, 5.69]
+  address: "Postbus 616, 6200 MD Maastricht"
+  email: "info@lagakari.nl"
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Nijmeegse Studenten Zeilvereniging De Loefbijter
+  uuid: 97f1ee0e-17ae-475f-8cd9-11ef152871da
+  city: Nijmegen
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://loefbijter.nl/
+  coordinates: [51.84, 5.86]
+  address: "Van Schaeck Mathonsingel 10, 6512 AP Nijmegen"
+  focus: [racing, youth]
+  type: [collegiate]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Eindhovense Studenten Zeilvereniging Boreas
+  uuid: b6583e06-6e9e-456c-a558-9b1e0f4b46b2
+  city: Eindhoven
+  state: North Brabant
+  country: Netherlands
+  founded: 1987
+  website: https://www.boreaseindhoven.nl/
+  coordinates: [51.44, 5.51]
+  address: "Onze Lieve Vrouwestraat 1, 5612 AW Eindhoven"
+  email: "bestuur@boreaseindhoven.nl"
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Amsterdamse Studenten Zeilvereniging Orionis
+  uuid: 212c9e32-694f-4ddb-af87-04de073b3557
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: 1985
+  website: https://orionis.nl/
+  coordinates: [52.36, 4.96]
+  address: "Science Park 306, 1098 XH Amsterdam"
+  phone: "020-5253717"
+  email: "bestuur@orionis.nl"
+  focus: [instruction]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Wageningse Studenten Zeilvereniging Aqua
+  uuid: 98aad6fd-ad68-4959-8246-5caccce215cf
+  city: Wageningen
+  state: Gelderland
+  country: Netherlands
+  founded: unknown
+  website: https://wszvaqua.nl/
+  coordinates: [51.98, 5.67]
+  address: "Bornsesteeg 2, 6708 PE Wageningen"
+  focus: [racing, instruction]
+  type: [collegiate]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Groninger Studenten Zeilvereniging Mayday
+  uuid: fa71a1d5-1c89-48a5-b788-f372d25282cb
+  city: Groningen
+  state: Groningen
+  country: Netherlands
+  founded: 1994
+  website: https://www.gszmayday.nl/
+  coordinates: [53.21, 6.56]
+  address: "Sluiskade 1001, 9718 AD Groningen"
+  email: "bestuur@gszmayday.nl"
+  focus: [racing, instruction]
+  type: [collegiate]
+  boat-types: [sail, dinghy, keelboat, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Yachtclub Seaport Ymuiden
+  uuid: 79752858-d424-4363-a4cf-2f58a7ab2187
+  city: IJmuiden
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://ysy.nl/
+  coordinates: [52.46, 4.56]
+  address: "Kennemerboulevard 540, 1976 EM IJmuiden"
+  email: "secretaris@ysy.nl"
+  focus: [racing, cruising]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeilvereniging Schildmeer
+  uuid: f0c27a79-1e48-470c-bbcd-ba3e39525d27
+  city: Steendam
+  state: Groningen
+  country: Netherlands
+  founded: unknown
+  website: https://zeilverenigingschildmeer.nl/
+  coordinates: [53.27, 6.84]
+  address: "Roegeweg 3-a, 9629 PA Steendam"
+  email: "info@zeilverenigingschildmeer.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Zeil- en Kampvereniging Zulthermeer
+  uuid: 45caf192-eb58-405d-b18a-e37e92ca77f1
+  city: Roden
+  state: Drenthe
+  country: Netherlands
+  founded: unknown
+  website: https://www.zkzm.nl/
+  coordinates: [53.18, 6.42]
+  address: "Landfort 1, 9301 TA Roden"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Maastrichtsche Watersportclub
+  uuid: 6862c725-0845-4b3e-9630-65df31f4074d
+  city: Maastricht
+  state: Limburg
+  country: Netherlands
+  founded: 1914
+  website: https://maastrichtsche.nl/
+  coordinates: [50.83, 5.70]
+  address: "Hoge Kanaaldijk 100, 6212 XP Maastricht"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Blijdorp
+  uuid: de03adb2-2424-43ab-9144-d49e0a1b8a2a
+  city: Rotterdam
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wsvblijdorp.nl/
+  coordinates: [51.93, 4.44]
+  address: "Houtstraat 45, 3041 JD Rotterdam"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Catamaranvereniging Hellecat
+  uuid: 39b907de-25fb-490e-b50c-b614b8903983
+  city: Hellevoetsluis
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://hellecat.nl/
+  coordinates: [51.84, 4.08]
+  address: "Duinweg 11b, 3221 LB Hellevoetsluis"
+  focus: [racing]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Breda
+  uuid: d00cb7d4-a3df-4364-89bc-e4b640294689
+  city: Breda
+  state: North Brabant
+  country: Netherlands
+  founded: unknown
+  website: https://watersportverenigingbreda.nl/
+  coordinates: [51.61, 4.77]
+  address: "Kalshoven 19, 4825 AL Breda"
+  boat-types: [power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Lunegat
+  uuid: 9f788b6b-db96-4243-86f6-05136cdf900d
+  city: Dokkumer Nieuwe Zijlen
+  state: Friesland
+  country: Netherlands
+  founded: 2001
+  website: https://www.wsvlunegat.nl/
+  coordinates: [53.32, 6.17]
+  email: "secretariaat@wsvlunegat.nl"
+  focus: [instruction]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Maartensgat
+  uuid: 70dddaab-1e13-49e0-ad13-6f99a597fee0
+  city: Dordrecht
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://maartensgat.nl/
+  coordinates: [51.82, 4.66]
+  address: "Maartensgat 3, 3311 CK Dordrecht"
+  email: "info@maartensgat.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Delftse Studenten Wedstrijdzeilvereniging Broach
+  uuid: 29c3b0c1-7c07-42c9-9f60-f94b4987ac9f
+  city: Delft
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.broach.nl/
+  coordinates: [52.00, 4.38]
+  focus: [racing]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Binnenmaas
+  uuid: 8b1c158a-b4d4-40d2-bbfc-86bd8f3e455c
+  city: Mijnsheerenland
+  state: South Holland
+  country: Netherlands
+  founded: 2006
+  website: https://wsvbinnenmaas.nl/
+  coordinates: [51.79, 4.48]
+  address: "Laan van Moerkerken 27a, 3271 AH Mijnsheerenland"
+  phone: "0186-601015"
+  email: "secretaris@wsvbinnenmaas.nl"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, power, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging IJburg
+  uuid: 03cd3124-974e-4b25-9e6c-512e8e639495
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wvijburg.nl/
+  coordinates: [52.35, 5.01]
+  email: "secretariaat@wvijburg.nl"
+  focus: [youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging H2O
+  uuid: 1a8030c9-7319-49dd-87e2-f5fb54d45bcd
+  city: Udenhout
+  state: North Brabant
+  country: Netherlands
+  founded: unknown
+  website: https://wsv-h2o.nl/
+  coordinates: [51.63, 5.10]
+  email: "secretariswsvh2o@gmail.com"
+  focus: [cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Catamaranvereniging Catpoint
+  uuid: fc2426f3-9dbd-4d87-a40d-75a8a2e8a26f
+  city: Ouddorp
+  state: South Holland
+  country: Netherlands
+  founded: 1990
+  website: https://catpoint.nl/
+  coordinates: [51.78, 3.88]
+  email: "info@catpoint.nl"
+  focus: [racing, cruising, youth]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Catclub Zeeland
+  uuid: bf01792c-e379-459e-ba8a-e73372bd8dc1
+  city: Vrouwenpolder
+  state: Zeeland
+  country: Netherlands
+  founded: unknown
+  website: https://www.catclubzeeland.nl/
+  coordinates: [51.53, 3.73]
+  focus: [youth]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging De Kil
+  uuid: d9655033-ae40-45bf-989f-90df96cc89e7
+  city: Dordrecht
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvdekil.nl/
+  coordinates: [51.72, 4.63]
+  address: "Postbus 915, 3300 AX Dordrecht"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Ouderkerkerplas
+  uuid: 6d04b98f-1f19-40d9-8dfc-779fa89604ea
+  city: Ouderkerk aan de Amstel
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://wvop.nl/
+  coordinates: [52.29, 4.93]
+  address: "Aan de Wind 9, 1191 LD Ouderkerk aan de Amstel"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Engelermeer
+  uuid: c2bbf61a-1531-4d16-80a5-3c182e3dcf38
+  city: "'s-Hertogenbosch"
+  state: North Brabant
+  country: Netherlands
+  founded: unknown
+  website: https://wvengelermeer.nl/
+  coordinates: [51.70, 5.25]
+  address: "Meerheuvelweg 1, 5221 TP 's-Hertogenbosch"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy, windsurf, paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Battenoord
+  uuid: c69d4b59-a69d-49cd-a02e-2f8ba1e38af3
+  city: Nieuwe-Tonge
+  state: South Holland
+  country: Netherlands
+  founded: 1970
+  website: https://wsvbattenoord.nl/
+  coordinates: [51.71, 4.13]
+  address: "Havenweg 1, 3244 LK Nieuwe-Tonge"
+  email: "info@wsvbattenoord.nl"
+  boat-types: [sail, power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersport Drenthe
+  uuid: 0c5130aa-9c82-4067-9c9f-e2bdfd91ce97
+  city: Stieltjeskanaal
+  state: Drenthe
+  country: Netherlands
+  founded: unknown
+  website: https://www.watersportdrenthe.nl/
+  coordinates: [52.67, 6.81]
+  email: "info@watersportdrenthe.nl"
+  focus: [racing, cruising, youth]
+  boat-types: [sail, paddle]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Amsterdamse Watersportvereniging H79
+  uuid: 27b927ab-242c-4838-a2f7-0e214be1dd06
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://h79.nl/
+  coordinates: [52.33, 4.85]
+  address: "Tjotterspad 11, 1081 KD Amsterdam"
+  email: "secretaris@h79amsterdam.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging 't Waaltje
+  uuid: bfd993a1-0e1b-4203-a1a0-3248fe87e317
+  city: Barendrecht
+  state: South Holland
+  country: Netherlands
+  founded: 2017
+  website: https://wsvwaaltje.nl/
+  coordinates: [51.84, 4.57]
+  address: "Noldijk 87, 2991 VL Barendrecht"
+  email: "info@wsvwaaltje.nl"
+  boat-types: [power]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Bru
+  uuid: 6d887e48-931c-4972-bd6a-43e0afc30b59
+  city: Bruinisse
+  state: Zeeland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvbru.nl/
+  coordinates: [51.67, 4.09]
+  address: "Werkhavenweg 1, 4311 NK Bruinisse"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Yerseke
+  uuid: 334614ef-046a-445c-90ca-113ffeb8d2c8
+  city: Yerseke
+  state: Zeeland
+  country: Netherlands
+  founded: unknown
+  website: https://wvy.nl/
+  coordinates: [51.50, 4.05]
+  address: "Kettingweg 3, 4401 KX Yerseke"
+  email: "info@wvy.nl"
+  focus: [racing]
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Watersportvereniging Helder-Willemsoord-Nieuwediep
+  uuid: 741adf6d-5340-4890-bd4f-3daca4adf368
+  city: Den Helder
+  state: North Holland
+  country: Netherlands
+  founded: 1929
+  website: https://wsvhwn.nl/
+  coordinates: [52.95, 4.78]
+  address: "Het Nieuwe Diep 32-a, 1781 AD Den Helder"
+  email: "info@wsvhwn.nl"
+  last-update: 2026-12-28
+  last-validated: 2026-12-28
+- club:
+  name: Paphos Nautical Club
+  uuid: fbf8bb10-56ac-4fc4-a5bb-d4877bd50132
+  city: Paphos
+  state: Paphos
+  country: Cyprus
+  founded: 1976
+  website: https://www.facebook.com/paphosnauticalclub/
+  coordinates: [34.76, 32.42]
   last-update: 2026-12-28
   last-validated: 2026-12-28

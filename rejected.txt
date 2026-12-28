@@ -257,6 +257,7 @@ Courtown Sailing Club	site unreachable	courtownsailingclub.com
 Cove Yacht Club	no website listed	
 Cowes Combined Clubs	site unreachable	cowesbusiness.org.uk
 Crescent Shrine Yacht Club	duplicate or parked	www.crescentshrine.org
+Cromwell Outboard Association (Cromwell, CT)	searched, no website found	
 Crossroads Yacht Club	site parked, hijacked or broken	crossroadsyachtclub.com
 Croton Sailing School	not a club (school, charter or business)	www.crotonsailing.com
 Crouch Yacht Club	site unreachable	cyc.org.uk
@@ -432,6 +433,7 @@ Iate Clube Lago de Itaipu	site unreachable	icli.com.br
 Iate Clube Pajussara	site unreachable	iateclubepajussara.com.br
 Iate Clube Petrolina	site unreachable	iateclubepetrolina.com.br
 Iate Tênis Clube (Belo Horizonte)	site unreachable	iatetenisclube.com.br
+IJs- en Zeilvereniging De Kruiswaters	site unreachable	kruiswaters.nl
 Ilfracombe Yacht Club	site unreachable	ilfracombeyc.org.uk&
 Ilhéus Iate Clube	site unreachable	ilheusiateclube.com
 Illiana Yacht Club	site unreachable	illianayachtclub.com
@@ -468,6 +470,8 @@ Jedrilicarski klub Delfin	no website listed
 Jedriličarski klub Lahor	jklahor.com is a club in Kotor, Montenegro; not Croatian	jklahor.com
 Jedriličarski klub Opatija	site unreachable	jk-opatija.hr
 Jervis Bay Cruising Yacht Club	no website listed	
+Jeugdzeilvereniging Berkendonk	site parked, hijacked or broken	jzvb.nl
+Jeugdzeilvereniging Muiderzand	site parked, hijacked or broken	regattacentermuiderzand.nl
 JIB SET Sailing Club	site parked, hijacked or broken	v3boats.club
 JK MIPC	site parked, hijacked or broken	mipc.si
 Johnson Lake Yacht Club	searched, no website found	
@@ -507,8 +511,10 @@ Knai Bang Chatt Sailing Club (Kep, Cambodia)	not a club (school, charter or busi
 Knickerbocker Yacht Club (Port Washington, NY)	defunct, closed in 2009	
 Koh Chang Yacht Club	not a club (school, charter or business)	facebook.com/Kohchangyachtclub
 Kona Kai International Yacht Club	no website listed	
+Koninklijke Roei- en Zeilvereniging Het Spaarne	site behind a bot check; not verified	hetspaarne.nl
 Koninklijke Yachtclub Nieuwpoort	site parked, hijacked or broken	www.kycn.be/en
 Korpilahden Veneseura	site parked, hijacked or broken	kvs.kotisivukone.com
+Kust Zeil en Boten Vereniging Bergen	site unreachable	kzbvbergen.nl
 Kuwait Sea Sport Club	national sports body, not a club	
 Kyoto Yacht Club	searched, no website found	
 Kyrenia Nautical Club	searched, no website found	
@@ -735,6 +741,7 @@ Pacific Mariners Yacht Club	site unreachable	pmyc.org
 Pacific Sail	not a club (school, charter or business)	www.pacificsail.com
 PAF Yacht Club	searched, no website found	
 Pago Pago Yacht Club	site unreachable	sportingpulse.com
+Palau Sailing Association	national association, not a club	facebook.com/palausailing
 Palisades Yacht Club (Portage des Sioux, MO)	site parked, hijacked or broken	palisadesyachtclub.com
 Palmas del Mar Yacht Club	site parked, hijacked or broken	palmasdelmaryachtclub.com
 Pamlico Sailing Club	searched, no website found	
@@ -846,6 +853,8 @@ Rojas zēģelētāju skola	not a club (school, charter or business)	facebook.com
 Rosario Rowing Club	site parked, hijacked or broken	rosariorowingclub.com.ar
 Rose Valley Sailing Club	lycoming.org page not updated since 2006; no current site	www.lycoming.org/rosevalley
 Rosey Yacht Club	site parked, hijacked or broken	www.rosey-yacht-club.com
+Rotterdam Oceanwide Yacht Club	site unreachable	royc.nl
+Rotterdamse Studenten Zeil Vereniging De Zeil	site parked, hijacked or broken	rszv.nl
 Royal Akarana Yacht Club	site unreachable	rayc.org.nz
 Royal Albert Yacht Club	site unreachable	royalalbertyachtclub.org.uk
 Royal Artillery Yacht Club	site unreachable	rayc.org.uk
@@ -1054,6 +1063,7 @@ Thames Sailing Club	site unreachable	thamessailingclub.org.uk
 The Alderney Sailing Club	site unreachable	alderneysailingclub.com
 The General Zaruski Yachti Basin	site unreachable	gosir.gdynia.pl
 The Great Lakes Cruising Club	site unreachable	glcclub.com
+The Lake Club (Wilton, CT)	tennis and swim club, not a boat club	thelakeclub.org
 The Little Ship Club of London	site unreachable	oceanware.co.uk
 The Multihull Yacht Club of Victoria	site unreachable	mycv.asn.au
 The Navigator Club	site unreachable	thenavigatorclub.com
@@ -1095,6 +1105,7 @@ Upper Chesapeake Yacht Club	no website listed
 Upper Chesapeake Yacht Club (Havre De Grace, MD)	searched, no website found	
 Upsala Segelsällskap	searched, no website found	
 US Sailing	site unreachable	ussailing.org
+Utrechtse Studentenzeilvereniging Histos	site unreachable	histos.nl
 Valcour Sailing Club	site unreachable	www.valcoursailingclub.org
 Valley Sailing Association	searched, no website found	
 Vanderbilt Sailing Club	site unreachable	studentorg.vanderbilt.edu
@@ -1121,9 +1132,15 @@ Warwood Boat Club (Wheeling, WV)	Facebook page is for Warwood Marina	facebook.co
 Wasa Segelförening -Yacht Club	site unreachable	wasasegelforening.com
 Wasser-Sport-Club Wiesinger (Austria)	site unreachable	wscw.at
 Wassersportclub Obwalden	site unreachable	wsco.ch
+Watersportvereniging Achtkarspelen	site unreachable	wsv8k.nl
+Watersportvereniging Het Nieuwe Diep (Amsterdam)	only an empty blog; no club site	wsvhetnieuwediep.blogspot.com
 Watersportvereniging Jan Sofat	searched, no website found	
+Watersportvereniging Quo Vadis (Zaandam)	site unreachable	quovadis-zaandam.nl
+Watersportvereniging Smit	site refused automated check; not verified	jachthavenbalkengat.nl
+Watersportvereniging Uitdam	site unreachable	wvuitdam.nl
 Waverly Yacht Club (Portland, OR)	site unreachable	waverlyyachtclub.com
 WeCanRow DC	rowing program for breast cancer survivors, not a club	wecanrowdc.com
+Weekend en Watersportvereniging De IJssloot	site unreachable	ijssloot.nl
 West Channel Yacht Club	site parked, hijacked or broken	west-channel.com
 West Coast Multihulls	not a club (school, charter or business)	www.charter-catamaran.com
 West End Sailboat Club (Bermuda)	searched, no website found	
@@ -1227,6 +1244,8 @@ Yinhai International Yacht Club (Qingdao, China)	site unreachable	yinhai.com.cn
 Yonkers Corinthian Yacht Club	no website listed	
 Zambezi Boat Club	searched, no website found	
 Zaporizhzhia Yacht Club	searched, no website found	
+Zeilclub Kurenpolder	site parked, hijacked or broken	zck.nl
+Zeilvereniging voor Dordrecht en Omstreken	site unreachable	zdo-dordrecht.nl
 Örnsköldsviks Segelsällskap	searched, no website found	
 Österreichische Segel-Bundesliga	a racing league, not a club	segelbundesliga.at
 Športno društvo Piran – Sekcija jadranje	site unreachable	sailpiran.si
