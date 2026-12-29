@@ -13069,7 +13069,9 @@
   founded: 1908
   website: https://www.mlyc.me/
   coordinates: [45.46173, -69.59249]
-  last-update: 2026-11-05
+  burgee: moosehead_lake_yc.png
+  description: White pennant with a red band at the hoist and two red chevrons pointing to the hoist.
+  last-update: 2026-12-29
   last-validated: 2026-11-07
 - club:
   name: Morehead Beaufort Yacht Club
@@ -26497,12 +26499,14 @@
   state: England
   country: United Kingdom
   founded: unknown
-  website: http://usc.upnor.info/
+  website: https://www.upnorsailingclub.co.uk/
   coordinates: [51.41, 0.53]
   address: "1-3 Pier Place, Lower Upnor, Rochester, Kent ME2 4UY"
   boat-types: [sail]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: upnor_sc.png
+  description: Blue pennant with a white letter U.
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
 - club:
   name: Club de Mar Almería
   uuid: 81f6b598-2774-447b-b05f-b0760e733789
@@ -27741,7 +27745,9 @@
   address: "PO BOX 88, TRIABUNNA, TAS 7190"
   email: "sbbccontact@gmail.com"
   boat-types: [sail, power]
-  last-update: 2026-11-09
+  burgee: spring_bay_boat_club.png
+  description: Navy pennant with three white scallop shells shrinking toward the fly.
+  last-update: 2026-12-29
   last-validated: 2026-11-07
 - club:
   name: Vaucluse Yacht Club
@@ -29565,7 +29571,9 @@
   address: "1120 Seaway Drive, Fort Pierce, FL 34949"
   phone: "(772) 464-2700"
   email: "info@pelicanyachtclub.com"
-  last-update: 2026-11-09
+  burgee: pelican_yc_fort_pierce.png
+  description: Red pennant with a thin black-edged white border and a white and black flying pelican.
+  last-update: 2026-12-29
   last-validated: 2026-11-08
 - club:
   name: Abbey Springs Yacht Club
@@ -52757,7 +52765,9 @@
   phone: "0297-321133"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-28
+  burgee: wv_aalsmeer.png
+  description: Pennant, blue over white, with a black shield bearing a yellow lion holding a green plant.
+  last-update: 2026-12-29
   last-validated: 2026-12-28
 - club:
   name: Watersportvereniging Vinkeveen-Abcoude
@@ -55054,3 +55064,402 @@
   coordinates: [34.76, 32.42]
   last-update: 2026-12-28
   last-validated: 2026-12-28
+- club:
+  name: Cruiser Haven Yacht Club
+  uuid: 4f626c77-fc61-4e98-b96a-7d8f6f598a02
+  city: Stockton
+  state: California
+  country: USA
+  founded: 1959
+  website: https://www.cruiserhavenyachtclub.com/
+  coordinates: [37.96, -121.29]
+  focus: [social]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Eiðis Róðrarfelag
+  uuid: 6531dd2a-efb0-4b73-b971-7d9bb8c7185e
+  city: Eiði
+  country: Faroe Islands
+  founded: 2022
+  website: https://www.facebook.com/profile.php?id=100086392047379
+  coordinates: [62.30, -7.09]
+  email: "ERF2022@hotmail.com"
+  focus: [racing]
+  boat-types: [rowing]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Neva Yacht Club
+  uuid: de552304-10e4-4757-b026-816a4be7da5f
+  city: Saint Petersburg
+  country: Russia
+  founded: 1958
+  website: https://neva.club/
+  coordinates: [59.97661, 30.23992]
+  address: "Naberezhnaya Martynova 94, Saint Petersburg"
+  phone: "+7 921 938-58-55"
+  email: "nevayachtclub@yandex.ru"
+  focus: [racing, cruising, instruction, social]
+  boat-types: [sail, power, rowing]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Baltiets Yacht Club
+  uuid: b483e543-0aa5-44c2-b4fe-356bf738f264
+  city: Saint Petersburg
+  country: Russia
+  founded: 1975
+  website: http://www.baltclub.com/
+  coordinates: [59.86131, 30.13194]
+  address: "Petergofskoye Shosse 75, Building 2, Saint Petersburg"
+  phone: "+7 812 730-98-58"
+  email: "info@baltclub.com"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: TrySail Yacht Club
+  uuid: 5200aed0-efda-4ea6-a3fd-3fcc56af6c50
+  city: Saint Petersburg
+  country: Russia
+  founded: 2009
+  website: https://www.trysail.ru/
+  coordinates: [59.94, 30.31]
+  address: "Gavanskaya Ulitsa 41, Saint Petersburg"
+  email: "info@trysail.ru"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Avrora Yacht Club
+  uuid: d67ad8ad-e888-4204-83b9-3b752faf9b90
+  city: Dolgoprudny
+  state: Moscow Oblast
+  country: Russia
+  founded: 1962
+  website: https://www.avrora-club.ru/
+  coordinates: [55.96182, 37.51696]
+  address: "Naberezhnaya Ulitsa 22, Dolgoprudny 141707"
+  email: "info@avrora-club.ru"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Vodnik Sailing Club
+  uuid: c701999a-9b95-4992-8348-acbecfa24976
+  city: Dolgoprudny
+  state: Moscow Oblast
+  country: Russia
+  founded: unknown
+  website: https://club-vodnik.ru/
+  coordinates: [55.96213, 37.51746]
+  address: "Naberezhnaya Ulitsa 24, Dolgoprudny"
+  phone: "+7 495 576-14-13"
+  email: "event@club-vodnik.ru"
+  focus: [social]
+  boat-types: [sail]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Neptun Yacht Club
+  uuid: bbfb3e0b-97ab-4208-807c-1672476a0e35
+  city: Dolgoprudny
+  state: Moscow Oblast
+  country: Russia
+  founded: 1998
+  website: https://neptuneyachtclub.ru/
+  coordinates: [55.96, 37.52]
+  address: "Naberezhnaya Ulitsa 18, Dolgoprudny"
+  email: "ooo-aeromarine@yandex.ru"
+  focus: [social]
+  boat-types: [sail, power]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Orbita Water Sports Club
+  uuid: ddc44940-6576-4042-a72a-441b4b668456
+  city: Mytishchi
+  state: Moscow Oblast
+  country: Russia
+  founded: unknown
+  website: https://orbitawsc.ru/
+  coordinates: [55.98510, 37.71312]
+  address: "Beregovaya Ulitsa 1, Pirogovo, Mytishchi 141033"
+  email: "vskorbita@mail.ru"
+  focus: [racing]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: PIRogovo Yacht Club
+  uuid: 58e96e4b-88c1-4e01-b912-89c7885d25a2
+  city: Mytishchi
+  state: Moscow Oblast
+  country: Russia
+  founded: unknown
+  website: https://pirogovo.ru/yacht-club/
+  coordinates: [55.99339, 37.67104]
+  address: "Klyazminskoye Vodokhranilishche 3a, Mytishchi 141015"
+  phone: "+7 499 647-41-41"
+  email: "call@pirogovo.ru"
+  focus: [instruction, youth, social]
+  boat-types: [sail, power]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Patriot Yacht Club
+  uuid: 6a8e00ca-ceed-414a-8f34-ce3d4eb949e1
+  city: Mytishchi
+  state: Moscow Oblast
+  country: Russia
+  founded: unknown
+  website: https://patriotyachtclub.ru/
+  coordinates: [55.91, 37.74]
+  address: "Ulyankovo, Mytishchi 141015"
+  focus: [instruction, youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Tenzor Sailing Club
+  uuid: f1eb64b7-0f45-42c7-9f87-5b20fa044dd7
+  city: Mytishchi
+  state: Moscow Oblast
+  country: Russia
+  founded: unknown
+  website: https://tenzor-sailing-club.com/
+  coordinates: [56.09656, 37.62925]
+  address: "Pestovskaya Ulitsa, Rumyantsevo, Mytishchi 141052"
+  phone: "+7 495 725-39-47"
+  email: "info@tenzor-sailing-club.com"
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Pioner Yacht Club
+  uuid: e5d9927f-ded4-4954-b350-76db72ed9383
+  city: Moscow
+  state: Moscow
+  country: Russia
+  founded: 2012
+  website: http://pioneeryc.ru/
+  coordinates: [55.75, 37.62]
+  address: "Ulitsa Kosygina 17, Moscow 119334"
+  focus: [racing, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Higher School of Economics Yacht Club
+  uuid: c80a90ec-4a1b-4ddc-b795-8c027afd90f5
+  city: Moscow
+  state: Moscow
+  country: Russia
+  founded: unknown
+  website: https://www.facebook.com/profile.php?id=100046506207229
+  coordinates: [55.80260, 37.43095]
+  address: "Stroginskoye Shosse, Moscow"
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Avral Yacht Club
+  uuid: 26bfadca-c474-40f2-a69b-1b1bb20d1b56
+  city: Rostov-on-Don
+  state: Rostov Oblast
+  country: Russia
+  founded: 1893
+  website: https://www.yachtclubrostov.ru/
+  coordinates: [47.19149, 39.65741]
+  address: "Zheleznodorozhny Nizhny Proyezd 107, Rostov-on-Don 344034"
+  phone: "+7 863 303-05-61"
+  email: "yacht-club@rostov.aston.ru"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, power]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Astrakhan Yacht Club
+  uuid: f0b80980-d369-449d-84cd-f5636f82bae7
+  city: Astrakhan
+  state: Astrakhan Oblast
+  country: Russia
+  founded: unknown
+  website: https://astraparus.ru/
+  coordinates: [46.30734, 47.98149]
+  address: "Ulitsa Ulyanova 133, Astrakhan 414018"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Komatek Yacht Club
+  uuid: f08407bb-072e-42b1-8027-be74aa35316b
+  city: Yekaterinburg
+  state: Sverdlovsk Oblast
+  country: Russia
+  founded: unknown
+  website: https://komatek-club.ru/
+  coordinates: [56.84033, 60.54812]
+  address: "Ulitsa Kirova 40b, Yekaterinburg"
+  phone: "+7 343 287-37-07"
+  email: "info@komatek-club.ru"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Druzhba Yacht Club
+  uuid: 94d37f5e-1462-4ff6-aceb-789216a00b1d
+  city: Tolyatti
+  state: Samara Oblast
+  country: Russia
+  founded: unknown
+  website: http://yachtclub-tlt.ru/
+  coordinates: [53.46845, 49.36590]
+  address: "Komsomolskoye Shosse 36, Tolyatti"
+  phone: "+7 8482 48-90-78"
+  focus: [racing]
+  boat-types: [sail, power]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Seven Feet Yacht Club
+  uuid: 0d069b45-1b03-497c-a90d-8bc4eccad1d0
+  city: Vladivostok
+  state: Primorsky Krai
+  country: Russia
+  founded: unknown
+  website: https://sfyc.ru/
+  coordinates: [43.10873, 131.87274]
+  address: "Ulitsa Leytenanta Shmidta 17, Vladivostok 690003"
+  email: "sfyc.ru@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, windsurf, rowing]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Pacific Sailing Club
+  uuid: 16d162c7-e681-41c0-91e9-2a159a356a67
+  city: Nakhodka
+  state: Primorsky Krai
+  country: Russia
+  founded: unknown
+  website: https://www.nakhodka-sail.ru/
+  coordinates: [42.81, 132.87]
+  address: "Bukhta Lesnaya, Nakhodka"
+  email: "info@nakhodka-sail.ru"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Chupa Sea Yacht Club
+  uuid: cbbcf3bd-ed32-438f-8e6e-60d8f77773eb
+  city: Chupa
+  state: Republic of Karelia
+  country: Russia
+  founded: 1986
+  website: https://www.truecourse.ru/
+  coordinates: [66.27, 33.05]
+  address: "Severnaya Ulitsa 8, Chupa 186670"
+  email: "chupayachtclub@mail.ru"
+  focus: [racing, cruising, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Petrozavodsk Boating Club
+  uuid: 8e5b3239-2d21-4c68-9a97-437f0469d0c0
+  city: Petrozavodsk
+  state: Republic of Karelia
+  country: Russia
+  founded: 1969
+  website: https://boatclub-ptz.ru/
+  coordinates: [61.77730, 34.42228]
+  address: "Ulitsa Rigachina 55A, Petrozavodsk"
+  email: "boatclub-ptz@yandex.ru"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail, power]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Irkut Yacht Club
+  uuid: 9db5ba88-f9b1-43b9-8295-d58f940ec7f5
+  city: Irkutsk
+  state: Irkutsk Oblast
+  country: Russia
+  founded: unknown
+  website: http://yahta-irk.ru/
+  coordinates: [52.29, 104.30]
+  address: "Ulitsa Rzhanova 111, Irkutsk 664050"
+  phone: "+7 3952 35-00-74"
+  email: "yachtklubirkut@mail.ru"
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: MORE Yacht Club
+  uuid: d24dac29-5db3-4947-94ac-474058b8a36e
+  city: Izhevsk
+  state: Udmurt Republic
+  country: Russia
+  founded: 2023
+  website: https://yachtclubmore.ru/
+  coordinates: [56.85747, 53.17362]
+  address: "Beregovaya Ulitsa 1, Izhevsk 426033"
+  phone: "+7 982 996-50-00"
+  email: "yacht@clubmore.ru"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Mirazh Yacht Club
+  uuid: 2cdff545-d181-44c7-bda4-693e59fee5dc
+  city: Krasny Kamen
+  state: Chelyabinsk Oblast
+  country: Russia
+  founded: unknown
+  website: https://xn--80abqgigi7amms3j.xn--p1ai/
+  address: "Shvartovaya Ulitsa 9, Krasny Kamen, Lake Uvildy, 456867"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Nord Yacht Club
+  uuid: 11b1923f-2adb-46de-b9c3-776e691ad6e1
+  city: Aksenikha
+  state: Ivanovo Oblast
+  country: Russia
+  founded: unknown
+  website: https://nordsail.ru/
+  address: "Aksenikha, Yuryevetsky District"
+  phone: "+7 493 277-34-94"
+  email: "info@nordsail.ru"
+  focus: [racing, instruction]
+  boat-types: [sail, power]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Navetru Sailing Club
+  uuid: 8dec748c-d884-4efb-ab56-b5c046cd3439
+  city: Gelendzhik
+  state: Krasnodar Krai
+  country: Russia
+  founded: unknown
+  website: https://navetru.com/
+  coordinates: [44.56, 38.08]
+  address: "Revolyutsionnaya Ulitsa 34, Building 6, Gelendzhik"
+  phone: "+7 918 121-72-72"
+  email: "info@navetru.com"
+  focus: [racing, instruction]
+  boat-types: [sail, keelboat]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
