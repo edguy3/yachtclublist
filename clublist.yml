@@ -4398,11 +4398,12 @@
   address: "455 Main St, Port Washington, NY 11050"
   phone: "(516) 767-2150"
   vhf: "73"
+  ownership: non-profit
   focus: [racing, instruction, youth, social]
   boat-types: [sail, dinghy, keelboat]
   burgee: manhasset_bay_yc.png
   description: Red pennant with white chevrons.
-  last-update: 2026-11-09
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Miramar Yacht Club
@@ -4624,12 +4625,13 @@
   address: "95 East Shore Road, Huntington, New York 11743"
   phone: "(631) 427-4949"
   vhf: "68"
+  ownership: non-profit
   focus: [racing, youth, social]
   guest-moorings: "Moorings listed at $55 per day; pool use costs extra."
   boat-types: [sail, power]
   burgee: huntington_yc.png
   description: Navy waving pennant on a gray staff with two red diagonal stripes and a white star.
-  last-update: 2026-11-09
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Keuka Yacht Club
@@ -4753,12 +4755,13 @@
   address: "314 Yacht Club Road, Oyster Bay NY 11771"
   phone: "(516) 922-6200"
   vhf: "10"
+  ownership: non-profit
   focus: [racing, cruising, youth, social]
   type: [corinthian]
   boat-types: [sail, keelboat]
   burgee: seawanhaka_corinthian_yc.png
   description: Navy ship's wheel seal around a navy burgee with a white dotted cross and a white star.
-  last-update: 2026-11-09
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Seneca Yacht Club
@@ -5301,11 +5304,12 @@
   coordinates: [33.60428, -117.88412]
   address: "1801 Bayside Drive, Corona del Mar, CA 92625"
   phone: "(949) 673-3515"
+  ownership: non-profit
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail, dinghy]
   burgee: balboa_yc.png
   description: Black and orange horizontally striped burgee with a white star.
-  last-update: 2026-11-08
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Bahia Corinthian Yacht Club
@@ -5318,13 +5322,14 @@
   coordinates: [33.60697, -117.88531]
   address: "1601 BAYSIDE DRIVE, CORONA DEL MAR, CA 92625"
   phone: "(949) 644-9530"
+  ownership: non-profit
   focus: [racing, cruising, youth, social]
   type: [corinthian]
   guest-moorings: "Visitor dock space at $2 per foot per night; 80 ft total."
   boat-types: [sail, power]
   burgee: bahia_corinthian_yc.png
   description: Red triangular burgee with a white diamond bearing a blue star.
-  last-update: 2026-11-08
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Long Beach Yacht Club
@@ -5432,10 +5437,11 @@
   coordinates: [42.43517, -82.87362]
   address: "788 Lake Shore Rd, Grosse Pointe Shores, MI 48236"
   phone: "(313) 884-2500"
+  ownership: non-profit
   focus: [social]
   burgee: grosse_pointe_yc.png
   description: Navy swallowtail pennant with a red saltire, a white star and white letters G, P, Y and C.
-  last-update: 2026-11-08
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Bay Harbor Yacht Club
@@ -5743,11 +5749,12 @@
   coordinates: [25.73139, -80.2309]
   address: "2540 South Bayshore Drive, Coconut Grove, FL 33133"
   phone: "(305) 858-6303"
+  ownership: non-profit
   focus: [racing, youth]
   boat-types: [sail, keelboat, windsurf]
   burgee: biscayne_bay_yc.png
   description: Blue burgee with a red hoist triangle and a white number 25 in a white square.
-  last-update: 2026-11-08
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Clearwater Yacht Club
@@ -5833,11 +5840,12 @@
   coordinates: [34.12648, -84.65352]
   address: "7120 Yacht Club Dr., Acworth, GA 30102"
   email: "commodore@atlantayachtclub.org"
+  ownership: non-profit
   focus: [racing, youth, social]
   boat-types: [sail, power, dinghy]
   burgee: atlanta_yc.png
   description: Navy burgee with white stars around the edge and a red center triangle bearing white letters AYC.
-  last-update: 2026-11-09
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Corpus Christi Yacht Club
@@ -8270,7 +8278,8 @@
   coordinates: [41.003, -73.63417]
   address: "100 Harbor Drive Greenwich, Connecticut 06830"
   phone: "(203) 861-5353"
-  last-update: 2026-11-07
+  ownership: non-profit
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Belleville Yacht Club
@@ -9126,9 +9135,10 @@
   address: "160 Northpoint Court, Redwood City, CA 94063"
   phone: "(833) 974-2582"
   email: "info@theclubatwestpoint.com"
+  ownership: non-profit
   burgee: club_at_westpoint.png
   description: Triangular burgee with a red, white and blue zigzag and white stars on the blue.
-  last-update: 2026-11-09
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Club Cruceros de La Paz
@@ -9700,9 +9710,10 @@
   coordinates: [40.99224, -72.10599]
   address: "300 Abraham's Landing Road, Amagansett, NY 11930-2549"
   phone: "(631) 267-6340"
+  ownership: non-profit
   focus: [racing, youth, social]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-08
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Diamond Lake Yacht Club
@@ -10588,9 +10599,10 @@
   coordinates: [42.38579, -82.89824]
   address: "6 Berkshire Place, Grosse Pointe Farms, MI 48236"
   phone: "(313) 885-0400"
+  ownership: non-profit
   focus: [racing, youth, social]
   boat-types: [sail]
-  last-update: 2026-11-08
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Guildford Coastal Cruising Club
@@ -19026,10 +19038,11 @@
   coordinates: [41.08665, -72.35237]
   phone: "(631) 749-0888"
   vhf: "74"
+  ownership: non-profit
   focus: [racing, cruising, youth, social]
   guest-moorings: "Transient moorings for reciprocal members."
   boat-types: [sail, dinghy, keelboat]
-  last-update: 2026-11-09
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Beach Haven Yacht Club
@@ -22652,12 +22665,13 @@
   address: "2157 S Shore Dr., PO Box 207, Macatawa, MI 49434"
   phone: "(616) 335-5815"
   email: "membership@mbyc.com"
+  ownership: non-profit
   focus: [racing, instruction, youth, social]
   guest-moorings: "No open transient slips."
   boat-types: [sail]
   burgee: macatawa_bay_yc.png
   description: Red triangular burgee with a large white diamond near the hoist, surrounded by four small white diamonds.
-  last-update: 2026-12-10
+  last-update: 2026-12-28
   last-validated: 2026-11-07
 - club:
   name: Prairie Harbor Yacht Club
@@ -29950,7 +29964,8 @@
   coordinates: [42.58, -82.59]
   address: "9900 South Channel Drive, Harsens Island, MI 48028"
   email: "frontdesk@theoldclub.com"
-  last-update: 2026-11-09
+  ownership: non-profit
+  last-update: 2026-12-28
   last-validated: 2026-11-09
 - club:
   name: Spring Lake Yacht Club
@@ -30002,7 +30017,8 @@
   coordinates: [27.17, -80.28]
   address: "12600 Harbour Ridge Blvd, Palm City, FL 34990"
   phone: "(772) 336-3000"
-  last-update: 2026-11-09
+  ownership: non-profit
+  last-update: 2026-12-28
   last-validated: 2026-11-09
 - club:
   name: Royal Palm Yacht Club
@@ -37220,8 +37236,9 @@
   coordinates: [27.64, -80.40]
   address: "100 Harbour Drive, Vero Beach, FL 32963"
   phone: "(772) 231-1004"
+  ownership: non-profit
   focus: [social]
-  last-update: 2026-12-05
+  last-update: 2026-12-28
   last-validated: 2026-12-05
 - club:
   name: Amelia Island Sailing Club
