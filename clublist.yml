@@ -22653,7 +22653,9 @@
   address: "Box 167 Little Current ON Canada P0P 1K0"
   focus: [racing, cruising, instruction, youth]
   boat-types: [sail, power]
-  last-update: 2026-11-08
+  burgee: little_current_yc.png
+  description: Swallowtail burgee, blue over red, with a black swing bridge on a white disc and white letters L, C, Y and C.
+  last-update: 2026-12-29
   last-validated: 2026-11-07
 - club:
   name: Macatawa Bay Yacht Club
@@ -26972,7 +26974,9 @@
   phone: "(+34) 93 792 16 00"
   email: "info@cnarenys.com"
   focus: [racing, youth]
-  last-update: 2026-11-09
+  burgee: cn_arenys_de_mar.png
+  description: Navy triangular burgee with a white-edged red cross in the upper hoist corner.
+  last-update: 2026-12-29
   last-validated: 2026-11-07
 - club:
   name: Akademicki Klub Morski w Gdańsku
@@ -27190,7 +27194,9 @@
   phone: "01634 841350"
   focus: [cruising, social]
   guest-moorings: "Visitor berthing when booked in advance."
-  last-update: 2026-11-08
+  burgee: rochester_cruising_club.png
+  description: Yellow triangular burgee with a red lion walking toward the hoist, one forepaw raised.
+  last-update: 2026-12-29
   last-validated: 2026-11-07
 - club:
   name: Western Isles Yacht Club
@@ -27489,7 +27495,9 @@
   email: "membership@emsworthsc.org.uk"
   focus: [racing, cruising, instruction, youth, social]
   boat-types: [sail, power, dinghy, rowing, paddle]
-  last-update: 2026-11-09
+  burgee: emsworth_sc.png
+  description: Triangular burgee, white with a red rose at the hoist and blue with a white bird at the fly, divided by a zigzag line.
+  last-update: 2026-12-29
   last-validated: 2026-11-07
 - club:
   name: Emsworth Slipper Sailing Club
@@ -35406,7 +35414,9 @@
   founded: 1986
   website: https://www.chittagongboatclub.com/
   coordinates: [22.24, 91.79]
-  last-update: 2026-11-27
+  burgee: chittagong_boat_club.png
+  description: Rectangular flag, navy with a white center panel bearing two blue sails, a gray sail and the club name.
+  last-update: 2026-12-29
   last-validated: 2026-11-27
 - club:
   name: Peel Sailing and Cruising Club
@@ -40496,7 +40506,9 @@
   coordinates: [56.14, 10.22]
   focus: [racing, instruction, youth]
   boat-types: [sail]
-  last-update: 2026-12-18
+  burgee: marselisborg_sejlklub.png
+  description: Blue pennant with a white border and a white downward-pointing trident over a white wave.
+  last-update: 2026-12-29
   last-validated: 2026-12-18
 - club:
   name: Sakskøbing Bådelaug & Sejlklub
@@ -40733,7 +40745,9 @@
   email: "info@kvindelig-sejlklub.dk"
   focus: [racing, cruising, instruction]
   boat-types: [sail]
-  last-update: 2026-12-18
+  burgee: kvindelig_sejlklub.png
+  description: White pennant with a red inner border and a red trident above the letters KvS.
+  last-update: 2026-12-29
   last-validated: 2026-12-18
 - club:
   name: Taarbæk Sejlklub
@@ -45911,7 +45925,9 @@
   email: "contact@cnhermance.ch"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-24
+  burgee: cn_hermance.png
+  description: Pennant of red and yellow stripes tapering to the fly, with blue blocks on the yellow and a white disc bearing an anchor, sails and CNH.
+  last-update: 2026-12-29
   last-validated: 2026-12-24
 - club:
   name: Club Nautique de Lutry
@@ -50888,7 +50904,9 @@
   ownership: non-profit
   focus: [social]
   boat-types: [power, pontoon]
-  last-update: 2026-12-26
+  burgee: canyon_lake_yc.png
+  description: Black-edged triangular burgee with a white hoist bearing a black lighthouse and CLYC, and a fly of blue over yellow.
+  last-update: 2026-12-29
   last-validated: 2026-12-26
 - club:
   name: Delta Marina Yacht Club
@@ -55461,5 +55479,85 @@
   email: "info@navetru.com"
   focus: [racing, instruction]
   boat-types: [sail, keelboat]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Cercle Nautique de Schoelcher
+  uuid: 20812ee2-b670-4b12-8fcc-011d70f61a0b
+  city: Schoelcher
+  state: Martinique
+  country: Martinique
+  founded: unknown
+  website: https://www.cnschoelcher.net/
+  coordinates: [14.61, -61.10]
+  address: "Anse Madame, 97233 Schoelcher"
+  email: "cerclenautique-schoelcher@wanadoo.fr"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Club Nautique du Vauclin
+  uuid: cb68ee3a-fbdd-46f5-a715-d8c60fa558bd
+  city: Le Vauclin
+  state: Martinique
+  country: Martinique
+  founded: unknown
+  website: https://www.clubnautiquevauclin.fr/
+  coordinates: [14.55, -60.84]
+  address: "Base Nautique, Pointe-Faula, 97280 Le Vauclin"
+  phone: "0596 74 50 83"
+  email: "clubnautiquevauclin@gmail.com"
+  focus: [racing, instruction, youth]
+  boat-types: [windsurf, paddle]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Cercle Nautique de Lultzhausen
+  uuid: 1a525d38-aade-479d-b7a7-0f305d62e240
+  city: Lultzhausen
+  state: Wiltz
+  country: Luxembourg
+  founded: 1970
+  website: https://www.facebook.com/cnl.lu
+  coordinates: [49.91, 5.89]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Skipperclub Luxembourg
+  uuid: c0946fe9-4aba-4eb7-aece-f39b3143bb97
+  country: Luxembourg
+  founded: unknown
+  website: https://www.skipperclub.lu/
+  email: "permis@skipperclub.lu"
+  ownership: non-profit
+  focus: [instruction]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Balangay Marina Sailing and Yacht Club
+  uuid: c1deb3a8-0768-43c2-a978-b52fe7234350
+  city: Butuan City
+  state: Agusan del Norte
+  country: Philippines
+  founded: unknown
+  website: https://www.facebook.com/balangaysailingassociation
+  coordinates: [8.95, 125.54]
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-12-29
+  last-validated: 2026-12-29
+- club:
+  name: Romblon Yacht Club
+  uuid: 6e34a0e3-641c-4901-896c-810b3e8d8da6
+  city: Romblon
+  state: Romblon
+  country: Philippines
+  founded: unknown
+  website: https://www.facebook.com/romblonyachtclub/
+  coordinates: [12.58950, 122.27367]
+  ownership: non-profit
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy]
   last-update: 2026-12-29
   last-validated: 2026-12-29

@@ -195,9 +195,11 @@ Club de Yates de Acapulco	site unreachable	clubdeyatesdeacapulco.com
 Club de Yates de Ensenada	site unreachable	clubdeyatesensenada.com
 Club de Yates de Isla Mujeres	not a club (school, charter or business)	islaregattahotels.com
 Club de Yates El Venado	site unreachable	fundoelvenado.cl
+Club de Yates UACH	site unreachable	velauach.cl
 Club de Yates Valdivia	site unreachable	clubdeyatesvaldivia.cl
 Club de Yates y Pesca de Panama	site unreachable	clubdeyates.com.pa
 Club del Mare	site unreachable	clubdelmare.isoladelba.it
+Club Deportivo de Puerto Sajonia	searched, no website found	
 Club Habana	no official site found	clubhabana.com
 Club Marítimo de Luanco	site parked, hijacked or broken	maritimoluanco.com
 Club Marítimo Luarca	only a blog abandoned in 2012	clubmaritimoluarca.blogspot.com
@@ -255,6 +257,7 @@ Concord & Ryde Sailing Club	site unreachable	ozemail.com.au
 Convair Sailing Club	site unreachable	convair.org
 Cook Bay Yacht Club	site unreachable	cookbayyachtclub.ca
 Cooking Lake Sail Club	site unreachable	cookinglakesailclub.ca
+Cooper River Yacht Club (SC)	site unreachable	cooperriveryachtclub.com
 Corinthia Yacht Club	not a club (school, charter or business)	corinthiayachtclub.qa
 Corinthian Yacht Club of Philadelphia	site parked, hijacked or broken	corinthianyachtclub.clubhouseonline-e3.com
 Corinthian Yacht Club of Portland	searched, no website found	
@@ -497,6 +500,7 @@ Kalamış Yelken Kulübü	site unreachable	kalamisyelken.com.tr
 Kalpitiya Windsports Club	searched, no website found	
 Kampot Yacht Club	not a club (restaurant)	facebook.com/kampotyachtclub
 Kangaroo Island Yacht Club	site unreachable	nexus.edu.au
+Kankakee Valley Boat Club	searched, no website found	
 Kansas City Sailing, LLC	not a club (school, charter or business)	www.kansascitysailing.com
 Kaohsiung Sailing Club	not a club (school, charter or business)	
 Kapchagay Yacht Club	searched, no website found	
@@ -1021,6 +1025,7 @@ South Gulf Cove Yacht Club	site parked, hijacked or broken	givesignup.org/w/Sout
 South Minneford Yacht Club	site parked, hijacked or broken	www.southminneford.com
 South Port Sailing Club	site unreachable	southportsailingclub.on.ca
 South Portland Sailing Center	not a club (school, charter or business)	southportlandsailingcenter.com
+South Shore Boat Club (IL)	site parked, hijacked or broken	southshoreboatclub.com
 South Shore Cruising Club	site parked, hijacked or broken	southshorecruisingclub.homestead.com
 South Shore Yacht Club	Facebook page only, could not be verified	
 Southeast Florida Yacht Club	site unreachable	sefyc.com
@@ -1229,6 +1234,7 @@ Yacht Club Centro Naval	site parked, hijacked or broken	centronaval.org.ar/yccn
 Yacht Club d'Antibes	site unreachable	yc-antibes.net
 Yacht Club da Bahia	site unreachable	ycb.com.br
 Yacht Club de la Haute-Meuse	site parked, hijacked or broken	ychm.com
+Yacht Club de la Martinique	searched, no website found	
 Yacht Club de Morlaix (YCM)	site unreachable	y.c-morlaix.com
 Yacht Club de Saint Lunaire	site unreachable	ycstl.fr
 Yacht Club Doksy	searched, no website found	
