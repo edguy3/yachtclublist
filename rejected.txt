@@ -67,7 +67,7 @@ Balboa Basin Yacht Club	site unreachable	balboabasinyachtclub.org
 Balboa Yacht Club, Panama	balboayachtclub.com is a California club; no site for the Panama club	
 Baldwin Harbor Yacht Club (Freeport, NY)	searched, no website found; may be closed	
 Baltimore Annapolis Sailing Club	site unreachable	mdsailing.com
-Baltimore City Yacht Association	site parked, hijacked or broken	bcya.com
+Baltimore County Sailing Center	not a club (school, charter or business)	bcsailing.org
 Barnegat Bay Sailing School	not a club (school, charter or business)	www.barnegatbaysailing.com
 Barnum Bay Yacht Club	searched, no website found	
 Barrie Yacht Club	site unreachable	byc.on.ca
@@ -109,7 +109,7 @@ Blue Pacific Yachting	not a club (school, charter or business)	www.bluepacificbo
 Blue Water Sailing School	not a club (school, charter or business)	www.bwss.com
 Bocas Yacht Club & Marina	not a club (school, charter or business)	
 Bohicket Yacht Club	not a club (school, charter or business)	bohicket.com
-Bonaire Sailing Club	site parked, hijacked or broken	bonairesailingclub.org
+Bonaire Sailing Club	already listed as Bonaire Sailing School Association	bonairesailingclub.org
 Bonneville School of Sailing	not a club (school, charter or business)	www.bonnevillesailing.com
 Bora Bora Yacht Club	site unreachable	boraborayachtclub.net
 Boston Public Sailing	site unreachable	bostonpublicsailing.org
@@ -246,6 +246,7 @@ Clube de Vela de Viana do Castelo	site unreachable	clubevelaviana.pt
 Clube Naval de Portimao	site unreachable	clubenavaldeportimao.pt
 Clube Náutico da Beira	site unreachable	clubenauticobeira.com
 Coastal Carolina Sailing School	not a club (school, charter or business)	www.ccsailingschool.com
+Cobb Island Yacht Club (Cobb Island, MD)	site blocked automated check; not verified	cobbislandyachtclub.com
 Coffs Harbour Yacht Club	site parked, hijacked or broken	whoops.memberjungle.com
 Cofradía Náutica de Frutillar	searched, no website found	
 College Point Yacht Club	site unreachable	collegepointyc.com
@@ -314,7 +315,7 @@ East End Mini Yacht Club (Bermuda)	searched, no website found
 East Liverpool Yacht Club (Chester, WV)	searched, no website found	
 East Rand Yacht Club	site unreachable	sailrsa.org.za
 East Rockaway Yacht Club (East Rockaway, NY)	reported closed	
-Eastern Shore Sailing Association	site unreachable	essasailing.com
+Eastern Shore Sailing Association	reorganizing; site says it is no longer maintained	essasailing.net
 Eatons Light Yacht Club (Northport, NY)	searched, no website found	
 Edgewater Marina Boat Club (Cleveland, OH)	site unreachable	embc-cleve.com
 Edison Boat Club	club closed	edisonboatclub.org
@@ -375,12 +376,13 @@ Glen Cove Yacht Club, California	glencoveyachtclub.org is a New York club; no si
 Glen Island Yacht Club (New Rochelle, NY)	site glenislandyachtclub.com hijacked	
 Glendale Yacht Club	site unreachable	www.glendaleyc.com
 Glenelg Sailing Club	site unreachable	rtsys.com.au
-Glenmar Sailing Association	site unreachable	glenmarsailing.com
+Glenmar Sailing Association	site parked, hijacked or broken	glenmarsailing.org
 Glyngøre Sejlklub	site parked, hijacked or broken	glyngøresejlklub.dk
 Go Sail Arizona	not a club (school, charter or business)	www.gosailaz.com
 Goat Island Yacht Club, Rhode Island (closed)	no website listed	
 Goat Island Yacht Club, South Carolina	no website listed	
 Gold Coast Cruising Yacht Club	site unreachable	goldcoastcruisingyachtclub.org
+Golden Anchor Yacht Club	searched, no website found	
 Gorskaya Yacht Club (Saint Petersburg, Russia)	not a club (school, charter or business)	gorskaya.spb.ru
 Gove Yacht Club	site unreachable	goveyacht.org.au
 Grandview Palace Yacht Club	site unreachable	www.grandviewpalacemarina.com
@@ -452,7 +454,7 @@ Imperial Marine Yacht Club (Saint Petersburg, Russia)	not a club (school, charte
 Imperial Yacht Club	site unreachable	imperialyachtclub.co.za
 Indian River Yacht Club (Merritt Island, FL)	site parked, hijacked or broken	iryc.org
 Iniö Båtklubb	site unreachable	inionvenekerho.com
-Inner Harbor Yacht Club	site unreachable	innerharboryc.com
+Inner Harbor Yacht Club (Baltimore, MD)	site unreachable	innerharboryc.com
 International Cesme Yacht Club (ICYC)	site unreachable	icyachtclub.com
 International Yacht Club Ittre	site unreachable	interyacht.be
 International Yacht Club of British Columbia	site parked, hijacked or broken	www.iycbc.ca
@@ -500,6 +502,7 @@ Kalpitiya Windsports Club	searched, no website found
 Kampot Yacht Club	not a club (restaurant)	facebook.com/kampotyachtclub
 Kangaroo Island Yacht Club	site unreachable	nexus.edu.au
 Kankakee Valley Boat Club	searched, no website found	
+Kansas City Rowing Club	site parked, hijacked or broken	kcrowing.com
 Kansas City Sailing, LLC	not a club (school, charter or business)	www.kansascitysailing.com
 Kaohsiung Sailing Club	not a club (school, charter or business)	
 Kapchagay Yacht Club	searched, no website found	
@@ -603,7 +606,6 @@ MacRay Yacht Club	site parked, hijacked or broken	macrayyachtclub.com
 Madang Yacht Club	searched, no website found	
 Magellan Sailing School	not a club (school, charter or business)	www.magellanyachts.com
 Magnolia Yacht Club (Magnolia, NJ)	not a boating club (neighborhood charity)	magnoliayachtclub.org
-Magothy River Sailing Association	site unreachable	magothysailing.com
 Mamaroneck Yacht Club (Mamaroneck, NY)	searched, no website found	
 Manalapan Yacht Club	site unreachable	www.manalapanyc.org
 Manchester Cruising Association	site parked, hijacked or broken	www.manca.org.uk
@@ -627,6 +629,7 @@ Marina Yacht Club of Long Beach	searched, no website found
 Mariner Sailing School	not a club (school, charter or business)	www.saildc.com
 Mariners Boat Club	site unreachable	marinersbc.net
 Marlboro Yacht Club (Marlboro, NY)	site found is the Maine club; no site for the New York club	
+Marley Boat Club	site unreachable	marleyboat.org
 Marlin Sailing School	not a club (school, charter or business)	
 Marquette Yacht Club (Portage, IN)	searched, no website found; marquetteyachtclub.org is the Marquette, Michigan club	
 Martinon Yacht Club	no website listed	
@@ -642,6 +645,7 @@ Mentor Lagoons Yacht Club	site unreachable	mymlyc.com
 Miami Outboard Club	site parked, hijacked or broken	miamioutboardclub.com
 Miami Yacht Club	site unreachable	miamiyachtclub.net
 Mid Atlantic Boat and Sports Club (Bermuda)	searched, no website found	
+Middle Potomac Sailing Association	inactive; site not updated since about 2012	sites.google.com/site/middlepotomac
 Middletown Yacht Club (Chester, CT)	renamed Middlesex Yacht Club, already listed	
 Milwaukee Community Sailing Center	not a club (school, charter or business)	www.sailingcenter.org
 Minnesota City Boat Club	site parked, hijacked or broken	mcboatclub.com
@@ -704,6 +708,7 @@ Niceville Yacht Club	site unreachable	nicevilleyc.org
 Ninnescah Yacht Club	already listed as Ninnescah Sailing Association	
 Nippon Ocean Racing Club	site unreachable	norc.or.jp
 Nippon Yacht Club	site unreachable	nyc.or.jp
+No Coast Boat Club	not a club (school, charter or business)	nocoastboatclub.com
 Nockamixon Sailing School	not a club (school, charter or business)	www.nockamixonsailingschool.com
 Nockamixon Yacht Club	site unreachable	nockamixonyachtclub.com
 Nordic Yacht Clubs	site unreachable	saunalahti.fi
@@ -754,6 +759,7 @@ Os Seilforening	site unreachable	os-seilforening.org
 Oshawa Yacht Club	site unreachable	oshawayachtclub.com
 Ostrov Sokrovishch Yacht Club (Tolyatti, Russia)	unofficial Facebook page only	
 Ottawa Boat Club (Ottawa, IL)	members sold it in 2014; now a private events venue	ottawaboatclub.com
+Otter Point Yacht Club	site unreachable	otterpointyachtclub.com
 Outbound Sailing	not a club (school, charter or business)	www.outboundsailing.com
 Over The Reef Yacht Club (Saipan)	site parked, hijacked or broken	otryc.org
 Owensboro Sailing Club (KY)	searched, no website found	
@@ -844,7 +850,6 @@ Real Club Náutico de Algeciras	searched, no website found
 Real Club Náutico de La Línea	searched, no website found	
 Red Bay Marina and Yacht Club	site unreachable	redbaymarina.com
 Red Brook Harbor Yacht Club	site unreachable	rbhyc.com
-Red Eye Yacht Club	site parked, hijacked or broken	www.reyc.org
 Redclyffe Yacht Club	site unreachable	redclyffeyc.org
 Redondo Beach Yacht Club	site unreachable	www.redondobeachyachtclub.org
 Reef Boat Club	site unreachable	meaford.com
@@ -1167,6 +1172,7 @@ Warwood Boat Club (Wheeling, WV)	Facebook page is for Warwood Marina	facebook.co
 Wasa Segelförening -Yacht Club	site unreachable	wasasegelforening.com
 Wasser-Sport-Club Wiesinger (Austria)	site unreachable	wscw.at
 Wassersportclub Obwalden	site unreachable	wsco.ch
+Waterloo Rowing Club (Waterloo, IA)	searched, no website found	
 Watersportvereniging Achtkarspelen	site unreachable	wsv8k.nl
 Watersportvereniging Het Nieuwe Diep (Amsterdam)	only an empty blog; no club site	wsvhetnieuwediep.blogspot.com
 Watersportvereniging Jan Sofat	searched, no website found	

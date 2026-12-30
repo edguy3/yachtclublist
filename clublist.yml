@@ -23605,13 +23605,15 @@
   city: Walvis Bay
   state: Erongo
   country: Namibia
-  founded: unknown
+  founded: 1961
   website: https://www.wbyc.com.na/
   coordinates: [-22.96, 14.51]
   phone: "+264 81 229 9300"
   boat-types: [sail]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: walvis_bay_yc.png
+  description: Blue triangular burgee with a cross of double white lines and a white panel bearing a red pillar topped by a cross.
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
 - club:
   name: Mooloolaba Yacht Club
   uuid: 2dd3dbda-be9f-4aae-8f24-94217cff955e
@@ -30501,8 +30503,10 @@
   founded: unknown
   website: https://marchwoodyc.org.uk/
   coordinates: [50.89, -1.44]
-  last-update: 2026-11-09
-  last-validated: 2026-11-09
+  burgee: marchwood_yc.png
+  description: Blue triangular burgee with a black naval cannon in front of a yellow ship's wheel.
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
 - club:
   name: Mylor Yacht Club
   uuid: dfc89c48-e7bf-4710-8e7e-382d18a7e8a4
@@ -37904,7 +37908,9 @@
   email: "sailing@vikings.mt"
   focus: [racing, social, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-08
+  burgee: vikings_sc_malta.png
+  description: Dark blue triangular burgee with a white Viking ship under a striped sail.
+  last-update: 2026-12-30
   last-validated: 2026-12-08
 - club:
   name: Malta Cruising Club
@@ -42251,8 +42257,10 @@
   address: "Strandvejen 5, 4654 Fakse Ladeplads"
   focus: [racing, cruising, instruction, youth]
   boat-types: [sail]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: fakse_ladeplads_sejlklub.png
+  description: Blue-edged pennant, white with a blue sailing boat at the hoist and red at the fly, divided by a chevron.
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
 - club:
   name: Helgoland Surfers
   uuid: a247963b-0d82-4aed-84f3-f5cc387786da
@@ -54052,8 +54060,10 @@
   address: "Oostvaardersdiep 20, 1332 CR Almere"
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-12-28
-  last-validated: 2026-12-28
+  burgee: wsv_de_blocq_van_kuffeler.png
+  description: Triangular burgee, white over light blue, with a red ring emblem at the hoist enclosing the blue letters BvK above a red wave.
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
 - club:
   name: Zwolsche Roei- en Zeilvereeniging
   uuid: a813c1c5-2da8-42fc-9c92-959902ea58c3
@@ -56319,5 +56329,331 @@
   founded: 1966
   website: https://www.facebook.com/ArlngtonYachtClub/
   coordinates: [32.74, -97.11]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Montserrat Yacht Club
+  uuid: c5e6b77c-e9cb-467f-b3aa-f2ab1b4cb0b6
+  city: Isles Bay
+  country: Montserrat
+  founded: 1967
+  website: https://www.facebook.com/MontserratYachtClub/
+  coordinates: [16.72, -62.22]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Bonaire Sailing School Association
+  uuid: 12a7270b-50ad-4e2e-8192-20bd2a552eb0
+  city: Kralendijk
+  country: Bonaire
+  founded: unknown
+  website: https://www.bonairesailingschool.com/
+  coordinates: [12.15, -68.27]
+  address: "Kas di Regatta, Kaya J.N.E. Craane 52, Kralendijk"
+  focus: [instruction, youth, racing]
+  type: [sailing-school]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Bowleys Point Yacht Club
+  uuid: 6f97058e-f2f1-462e-8a50-7e8a5e00a007
+  city: Middle River
+  state: Maryland
+  country: USA
+  founded: unknown
+  website: https://www.bowleyspointyc.org/
+  coordinates: [39.33, -76.44]
+  address: "1700 Bowleys Quarters Road, Middle River, MD 21220"
+  email: "bowleyspointyc@gmail.com"
+  ownership: non-profit
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Galloway Yacht Club
+  uuid: fee6b6a8-4d60-4ce1-958f-c8c7d3a0dd9c
+  city: Middle River
+  state: Maryland
+  country: USA
+  founded: 1979
+  website: https://www.gallowayyachtclub.com/
+  coordinates: [39.33, -76.44]
+  focus: [cruising, social]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Red Eye Yacht Club
+  uuid: 1be6c820-d603-4ad9-a2cb-47a22bdac222
+  city: Essex
+  state: Maryland
+  country: USA
+  founded: 1963
+  website: https://reyc.org/
+  coordinates: [39.28468, -76.41061]
+  address: "2222 Poplar Road, Essex, MD 21221"
+  phone: "410-686-5399"
+  email: "reyc@gmail.com"
+  ownership: member-owned
+  focus: [social]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Veterans Yacht Club Association
+  uuid: a917c7de-2b05-4f67-9ff2-2da370dafafe
+  city: Baltimore
+  state: Maryland
+  country: USA
+  founded: 2008
+  website: https://vycmd.org/
+  coordinates: [39.29, -76.61]
+  email: "commodore@vycmd.org"
+  focus: [social]
+  type: [military]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Chesapeake Commodores Club
+  uuid: 450beacc-a295-42e6-98b5-9dd9b6f81087
+  city: Rosedale
+  state: Maryland
+  country: USA
+  founded: 1965
+  website: http://www.chesapeakecommodoresclub.com/
+  coordinates: [39.32, -76.51]
+  focus: [social]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Magothy River Sailing Association
+  uuid: 2665f77a-6caa-40c9-afd5-2614a0297efd
+  state: Maryland
+  country: USA
+  founded: 1974
+  website: https://magothysailing.org/
+  email: "info@magothysailing.org"
+  focus: [racing, cruising, social, youth]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Chesapeake Multihull Association
+  uuid: 30d201bd-5c33-4080-98e0-803c3fd17949
+  state: Maryland
+  country: USA
+  founded: 1977
+  website: https://chesapeakemultihulls.org/
+  email: "info@chesapeakemultihulls.org"
+  focus: [racing, cruising]
+  boat-types: [sail, multihull]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Rock Creek Racing Association
+  uuid: 841f3828-289c-4565-89b8-d122ace9678d
+  city: Pasadena
+  state: Maryland
+  country: USA
+  founded: unknown
+  website: https://www.rockcreekracing.org/
+  coordinates: [39.11, -76.57]
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Baltimore City Yacht Association
+  uuid: 9f42882a-fac5-4d0f-a947-70a1ca341a12
+  city: Baltimore
+  state: Maryland
+  country: USA
+  founded: 1987
+  website: https://www.bcya.com/
+  coordinates: [39.29, -76.61]
+  email: "commodore@bcya.com"
+  focus: [racing, social]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Chesapeake Catalina Yacht Club
+  uuid: ba43948f-be75-42e9-b316-a4f40334865b
+  state: Maryland
+  country: USA
+  founded: 1980
+  website: https://sailccyc.org/
+  focus: [cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Chesapeake Bristol Club
+  uuid: 85de41c2-3b93-407d-842a-ee08b1f7e9f5
+  state: Maryland
+  country: USA
+  founded: 1974
+  website: https://www.cbclub.info/
+  focus: [cruising, social]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Yacht Club at Swan Point
+  uuid: 3e79b5f9-5d85-42ac-9ecf-013ccaa32720
+  city: Issue
+  state: Maryland
+  country: USA
+  founded: 1991
+  website: https://www.swanpointgolf.com/yacht_club/
+  coordinates: [38.29, -76.91]
+  address: "11550 Swan Point Boulevard, Issue, MD 20645"
+  focus: [social, cruising]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Annapolis Rowing Club
+  uuid: 677c5d21-eec2-4716-aab2-d71534816a05
+  city: Edgewater
+  state: Maryland
+  country: USA
+  founded: unknown
+  website: https://www.annapolisrowingclub.com/
+  coordinates: [38.95, -76.55]
+  address: "2822 Solomons Island Road, Edgewater, MD 21037"
+  email: "membership@annapolisrowingclub.com"
+  ownership: non-profit
+  focus: [instruction, racing]
+  boat-types: [rowing]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Chester River Rowing Club
+  uuid: 81ce01e4-9006-4d82-bae5-8e13f8f540ba
+  city: Chestertown
+  state: Maryland
+  country: USA
+  founded: unknown
+  website: https://chesterriverrowingclub.org/
+  coordinates: [39.21, -76.07]
+  address: "P.O. Box 838, Chestertown, MD 21620"
+  email: "rowing@chesterriverrowingclub.org"
+  focus: [instruction, racing]
+  boat-types: [rowing]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Eastern Shore Community Rowers
+  uuid: 81a5d9be-642a-4070-b716-950b1369695a
+  city: Easton
+  state: Maryland
+  country: USA
+  founded: 2016
+  website: https://www.escrowers.org/
+  coordinates: [38.77, -76.08]
+  ownership: non-profit
+  focus: [instruction, racing]
+  boat-types: [rowing]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Baltimore Community Rowing
+  uuid: b4e78a9a-4ef8-4a41-9d3d-404b693d889e
+  city: Baltimore
+  state: Maryland
+  country: USA
+  founded: 1979
+  website: https://www.baltimorerowing.org/
+  coordinates: [39.29, -76.61]
+  address: "3301 Waterview Avenue, Baltimore, MD 21230"
+  email: "admin@baltimorerowing.org"
+  focus: [instruction, racing, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Baltimore Dragon Boat Club
+  uuid: 145ac127-7392-4b65-a82c-bdb6f5f97ad0
+  city: Baltimore
+  state: Maryland
+  country: USA
+  founded: 2008
+  website: https://baltimoredragonboatclub.com/
+  coordinates: [39.29, -76.61]
+  address: "P.O. Box 4583, Timonium, MD 21094"
+  email: "info@baltimoredragonboatclub.com"
+  ownership: non-profit
+  focus: [racing, social]
+  boat-types: [paddle]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Wichita Rowing Association
+  uuid: 8f4cf937-5492-455d-9a10-0a1223b4c3f5
+  city: Wichita
+  state: Kansas
+  country: USA
+  founded: unknown
+  website: https://wichitarowing.org/
+  coordinates: [37.69, -97.34]
+  address: "531 Nims Street, Wichita, KS 67203"
+  email: "admin@wichitarowing.org"
+  ownership: non-profit
+  focus: [instruction, racing, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Topeka Rowing Association
+  uuid: b514b95b-8ea9-4305-8f69-3f8d908d8914
+  city: Topeka
+  state: Kansas
+  country: USA
+  founded: unknown
+  website: https://rowtopeka.com/
+  coordinates: [39.05, -95.68]
+  address: "Tinman Circle, Topeka, KS 66609"
+  phone: "785-250-0525"
+  email: "rowtopeka@gmail.com"
+  ownership: non-profit
+  focus: [instruction, racing, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Kansas City Boat Club
+  uuid: 3f9373d0-b6b2-4273-86b4-7eac968b7ece
+  city: Kansas City
+  country: USA
+  founded: 2015
+  website: https://kcboatclub.com/
+  coordinates: [39.10, -94.60]
+  ownership: non-profit
+  focus: [instruction, racing, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Des Moines Rowing
+  uuid: 6cbfbdb4-e5f7-41fa-8f00-4f7728b09331
+  city: Des Moines
+  state: Iowa
+  country: USA
+  founded: 1983
+  website: https://desmoinesrowing.org/
+  coordinates: [41.59, -93.62]
+  ownership: non-profit
+  focus: [instruction, racing, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Inner Harbor Yacht Club
+  uuid: 245e07d4-a17e-423f-8c7b-63e468763ffb
+  city: Tonawanda
+  state: New York
+  country: USA
+  founded: 1963
+  website: https://innerharboryachtclub.com/
+  coordinates: [43.02, -78.88]
+  focus: [social]
   last-update: 2026-12-30
   last-validated: 2026-12-30
