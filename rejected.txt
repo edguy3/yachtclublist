@@ -42,7 +42,6 @@ Aransas Pass Yacht Club	site parked, hijacked or broken	aransaspassyachtclub.com
 Arendals Seilforening	site parked, hijacked or broken	asf.no
 Argo Marina and Yacht Club	not a club (school, charter or business)	argoyc.com
 Arizona State University Sailing Club	already listed as Sailing at ASU	asusailing.org
-Arlington Yacht Club	site unreachable	arlingtonyachtclub.org
 Arrowhead Yacht Club	not a club (school, charter or business)	arrowheadok.com
 Arrowhead Yacht Club (Lake Winnebago, MO)	not a club (school, charter or business)	arrowheadyachtclub.com
 Ashbridges Bay Yacht Club	site unreachable	abyc.on.ca
@@ -414,7 +413,6 @@ Hayama Yacht Club	site unreachable	hayamayc.jp
 Hayling Ferry Sailing Club	site unreachable	hfsc.co.uk&
 Hebgen Lake Yacht Club	Instagram only	instagram.com/hebgenlakeyacht
 Helsingin Nuoret Purjehtijat	site parked, hijacked or broken	hnp.fi
-Hermanus Yacht Club	site unreachable	hermanusyachtclub.com
 Hewlett Point Yacht Club	no website listed	
 High Rock Yacht Club	site unreachable	greensboro.com
 High Seas Sailing Club	site parked, hijacked or broken	www.hssc.org.uk
@@ -451,6 +449,7 @@ Ilfracombe Yacht Club	site unreachable	ilfracombeyc.org.uk&
 Ilhéus Iate Clube	site unreachable	ilheusiateclube.com
 Illiana Yacht Club	site unreachable	illianayachtclub.com
 Imperial Marine Yacht Club (Saint Petersburg, Russia)	not a club (school, charter or business)	isycbg.ru
+Imperial Yacht Club	site unreachable	imperialyachtclub.co.za
 Indian River Yacht Club (Merritt Island, FL)	site parked, hijacked or broken	iryc.org
 Iniö Båtklubb	site unreachable	inionvenekerho.com
 Inner Harbor Yacht Club	site unreachable	innerharboryc.com
@@ -815,7 +814,6 @@ Portage Lakes Yacht Club	site parked, hijacked or broken	www.sailingakron.org
 Portland Sailing Center	not a club (school, charter or business)	www.portlandsailing.com
 Potsdamer Yacht Club	site unreachable	potsdamer-yacht-club.de
 Prestwick Sailing Club	site unreachable	prestwicksc.f9.co.uk
-Pretoria Sailing Club	site unreachable	psc.org.za
 Prince William Sound Yacht Club	no website listed	
 Prospect Bay Yacht Club	site parked, hijacked or broken	www.pbyc.info
 Prouts Neck Yacht Club	no website listed	

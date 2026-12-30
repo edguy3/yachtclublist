@@ -15354,8 +15354,10 @@
   phone: "(503) 282-2049"
   focus: [racing, cruising, social]
   boat-types: [sail]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: rose_city_yc.png
+  description: Navy blue pennant with a white triangle inside it and a red triangle inside that.
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
 - club:
   name: Royal Dorset Yacht Club
   uuid: 922ebc56-9f5f-4c59-882a-a9d1b4182779
@@ -17387,8 +17389,10 @@
   focus: [racing, cruising]
   type: [collegiate]
   boat-types: [sail, dinghy, keelboat, multihull, windsurf]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: washington_yc.png
+  description: Yellow pennant with a purple kite shape filling the fly and the purple letters U and W stacked at the hoist.
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
 - club:
   name: Waukegan Yacht Club
   uuid: 89103b2a-3ebe-4948-9d96-24481b080e89
@@ -20168,8 +20172,10 @@
   email: "webmaster@aiycb.de"
   focus: [racing, youth, social]
   boat-types: [sail, power, dinghy]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: aiyc_berlin.png
+  description: Blue pennant with a white eagle, and at the hoist a red vertical stripe edged in white with the white letters AIYCB.
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
 - club:
   name: Annapolis Naval Sailing Association
   uuid: 8cef7dff-dbbd-4dbf-8952-0b62e5973f06
@@ -34818,8 +34824,10 @@
   phone: "+54 223 480-0323"
   focus: [racing, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-11-25
-  last-validated: 2026-11-25
+  burgee: cn_mar_del_plata.png
+  description: Pennant quartered red and blue by a white cross, with the white letters C, N, M and P in the quarters.
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
 - club:
   name: Club de Veleros San Isidro
   uuid: 4307c2e8-ab86-42c9-89ec-edd69ec24ddc
@@ -37792,8 +37800,10 @@
   email: "info@cnjavea.net"
   focus: [cruising, instruction]
   boat-types: [sail, dinghy, rowing]
-  last-update: 2026-12-08
-  last-validated: 2026-12-08
+  burgee: cn_javea.png
+  description: Blue pennant with a golden dolphin above white wavy lines.
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
 - club:
   name: Real Club Náutico de Calpe
   uuid: e13fbf6d-7002-45ca-9a14-4f5ccd76b605
@@ -55561,3 +55571,753 @@
   boat-types: [sail, dinghy]
   last-update: 2026-12-29
   last-validated: 2026-12-29
+- club:
+  name: Segel-Club Einheit
+  uuid: 565a5faf-4905-454b-ad9f-c77bdaa4a7d9
+  city: Bad Saarow
+  state: Brandenburg
+  country: Germany
+  founded: unknown
+  website: https://segeln-einheit.de/
+  coordinates: [52.28, 14.07]
+  address: "Alte Eichen 18A, 15526 Bad Saarow"
+  phone: "03375-524590"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Flensborg Yacht Club
+  uuid: 16c38be6-0a10-4141-9104-ef58fb293eee
+  city: Flensburg
+  state: Schleswig-Holstein
+  country: Germany
+  founded: unknown
+  website: https://www.flensborg-yacht-club.de/
+  coordinates: [54.79, 9.44]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelclub Aegir 1921
+  uuid: 418836d6-56a7-477e-8403-70c6489eee1c
+  city: Berlin
+  state: Berlin
+  country: Germany
+  founded: 1921
+  website: https://sc-aegir.de/
+  coordinates: [52.52, 13.41]
+  address: "Krampenburger Weg 17A, 12559 Berlin"
+  email: "info@sc-aegir.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelfreunde Rheinland
+  uuid: eb52034c-ad42-4173-989c-58223e43808c
+  city: Sankt Augustin
+  state: North Rhine-Westphalia
+  country: Germany
+  founded: unknown
+  website: https://segelfreunde-rheinland.de/
+  coordinates: [50.78, 7.20]
+  email: "info@segelfreunde-rheinland.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segel-Club Frithjof-Haveleck
+  uuid: 2bf0e1ec-58e0-44ae-ac4b-4af13391370e
+  city: Berlin
+  state: Berlin
+  country: Germany
+  founded: 1904
+  website: https://scf-h.de/
+  coordinates: [52.52, 13.41]
+  email: "vorstand@scf-h.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Brandenburger Seglerverein Quenzsee
+  uuid: 62e0bccc-27f5-4062-ab9e-7b8d4397cd9c
+  city: Brandenburg an der Havel
+  state: Brandenburg
+  country: Germany
+  founded: unknown
+  website: https://www.bsvq.de/
+  coordinates: [52.42, 12.55]
+  address: "Falkenbergswerder 2b, 14772 Brandenburg"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Steinberger Yacht-Club
+  uuid: 904a1e42-b790-4f7d-9750-b962f94b9717
+  city: Steinberg am See
+  state: Bavaria
+  country: Germany
+  founded: unknown
+  website: https://www.steinberger-yacht-club.de/
+  coordinates: [49.28, 12.18]
+  phone: "+49 9433 204521"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelclub Zeuthen
+  uuid: f2873007-5bf5-49e6-8af2-2747263e05ee
+  city: Zeuthen
+  state: Brandenburg
+  country: Germany
+  founded: 1951
+  website: https://www.segelclubzeuthen.de/
+  coordinates: [52.35, 13.62]
+  address: "Eichenallee 13, 15738 Zeuthen"
+  phone: "+49 33762 70195"
+  email: "info@segelclubzeuthen.de"
+  focus: [cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Yacht-Club Wuppertal-Hitdorf
+  uuid: 98b63d9e-642f-4fef-8abb-51f2b0c2e1d4
+  city: Leverkusen
+  state: North Rhine-Westphalia
+  country: Germany
+  founded: unknown
+  website: https://www.ycwh.de/
+  coordinates: [51.03, 6.98]
+  address: "Rheinstraße 166, 51371 Leverkusen"
+  phone: "0 21 73 / 41 43 4"
+  email: "info@ycwh.de"
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Bordesholmer Segelverein
+  uuid: 5172afbf-63c4-4b30-adb3-69ab02e270d9
+  city: Bordesholm
+  state: Schleswig-Holstein
+  country: Germany
+  founded: unknown
+  website: https://www.bosv.de/
+  coordinates: [54.18, 10.03]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Yachtclub Eolus Weißenburg
+  uuid: e290a900-baf1-4675-85b5-65414526ffeb
+  city: Pleinfeld
+  state: Bavaria
+  country: Germany
+  founded: 1996
+  website: http://www.yceolus.de/
+  coordinates: [49.10, 10.98]
+  address: "Am Segelhafen 12, 91781 Ramsberg"
+  email: "info@yceolus.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelclub Laacher See Mayen
+  uuid: f2e3daf0-6d99-4515-8efe-d0ef2fca7d22
+  city: Mendig
+  state: Rhineland-Palatinate
+  country: Germany
+  founded: unknown
+  website: http://www.sclm.de/
+  coordinates: [50.37, 7.28]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segel-Club Ahoi Schleswig
+  uuid: a9128574-45b5-4099-9844-a4485e7b51b2
+  city: Schleswig
+  state: Schleswig-Holstein
+  country: Germany
+  founded: unknown
+  website: https://www.segel-club-ahoi.de/
+  coordinates: [54.52, 9.57]
+  address: "Luisenbad 3, 24837 Schleswig"
+  email: "info@segel-club-ahoi.com"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segler-Verein Olgahafen
+  uuid: a6a69e2b-45ce-4cce-a486-b0ea87538142
+  city: Damme
+  state: Lower Saxony
+  country: Germany
+  founded: unknown
+  website: https://www.svoh.de/
+  coordinates: [52.52, 8.20]
+  email: "info@svoh.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelclub Weserstrand
+  uuid: a200f9d3-3b27-48bb-a791-d251625d263e
+  city: Elsfleth
+  state: Lower Saxony
+  country: Germany
+  founded: unknown
+  website: https://www.swe-elsfleth.de/
+  coordinates: [53.24, 8.46]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Küsten- und Hochseesegler-Gemeinschaft Oberrhein
+  uuid: 58f8041b-79f5-43fd-b5a7-fb26775bce4e
+  city: Karlsruhe
+  state: Baden-Württemberg
+  country: Germany
+  founded: 1971
+  website: https://www.khso.de/
+  coordinates: [49.01, 8.40]
+  address: "Alter Schlachthof 39, 76131 Karlsruhe"
+  email: "info@khso.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segel-Sport Flensburg-Harrislee
+  uuid: 3cde64d3-4d91-4f83-8469-1b066cbd576a
+  city: Harrislee
+  state: Schleswig-Holstein
+  country: Germany
+  founded: unknown
+  website: https://www.ssf-h.de/
+  coordinates: [54.80, 9.38]
+  address: "Wassersleben 2, 24955 Harrislee"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelsportgemeinschaft Reichenbach
+  uuid: afec6b7a-560c-4c47-97a7-ce2a490ac11b
+  city: Reichenbach im Vogtland
+  state: Saxony
+  country: Germany
+  founded: unknown
+  website: https://www.ssgr-segeln.eu/
+  coordinates: [50.62, 12.30]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Eichholzer Wassersportverein
+  uuid: 3cc22d4e-4d7e-4e3f-a637-be7746311e37
+  city: Lübeck
+  state: Schleswig-Holstein
+  country: Germany
+  founded: 1964
+  website: https://eichholzer-wassersportverein.de/
+  coordinates: [53.87, 10.69]
+  address: "Strelitzweg 4, 23564 Lübeck"
+  email: "info@eichholzer-wassersportverein.de"
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Lübecker Segler-Verein von 1885
+  uuid: fa8df0c1-98e3-43bf-8cb7-7fde9abe224b
+  city: Lübeck
+  state: Schleswig-Holstein
+  country: Germany
+  founded: 1885
+  website: https://lsv-von-1885.de/
+  coordinates: [53.87, 10.69]
+  address: "Wakenitzufer 9, 23564 Lübeck"
+  phone: "0451 / 6130403"
+  email: "info@lsv-von-1885.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Neustädter Segler-Verein
+  uuid: 7991fbb3-91a9-4de9-8568-3c0ce1544e16
+  city: Neustadt in Holstein
+  state: Schleswig-Holstein
+  country: Germany
+  founded: unknown
+  website: https://nsv-neustadt.de/
+  coordinates: [54.11, 10.81]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segler-Verein Purren Konstanz
+  uuid: 45567d13-3eee-4f70-9c23-fdb55febfa80
+  city: Konstanz
+  state: Baden-Württemberg
+  country: Germany
+  founded: unknown
+  website: https://www.svpk.de/
+  coordinates: [47.66, 9.18]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Werratalsee Segelclub 1969
+  uuid: b56b395c-9bbb-4301-a68c-3cef233bfd60
+  city: Eschwege
+  state: Hesse
+  country: Germany
+  founded: 1969
+  website: https://www.eschwege-wssc.de/
+  coordinates: [51.18, 10.05]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segel-Club Saar
+  uuid: 61a13bb4-467b-47e8-a400-438956bd278b
+  city: Saarbrücken
+  state: Saarland
+  country: Germany
+  founded: unknown
+  website: http://www.sc-saar.de/
+  coordinates: [49.23, 7.01]
+  address: "Richard-Wagner-Straße 17, 66111 Saarbrücken"
+  phone: "0681/41620042"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Motor-Yacht-Club von Deutschland
+  uuid: e4487454-e344-4cd1-9d62-ffb2c60b2251
+  city: Berlin
+  state: Berlin
+  country: Germany
+  founded: 1907
+  website: https://www.mycvd.de/
+  coordinates: [52.52, 13.41]
+  address: "Scabellstr. 10-11, 14109 Berlin"
+  email: "vorstand@mycvd.de"
+  boat-types: [power]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Akademischer Segelclub Bodensee-Oberschwaben
+  uuid: d7dc97f2-379f-478f-887b-c5f6f60c456f
+  city: Weingarten
+  state: Baden-Württemberg
+  country: Germany
+  founded: unknown
+  website: https://www.rwu.de/hochschule/einrichtungen/akademischer-segelclub-bodensee-oberschwaben
+  coordinates: [47.81, 9.64]
+  email: "ascbo@rwu.de"
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Windsurfclub Aartalsee
+  uuid: c0b46f8a-33aa-4441-a19d-efada169b198
+  city: Hohenahr
+  state: Hesse
+  country: Germany
+  founded: unknown
+  website: https://wsca.aartalsee.de/
+  coordinates: [50.67, 8.48]
+  boat-types: [windsurf]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Wassersportclub Kladow
+  uuid: cca47d24-70cf-44ae-b091-60157e96f63b
+  city: Berlin
+  state: Berlin
+  country: Germany
+  founded: unknown
+  website: https://wack-berlin.de/
+  coordinates: [52.52, 13.41]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelclub Fischen
+  uuid: 71fb8e86-e8e6-4317-a9d3-81be58960c64
+  city: Pähl
+  state: Bavaria
+  country: Germany
+  founded: unknown
+  website: https://segelclub-fischen.de/
+  coordinates: [47.90, 11.18]
+  address: "Seestrasse 41a, 82396 Pähl"
+  email: "info@segelclub-fischen.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelverein 78 Wendisch Rietz
+  uuid: 426c5a2e-fe5c-43d7-b474-bd2edd76b629
+  city: Wendisch Rietz
+  state: Brandenburg
+  country: Germany
+  founded: unknown
+  website: https://www.sv78.de/
+  coordinates: [52.22, 14.01]
+  address: "Am Schilfhaus 3, 15864 Wendisch Rietz"
+  email: "info@sv78.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelverein Weserbogen
+  uuid: cfc5e07b-0fdf-471f-b301-962c71dbc639
+  city: Bad Oeynhausen
+  state: North Rhine-Westphalia
+  country: Germany
+  founded: 2004
+  website: https://www.sv-weserbogen.de/
+  coordinates: [52.21, 8.80]
+  email: "info@sv-weserbogen.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Stralsunder Seglerverein Hansa
+  uuid: 095dfe8a-4a90-4232-b198-0436d9c594f5
+  city: Stralsund
+  state: Mecklenburg-Vorpommern
+  country: Germany
+  founded: unknown
+  website: http://www.ssv-hansa.de/
+  coordinates: [54.31, 13.08]
+  email: "vorstand@ssv-hansa.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelverein Euroregion Neisse Schönau-Berzdorf
+  uuid: ce4cb55f-be40-48fe-9890-c73fa23099b1
+  city: Schönau-Berzdorf
+  state: Saxony
+  country: Germany
+  founded: unknown
+  website: https://www.segeln-am-berzdorfer-see.de/
+  coordinates: [51.06, 14.88]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segelclub Unteruhldingen
+  uuid: 46ae72bb-36c9-467f-862e-4803cd526be8
+  city: Uhldingen-Mühlhofen
+  state: Baden-Württemberg
+  country: Germany
+  founded: unknown
+  website: https://segelclub-unteruhldingen.de/
+  coordinates: [47.73, 9.25]
+  address: "Strandpromenade 2, 88690 Uhldingen-Mühlhofen"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Wassersport-Verein 1921
+  uuid: 2dc138d7-4beb-4f9b-bdde-9079bb39380c
+  city: Berlin
+  state: Berlin
+  country: Germany
+  founded: 1921
+  website: https://www.wsv1921.de/
+  coordinates: [52.52, 13.41]
+  address: "Rohrwallallee 87-99, 12527 Berlin"
+  phone: "+49 (30) 6758530"
+  focus: [racing, cruising]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: SailCom Sailing Community
+  uuid: f68015ad-bfdf-49b0-871d-60fbb07e5978
+  city: Hamburg
+  state: Hamburg
+  country: Germany
+  founded: 2000
+  website: https://sailcom.de/
+  coordinates: [53.55, 9.99]
+  email: "info@sailcom.de"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segler-Vereinigung Niederelbe
+  uuid: 9f4b93ba-97af-47d7-8283-7497c82cb440
+  city: Hamburg
+  state: Hamburg
+  country: Germany
+  founded: unknown
+  website: https://www.sv-niederelbe.de/
+  coordinates: [53.55, 9.99]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Segel-Club Nordstern Spandau
+  uuid: 34faeea5-2acb-4ead-9798-7c16a9fe6b0f
+  city: Berlin
+  state: Berlin
+  country: Germany
+  founded: unknown
+  website: https://segel-club-nordstern.de/
+  coordinates: [52.52, 13.41]
+  address: "Erna-Koschwitz-Weg 28, 13587 Berlin"
+  phone: "+49 (30) 335 25 58"
+  email: "vorstand@segel-club-nordstern.de"
+  focus: [racing, cruising, youth]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Zeekoe Vlei Yacht Club
+  uuid: a4e00e59-5254-444d-8f7f-9485ce55fa4b
+  city: Cape Town
+  state: Western Cape
+  country: South Africa
+  founded: unknown
+  website: https://www.revolutionise.com.au/zeekoevleiyc/
+  coordinates: [-33.93, 18.42]
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, rowing]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Hermanus Yacht Club
+  uuid: 0babbba7-16b0-4047-bebc-476387a595bb
+  city: Hermanus
+  state: Western Cape
+  country: South Africa
+  founded: 1951
+  website: https://www.hyc.co.za/
+  coordinates: [-34.42, 19.23]
+  phone: "+27 (0)28 314 1420"
+  email: "manager@hyc.co.za"
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Milnerton Aquatic Club
+  uuid: 22d5d970-9c4b-4175-8653-e0d27cd2e9dc
+  city: Cape Town
+  state: Western Cape
+  country: South Africa
+  founded: 1976
+  website: https://milnertonaquaticclub.co.za/
+  coordinates: [-33.93, 18.42]
+  phone: "021 557 7090"
+  email: "mac@milnertonaquaticclub.co.za"
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Vogelvlei Yacht Club
+  uuid: 15b90837-ad32-4b5d-945a-d27c446f6857
+  state: Western Cape
+  country: South Africa
+  founded: unknown
+  website: https://www.revolutionise.com.au/vogelvleiyc
+  email: "secretary@vyc.co.za"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Boskop Yacht Club
+  uuid: b9383094-2046-4873-a060-f90efffe8579
+  city: Potchefstroom
+  state: North West
+  country: South Africa
+  founded: unknown
+  website: https://www.revolutionise.com.au/boskopyc/about
+  coordinates: [-26.72, 27.10]
+  email: "boskop.y.club@gmail.com"
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Theewater Sports Club
+  uuid: 0fe4eb0a-3386-4de1-bb60-02d408a8ec52
+  city: Villiersdorp
+  state: Western Cape
+  country: South Africa
+  founded: 1979
+  website: https://www.facebook.com/theewatersportsclub/
+  coordinates: [-33.99, 19.29]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Pretoria Sailing Club
+  uuid: a94bc337-cb1e-4201-aefa-9c74cfd517d5
+  city: Pretoria
+  state: Gauteng
+  country: South Africa
+  founded: 1959
+  website: https://www.facebook.com/PretoriaSailingClub/
+  coordinates: [-25.74, 28.19]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: University of Cape Town Yacht Club
+  uuid: b1188c32-8849-4274-a109-1299bd29ba11
+  city: Cape Town
+  state: Western Cape
+  country: South Africa
+  founded: unknown
+  website: https://sport.uct.ac.za/yacht
+  coordinates: [-33.93, 18.42]
+  type: [collegiate]
+  boat-types: [sail, dinghy, keelboat, windsurf]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Lagoa Iate Clube
+  uuid: 0ff1187d-c137-46be-9d86-6f3751c39497
+  city: Florianópolis
+  state: Santa Catarina
+  country: Brazil
+  founded: unknown
+  website: https://www.lic.org.br/
+  coordinates: [-27.60, -48.55]
+  address: "Rua Hypólito do Valle Pereira, 620, Lagoa da Conceição, 88062-210 Florianópolis"
+  email: "comunicacao@lic.org.br"
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Clube de Campo de São Paulo
+  uuid: 18aceb82-9a8e-4e30-b826-6fb1df8261ee
+  city: São Paulo
+  state: São Paulo
+  country: Brazil
+  founded: unknown
+  website: https://www.clubedecampodesp.com.br/
+  coordinates: [-23.55, -46.64]
+  phone: "(11) 5923-5999"
+  email: "recepcao@ccsp.org.br"
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Iate Clube Jardim Guanabara
+  uuid: 80bad4af-8585-45e0-bf7c-eb8251cc66dd
+  city: Rio de Janeiro
+  state: Rio de Janeiro
+  country: Brazil
+  founded: unknown
+  website: https://icjg.com.br/
+  coordinates: [-22.91, -43.18]
+  address: "Rua Oreste Barbosa, 229, 21940-375 Rio de Janeiro"
+  phone: "(21) 2468-3000"
+  email: "icjg@icjg.com.br"
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Cota Mil Iate Clube
+  uuid: 8a17a3a7-9f61-41e7-b2c0-c8d7f810095e
+  city: Brasília
+  state: Federal District
+  country: Brazil
+  founded: unknown
+  website: https://www.cotamil.com.br/
+  coordinates: [-15.78, -47.93]
+  address: "SCES Trecho 2, Lotes 26/27, 70200-002 Brasília"
+  phone: "(61) 3225-4489"
+  email: "secretaria@cotamil.com.br"
+  focus: [racing, instruction]
+  boat-types: [sail, power]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: São Paulo Yacht Club
+  uuid: 3e71e9cd-67b4-4360-811c-b826cb3867f5
+  city: São Paulo
+  state: São Paulo
+  country: Brazil
+  founded: 1917
+  website: https://www.spyc.com.br/
+  coordinates: [-23.55, -46.64]
+  phone: "(11) 5523-8366"
+  email: "secretaria@spyc.org.br"
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Clube dos Caiçaras
+  uuid: f8db2ad8-4ed8-4dc4-822a-428f926b98bc
+  city: Rio de Janeiro
+  state: Rio de Janeiro
+  country: Brazil
+  founded: 1931
+  website: https://caicaras.com.br/
+  coordinates: [-22.91, -43.18]
+  address: "Av. Epitácio Pessoa, s/n, Lagoa, 22471-002 Rio de Janeiro"
+  phone: "(21) 2529-4800"
+  email: "secretaria@caicaras.com.br"
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Clube Naval Piraquê
+  uuid: a348b11b-5cab-47a2-9ac3-6ef9d8e00040
+  city: Rio de Janeiro
+  state: Rio de Janeiro
+  country: Brazil
+  founded: 1940
+  website: https://piraque.org.br/
+  coordinates: [-22.91, -43.18]
+  address: "Av. Borges de Medeiros, 2364, Lagoa, Rio de Janeiro"
+  phone: "(21) 3077-6000"
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Clube de Regatas Guanabara
+  uuid: 2d728071-256e-4f33-94f6-5f3f071ae1b4
+  city: Rio de Janeiro
+  state: Rio de Janeiro
+  country: Brazil
+  founded: unknown
+  website: https://www.crguanabara.com.br/
+  coordinates: [-22.91, -43.18]
+  email: "secretaria@crguanabara.com.br"
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: SMU Sailing
+  uuid: 3e312104-c2be-4762-8af8-9991881cc1d0
+  city: Singapore
+  country: Singapore
+  founded: 2000
+  website: https://vivace.smu.edu.sg/explore/ssu/water-sports/smu-sailing
+  coordinates: [1.29, 103.85]
+  email: "sailing@sa.smu.edu.sg"
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Abilene Sailing Association
+  uuid: e9828293-a14f-40e2-80d0-cc412947f98c
+  city: Abilene
+  state: Texas
+  country: USA
+  founded: unknown
+  website: https://abilenesailing.org/
+  coordinates: [32.45, -99.73]
+  ownership: non-profit
+  boat-types: [sail]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
+- club:
+  name: Arlington Yacht Club
+  uuid: f90d0a02-cae7-465e-b394-2bc890e77ff1
+  city: Arlington
+  state: Texas
+  country: USA
+  founded: 1966
+  website: https://www.facebook.com/ArlngtonYachtClub/
+  coordinates: [32.74, -97.11]
+  last-update: 2026-12-30
+  last-validated: 2026-12-30
