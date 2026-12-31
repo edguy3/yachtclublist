@@ -9713,7 +9713,9 @@
   ownership: non-profit
   focus: [racing, youth, social]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-28
+  burgee: devon_yc.png
+  description: Blue burgee with a red band from the hoist, edged in white, splitting into a Y toward the fly.
+  last-update: 2026-12-31
   last-validated: 2026-11-07
 - club:
   name: Diamond Lake Yacht Club
@@ -22381,7 +22383,9 @@
   focus: [racing, cruising, instruction, youth, social]
   guest-moorings: "Open docks for reciprocal club boats and Great Loop cruisers, by reservation."
   boat-types: [sail, paddle]
-  last-update: 2026-12-26
+  burgee: fairhope_yc.png
+  description: Navy, white and navy horizontally striped burgee with red letters FYC on the white.
+  last-update: 2026-12-31
   last-validated: 2026-11-07
 - club:
   name: Fort Walton Yacht Club
@@ -28250,7 +28254,7 @@
   city: Picton
   state: Marlborough
   country: New Zealand
-  founded: unknown
+  founded: 1949
   website: https://waikawaboatingclub.co.nz/
   coordinates: [-41.29, 174.01]
   address: "Waikawa Marina, 12 Te Ara Kaimoana, Waikawa, Picton 7220"
@@ -28259,7 +28263,9 @@
   focus: [racing, cruising, social]
   guest-moorings: "Reciprocal use of the club moorings only for members of Waikawa, Pelorus or Mana."
   boat-types: [sail, power]
-  last-update: 2026-11-09
+  burgee: waikawa_boating_club.png
+  description: Blue burgee with an orange cross and an orange letter W in the upper hoist.
+  last-update: 2026-12-31
   last-validated: 2026-11-07
 - club:
   name: Weser Yacht Club
@@ -49586,7 +49592,9 @@
   website: https://www.lohjanlaivurit.net/
   coordinates: [60.25, 24.07]
   focus: [instruction, social]
-  last-update: 2026-12-25
+  burgee: lohjan_laivurit.png
+  description: Round white seal with a black anchor between two black towers topped with red flames, above blue lettering.
+  last-update: 2026-12-31
   last-validated: 2026-12-25
 - club:
   name: Barösunds Segelklubb
@@ -52757,7 +52765,9 @@
   phone: "0172-574875"
   focus: [racing]
   boat-types: [sail]
-  last-update: 2026-12-28
+  burgee: noord_zuid_nieuwkoop.png
+  description: Green burgee with white letters N and Z either side of a white eight-spoked wheel open toward the fly.
+  last-update: 2026-12-31
   last-validated: 2026-12-28
 - club:
   name: Watersportvereniging De Bommeer
@@ -56657,3 +56667,773 @@
   focus: [social]
   last-update: 2026-12-30
   last-validated: 2026-12-30
+- club:
+  name: Club Nautique Hammamet
+  uuid: b97c6df1-cfbe-43a3-807b-9862effd3c46
+  city: Hammamet
+  state: Nabeul
+  country: Tunisia
+  founded: unknown
+  website: https://www.facebook.com/ClubNautiqueHammamet.1990/
+  coordinates: [36.40, 10.61]
+  phone: "+216 22 217 751"
+  email: "Hammametclubnautique@gmail.com"
+  focus: [instruction, youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Club Nautique Hammam Sousse
+  uuid: 8b99ceee-4510-433f-a6c0-a4f62d4ff919
+  city: Hammam Sousse
+  state: Sousse
+  country: Tunisia
+  founded: unknown
+  website: https://www.facebook.com/p/Club-Nautique-Hammam-Sousse-100069570646856/
+  coordinates: [35.86, 10.59]
+  address: "Avenue El Kerch, Jardin Chbin Elkom, Hammam Sousse"
+  phone: "+216 92 158 111"
+  email: "ClubNautiqueHammamSousse4011@gmail.com"
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Association des Sports Nautiques de Kantaoui - Club de Voile
+  uuid: 16ddbe01-d4b0-4397-8450-cea640ac2871
+  city: Port El Kantaoui
+  state: Sousse
+  country: Tunisia
+  founded: unknown
+  website: https://www.facebook.com/people/Association-Sports-Nautiques-A-El-Kantaoui-Club-de-Voile/100092043870484/
+  coordinates: [35.89, 10.60]
+  phone: "+216 50 307 234"
+  email: "sportsnautiqueskantaoui@gmail.com"
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Club de Voile Mahdia
+  uuid: 0e428008-09cd-4aac-87f3-766da5246bf2
+  city: Mahdia
+  state: Mahdia
+  country: Tunisia
+  founded: unknown
+  website: https://www.facebook.com/clubdevoilemahdia/
+  coordinates: [35.50, 11.06]
+  address: "Hotel Houria House, Mahdia"
+  focus: [youth]
+  boat-types: [sail]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Club Nautique de la Marine Tunisienne
+  uuid: 0ff40d8b-f260-443a-837e-cb2e832f4f9a
+  city: La Goulette
+  state: Tunis
+  country: Tunisia
+  founded: unknown
+  website: https://www.facebook.com/p/Club-nautique-de-la-Marine-Tunisienne-100057488707900/
+  coordinates: [36.82, 10.31]
+  address: "Port maritime, La Goulette, Tunis"
+  email: "cnmt@topnet.tn"
+  boat-types: [sail, rowing, paddle]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Haifa Sailing Club
+  uuid: 4e75959d-ea0b-4410-985d-1d67b4f4c4b1
+  city: Haifa
+  state: Haifa District
+  country: Israel
+  founded: 1993
+  website: https://haifasailing.org/
+  coordinates: [32.83, 34.97]
+  email: "haifasailing@gmail.com"
+  focus: [instruction, youth, racing]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Bnei Herzliya Sailing and Surfing Club
+  uuid: aed36797-8c2c-456f-9baa-e9093e91e2c1
+  city: Herzliya
+  state: Tel Aviv District
+  country: Israel
+  founded: unknown
+  website: http://www.bho.co.il/%d7%a9%d7%99%d7%99%d7%98-%d7%95%d7%92%d7%9c%d7%99%d7%a9%d7%94/
+  coordinates: [32.16, 34.80]
+  address: "Hatzedef St. 1, Herzliya"
+  phone: "09-7719144"
+  focus: [instruction, youth, racing]
+  boat-types: [sail, dinghy, multihull, windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Nahariya Sailing Club
+  uuid: 83cb89ae-b3f6-4ca4-ab17-97c5fc8ceb4e
+  city: Nahariya
+  state: Northern District
+  country: Israel
+  founded: unknown
+  website: https://www.facebook.com/nahariyasailing/
+  coordinates: [33.01, 35.09]
+  address: "Hamaapilim St. 5, Nahariya"
+  email: "sailingnahariya@gmail.com"
+  focus: [racing, youth]
+  boat-types: [sail]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Yacht Club Chernomorets Burgas
+  uuid: a035d9e4-8716-46c4-af34-54d3c794bced
+  city: Burgas
+  country: Bulgaria
+  founded: 2007
+  website: https://chernomorets-bs.org/
+  coordinates: [42.49, 27.48]
+  address: "1 Knyaz Alexander Batenberg Blvd, 8000 Burgas"
+  phone: "+359 0887 610 762"
+  email: "chernomorec_yachtmen@abv.bg"
+  ownership: non-profit
+  focus: [racing, youth, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Sofia Sail Yacht Club
+  uuid: 2bea01c2-6b79-400f-a1e9-717bb615dfdc
+  city: Sofia
+  country: Bulgaria
+  founded: unknown
+  website: https://www.sofiasail.org/
+  coordinates: [42.70, 23.32]
+  email: "membership@sofiasail.org"
+  ownership: non-profit
+  focus: [racing, instruction]
+  boat-types: [sail, keelboat, windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Sailing Club Apollonia
+  uuid: 18ef8c04-254a-40bf-90d8-1b89ab188f50
+  city: Sozopol
+  country: Bulgaria
+  founded: unknown
+  website: https://www.facebook.com/sailingclubapollonia/
+  coordinates: [42.42, 27.69]
+  address: "Marina Port, Sozopol"
+  phone: "+359 89 732 1485"
+  email: "sailingclubapolonia@gmail.com"
+  focus: [youth, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Delftse Studenten Zeilvereniging De Brielse Maas
+  uuid: 4644fc8d-1faa-4375-b3f9-f301317037ef
+  city: Delft
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://dszv.nl/
+  coordinates: [52.01, 4.36]
+  type: [collegiate]
+  boat-types: [sail]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Utrechtse Studentenzeilvereniging Histos
+  uuid: 8f2ec5fb-d74e-4ea5-8717-fec66edb944f
+  city: Utrecht
+  state: Utrecht
+  country: Netherlands
+  founded: unknown
+  website: https://www.histos.nl/
+  coordinates: [52.08, 5.12]
+  address: "Vondellaan 1C, 3521 GA Utrecht"
+  focus: [instruction, racing, social]
+  type: [collegiate]
+  boat-types: [sail, dinghy, keelboat, multihull]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Plezier Vaartuigen Vereniging De Kulk
+  uuid: a5bb8cd5-35a6-4c6e-8a66-816067c18986
+  city: Vlaardingen
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://pvvdekulk.nl/
+  coordinates: [51.93, 4.34]
+  address: "Watersportweg 38, 3138 HD Vlaardingen"
+  phone: "010-4752411"
+  email: "info@pvvdekulk.nl"
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Watersportvereniging Lisse
+  uuid: bf67a2ae-7a08-407a-9de6-7abfc41728aa
+  city: Lisse
+  state: South Holland
+  country: Netherlands
+  founded: 1993
+  website: https://wsvlisse-site.e-captain.nl/
+  coordinates: [52.26, 4.56]
+  address: "Jachthavendam 2, 2162 CT Lisse"
+  guest-moorings: "Visitor berths at a daily rate per metre; contact the harbour master."
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Watersportvereniging Leidschendam en omstreken
+  uuid: 8b74b6e4-1a98-4fd1-8cca-4e24d7978991
+  city: Leidschendam
+  state: South Holland
+  country: Netherlands
+  founded: 1978
+  website: https://wsvleidschendam-site.e-captain.nl/
+  coordinates: [52.09, 4.39]
+  address: "Rietpolderweg 12, 2266 BM Leidschendam"
+  phone: "071-5611989"
+  email: "clubhuis@wvleidschendam.nl"
+  guest-moorings: "Visitor berths at a nightly rate per metre, with power, water and showers."
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Watersportcentrum Vlietland Maassluis
+  uuid: 1223e87d-8539-450f-b89a-527e730aefcd
+  city: Maassluis
+  state: South Holland
+  country: Netherlands
+  founded: 1962
+  website: https://www.vlietlandmaassluis.nl/
+  coordinates: [51.92, 4.26]
+  address: "Zuidvliet 117, 3141 SX Maassluis"
+  phone: "010-5915045"
+  guest-moorings: "Visitors welcome, including for winter storage."
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Watersportvereniging Texel
+  uuid: 8606be0c-253b-4867-9b1e-213ec90c6d32
+  city: Oudeschild
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsvtexel.nl/
+  coordinates: [53.04, 4.86]
+  address: "Haven 24, 1792 AE Oudeschild"
+  guest-moorings: "Temporarily free berths are let to visitors in summer, assigned by the Waddenhaven harbour masters."
+  boat-types: [sail, power, paddle]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Watersportvereniging Woerden
+  uuid: 9d38b641-d533-4757-a79c-47c2ffeed79c
+  city: Woerden
+  state: Utrecht
+  country: Netherlands
+  founded: 2013
+  website: https://www.watersportwoerden.nl/
+  coordinates: [52.08, 4.92]
+  address: "Zeeweg 3, 3446 HZ Woerden"
+  email: "bestuur@watersportwoerden.nl"
+  focus: [instruction]
+  boat-types: [sail, windsurf, paddle]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Watersportvereniging Almere Centraal
+  uuid: 9163dfaf-85d3-4512-919b-5fcf7ca58b8e
+  city: Almere
+  state: Flevoland
+  country: Netherlands
+  founded: 1980
+  website: https://www.almerecentraal.nl/
+  coordinates: [52.33, 5.21]
+  address: "Surfstrand Haven 2, Gooimeerdijk-West, 1353 CT Almere"
+  email: "info@almerecentraal.nl"
+  focus: [instruction, racing, youth]
+  boat-types: [sail, windsurf, paddle]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Zeil- en Surfvereniging De Waolenwiert
+  uuid: e151523a-e118-4b07-8522-6bcfe8d5f117
+  city: Eijsden
+  state: Limburg
+  country: Netherlands
+  founded: unknown
+  website: https://www.waolenwiert.nl/
+  coordinates: [50.80, 5.70]
+  address: "Kasteellaan 11, 6245 SB Eijsden"
+  email: "secretaris@waolenwiert.nl"
+  focus: [racing, instruction, youth]
+  boat-types: [sail, dinghy, windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Jeugdzeilvereniging Berkendonk
+  uuid: 55e33be3-d9b8-4c62-ba92-4ac273027017
+  city: Helmond
+  state: North Brabant
+  country: Netherlands
+  founded: unknown
+  website: https://www.jzvb.nl/
+  coordinates: [51.47, 5.72]
+  address: "Raktweg 6, Helmond"
+  email: "info@jzvb.nl"
+  focus: [instruction, racing, youth]
+  type: [junior]
+  boat-types: [sail, dinghy]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Windsurfing Berkendonk
+  uuid: 58dd75dc-e05e-4fbd-99ac-e2f1e9c4a3fd
+  city: Helmond
+  state: North Brabant
+  country: Netherlands
+  founded: 1994
+  website: https://www.windsurfingberkendonk.nl/
+  coordinates: [51.47, 5.72]
+  address: "Raktweg 1, 5703 KE Helmond"
+  email: "secretaris@windsurfingberkendonk.nl"
+  focus: [instruction, social]
+  boat-types: [windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Windsurfclub Beekse Bergen
+  uuid: 96bde6ba-b5b2-4878-916c-ce5a9da439e0
+  city: Hilvarenbeek
+  state: North Brabant
+  country: Netherlands
+  founded: unknown
+  website: https://bbsurfer.com/
+  coordinates: [51.53, 5.12]
+  address: "Beekse Bergen 1, 5081 NJ Hilvarenbeek"
+  email: "info@bbsurfer.com"
+  focus: [instruction]
+  boat-types: [windsurf, paddle]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Wind Surf Club Aalsmeer
+  uuid: 6c6b8428-c254-471d-991c-c1a410fb4b4d
+  city: Aalsmeer
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.wsca.nl/
+  coordinates: [52.25, 4.76]
+  email: "info@wsca.nl"
+  focus: [racing, instruction]
+  boat-types: [windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Plankzeilvereniging Amsterdam Windsurfing
+  uuid: 23518d45-a0be-4a31-8169-157649bc6543
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: 1976
+  website: https://amsterdamwindsurfing.nl/
+  coordinates: [52.33, 4.83]
+  email: "bestuur@amsterdamwindsurfing.nl"
+  focus: [instruction, social]
+  boat-types: [windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Surfclub Gooimeer
+  uuid: 81f7158c-f529-463c-adb0-fecb66e75465
+  city: Huizen
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.surfclub.nl/
+  coordinates: [52.31, 5.26]
+  address: "Zuiderzee 63, 1271 ER Huizen"
+  email: "secretaris@surfclub.nl"
+  focus: [instruction, racing]
+  boat-types: [windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Windsurfvereniging Zegerplas
+  uuid: def1d5bb-31b6-410a-9bc7-b9a883ad9db7
+  city: Alphen aan den Rijn
+  state: South Holland
+  country: Netherlands
+  founded: 1979
+  website: https://wsvzegerplas.nl/
+  coordinates: [52.13, 4.68]
+  address: "Verlengde Aarkade 30, 2406 LB Alphen aan den Rijn"
+  email: "info@wsvzegerplas.nl"
+  focus: [instruction, racing]
+  boat-types: [windsurf, paddle]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Windsurfing Delft Plané
+  uuid: 6d1873ed-426c-443f-b18f-01e40545e022
+  city: Delft
+  state: South Holland
+  country: Netherlands
+  founded: 1975
+  website: https://windsurfingdelft.nl/
+  coordinates: [52.02, 4.38]
+  address: "Bospad 1, 2616 LW Delft"
+  focus: [instruction, racing, social]
+  boat-types: [windsurf, paddle]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Voornse Windsurf Vereniging
+  uuid: ae10d39c-7cb0-4f78-bbff-1ba98076d206
+  city: Oostvoorne
+  state: South Holland
+  country: Netherlands
+  founded: 1978
+  website: https://vwsv.nl/
+  coordinates: [51.92, 4.06]
+  email: "info@vwsv.nl"
+  boat-types: [windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Windsurfvereniging Vlietland
+  uuid: 56230cb8-bbba-4f7a-aa28-e34b131ca15c
+  city: Leidschendam
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://www.windsurfverenigingvlietland.nl/
+  coordinates: [52.12, 4.46]
+  address: "Rietpolderweg 9, 2266 BM Leidschendam"
+  focus: [instruction, social]
+  boat-types: [windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Surfclub Ter Aar
+  uuid: 243dc95f-7b96-4220-8cb5-32ef31915673
+  city: Ter Aar
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: https://surfclubteraar.nl/
+  coordinates: [52.20, 4.73]
+  address: "Geerweg 14, 2461 EA Ter Aar"
+  email: "secretaris@surfclubteraar.nl"
+  focus: [instruction, social]
+  boat-types: [windsurf]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Jumpteam Scheveningen
+  uuid: 0cf65efa-9f5c-4110-955a-d7f6dd36ec25
+  city: The Hague
+  state: South Holland
+  country: Netherlands
+  founded: 1982
+  website: https://www.jumpteam.nl/
+  coordinates: [52.10, 4.27]
+  address: "Strandweg 3, 2586 JK Den Haag"
+  phone: "070 785 8981"
+  boat-types: [windsurf, paddle]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Olympia Yacht Club
+  uuid: 4e38a02a-1df4-4383-aa1a-b31818f8ab6f
+  city: Olympia
+  state: Washington
+  country: USA
+  founded: 1904
+  website: https://olympiayc.org/
+  coordinates: [47.05, -122.90]
+  focus: [cruising, social]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Roche Harbor Yacht Club
+  uuid: 74f4d727-dfda-4d33-9586-98e106da6ef6
+  city: Roche Harbor
+  state: Washington
+  country: USA
+  founded: about 1906
+  website: https://rhyc.clubexpress.com/
+  coordinates: [48.61, -123.15]
+  focus: [cruising, social]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Fircrest Yacht Club
+  uuid: 8b31d400-97ba-4b7f-9647-85660563b6c6
+  city: Tacoma
+  state: Washington
+  country: USA
+  founded: 1962
+  website: https://fircrestyc.org/
+  coordinates: [47.25, -122.44]
+  address: "P.O. Box 1972, Tacoma, WA 98401"
+  focus: [cruising, social]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Flounder Bay Yacht Club
+  uuid: b7527993-ced2-4836-949d-20875b121ea0
+  city: Anacortes
+  state: Washington
+  country: USA
+  founded: unknown
+  website: https://www.flounderbayyc.com/
+  coordinates: [48.49, -122.68]
+  address: "2400 Skyline Way, Anacortes, WA 98221"
+  email: "flounderbayyc@gmail.com"
+  focus: [cruising, social]
+  guest-moorings: "Reciprocal moorage for members of other yacht clubs."
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Lake Chelan Yacht Club
+  uuid: ca09cc40-74d6-4e1b-8771-63b3a54f3484
+  city: Chelan
+  state: Washington
+  country: USA
+  founded: 1932
+  website: https://www.lakechelanyachtclub.org/
+  coordinates: [47.84, -120.02]
+  address: "12220 S. Lakeshore Rd, Chelan, WA 98816"
+  phone: "509.679.9097"
+  email: "info@lakechelanyachtclub.org"
+  focus: [social]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Clover Island Yacht Club
+  uuid: 171c70f0-7659-46c8-9b42-9997349d2042
+  city: Kennewick
+  state: Washington
+  country: USA
+  founded: 1952
+  website: https://cloverislandyachtclub.com/
+  coordinates: [46.22, -119.11]
+  address: "104 Clover Island Drive, Kennewick, WA 99336"
+  email: "Docks@CloverIslandYachtClub.com"
+  focus: [social, cruising]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Duwamish Yacht Club
+  uuid: bd9bc8b3-5858-4972-b91e-706e55c14503
+  city: Seattle
+  state: Washington
+  country: USA
+  founded: unknown
+  website: https://www.duwamishyachtclub.org/
+  coordinates: [47.52, -122.31]
+  address: "1801 S 93rd Street, Seattle, WA 98108"
+  phone: "206-767-9330"
+  email: "dycinformation@duwamishyachtclub.org"
+  ownership: member-owned
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Hidden Harbor Yacht Club
+  uuid: 68f9e219-c5bd-4f03-a30a-7a38ead471cf
+  city: Seattle
+  state: Washington
+  country: USA
+  founded: 1976
+  website: https://www.hhycseattle.com/
+  coordinates: [47.64, -122.33]
+  address: "2226 Eastlake Ave E. #1013, Seattle, WA 98102"
+  email: "membership@hhycseattle.com"
+  focus: [cruising, social]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Swinomish Yacht Club
+  uuid: 227982e9-b62c-47a8-bf45-319830b32b2d
+  city: La Conner
+  state: Washington
+  country: USA
+  founded: 1939
+  website: https://www.cruisesyc.com/
+  coordinates: [48.39, -122.50]
+  address: "310 N 1st St, La Conner, WA 98257"
+  focus: [cruising, social]
+  guest-moorings: "110 feet of reciprocal dock in La Conner Marina, first-come, first-served, for members of reciprocal clubs."
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: West Sound Corinthian Yacht Club
+  uuid: 718833a7-4d63-4934-9063-b5617470f61a
+  city: Port Orchard
+  state: Washington
+  country: USA
+  founded: 1981
+  website: https://wscyc.net/
+  coordinates: [47.54, -122.64]
+  address: "PO Box 1111, Port Orchard, WA 98366"
+  email: "wscyc@wscyc.net"
+  ownership: non-profit
+  focus: [racing, cruising, social]
+  type: [corinthian]
+  boat-types: [sail]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Seabacs Boating Club
+  uuid: 53cf6326-fc18-4804-a368-58067d265728
+  state: Washington
+  country: USA
+  founded: 1961
+  website: https://seabacs.com/
+  focus: [cruising, social]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Walla Walla Yacht Club
+  uuid: 1accf941-d5e9-4602-80cb-2c847c3b2817
+  city: Wallula
+  state: Washington
+  country: USA
+  founded: 1949
+  website: https://www.wallawallayachtclub.com/
+  coordinates: [46.08, -118.91]
+  address: "539 Port Kelley Road, Wallula, WA 99363"
+  focus: [racing, cruising, social]
+  boat-types: [sail, power]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Milltown Sailing Association
+  uuid: c9f14089-bc3f-4ef5-9f6a-e1d712db44da
+  city: Everett
+  state: Washington
+  country: USA
+  founded: 1981
+  website: https://milltownsailing.org/
+  coordinates: [47.98, -122.20]
+  address: "PO Box 2963, Everett, WA 98201"
+  email: "information@milltownsailing.org"
+  focus: [racing, cruising, instruction]
+  boat-types: [sail]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Lake Washington Rowing Club
+  uuid: b2c8452f-0be0-48f6-a2ed-3af902ac2439
+  city: Seattle
+  state: Washington
+  country: USA
+  founded: 1957
+  website: https://www.lakewashingtonrowing.com/
+  coordinates: [47.65, -122.34]
+  address: "910 N. Northlake Way, Seattle, WA 98103"
+  phone: "206-547-1583"
+  email: "office@lakewashingtonrowing.com"
+  focus: [instruction, racing]
+  boat-types: [rowing]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Everett Rowing Association
+  uuid: f274c954-613c-4614-b2b9-7d7ac0f25207
+  city: Everett
+  state: Washington
+  country: USA
+  founded: 1984
+  website: https://www.everettrowing.com/
+  coordinates: [47.98, -122.20]
+  address: "300 Smith Island Rd., Everett, WA 98201"
+  phone: "(425) 345-5138"
+  email: "admin@everettrowing.com"
+  focus: [youth, racing, instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Sammamish Rowing Association
+  uuid: 3a8e9fde-7e1e-417f-beac-3d35eaad2198
+  city: Redmond
+  state: Washington
+  country: USA
+  founded: 1995
+  website: https://www.sammamishrowing.org/
+  coordinates: [47.67, -122.12]
+  address: "5022 W. Lake Sammamish Pkwy NE, Redmond, WA 98052"
+  phone: "425-653-2583"
+  ownership: non-profit
+  focus: [racing, youth, instruction]
+  boat-types: [rowing]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Whatcom Rowing Association
+  uuid: ad580745-ad30-4da2-9acd-2a6159d50931
+  city: Bellingham
+  state: Washington
+  country: USA
+  founded: 2011
+  website: https://www.whatcomrowing.org/
+  coordinates: [48.75, -122.48]
+  address: "2202 Electric Avenue, Bellingham, WA 98229"
+  email: "info@whatcomrowing.org"
+  ownership: non-profit
+  focus: [instruction, youth]
+  boat-types: [rowing]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Spokane Yacht Club
+  uuid: 956918dc-a771-4a76-91d3-e926c882c278
+  city: Coeur d'Alene
+  state: Idaho
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/spokaneyachtclub/
+  coordinates: [47.68, -116.78]
+  address: "1500 S Millview Ln, Coeur d'Alene, ID"
+  email: "spokaneyachtclub@aol.com"
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Bellevue Yacht Club
+  uuid: b608f881-84a3-4983-8d3f-4c0141747343
+  city: Bellevue
+  state: Washington
+  country: USA
+  founded: 1990
+  website: https://www.bellevueyachtclub.com/
+  coordinates: [47.57, -122.19]
+  focus: [cruising, social]
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Weekend- en Watersportvereniging De IJssloot
+  uuid: 2fcfea18-b2cd-4f3e-bab2-c846c1c3bcd8
+  city: Amsterdam
+  state: North Holland
+  country: Netherlands
+  founded: unknown
+  website: https://yssloot.nl/
+  coordinates: [52.34, 4.85]
+  email: "secretaris@ijssloot.nl"
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
+- club:
+  name: Rotterdam Oceanwide Yacht Club
+  uuid: 5575b55d-aaec-4182-a35b-ea6ec2f21eca
+  city: Rotterdam
+  state: South Holland
+  country: Netherlands
+  founded: unknown
+  website: http://royc.nl/
+  coordinates: [51.90, 4.49]
+  email: "info@royc.nl"
+  last-update: 2026-12-31
+  last-validated: 2026-12-31
