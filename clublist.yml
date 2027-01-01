@@ -8141,8 +8141,10 @@
   website: https://barnstableyachtclub.com/
   coordinates: [41.70922, -70.31447]
   ownership: non-profit
-  last-update: 2026-12-26
-  last-validated: 2026-11-07
+  burgee: barnstable_yc.png
+  description: Blue pennant with a red five-pointed star on a white disc.
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
 - club:
   name: Bay City Yacht Club
   uuid: 2d108fbd-3978-457c-a52a-7a233199bee1
@@ -31641,8 +31643,10 @@
   email: "concierge@stcroixyc.com"
   focus: [racing, social]
   boat-types: [sail, power]
-  last-update: 2026-11-11
-  last-validated: 2026-11-11
+  burgee: st_croix_usvi_yc.png
+  description: Red pennant with a white cross and a white sugar mill tower where the arms meet.
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
 - club:
   name: Phuket Cruising Yacht Club
   uuid: b70a0105-076e-45b6-8b68-e2c5e345967a
@@ -39084,8 +39088,10 @@
   email: "styret@mildebatlag.org"
   focus: [racing]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-15
-  last-validated: 2026-12-15
+  burgee: milde_batlag.png
+  description: White pennant edged in dark blue with a dark blue Y-shaped cross, and a red oval with the white letters MB at its centre.
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
 - club:
   name: Molde Seilforening
   uuid: c08a6c94-d7ed-4a31-9cf5-cd58eb24a00c
@@ -39323,8 +39329,10 @@
   email: "post@seilforening.no"
   focus: [racing, cruising]
   boat-types: [sail, dinghy, keelboat]
-  last-update: 2026-12-15
-  last-validated: 2026-12-15
+  burgee: grimstad_sf.png
+  description: Dark blue pennant with a tilted white anchor near the hoist.
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
 - club:
   name: Hvaler Seilforening
   uuid: 157d5bab-8c20-4def-84f1-03352e2b02ee
@@ -40637,8 +40645,10 @@
   email: "mail@sundet.dk"
   focus: [racing, cruising, instruction]
   boat-types: [sail]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: sundet_sk.png
+  description: White pennant with a black edge and a red hoist cut to a chevron, with two yellow stars on the red.
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
 - club:
   name: Sejlklubben Lynetten
   uuid: 34d51a2f-602e-42b1-81d1-0745b7a26d6c
@@ -42376,8 +42386,10 @@
   address: "Livøvej 143, 9681 Ranum"
   focus: [cruising, instruction, youth]
   boat-types: [sail]
-  last-update: 2026-12-18
-  last-validated: 2026-12-18
+  burgee: ronbjerg_sk.png
+  description: Blue pennant with a white border and, near the hoist, a white sail shape bearing a black three-bladed propeller.
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
 - club:
   name: Kragenæs Sejlklub
   uuid: 9b1d3c28-f601-4279-abe2-dacdf7c5ee37
@@ -45982,8 +45994,10 @@
   email: "infoclub@cnpully.ch"
   focus: [racing, instruction, youth]
   boat-types: [sail, dinghy]
-  last-update: 2026-12-24
-  last-validated: 2026-12-24
+  burgee: cn_pully.png
+  description: Red pennant with a narrow blue horizontal stripe along the middle.
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
 - club:
   name: Club Nautique de Prangins
   uuid: e79afbce-c96a-4f6d-a727-7095e09c351e
@@ -57437,3 +57451,1184 @@
   email: "info@royc.nl"
   last-update: 2026-12-31
   last-validated: 2026-12-31
+- club:
+  name: Jedriličarski klub Biograd
+  uuid: ca1e31bf-f50d-4809-b051-6f48038bfa08
+  city: Biograd
+  state: Zadar County
+  country: Croatia
+  founded: 1984
+  website: https://www.yc-biograd.com/
+  coordinates: [43.94, 15.44]
+  email: "info@yc-biograd.com"
+  focus: [racing]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Bura
+  uuid: 337083c1-060f-4ca4-8d95-108464ae487c
+  city: Makarska
+  state: Split-Dalmatia
+  country: Croatia
+  founded: 1949
+  website: https://www.facebook.com/jkbura
+  coordinates: [43.30, 17.02]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Clivo
+  uuid: b8ed1854-21ed-48af-bfae-18f61bd8b7ee
+  city: Medulin
+  state: Istria County
+  country: Croatia
+  founded: 2012
+  website: http://www.clivosailingclub.com/
+  coordinates: [44.82, 13.93]
+  email: "clivosailingclub@gmail.com"
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Yacht Club Croatia
+  uuid: 5ca58ff8-fb44-484f-8751-6a1305075f12
+  city: Opatija
+  state: Primorje-Gorski Kotar
+  country: Croatia
+  founded: 1987
+  website: https://yc-croatia.hr/
+  coordinates: [45.34, 14.31]
+  email: "info@yc-croatia.hr"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Galeb
+  uuid: 5e803f0b-9cda-4b53-8e54-ad426dc11a5a
+  city: Kostrena
+  state: Primorje-Gorski Kotar
+  country: Croatia
+  founded: 1933
+  website: https://jkgaleb.hr/
+  coordinates: [45.30, 14.49]
+  email: "ycgaleb@gmail.com"
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Giričić
+  uuid: 2c878524-4e07-4c98-ba44-760ba2cfddcb
+  city: Kaštel Gomilica
+  state: Split-Dalmatia
+  country: Croatia
+  founded: 2013
+  website: https://giricic.hr/
+  coordinates: [43.55, 16.40]
+  email: "giricic@giricic.hr"
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Guc
+  uuid: e00d5ac1-7e06-47a2-a22e-b1dcc174097d
+  city: Sali
+  state: Zadar County
+  country: Croatia
+  founded: 2006
+  website: https://jkguc.hr/
+  coordinates: [43.94, 15.16]
+  focus: [racing]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Horizont Poreč
+  uuid: 2d166481-46f7-4789-affb-b1aba253dbb8
+  city: Poreč
+  state: Istria County
+  country: Croatia
+  founded: 2000
+  website: http://www.jk-horizont.hr/
+  coordinates: [45.23, 13.59]
+  email: "jk.horizont@gmail.com"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Istra
+  uuid: 58059f8a-80a7-4d6f-ab2c-5088db0ecd52
+  city: Lovran
+  state: Primorje-Gorski Kotar
+  country: Croatia
+  founded: 1951
+  website: https://www.facebook.com/jkistra
+  coordinates: [45.29, 14.27]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Jugo
+  uuid: a449ce20-be9d-44f0-9697-61e25cacea1f
+  city: Mali Lošinj
+  state: Primorje-Gorski Kotar
+  country: Croatia
+  founded: 1949
+  website: https://jk-jugo.hr/
+  coordinates: [44.53, 14.47]
+  email: "info@jk-jugo.hr"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Klub jedrenja na dasci Preluk
+  uuid: 1e64f828-c427-475a-a294-1f1ce6551bb9
+  city: Rijeka
+  state: Primorje-Gorski Kotar
+  country: Croatia
+  founded: 2020
+  website: https://kjd-preluk.hr/
+  coordinates: [45.33, 14.44]
+  boat-types: [windsurf]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Klub jedrenja na dasci Zagreb
+  uuid: ac23ad60-f0c0-4834-afa1-aa4508ddd0fb
+  city: Zagreb
+  state: City of Zagreb
+  country: Croatia
+  founded: 1981
+  website: https://kjd-zagreb.hr/
+  coordinates: [45.81, 15.98]
+  focus: [instruction]
+  boat-types: [windsurf]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Malinska
+  uuid: 6c645476-e4c1-496a-9f3b-91d4ff940f9e
+  city: Malinska
+  state: Primorje-Gorski Kotar
+  country: Croatia
+  founded: 2004
+  website: https://www.facebook.com/jkmalinska
+  coordinates: [45.12, 14.53]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Opatija
+  uuid: d9549d05-953b-44a2-9e9c-6970c8cc75b3
+  city: Opatija
+  state: Primorje-Gorski Kotar
+  country: Croatia
+  founded: 1887
+  website: https://www.jk-opatija.hr/
+  coordinates: [45.34, 14.31]
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Orsan
+  uuid: 80e52967-1c25-4457-974b-635c48867008
+  city: Dubrovnik
+  state: Dubrovnik-Neretva
+  country: Croatia
+  founded: 1933
+  website: https://www.jk-orsan.hr/
+  coordinates: [42.65, 18.09]
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Podstrana
+  uuid: a348f2b3-25c2-4eb7-a2a3-3a89711ba806
+  city: Podstrana
+  state: Split-Dalmatia
+  country: Croatia
+  founded: 2004
+  website: https://www.jk-podstrana.hr/
+  coordinates: [43.49, 16.55]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Postira
+  uuid: 698f927f-c19d-4b1a-b6f3-0cd63f9d45d6
+  city: Postira
+  state: Split-Dalmatia
+  country: Croatia
+  founded: 2007
+  website: https://www.facebook.com/JKPostira/
+  coordinates: [43.38, 16.63]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Primošten
+  uuid: bb1735ff-87c2-490e-849d-ddc73fe7a4d7
+  city: Primošten
+  state: Šibenik-Knin
+  country: Croatia
+  founded: 2003
+  website: http://www.jk-primosten.hr/
+  coordinates: [43.59, 15.92]
+  email: "jkprimosten@gmail.com"
+  focus: [racing]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Hrvatski jedriličarski klub Siscia
+  uuid: c1de6cad-c56e-4e5e-bf3e-9cd1f4036850
+  city: Sisak
+  state: Sisak-Moslavina
+  country: Croatia
+  founded: 1992
+  website: http://www.hjk-siscia.hr/
+  coordinates: [45.47, 16.38]
+  focus: [racing]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Strožanac
+  uuid: 22de59b0-fe0a-4956-a901-455d2556368c
+  city: Podstrana
+  state: Split-Dalmatia
+  country: Croatia
+  founded: 2012
+  website: https://jkstrozanac.hr/
+  coordinates: [43.49, 16.55]
+  email: "tajnistvo@jkstrozanac.hr"
+  focus: [racing, cruising, instruction]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Sv. Filip i Jakov
+  uuid: 26eb3b66-f9e0-4ccf-93c9-c56dbc33e03a
+  city: Sveti Filip i Jakov
+  state: Zadar County
+  country: Croatia
+  founded: 1997
+  website: https://www.jk-svfilipijakov.hr/
+  coordinates: [43.96, 15.43]
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Sveti Nikola
+  uuid: 247dc692-4c4a-44c8-918d-da07b08ddcf3
+  city: Zagreb
+  state: City of Zagreb
+  country: Croatia
+  founded: 1993
+  website: https://www.facebook.com/jk.sveti.nikola/
+  coordinates: [45.81, 15.98]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Šibenik
+  uuid: e0b665d9-4d25-4263-9541-9aa35ee43c64
+  city: Šibenik
+  state: Šibenik-Knin
+  country: Croatia
+  founded: 2009
+  website: https://jksibenik.hr/
+  coordinates: [43.73, 15.89]
+  email: "jk.sibenik.cro@gmail.com"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Špinut
+  uuid: 01fef736-b968-4a82-bafc-d443974c8f74
+  city: Split
+  state: Split-Dalmatia
+  country: Croatia
+  founded: 1985
+  website: http://jk-spinut.hr/
+  coordinates: [43.51, 16.44]
+  focus: [racing]
+  boat-types: [sail, dinghy, keelboat]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Tijat
+  uuid: 574ac1d4-7f69-48da-8857-68e3e0d64a59
+  city: Vodice
+  state: Šibenik-Knin
+  country: Croatia
+  founded: 1994
+  website: http://www.jktijat.hr/
+  coordinates: [43.76, 15.78]
+  email: "jk_tijat_vodice@yahoo.com"
+  focus: [racing]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Trogir
+  uuid: 9a1f4643-670b-4125-b85b-71f5d001475b
+  city: Trogir
+  state: Split-Dalmatia
+  country: Croatia
+  founded: 1948
+  website: http://www.jktrogir.hr/
+  coordinates: [43.52, 16.25]
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Uljanik
+  uuid: 21317874-8983-4b6e-8692-19d93ed51fc7
+  city: Pula
+  state: Istria County
+  country: Croatia
+  founded: 1948
+  website: https://www.facebook.com/jkuljanik
+  coordinates: [44.87, 13.85]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Vega
+  uuid: f62840d3-2bf1-4234-a13f-2434e4e65680
+  city: Pula
+  state: Istria County
+  country: Croatia
+  founded: 1886
+  website: https://vega.hr/
+  coordinates: [44.87, 13.85]
+  email: "vega@vega.hr"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Društvo sportova na moru Volosko
+  uuid: 9f4be8d8-1eba-456c-995a-98212c929630
+  city: Opatija
+  state: Primorje-Gorski Kotar
+  country: Croatia
+  founded: 1973
+  website: http://www.dsnm-volosko-windsurf.hr/
+  coordinates: [45.34, 14.31]
+  focus: [racing]
+  boat-types: [windsurf]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Zagreb
+  uuid: b004cb51-f9f0-4d3a-b451-00aaf45d3780
+  city: Zagreb
+  state: City of Zagreb
+  country: Croatia
+  founded: 1971
+  website: https://ycz.hr/
+  coordinates: [45.81, 15.98]
+  email: "ycz@ycz.hr"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Jedriličarski klub Zvir
+  uuid: e2cad048-3c23-43ed-bc13-075adaeed929
+  city: Hvar
+  state: Split-Dalmatia
+  country: Croatia
+  founded: 1951
+  website: https://jkzvir.hr/hr
+  coordinates: [43.17, 16.44]
+  email: "info@jkzvir.hr"
+  focus: [racing, instruction]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle Nautique d'Ars-en-Ré
+  uuid: 6856adf9-49b9-45d4-89c9-84ae6112175a
+  city: Ars-en-Ré
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: http://www.cnar.fr/
+  coordinates: [46.21, -1.51]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique de Châtelaillon-Plage
+  uuid: 5d9bb2be-5b66-451e-b0c1-c1c02378e46f
+  city: Châtelaillon-Plage
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: http://cn-cp.fr/
+  coordinates: [46.06, -1.09]
+  phone: "+33 5 46 56 22 22"
+  email: "info@cn-cp.fr"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, multihull, windsurf]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique du Coureau d'Oléron
+  uuid: 45e7b216-444d-45d2-867b-ab317a58258e
+  city: Saint-Trojan-les-Bains
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.cnco-oleron.fr/
+  coordinates: [45.83, -1.20]
+  phone: "+33 5 46 76 02 08"
+  focus: [racing, instruction]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle Nautique de Fouras
+  uuid: f96659fd-6fa7-46f0-9acf-3167856adccb
+  city: Fouras
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.facebook.com/people/CNF-Cercle-Nautique-de-Fouras/100051582504486/
+  coordinates: [45.99, -1.09]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle Nautique de l'Île d'Aix
+  uuid: 3bf77bf3-dd9e-4075-bd7f-c28a8e564469
+  city: Île-d'Aix
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.cnia.fr/
+  coordinates: [46.02, -1.17]
+  phone: "+33 5 46 84 69 89"
+  email: "cnia@wanadoo.fr"
+  focus: [instruction]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Yacht Club de Saint-Martin-de-Ré
+  uuid: 79e26166-06ae-4048-ab5d-cb77e76109da
+  city: Saint-Martin-de-Ré
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://ycsm-club.fr/
+  coordinates: [46.21, -1.37]
+  email: "contact@ycsm-club.fr"
+  focus: [racing, social]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Centre Nautique et de Plein Air de l'Île de Ré
+  uuid: 775c30d9-8e0a-4336-ba23-6c294a74418e
+  city: La Flotte
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1966
+  website: https://iledere-voile.com/
+  coordinates: [46.19, -1.33]
+  phone: "+33 5 46 09 50 57"
+  focus: [instruction]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Yacht Club Oléron
+  uuid: 27d969a1-bb0e-412e-a10f-30ab5ac963d4
+  city: Saint-Denis-d'Oléron
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1959
+  website: https://oleron-yco.fr/
+  coordinates: [46.04, -1.37]
+  phone: "+33 5 46 47 93 64"
+  email: "bureauyco@gmail.com"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Centre Nautique Couardais de Goisil
+  uuid: ec0a091e-5d53-4fc6-b080-18cc39b861eb
+  city: La Couarde-sur-Mer
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.cncg.fr/
+  coordinates: [46.20, -1.43]
+  phone: "+33 5 46 29 82 40"
+  email: "cncg17@orange.fr"
+  focus: [instruction]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Saint-Georges Voiles
+  uuid: fbedaf08-f6fa-4d4c-89ed-255036270095
+  city: Saint-Georges-de-Didonne
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1961
+  website: https://stgeorgesvoiles.fr/
+  coordinates: [45.60, -1.00]
+  phone: "+33 5 46 05 65 14"
+  focus: [instruction]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle Nautique de La Flotte
+  uuid: da5b3f52-7225-411f-be37-a6adc4f57afd
+  city: La Flotte
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1968
+  website: https://cnlf.org/
+  coordinates: [46.19, -1.32]
+  email: "cnlf17@gmail.com"
+  focus: [racing, social]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique Rochefortais
+  uuid: 538e18d8-0ed9-4ef8-8fcf-3c6d9bbb5125
+  city: Rochefort
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: http://clubnautiquerochefortais.fr/
+  coordinates: [45.95, -1.00]
+  phone: "+33 5 46 87 34 61"
+  email: "contact@cnrochefort.fr"
+  focus: [cruising, instruction]
+  boat-types: [sail, dinghy, paddle]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: ASPTT La Rochelle Voile
+  uuid: e0f1dba1-7a2c-4d55-9357-14d74a87b552
+  city: La Rochelle
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://asptt-voile-larochelle.fr/
+  coordinates: [46.16, -1.16]
+  phone: "+33 5 46 34 18 87"
+  focus: [racing, instruction]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Gazelec Voile La Rochelle
+  uuid: 91f414ff-8932-4ed6-bcc4-1105a26b0ded
+  city: La Rochelle
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://gazelecvoile.over-blog.com/
+  coordinates: [46.16, -1.16]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Centre Nautique d'Angoulins
+  uuid: 8776d688-eb03-42f6-9571-458815cd69f6
+  city: Angoulins
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://cnangoulins.com/
+  coordinates: [46.11, -1.14]
+  focus: [instruction]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique des Portes-en-Ré
+  uuid: 48b6d896-4cb9-45cc-9d3e-ff1270a99617
+  city: Les Portes-en-Ré
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1966
+  website: https://cnportes.org/
+  coordinates: [46.25, -1.49]
+  phone: "+33 5 46 29 61 36"
+  focus: [instruction]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Association Sportive des Cheminots Rochelais
+  uuid: fe0d4ac4-0ebc-4b6c-a973-cfb147e9f37d
+  city: La Rochelle
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: http://ascr.nautisme.free.fr/
+  coordinates: [46.15, -1.16]
+  phone: "+33 5 46 41 18 47"
+  email: "cheminotsvoilelarochelle@gmail.com"
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle Nautique de Meschers
+  uuid: 80756960-fa46-403f-b566-c1439e5981fb
+  city: Meschers-sur-Gironde
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: http://www.catestuaire.net/
+  coordinates: [45.56, -0.97]
+  focus: [racing]
+  boat-types: [sail, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Yacht Club Classique
+  uuid: 88107c0b-b854-4c96-852e-a2aabbf0be27
+  city: La Rochelle
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 2005
+  website: https://www.yachtclubclassique.com/
+  coordinates: [46.16, -1.15]
+  email: "secretariat@yachtclubclassique.com"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club des Sports Nautiques de Brive
+  uuid: 10845057-78ed-4d57-9e30-57f0a7d0ad23
+  city: Brive-la-Gaillarde
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.csnbrive.fr/fr/
+  coordinates: [45.10, 1.45]
+  phone: "+33 5 55 24 51 58"
+  email: "csnbrive@csnbrive.fr"
+  focus: [instruction]
+  boat-types: [sail, rowing]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Sport Nautique d'Andernos
+  uuid: 5fe5be29-30f3-41d5-ba02-86d968e4f3a6
+  city: Andernos-les-Bains
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1920
+  website: https://www.snandernos.com/
+  coordinates: [44.74, -1.10]
+  phone: "+33 5 56 82 07 03"
+  email: "clubdevoile.andernos33@orange.fr"
+  focus: [instruction]
+  boat-types: [sail, dinghy]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Les Croiseurs d'Aquitaine
+  uuid: ecac9749-952c-415b-9d7c-af69ebc38292
+  city: Bordeaux
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://asso.les-croiseurs-daquitaine.fr/page/266036-presentation
+  coordinates: [44.87, -0.56]
+  focus: [cruising]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique d'Arès
+  uuid: e00b6825-40c2-4ae2-8e04-6f612424262a
+  city: Arès
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1946
+  website: https://www.cnares.org/
+  coordinates: [44.76, -1.14]
+  phone: "+33 5 56 60 05 37"
+  email: "infos@cnares.fr"
+  focus: [racing, instruction]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Blaye Nautique
+  uuid: 824f5f0a-49e4-41e0-b8c9-1a39a5e970a6
+  city: Blaye
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.blayenautique33.com/
+  coordinates: [45.12, -0.67]
+  focus: [racing]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle de la Voile de Bordeaux Carcans-Maubuisson
+  uuid: 31d145a6-3fe6-4bf3-956c-43052c17a315
+  city: Carcans
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://cerclevoilebordeaux.com/
+  coordinates: [45.09, -1.13]
+  phone: "+33 5 56 03 30 19"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique Bourquais
+  uuid: 91fb32fe-bdbf-431d-8c73-a33d0a157641
+  city: Bourg
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1936
+  website: https://www.bourg-voile.com/
+  coordinates: [45.04, -0.56]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle de Voile de Cazaux-Lac
+  uuid: c0941366-7d87-492e-ab85-6725e586279d
+  city: La Teste-de-Buch
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1952
+  website: https://www.cvcl.fr/
+  coordinates: [44.52, -1.17]
+  phone: "+33 5 56 22 91 00"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique de Claouey
+  uuid: 7812464e-33e3-4eae-9be7-6819881b91d5
+  city: Lège-Cap-Ferret
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.cnclaouey.com/
+  coordinates: [44.75, -1.18]
+  phone: "+33 5 56 60 73 15"
+  focus: [racing, instruction]
+  boat-types: [sail, rowing, paddle]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle Nautique du Ferret
+  uuid: fe3c1226-a4aa-44a3-8f96-ae8ce2b4b9d0
+  city: Lège-Cap-Ferret
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1949
+  website: https://www.capferret-voile.fr/
+  coordinates: [44.65, -1.25]
+  phone: "+33 5 56 60 44 06"
+  focus: [instruction]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club de Voile Hourtin Médoc
+  uuid: dc76d212-b786-46db-bada-ce237c81ccca
+  city: Hourtin
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://club-voile-hourtin.fr/
+  coordinates: [45.20, -1.12]
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, multihull, windsurf, paddle]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Voile Lacanau Guyenne
+  uuid: e34c4a7b-ae13-417b-8c0e-36108143d427
+  city: Lacanau
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1959
+  website: https://www.voile-lacanau.fr/
+  coordinates: [44.97, -1.14]
+  phone: "+33 5 56 03 05 11"
+  email: "cvlg@orange.fr"
+  focus: [instruction, social]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle de la Voile du Pyla-sur-Mer
+  uuid: 0b7dc1f8-3070-4483-9d28-7d9a98d50730
+  city: La Teste-de-Buch
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1948
+  website: https://www.voile-pyla.fr/
+  coordinates: [44.63, -1.20]
+  phone: "+33 5 56 54 00 29"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club de Voile de Lormont
+  uuid: 146d591c-4bed-4252-a2ed-554443795ba0
+  city: Lormont
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: http://club-voile-lormont.fr/
+  coordinates: [44.88, -0.50]
+  focus: [racing, instruction]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Voile et Cercle Nautique de Pauillac
+  uuid: d12484e6-9408-49c4-a5ac-76e6979fbe5d
+  city: Pauillac
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: http://www.vcnp.fr/
+  coordinates: [45.20, -0.75]
+  focus: [racing]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique de Taussat Cassy
+  uuid: 3e2f7005-9247-4e3b-87ac-661fbeda69e9
+  city: Lanton
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.facebook.com/CNTaussatCassy
+  coordinates: [44.72, -1.07]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle Nautique du Verdon
+  uuid: 3466b58e-263e-4700-ab28-f96074094eb3
+  city: Le Verdon-sur-Mer
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.voile-medoc.com/
+  coordinates: [45.55, -1.06]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique Loubésien
+  uuid: 48f02e88-f80a-4bc5-9f93-9d444980bb3c
+  city: Saint-Loubès
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1969
+  website: https://cnl33.fr/
+  coordinates: [44.92, -0.42]
+  email: "cnl33web@gmail.com"
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Centre de Voile de Bordeaux-Lac
+  uuid: 5b3058d9-4dbf-4b5a-8ac8-ac838a8a6f8e
+  city: Bordeaux
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: http://voilebordeauxlac.fr/
+  coordinates: [44.88, -0.58]
+  phone: "+33 5 57 10 60 35"
+  email: "contact@voilebordeauxlac.fr"
+  focus: [instruction]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Centre Nautique Biscarrosse Olympique
+  uuid: eea18818-f5ed-414e-9e16-e9b158ec77c5
+  city: Biscarrosse
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.cnbo.fr/
+  coordinates: [44.39, -1.18]
+  email: "accueil@cnbo.fr"
+  focus: [racing, instruction]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Yacht Club Landais
+  uuid: 6835bca7-8a6f-4108-ba04-2b52f536ff7d
+  city: Soorts-Hossegor
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.facebook.com/YCL.Hossegor/
+  coordinates: [43.68, -1.43]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Les Voiles de Capbreton
+  uuid: ab24668b-504a-47f8-b379-e24aa6d1517f
+  city: Capbreton
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1986
+  website: https://www.lesvoilesdecapbreton.com/
+  coordinates: [43.65, -1.44]
+  focus: [racing, cruising, social]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Yacht Club Ispe Biscarrosse
+  uuid: 61955a6a-9b22-4e8c-9604-fb23ab87787a
+  city: Biscarrosse
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://ycib.fr/
+  coordinates: [44.44, -1.19]
+  focus: [racing]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club de Voile Soustons Marensin
+  uuid: 514acffd-2770-4391-b8e6-2b8665c6dd4c
+  city: Soustons
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: http://cvsm.org/
+  coordinates: [43.77, -1.32]
+  phone: "+33 5 58 41 11 95"
+  email: "cvsm.soustons@orange.fr"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Cercle Nautique de Mimizan
+  uuid: 7be7c9ba-9d37-4a6e-96a1-ef92a211e216
+  city: Mimizan
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://cercle-nautique-mimizan.org/
+  coordinates: [44.22, -1.22]
+  phone: "+33 5 58 82 41 82"
+  email: "contact@cercle-nautique-mimizan.org"
+  boat-types: [sail, rowing, paddle]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Yacht Club Basque
+  uuid: 7c4c1cca-9c5e-4e9b-868a-cecec190b705
+  city: Ciboure
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: 1935
+  website: https://www.ycbasque.org/YCB/
+  coordinates: [43.39, -1.68]
+  phone: "+33 5 59 47 18 31"
+  email: "contact@ycbasque.org"
+  focus: [racing, instruction]
+  boat-types: [sail, dinghy, multihull]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Maritime Hendaye Txingudi
+  uuid: d7d53fff-5d51-42bd-9f3a-500e930bc7b4
+  city: Hendaye
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.cmht.asso.fr/
+  coordinates: [43.37, -1.78]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique Pyrénéen
+  uuid: dad29930-a00e-4187-a531-8fc01dc49bfc
+  city: Lourenties
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://club-nautique-pyreneen.fr/
+  coordinates: [43.28, -0.14]
+  focus: [instruction]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Yacht Club Adour Atlantique
+  uuid: 5fe99ea2-810b-4810-8d58-de6f89d59a70
+  city: Anglet
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.ycaa-voile.fr/
+  coordinates: [43.53, -1.51]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Yacht Club Hendaye
+  uuid: 6dcfbcc6-0ae4-4c0c-953b-0f426222bb02
+  city: Hendaye
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://yachtclubhendaye.com/
+  coordinates: [43.37, -1.79]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club de Voile Niortais
+  uuid: e819ca3f-d822-4aec-b329-a257da7d7d17
+  city: Niort
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.facebook.com/ClubVoileNiortais/
+  coordinates: [46.33, -0.49]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club de Voile du Lac de Saint-Pardoux
+  uuid: 27d5d647-e48f-4a00-a4b0-4b461e2db514
+  city: Compreignac
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: http://pall-voile.net/
+  coordinates: [46.03, 1.29]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Club Nautique de Vassivière
+  uuid: 4e7a9777-5628-402b-a5ac-08e7fa94e62b
+  state: Nouvelle-Aquitaine
+  country: France
+  founded: unknown
+  website: https://www.cnvassiviere.fr/
+  coordinates: [45.80, 1.85]
+  focus: [racing]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Constitution Yacht Club
+  uuid: 16722515-995d-4b6b-bf8a-a3df5a679fa4
+  city: Boston
+  state: Massachusetts
+  country: USA
+  founded: 1979
+  website: https://www.cycboston.org/
+  coordinates: [42.36, -71.05]
+  focus: [racing]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Manchester Sailing Association
+  uuid: 35f787d8-f103-4a9d-af20-87901464491f
+  city: Manchester-by-the-Sea
+  state: Massachusetts
+  country: USA
+  founded: 1971
+  website: https://www.manchestersailing.org/
+  coordinates: [42.57, -70.77]
+  email: "info@manchestersailing.org"
+  ownership: non-profit
+  focus: [instruction, youth, racing]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Braintree Yacht Club
+  uuid: 1934c12d-a143-4754-ad04-556401690b79
+  city: Braintree
+  state: Massachusetts
+  country: USA
+  founded: 1942
+  website: https://braintreeyachtclub.org/
+  coordinates: [42.22, -70.97]
+  address: "9 Gordon Road, Braintree, MA 02184"
+  phone: "(781) 843-9730"
+  ownership: non-profit
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Nantucket Community Sailing
+  uuid: ed3620ac-2f69-4902-86cc-b84a58d4b57a
+  city: Nantucket
+  state: Massachusetts
+  country: USA
+  founded: 1994
+  website: https://nantucketcommunitysailing.org/
+  coordinates: [41.28, -70.10]
+  email: "info@nantucketcommunitysailing.org"
+  ownership: non-profit
+  focus: [instruction, youth, racing]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Sail Salem
+  uuid: b2dc4fbc-1bf7-4e1f-8245-bac54ffdc832
+  city: Salem
+  state: Massachusetts
+  country: USA
+  founded: unknown
+  website: https://sailsalem.org/
+  coordinates: [42.52, -70.89]
+  ownership: non-profit
+  focus: [racing, instruction, youth]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Piers Park Sailing Center
+  uuid: 6623431a-2838-49a4-b401-d4571bf04072
+  city: Boston
+  state: Massachusetts
+  country: USA
+  founded: 1998
+  website: https://piersparksailing.org/
+  coordinates: [42.36, -71.04]
+  email: "info@piersparksailing.org"
+  ownership: non-profit
+  focus: [instruction, youth]
+  boat-types: [sail]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Satuit Boat Club
+  uuid: 0334ee8e-0c07-4c7f-95ba-5d902cd5b803
+  city: Scituate
+  state: Massachusetts
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/satuitboatclub
+  coordinates: [42.20, -70.73]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
+- club:
+  name: Louisville Yacht Club
+  uuid: 627eee72-c089-4663-9ed1-71c05c11d736
+  city: Prospect
+  state: Kentucky
+  country: USA
+  founded: 1981
+  website: https://louisvilleyachtclub.com/
+  coordinates: [38.34, -85.64]
+  last-update: 2027-01-01
+  last-validated: 2027-01-01
