@@ -14708,8 +14708,10 @@
   phone: "(734) 426-4155"
   focus: [racing, instruction, social]
   boat-types: [sail, power, dinghy, multihull]
-  last-update: 2026-11-08
-  last-validated: 2026-11-07
+  burgee: portage_yc.png
+  description: White triangular burgee edged in navy with a yellow sun above two navy waves.
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
 - club:
   name: Portishead Cruising Club
   uuid: c86bd0ed-242e-40fe-90ab-22bc189e5c7f
@@ -27937,8 +27939,10 @@
   email: "contact@calais-voile.fr"
   focus: [racing, youth]
   boat-types: [dinghy, multihull, windsurf]
-  last-update: 2026-11-09
-  last-validated: 2026-11-07
+  burgee: yc_calaisis.png
+  description: Blue rectangular flag with a white cross and, in the upper hoist, a white disc with a black and yellow emblem.
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
 - club:
   name: Yacht Club de Cherbourg
   uuid: 15301996-a985-429c-b2b8-50babdc8efb3
@@ -37071,8 +37075,10 @@
   founded: unknown
   website: https://www.facebook.com/RJYC.ORG.JM
   coordinates: [17.94, -76.77]
-  last-update: 2026-12-05
-  last-validated: 2026-12-05
+  burgee: royal_jamaica_yc.png
+  description: White triangular burgee with a blue cross and a gold and red royal crown at its centre.
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
 - club:
   name: Kinabalu Yacht Club
   uuid: f44bd621-a9dc-4a5e-b15b-4e3a8014c0f0
@@ -45434,8 +45440,10 @@
   coordinates: [62.01, -6.77]
   focus: [racing, youth]
   boat-types: [rowing]
-  last-update: 2026-12-23
-  last-validated: 2026-12-23
+  burgee: havnar_rodrarfelag.png
+  description: White triangular pennant with a red border, the joined navy letters HR and the year 1932.
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
 - club:
   name: Argja Róðrarfelag
   uuid: 253d4834-9669-4e81-9540-b772703bae85
@@ -55933,8 +55941,10 @@
   address: "Scabellstr. 10-11, 14109 Berlin"
   email: "vorstand@mycvd.de"
   boat-types: [power]
-  last-update: 2026-12-30
-  last-validated: 2026-12-30
+  burgee: my_club_von_deutschland.png
+  description: Triangular burgee quartered black, white, red and black, with a white star in the upper hoist.
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
 - club:
   name: Akademischer Segelclub Bodensee-Oberschwaben
   uuid: d7dc97f2-379f-478f-887b-c5f6f60c456f
@@ -56342,8 +56352,10 @@
   coordinates: [32.45, -99.73]
   ownership: non-profit
   boat-types: [sail]
-  last-update: 2026-12-30
-  last-validated: 2026-12-30
+  burgee: abilene_sa.png
+  description: Light blue triangular burgee with a white band along the lower edge and a white disc showing two grain silos and a sailboat.
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
 - club:
   name: Arlington Yacht Club
   uuid: f90d0a02-cae7-465e-b394-2bc890e77ff1
@@ -58632,3 +58644,505 @@
   coordinates: [38.34, -85.64]
   last-update: 2027-01-01
   last-validated: 2027-01-01
+- club:
+  name: Sport Nautique d'Alger
+  uuid: 777554cf-dbfb-4cc9-9625-7dff49cb782c
+  city: Algiers
+  state: Algiers
+  country: Algeria
+  founded: unknown
+  website: https://www.facebook.com/SportNautiquealger/
+  coordinates: [36.78, 3.07]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Nov Veter
+  uuid: bc38d43d-2018-4e5e-80eb-6e8b81f44e8a
+  city: Skopje
+  state: Skopje
+  country: North Macedonia
+  founded: unknown
+  website: https://www.facebook.com/NovVeter/
+  coordinates: [42.00, 21.43]
+  boat-types: [sail]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Saigon SUP Club
+  uuid: 077b7527-5dae-4629-958e-cae05312b3b7
+  city: Ho Chi Minh City
+  country: Vietnam
+  founded: unknown
+  website: https://www.facebook.com/saigonsupclub
+  coordinates: [10.78, 106.70]
+  focus: [social]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Wilmington Rowing Center
+  uuid: be44c6e4-34f5-44cd-87d2-5a1bb2ec4269
+  city: Wilmington
+  state: Delaware
+  country: USA
+  founded: unknown
+  website: https://wilmingtonrowing.org/wrc/
+  coordinates: [39.73, -75.55]
+  address: "501 A Street, Wilmington, Delaware 19801"
+  ownership: non-profit
+  focus: [racing, instruction]
+  boat-types: [rowing]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Wilmington Youth Rowing Association
+  uuid: ada71188-895f-4e98-803b-59e4038955b2
+  city: Wilmington
+  state: Delaware
+  country: USA
+  founded: 1989
+  website: https://www.wyra.org/
+  coordinates: [39.74, -75.54]
+  address: "500 East Front Street, Wilmington, DE 19801"
+  email: "info@wyra.org"
+  ownership: non-profit
+  focus: [youth, instruction, racing]
+  type: [junior]
+  boat-types: [rowing]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Newport Rowing Club
+  uuid: ed74cf5e-110e-46d5-83f8-3b8e59a0b653
+  city: Newport
+  state: Delaware
+  country: USA
+  founded: 2010
+  website: https://www.newportrowingclub.org/
+  coordinates: [39.71, -75.61]
+  address: "301 Harvey Drive, Suite 8, Newport, DE 19804"
+  phone: "(302) 998-4000"
+  email: "info@newportrowingclub.org"
+  ownership: non-profit
+  focus: [youth, racing, instruction]
+  type: [junior]
+  boat-types: [rowing]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Nashville Yacht Club
+  uuid: 7a121f60-3e62-4f84-a2ec-936b0771fbf0
+  city: Nashville
+  state: Tennessee
+  country: USA
+  founded: 1937
+  website: https://www.nashvilleyachtclub.com/
+  coordinates: [36.16, -86.78]
+  focus: [social, cruising]
+  burgee: nashville_yc.png
+  description: Gold triangular burgee with a red band at the hoist, a navy disc holding three white stars, and red, white and navy chevrons pointing to the hoist.
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Fort Loudoun Yacht Club
+  uuid: 82480ebb-0a4d-4a0c-b7c0-a6c4f266b671
+  city: Knoxville
+  state: Tennessee
+  country: USA
+  founded: 1960
+  website: https://fortloudounyachtclub.com/
+  coordinates: [35.86, -84.06]
+  address: "2325 Lakefront Drive, Knoxville, TN 37922"
+  phone: "(865) 690-6636"
+  ownership: non-profit
+  focus: [social]
+  boat-types: [power]
+  burgee: fort_loudoun_yc.png
+  description: Red triangular burgee crossed by a broad navy chevron edged in white, pointing to the fly, with three white stars.
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Knoxville Rowing Association
+  uuid: 4ba88989-16d7-4fda-8a29-709865cd6597
+  city: Knoxville
+  state: Tennessee
+  country: USA
+  founded: 1975
+  website: https://knoxrowing.com/
+  coordinates: [35.96, -83.92]
+  ownership: non-profit
+  focus: [instruction, racing]
+  boat-types: [rowing]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Holston Rowing Club
+  uuid: 3e86e8e5-ddc2-4ff7-9689-db54db23020f
+  city: Kingsport
+  state: Tennessee
+  country: USA
+  founded: 2018
+  website: https://holstonrowingclub.com/
+  coordinates: [36.50, -82.48]
+  ownership: non-profit
+  focus: [racing]
+  boat-types: [rowing]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Chattanooga Junior Rowing
+  uuid: aece2579-af82-4713-939f-1c45748b8c79
+  city: Chattanooga
+  state: Tennessee
+  country: USA
+  founded: 1989
+  website: https://www.rowcjr.org/
+  coordinates: [35.06, -85.29]
+  address: "1001 Riverside Drive, Chattanooga, TN 37406"
+  email: "Chattrow.Director@gmail.com"
+  focus: [youth, racing]
+  type: [junior]
+  boat-types: [rowing]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Hanalei Bay Yacht Club
+  uuid: fe040450-303d-48f4-bb31-eb8f31ae8ded
+  city: Hanalei
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/hanaleibayyachtclub
+  coordinates: [22.21, -159.50]
+  focus: [social]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: "Ke'ehi Boat Club"
+  uuid: c7382777-0ff5-407a-baab-7f6be51285eb
+  city: Honolulu
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.facebook.com/KeehiBoatClub
+  coordinates: [21.32, -157.89]
+  focus: [instruction, social]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Outrigger Canoe Club
+  uuid: fd4c2b41-35f2-401b-8f88-7f8bee2ffa43
+  city: Honolulu
+  state: Hawaii
+  country: USA
+  founded: 1908
+  website: https://www.outriggercanoeclub.com/
+  coordinates: [21.26, -157.82]
+  address: "2909 Kalakaua Ave, Honolulu, Hawaii 96815"
+  phone: "(808) 923-1585"
+  ownership: non-profit
+  focus: [social, racing]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Hui Nalu Canoe Club
+  uuid: 64e57f60-c757-460c-9de7-523ea6375758
+  city: Honolulu
+  state: Hawaii
+  country: USA
+  founded: 1908
+  website: https://huinalu.org/
+  coordinates: [21.28, -157.71]
+  address: "PO Box 26342, Honolulu, HI 96825"
+  email: "admin@huinalu.org"
+  ownership: non-profit
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Kailua Canoe Club
+  uuid: 34430f8d-9b0a-4cde-8073-a41c2ab60576
+  city: Kailua
+  state: Hawaii
+  country: USA
+  founded: 1972
+  website: https://kailuacanoeclub.com/
+  coordinates: [21.40, -157.74]
+  address: "PO Box 177, Kailua, HI 96734"
+  email: "info@kailuacanoeclub.com"
+  ownership: non-profit
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Lanikai Canoe Club
+  uuid: 72bb5fc4-fb35-4fac-8c68-34bd0df67260
+  city: Kailua
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.lanikaicanoeclub.org/
+  coordinates: [21.39, -157.72]
+  ownership: non-profit
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Windward Kai Canoe Club
+  uuid: 49e5eecc-28d7-4771-9f85-77af5052eb85
+  city: Kailua
+  state: Hawaii
+  country: USA
+  founded: 1973
+  website: https://windwardkaicanoeclub.com/
+  coordinates: [21.40, -157.74]
+  focus: [youth, instruction]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: "Kāne'ohe Outrigger Canoe Club"
+  uuid: 586cc471-0132-4579-9ec7-15fd73e27b26
+  city: Kaneohe
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.kaneohecanoeclub.org/
+  coordinates: [21.44, -157.81]
+  address: "He'eia Kea Pier, Kaneohe, HI 96744"
+  email: "KANEOHECANOECLUB@GMAIL.COM"
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: "Lahui o Ko'olauloa"
+  uuid: 6107a6ca-eb23-459c-8ff5-0961d629bd29
+  city: Kahana
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.lahuiokoolauloa.org/
+  coordinates: [21.56, -157.88]
+  email: "Koolauloa1paddling@gmail.com"
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Hui Lanakila Canoe Club
+  uuid: 4d179e84-4a01-496f-83cf-3a4929ae6ae4
+  city: Honolulu
+  state: Hawaii
+  country: USA
+  founded: 1977
+  website: https://www.huilanakila.org/
+  coordinates: [21.29, -157.83]
+  email: "huilanakilacanoeclub@gmail.com"
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Lokahi Canoe Club
+  uuid: 6cab5775-6bbf-404a-b5f1-00a03d957b50
+  city: Honolulu
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.lokahicanoeclub.org/
+  coordinates: [21.28, -157.81]
+  address: "402 Kapahulu Avenue, Honolulu, HI 96815"
+  email: "lokahi@huiwaa.com"
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: New Hope Canoe Club
+  uuid: ce1ca0cd-e2f3-4ead-914d-451b1fcaa363
+  city: Honolulu
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.newhopecanoeclub.org/
+  coordinates: [21.30, -157.88]
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Waikiki Beachboys Canoe Club
+  uuid: 572aca57-7ae5-4653-976b-764e1f2935e4
+  city: Honolulu
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.wbbcc.org/
+  coordinates: [21.28, -157.83]
+  address: "2015 Kapiolani Blvd, Honolulu, HI 96826"
+  focus: [racing, instruction]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: "Kamaha'o Canoe Club"
+  uuid: 5ab24d94-98ee-4537-8f60-0b1ec7e279c7
+  city: Ewa Beach
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.kamahaocanoeclub.com/
+  coordinates: [21.31, -158.01]
+  address: "PO Box 2166, Ewa Beach, HI 96706"
+  ownership: non-profit
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Hanalei Canoe Club
+  uuid: c36161bf-67d2-42ff-9240-9a45305f16be
+  city: Hanalei
+  state: Hawaii
+  country: USA
+  founded: 1973
+  website: https://www.hanaleicanoeclub.org/
+  coordinates: [22.21, -159.50]
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Namolokama Canoe Club
+  uuid: a1e6ff5f-dcde-455e-bf22-69ee72ed7dea
+  city: Hanalei
+  state: Hawaii
+  country: USA
+  founded: 2002
+  website: https://namolokama.org/
+  coordinates: [22.21, -159.50]
+  address: "PO Box 729, Hanalei, HI 96714"
+  email: "info@namolokama.org"
+  ownership: non-profit
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Koloa Outrigger Canoe Club
+  uuid: bdbe603f-58c8-4aa5-9c80-c3cf35f46025
+  city: Koloa
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://koloaoutriggercanoeclub.net/
+  coordinates: [21.91, -159.47]
+  email: "paddle@koloaoutriggercanoeclub.net"
+  focus: [youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: "Kukui'ula Outrigger Canoe Club"
+  uuid: 2351b130-ddaf-42f8-9600-88f3565f062f
+  city: Koloa
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://kukuiulaoutrigger.com/
+  coordinates: [21.89, -159.49]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Hawaiian Canoe Club
+  uuid: d0245f98-58c8-4a4d-9194-f176ed340040
+  city: Kahului
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.hawaiiancanoeclub.org/
+  coordinates: [20.89, -156.47]
+  address: "1 E Kaahumanu Ave, Kahului, HI 96732"
+  phone: "(808) 893-2124"
+  email: "info@hawaiiancanoeclub.org"
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Nā Kai ʻEwalu Canoe Club
+  uuid: b94068a7-fc6a-4f05-8801-a7897d26fd17
+  city: Kahului
+  state: Hawaii
+  country: USA
+  founded: 1972
+  website: https://nakaiewalucanoeclub.org/
+  coordinates: [20.89, -156.47]
+  address: "P.O. Box 330226, Kahului, HI 96733"
+  email: "nkecanoeclub@gmail.com"
+  ownership: non-profit
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: "Lae'ula O Kai Canoe Club"
+  uuid: 17baf012-732f-4075-900d-ed6abe7afadd
+  city: Kahului
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.luok.org/
+  coordinates: [20.90, -156.44]
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Lahaina Canoe Club
+  uuid: 3cf1f93a-8410-4a49-b4a3-f2827dfc5290
+  city: Lahaina
+  state: Hawaii
+  country: USA
+  founded: unknown
+  website: https://www.lahainacanoeclub.com/
+  coordinates: [20.88, -156.68]
+  focus: [youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: "Kai 'Opua Canoe Club"
+  uuid: ffd19264-9bf1-4321-8cae-56de29808c7e
+  city: Kailua-Kona
+  state: Hawaii
+  country: USA
+  founded: 1929
+  website: https://kaiopua.org/
+  coordinates: [19.64, -156.00]
+  address: "PO Box 3079, Kailua-Kona, HI 96745"
+  email: "info@Kaiopua.org"
+  ownership: non-profit
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
+- club:
+  name: Keauhou Canoe Club
+  uuid: 182344ec-12b3-4f11-8067-a1f6dae7c55d
+  city: Kailua-Kona
+  state: Hawaii
+  country: USA
+  founded: 1980
+  website: https://keauhoucanoeclub.com/
+  coordinates: [19.56, -155.96]
+  address: "P.O. Box 4785, Kailua-Kona, HI 96745"
+  email: "ContactKeauhouCanoeClub@gmail.com"
+  ownership: non-profit
+  focus: [racing, youth]
+  boat-types: [paddle]
+  last-update: 2027-01-02
+  last-validated: 2027-01-02
